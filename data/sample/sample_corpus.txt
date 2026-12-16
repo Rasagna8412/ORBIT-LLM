@@ -1,0 +1,9 @@
+ORBIT-LLM baseline smoke-test corpus.
+A decoder-only transformer processes token embeddings and positional embeddings through masked self-attention.
+Causal masking prevents token position i from attending to any future position j > i.
+During autoregressive generation, the model outputs logits over the vocabulary and samples the next token.
+English, తెలుగు, and हिन्दी text are all encoded uniformly via UTF-8 byte-level BPE.
+నమస్కారం, ఇది ఒక చిన్న పరీక్ష వాక్యం.
+नमस्ते, यह एक छोटा परीक्षण वाक्य है।
+x = (a + b) * 2 - 1
+print("ORBIT-LLM smoke test:", x)

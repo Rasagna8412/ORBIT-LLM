@@ -1,0 +1,31 @@
+ORBIT-LLM is an independently implemented decoder-only Transformer language model.
+Language modeling predicts the next token from preceding context tokens.
+Attention mechanisms compute weighted combinations of value vectors using query-key dot products.
+Artificial intelligence research benefits from reproducible experiments and modular software architecture.
+PyTorch tensors, automatic differentiation, and gradient clipping stabilize neural network training.
+
+Telugu samples:
+తెలుగు ఒక మధురమైన ద్రావిడ భాష. నమస్కారం! మీరు ఎలా ఉన్నారు?
+ఆర్బిట్ ఎల్‌ఎల్‌ఎం పరిశోధన ప్రాజెక్టు భాషా నమూనాలను స్వతంత్రంగా నిర్మిస్తుంది.
+విజ్ఞానం మరియు సాంకేతికత సమాజ అభివృద్ధికి తోడ్పడతాయి.
+
+Hindi samples:
+हिन्दी भारत की प्रमुख भाषाओं में से एक है। नमस्ते! आप कैसे हैं?
+ऑर्बिट एलएलएम एक स्वतंत्र रूप से निर्मित ट्रांसफॉर्मर भाषा मॉडल है।
+गणित, विज्ञान और कंप्यूटर प्रोग्रामिंग में सटीकता महत्वपूर्ण है।
+
+Mixed-language samples:
+Today we tested ORBIT-LLM with English, తెలుగు (Telugu), and हिन्दी (Hindi) text together!
+Machine learning మోడల్‌లు మరియు डेटा पाइपलाइन చాలా ముఖ్యమైనవి।
+Tokenization converts UTF-8 strings into subword token IDs: 0, 1, 2, 42, 1024, 3.14159.
+
+Mathematics and code samples:
+E = m * c^2; a^2 + b^2 = c^2; sum_{i=1}^{n} i = n * (n + 1) / 2; f(x) = 1 / (1 + exp(-x)).
+def next_token_loss(logits, targets):
+    # Compute autoregressive cross-entropy loss over vocabulary logits
+    return cross_entropy(logits.view(-1, logits.size(-1)), targets.view(-1))
+
+for step in range(100):
+    loss = model(input_ids, targets=target_ids)
+    loss.backward()
+    optimizer.step()

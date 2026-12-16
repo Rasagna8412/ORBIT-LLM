@@ -1,0 +1,12 @@
+{
+  "tokenizer_type": "ORBITByteLevelBPE",
+  "version": "0.1",
+  "vocab_size": 514,
+  "num_merges": 254,
+  "special_tokens": {
+    "pad_token": "<|pad|>",
+    "bos_token": "<|bos|>",
+    "eos_token": "<|eos|>",
+    "unk_token": "<|unk|>"
+  }
+}
