@@ -22,6 +22,8 @@ class StepMetric:
     tokens_per_second: float
     val_loss: Optional[float] = None
     val_perplexity: Optional[float] = None
+    gpu_memory_allocated_mb: Optional[float] = None
+    gpu_memory_peak_mb: Optional[float] = None
     timestamp: float = 0.0
 
     def to_dict(self) -> Dict[str, Any]:
@@ -46,6 +48,8 @@ class TrainingMetricsTracker:
         grad_norm: float,
         tokens_per_second: float,
         val_loss: Optional[float] = None,
+        gpu_memory_allocated_mb: Optional[float] = None,
+        gpu_memory_peak_mb: Optional[float] = None,
     ) -> StepMetric:
         metric = StepMetric(
             step=step,
@@ -57,6 +61,12 @@ class TrainingMetricsTracker:
             tokens_per_second=round(float(tokens_per_second), 2),
             val_loss=round(float(val_loss), 6) if val_loss is not None else None,
             val_perplexity=round(compute_perplexity(val_loss), 4) if val_loss is not None else None,
+            gpu_memory_allocated_mb=(
+                round(float(gpu_memory_allocated_mb), 2) if gpu_memory_allocated_mb is not None else None
+            ),
+            gpu_memory_peak_mb=(
+                round(float(gpu_memory_peak_mb), 2) if gpu_memory_peak_mb is not None else None
+            ),
             timestamp=time.time(),
         )
         self.history.append(metric)

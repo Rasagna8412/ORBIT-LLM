@@ -184,6 +184,8 @@ def get_memory_stats(device: Optional[torch.device] = None) -> Dict[str, Any]:
             {
                 "gpu_allocated_mb": round(torch.cuda.memory_allocated(idx) / (1024**2), 2),
                 "gpu_reserved_mb": round(torch.cuda.memory_reserved(idx) / (1024**2), 2),
+                "gpu_peak_allocated_mb": round(torch.cuda.max_memory_allocated(idx) / (1024**2), 2),
+                "gpu_peak_reserved_mb": round(torch.cuda.max_memory_reserved(idx) / (1024**2), 2),
                 "gpu_free_mb": round(free_b / (1024**2), 2),
                 "gpu_total_mb": round(total_b / (1024**2), 2),
             }
