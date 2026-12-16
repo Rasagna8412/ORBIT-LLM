@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ORBIT-LLM v0.1 — Local Research Interface</title>
+  <link rel="stylesheet" href="/static/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="top-bar">
+      <div class="brand">
+        <div class="brand-badge">O.R.B.I.T.</div>
+        <div>
+          <h1>ORBIT-LLM <span class="version-tag">v0.1</span></h1>
+          <p class="subtitle">Optimized Reasoning, Brain-inspired Intelligence &amp; Technology — Baseline Transformer Console</p>
+        </div>
+      </div>
+      <div class="status-cluster">
+        <span id="api-status-pill" class="pill pill-neutral">API: Checking...</span>
+        <span id="training-status-pill" class="pill pill-warn">Status: Unknown</span>
+      </div>
+    </header>
+
+    <div id="honesty-banner" class="banner banner-warning">
+      <strong>Experimental Baseline Notice:</strong> Connecting to local ORBIT-LLM backend to inspect model initialization status...
+    </div>
+
+    <div id="error-banner" class="banner banner-error hidden" role="alert"></div>
+
+    <main class="main-grid">
+      <!-- Left Sidebar: Model Info, Controls, Runtime Metrics -->
+      <aside class="sidebar">
+        <section class="card">
+          <div class="card-header">
+            <h2>Model Information</h2>
+            <button id="refresh-info-btn" class="btn btn-ghost btn-sm" type="button">Refresh</button>
+          </div>
+          <dl class="kv-list">
+            <dt>Model Name</dt><dd id="info-name">—</dd>
+            <dt>Version</dt><dd id="info-version">—</dd>
+            <dt>Parameters</dt><dd id="info-params">—</dd>
+            <dt>Vocab Size</dt><dd id="info-vocab">—</dd>
+            <dt>Context Length</dt><dd id="info-context">—</dd>
+            <dt>Architecture</dt><dd id="info-arch">—</dd>
+            <dt>Training Stage</dt><dd id="info-stage">—</dd>
+            <dt>Checkpoint</dt><dd id="info-ckpt">None (Random Init)</dd>
+          </dl>
+          <div class="btn-row">
+            <button id="view-config-btn" class="btn btn-secondary btn-sm" type="button">View Config JSON</button>
+            <button id="view-status-btn" class="btn btn-secondary btn-sm" type="button">View Runtime Status</button>
+          </div>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2>Model Controls</h2>
+          </div>
+          <div class="form-group">
+            <label for="load-mode-select">Load Source</label>
+            <select id="load-mode-select">
+              <option value="random_init">Initialize Random Weights (Config)</option>
+              <option value="checkpoint">Load Saved Checkpoint (.pt)</option>
+            </select>
+          </div>
+          <div id="config-select-wrap" class="form-group">
+            <label for="config-select">Model Config</label>
+            <select id="config-select"></select>
+          </div>
+          <div id="ckpt-select-wrap" class="form-group hidden">
+            <label for="checkpoint-select">Checkpoint File</label>
+            <select id="checkpoint-select"></select>
+          </div>
+          <div class="form-group">
+            <label for="device-select">Target Device</label>
+            <select id="device-select">
+              <option value="auto">Auto (CUDA if available, else CPU)</option>
+              <option value="cpu">CPU</option>
+              <option value="cuda">CUDA GPU</option>
+            </select>
+          </div>
+          <button id="load-model-btn" class="btn btn-primary btn-full" type="button">Apply / Load Model</button>
+        </section>
+
+        <section class="card">
+          <div class="card-header">
+            <h2>Runtime &amp; Memory</h2>
+          </div>
+          <dl class="kv-list">
+            <dt>Execution Device</dt><dd id="rt-device">—</dd>
+            <dt>System RAM</dt><dd id="rt-ram">—</dd>
+            <dt>Process RSS</dt><dd id="rt-rss">—</dd>
+            <dt>GPU Memory</dt><dd id="rt-gpu">N/A</dd>
+            <dt>Last Gen Time</dt><dd id="rt-time">—</dd>
+            <dt>Tokens Generated</dt><dd id="rt-tokens">—</dd>
+            <dt>Throughput</dt><dd id="rt-tps">—</dd>
+            <dt>Total API Requests</dt><dd id="rt-requests">0</dd>
+          </dl>
+        </section>
+      </aside>
+
+      <!-- Center: Experimental Prompt / Generation Console -->
+      <section class="console-column">
+        <div class="card console-card">
+          <div class="card-header">
+            <h2>Autoregressive Generation Console</h2>
+            <button id="clear-chat-btn" class="btn btn-ghost btn-sm" type="button">Clear Output</button>
+          </div>
+
+          <div id="output-feed" class="output-feed">
+            <div class="empty-state">
+              <p><strong>Ready for real local inference.</strong></p>
+              <p>Every prompt is tokenized by ORBIT Byte-Level BPE and passed through the PyTorch Transformer forward pass. No canned responses or external APIs are used.</p>
+            </div>
+          </div>
+
+          <form id="generate-form" class="prompt-composer">
+            <label for="prompt-input" class="sr-only">Prompt input</label>
+            <textarea
+              id="prompt-input"
+              rows="3"
+              placeholder="Enter prompt text (English, Telugu, Hindi, code, math)..."
+              required
+            ></textarea>
+            <div class="composer-footer">
+              <span id="composer-hint" class="muted">Shift+Enter for newline, Enter or click Generate to run</span>
+              <button id="generate-btn" class="btn btn-primary" type="submit">Generate</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- Right Sidebar: Generation Settings -->
+      <aside class="settings-column">
+        <section class="card">
+          <div class="card-header">
+            <h2>Generation Settings</h2>
+          </div>
+          <div class="form-group">
+            <label for="strategy-select">Sampling Strategy</label>
+            <select id="strategy-select">
+              <option value="top_p" selected>Top-P (Nucleus)</option>
+              <option value="top_k">Top-K</option>
+              <option value="temperature">Temperature</option>
+              <option value="greedy">Greedy (Argmax)</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="temperature-input">Temperature: <span id="temperature-val">0.80</span></label>
+            <input id="temperature-input" type="range" min="0.1" max="2.0" step="0.05" value="0.80" />
+          </div>
+          <div class="form-group">
+            <label for="topk-input">Top-K</label>
+            <input id="topk-input" type="number" min="0" max="8000" value="40" />
+          </div>
+          <div class="form-group">
+            <label for="topp-input">Top-P: <span id="topp-val">0.90</span></label>
+            <input id="topp-input" type="range" min="0.05" max="1.0" step="0.05" value="0.90" />
+          </div>
+          <div class="form-group">
+            <label for="max-tokens-input">Max Output Tokens</label>
+            <input id="max-tokens-input" type="number" min="1" max="512" value="64" />
+          </div>
+          <div class="form-group">
+            <label for="seed-input">Random Seed (optional)</label>
+            <input id="seed-input" type="number" min="0" placeholder="Leave blank for random" />
+          </div>
+          <label class="checkbox-row">
+            <input id="eos-checkbox" type="checkbox" checked />
+            <span>Stop on EOS token</span>
+          </label>
+        </section>
+      </aside>
+    </main>
+  </div>
+
+  <!-- Modal for viewing raw Config JSON or Runtime Status -->
+  <div id="json-modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 id="modal-title">Inspection</h3>
+        <button id="close-modal-btn" class="btn btn-ghost btn-sm" type="button">Close</button>
+      </div>
+      <pre id="modal-body" class="code-block"></pre>
+    </div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>
