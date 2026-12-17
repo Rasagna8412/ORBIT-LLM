@@ -1,0 +1,84 @@
+{
+  "seed": 42,
+  "val_ratio": 0.05,
+  "language_proportions": null,
+  "total_input_documents": 68385,
+  "total_retained_documents": 68385,
+  "train_documents": 64966,
+  "val_documents": 3419,
+  "per_language_counts": {
+    "en": {
+      "train": 33580,
+      "val": 1767,
+      "total": 35347
+    },
+    "hi": {
+      "train": 13481,
+      "val": 710,
+      "total": 14191
+    },
+    "mixed": {
+      "train": 442,
+      "val": 23,
+      "total": 465
+    },
+    "ta": {
+      "train": 7814,
+      "val": 411,
+      "total": 8225
+    },
+    "te": {
+      "train": 9649,
+      "val": 508,
+      "total": 10157
+    }
+  },
+  "source_breakdown": {
+    "fineweb_edu_en_pilot": {
+      "train": 16895,
+      "val": 878
+    },
+    "sangraha_verified_en_pilot": {
+      "train": 14904,
+      "val": 801
+    },
+    "sangraha_verified_hi_pilot": {
+      "train": 9077,
+      "val": 483
+    },
+    "sangraha_verified_ta_pilot": {
+      "train": 5123,
+      "val": 263
+    },
+    "sangraha_verified_te_pilot": {
+      "train": 6487,
+      "val": 344
+    },
+    "wiki_en_pilot": {
+      "train": 1817,
+      "val": 91
+    },
+    "wiki_hi_pilot": {
+      "train": 4611,
+      "val": 237
+    },
+    "wiki_ta_pilot": {
+      "train": 2811,
+      "val": 155
+    },
+    "wiki_te_pilot": {
+      "train": 3241,
+      "val": 167
+    }
+  },
+  "leakage_overlap_count": 0,
+  "train_files": [
+    "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00000.jsonl",
+    "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00001.jsonl",
+    "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00002.jsonl",
+    "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00003.jsonl"
+  ],
+  "val_files": [
+    "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\validation\\val_00000.jsonl"
+  ]
+}

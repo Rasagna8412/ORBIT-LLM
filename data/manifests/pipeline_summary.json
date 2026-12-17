@@ -1,0 +1,233 @@
+{
+  "manifest_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\manifests\\pilot_corpus_manifest.json",
+  "sources_processed": 9,
+  "ingestion": {
+    "files_processed": 9,
+    "documents_yielded": 68400,
+    "empty_documents": 0,
+    "corrupted_documents": 0,
+    "encoding_issues": []
+  },
+  "cleaning": {
+    "input_documents": 68400,
+    "kept_documents": 68395,
+    "dropped_empty_or_short": 5,
+    "dropped_too_long": 0,
+    "dropped_corrupted_chars": 0
+  },
+  "deduplication": {
+    "total_seen": 68395,
+    "unique_kept": 68385,
+    "exact_duplicates_removed": 0,
+    "near_duplicates_removed": 10,
+    "near_duplicate_candidates_checked": 21,
+    "near_duplicate_candidates_preserved": 11,
+    "duplicate_percentage": 0.0146
+  },
+  "split": {
+    "seed": 42,
+    "val_ratio": 0.05,
+    "language_proportions": null,
+    "total_input_documents": 68385,
+    "total_retained_documents": 68385,
+    "train_documents": 64966,
+    "val_documents": 3419,
+    "per_language_counts": {
+      "en": {
+        "train": 33580,
+        "val": 1767,
+        "total": 35347
+      },
+      "hi": {
+        "train": 13481,
+        "val": 710,
+        "total": 14191
+      },
+      "mixed": {
+        "train": 442,
+        "val": 23,
+        "total": 465
+      },
+      "ta": {
+        "train": 7814,
+        "val": 411,
+        "total": 8225
+      },
+      "te": {
+        "train": 9649,
+        "val": 508,
+        "total": 10157
+      }
+    },
+    "source_breakdown": {
+      "fineweb_edu_en_pilot": {
+        "train": 16895,
+        "val": 878
+      },
+      "sangraha_verified_en_pilot": {
+        "train": 14904,
+        "val": 801
+      },
+      "sangraha_verified_hi_pilot": {
+        "train": 9077,
+        "val": 483
+      },
+      "sangraha_verified_ta_pilot": {
+        "train": 5123,
+        "val": 263
+      },
+      "sangraha_verified_te_pilot": {
+        "train": 6487,
+        "val": 344
+      },
+      "wiki_en_pilot": {
+        "train": 1817,
+        "val": 91
+      },
+      "wiki_hi_pilot": {
+        "train": 4611,
+        "val": 237
+      },
+      "wiki_ta_pilot": {
+        "train": 2811,
+        "val": 155
+      },
+      "wiki_te_pilot": {
+        "train": 3241,
+        "val": 167
+      }
+    },
+    "leakage_overlap_count": 0,
+    "train_files": [
+      "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00000.jsonl",
+      "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00001.jsonl",
+      "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00002.jsonl",
+      "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training\\train_00003.jsonl"
+    ],
+    "val_files": [
+      "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\validation\\val_00000.jsonl"
+    ]
+  },
+  "train_quality": {
+    "target_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\training",
+    "files_scanned": 4,
+    "total_documents": 64966,
+    "total_characters": 249484088,
+    "total_words": 39382727,
+    "estimated_tokens": 107875280,
+    "token_estimation_method": "utf8_script_heuristic_estimate",
+    "language_distribution": {
+      "en": {
+        "documents": 33580,
+        "document_percent": 51.69,
+        "characters": 157865584,
+        "character_percent": 63.28
+      },
+      "hi": {
+        "documents": 13481,
+        "document_percent": 20.75,
+        "characters": 38608332,
+        "character_percent": 15.48
+      },
+      "mixed": {
+        "documents": 442,
+        "document_percent": 0.68,
+        "characters": 871819,
+        "character_percent": 0.35
+      },
+      "ta": {
+        "documents": 7814,
+        "document_percent": 12.03,
+        "characters": 25924317,
+        "character_percent": 10.39
+      },
+      "te": {
+        "documents": 9649,
+        "document_percent": 14.85,
+        "characters": 26214036,
+        "character_percent": 10.51
+      }
+    },
+    "exact_duplicate_documents": 0,
+    "duplicate_percentage": 0.0,
+    "empty_or_corrupted_documents": 0,
+    "unusual_character_summary": {
+      "replacement_chars": 0,
+      "control_chars": 0,
+      "private_use_chars": 0,
+      "surrogate_chars": 0,
+      "documents_with_unusual_chars": 0
+    },
+    "size_bytes": 446387710,
+    "size_mb": 425.7085,
+    "size_gb": 0.415731,
+    "clean_text_bytes": 397395958,
+    "clean_text_mb": 378.9863
+  },
+  "val_quality": {
+    "target_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\validation",
+    "files_scanned": 1,
+    "total_documents": 3419,
+    "total_characters": 13564120,
+    "total_words": 2157658,
+    "estimated_tokens": 5828356,
+    "token_estimation_method": "utf8_script_heuristic_estimate",
+    "language_distribution": {
+      "en": {
+        "documents": 1767,
+        "document_percent": 51.68,
+        "characters": 8650506,
+        "character_percent": 63.77
+      },
+      "hi": {
+        "documents": 710,
+        "document_percent": 20.77,
+        "characters": 2239252,
+        "character_percent": 16.51
+      },
+      "mixed": {
+        "documents": 23,
+        "document_percent": 0.67,
+        "characters": 65072,
+        "character_percent": 0.48
+      },
+      "ta": {
+        "documents": 411,
+        "document_percent": 12.02,
+        "characters": 1234868,
+        "character_percent": 9.1
+      },
+      "te": {
+        "documents": 508,
+        "document_percent": 14.86,
+        "characters": 1374422,
+        "character_percent": 10.13
+      }
+    },
+    "exact_duplicate_documents": 0,
+    "duplicate_percentage": 0.0,
+    "empty_or_corrupted_documents": 0,
+    "unusual_character_summary": {
+      "replacement_chars": 0,
+      "control_chars": 0,
+      "private_use_chars": 0,
+      "surrogate_chars": 0,
+      "documents_with_unusual_chars": 0
+    },
+    "size_bytes": 24066746,
+    "size_mb": 22.9518,
+    "size_gb": 0.022414,
+    "clean_text_bytes": 21487129,
+    "clean_text_mb": 20.4917
+  },
+  "rss_start_mb": 204.81,
+  "rss_end_mb": 301.13,
+  "peak_rss_mb": 550.58,
+  "deduplication_audit": {
+    "exact_duplicate_count": 0,
+    "near_duplicate_group_count": 3,
+    "near_duplicate_removed_count": 10,
+    "near_duplicate_preserved_count": 11,
+    "audit_file": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\manifests\\deduplication_audit.json"
+  }
+}

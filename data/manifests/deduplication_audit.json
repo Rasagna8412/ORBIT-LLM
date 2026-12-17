@@ -1,0 +1,559 @@
+{
+  "exact_duplicate_count": 0,
+  "exact_duplicate_relationships": [],
+  "near_duplicate_group_count": 3,
+  "near_duplicate_removed_count": 10,
+  "near_duplicate_groups": [
+    {
+      "anchor_hash": "0bdee88f25a326cf4b9b245aa88c64ab6ff35a95ce076127d4c3bda9198778e8",
+      "retained": {
+        "doc_id": "87bb54dd45115783d2eb31e88d7db34e0b52ae40",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2244
+      },
+      "removed_members": [
+        {
+          "dropped": {
+            "doc_id": "8e3a3498c471a95cbb6e6d9e8f80de81c69de27c",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2234
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 0,
+          "char_5gram_jaccard": 0.9867,
+          "length_ratio": 0.9955
+        },
+        {
+          "dropped": {
+            "doc_id": "ffc4af7fe59619143f9aa48c60320c56de643c6c",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2234
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 1,
+          "char_5gram_jaccard": 0.9909,
+          "length_ratio": 0.9955
+        },
+        {
+          "dropped": {
+            "doc_id": "359b6274626c26a1d15de6992cdeec375e87ecd4",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2224
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 1,
+          "char_5gram_jaccard": 0.9937,
+          "length_ratio": 0.9911
+        },
+        {
+          "dropped": {
+            "doc_id": "6878f028fee9ae5cd1a8483ea9c7805e9a526781",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2274
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 1,
+          "char_5gram_jaccard": 0.9937,
+          "length_ratio": 0.9868
+        },
+        {
+          "dropped": {
+            "doc_id": "2c90e0ba5f51c150cd996d99f00d90e366c3e71a",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2234
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 1,
+          "char_5gram_jaccard": 0.9923,
+          "length_ratio": 0.9955
+        },
+        {
+          "dropped": {
+            "doc_id": "570fc3166a18135d2098133e47b6bc45d8cc08e6",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2214
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 0,
+          "char_5gram_jaccard": 0.993,
+          "length_ratio": 0.9866
+        },
+        {
+          "dropped": {
+            "doc_id": "1987d665ce3c1fe40e7e0d54df2386eede99caea",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2224
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 0,
+          "char_5gram_jaccard": 0.993,
+          "length_ratio": 0.9911
+        },
+        {
+          "dropped": {
+            "doc_id": "22d314078dee65e9139bf0fda4ce9745eb884251",
+            "source_id": "sangraha_verified_hi_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "hi",
+            "detected_language": "hi",
+            "char_count": 2254
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 0,
+          "char_5gram_jaccard": 1.0,
+          "length_ratio": 0.9956
+        }
+      ]
+    },
+    {
+      "anchor_hash": "b3028765399e94b1619d2f9827a0c5954480dd66a152f9ddc0c168dbfaea1746",
+      "retained": {
+        "doc_id": "1c158cc75eae7f9ab5c4c5253b4c667c73a3a5b5",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 2933
+      },
+      "removed_members": [
+        {
+          "dropped": {
+            "doc_id": "31c3b95d1164b7663d175f13347974939faa085f",
+            "source_id": "sangraha_verified_en_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "en",
+            "detected_language": "en",
+            "char_count": 2978
+          },
+          "matched_method": "char_simhash",
+          "hamming_distance": 1,
+          "char_5gram_jaccard": 0.9819,
+          "length_ratio": 0.9849
+        }
+      ]
+    },
+    {
+      "anchor_hash": "956ebdd4e9dd232487fdc2df0bcc4d3eb43ea5fe1fdfee4c33b5532a87fbf6e1",
+      "retained": {
+        "doc_id": "84cb556d0eab2ccd29504892b111388746e280ec",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 6183
+      },
+      "removed_members": [
+        {
+          "dropped": {
+            "doc_id": "84cb556d0eab2ccd29504892b111388746e280ec",
+            "source_id": "sangraha_verified_en_pilot",
+            "dataset_name": "ai4bharat/sangraha",
+            "dataset_revision": "8b813c3f62d3",
+            "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+            "license": "cc-by-4.0",
+            "declared_language": "en",
+            "detected_language": "en",
+            "char_count": 6175
+          },
+          "matched_method": "word_simhash",
+          "hamming_distance": 3,
+          "char_5gram_jaccard": 0.99,
+          "length_ratio": 0.9987
+        }
+      ]
+    }
+  ],
+  "near_duplicate_preserved_count": 11,
+  "near_duplicate_preserved_candidates": [
+    {
+      "anchor": {
+        "doc_id": "5030",
+        "source_id": "wiki_te_pilot",
+        "dataset_name": "wikimedia/wikipedia",
+        "dataset_revision": "b04c8d1ceb2f",
+        "source_origin": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f/20231101.te/train-00000-of-00002.parquet",
+        "license": "cc-by-sa-3.0 OR gfdl",
+        "declared_language": "te",
+        "detected_language": "te",
+        "char_count": 4541
+      },
+      "candidate": {
+        "doc_id": "5031",
+        "source_id": "wiki_te_pilot",
+        "dataset_name": "wikimedia/wikipedia",
+        "dataset_revision": "b04c8d1ceb2f",
+        "source_origin": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f/20231101.te/train-00000-of-00002.parquet",
+        "license": "cc-by-sa-3.0 OR gfdl",
+        "declared_language": "te",
+        "detected_language": "te",
+        "char_count": 4518
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 3,
+      "char_5gram_jaccard": 0.9475,
+      "length_ratio": 0.9949,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9475 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "9338",
+        "source_id": "wiki_hi_pilot",
+        "dataset_name": "wikimedia/wikipedia",
+        "dataset_revision": "b04c8d1ceb2f",
+        "source_origin": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f/20231101.hi/train-00000-of-00002.parquet",
+        "license": "cc-by-sa-3.0 OR gfdl",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 372
+      },
+      "candidate": {
+        "doc_id": "9486",
+        "source_id": "wiki_hi_pilot",
+        "dataset_name": "wikimedia/wikipedia",
+        "dataset_revision": "b04c8d1ceb2f",
+        "source_origin": "https://huggingface.co/datasets/wikimedia/wikipedia/blob/b04c8d1ceb2f/20231101.hi/train-00000-of-00002.parquet",
+        "license": "cc-by-sa-3.0 OR gfdl",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 389
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 2,
+      "char_5gram_jaccard": 0.9048,
+      "length_ratio": 0.9563,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9048 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "87bb54dd45115783d2eb31e88d7db34e0b52ae40",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2244
+      },
+      "candidate": {
+        "doc_id": "7ca814b47d94e43d909329cb549766fb0a80334a",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2320
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 3,
+      "char_5gram_jaccard": 0.9394,
+      "length_ratio": 0.9672,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9394 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "87bb54dd45115783d2eb31e88d7db34e0b52ae40",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2244
+      },
+      "candidate": {
+        "doc_id": "3f67f125a0bd722eac9298ed65a3e431214d760b",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2253
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 2,
+      "char_5gram_jaccard": 0.9383,
+      "length_ratio": 0.996,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9383 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "18b9a0882ca7415108e267b223eb42f93c4d29f9",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 373
+      },
+      "candidate": {
+        "doc_id": "91d7d6c479caf3b16619ca266a4e29caac214552",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 390
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 1,
+      "char_5gram_jaccard": 0.9509,
+      "length_ratio": 0.9564,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9509 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "87bb54dd45115783d2eb31e88d7db34e0b52ae40",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2244
+      },
+      "candidate": {
+        "doc_id": "2ea9fea05a94b8ad5b22d91479e5e8c637fad6c9",
+        "source_id": "sangraha_verified_hi_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/hin/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "hi",
+        "detected_language": "hi",
+        "char_count": 2408
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 2,
+      "char_5gram_jaccard": 0.9215,
+      "length_ratio": 0.9319,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.9215 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "0b7db06471092e2eb3b166c8b6454e9d624c9ff9",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 617
+      },
+      "candidate": {
+        "doc_id": "6560bbeb4367003eb75d0a29fc3441794a1a1d3e",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 599
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 3,
+      "char_5gram_jaccard": 0.8905,
+      "length_ratio": 0.9708,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.8905 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "cdd6c309ce94571834f43396adf847d5f946f483",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 605
+      },
+      "candidate": {
+        "doc_id": "7271465dc0169ac844c7b2e0b4433df493cc1b9f",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 605
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 3,
+      "char_5gram_jaccard": 0.896,
+      "length_ratio": 1.0,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.8960 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "2d04ab5de9330386b15df6cbd4a31a15f3711143",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 611
+      },
+      "candidate": {
+        "doc_id": "1d906bf168c4208d74aeec818a462690a0d04ca5",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 611
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 2,
+      "char_5gram_jaccard": 0.8979,
+      "length_ratio": 1.0,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.8979 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "1582022a131a6641b8cb18cace78a053a346125e",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 611
+      },
+      "candidate": {
+        "doc_id": "1d906bf168c4208d74aeec818a462690a0d04ca5",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 611
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 2,
+      "char_5gram_jaccard": 0.8905,
+      "length_ratio": 1.0,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.8905 < 0.97"
+    },
+    {
+      "anchor": {
+        "doc_id": "1582022a131a6641b8cb18cace78a053a346125e",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 611
+      },
+      "candidate": {
+        "doc_id": "36b03c6d3ef3d0380f28b8d1c9a99dbc6097faab",
+        "source_id": "sangraha_verified_en_pilot",
+        "dataset_name": "ai4bharat/sangraha",
+        "dataset_revision": "8b813c3f62d3",
+        "source_origin": "https://huggingface.co/datasets/ai4bharat/sangraha/blob/8b813c3f62d3/verified/eng/data-0.parquet",
+        "license": "cc-by-4.0",
+        "declared_language": "en",
+        "detected_language": "en",
+        "char_count": 593
+      },
+      "matched_method": "char_simhash",
+      "hamming_distance": 3,
+      "char_5gram_jaccard": 0.8942,
+      "length_ratio": 0.9705,
+      "decision": "preserved",
+      "reason": "char_5gram_jaccard 0.8942 < 0.97"
+    }
+  ]
+}

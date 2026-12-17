@@ -1,0 +1,56 @@
+{
+  "target_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\data\\validation",
+  "files_scanned": 1,
+  "total_documents": 3419,
+  "total_characters": 13564120,
+  "total_words": 2157658,
+  "estimated_tokens": 5828356,
+  "token_estimation_method": "utf8_script_heuristic_estimate",
+  "language_distribution": {
+    "en": {
+      "documents": 1767,
+      "document_percent": 51.68,
+      "characters": 8650506,
+      "character_percent": 63.77
+    },
+    "hi": {
+      "documents": 710,
+      "document_percent": 20.77,
+      "characters": 2239252,
+      "character_percent": 16.51
+    },
+    "mixed": {
+      "documents": 23,
+      "document_percent": 0.67,
+      "characters": 65072,
+      "character_percent": 0.48
+    },
+    "ta": {
+      "documents": 411,
+      "document_percent": 12.02,
+      "characters": 1234868,
+      "character_percent": 9.1
+    },
+    "te": {
+      "documents": 508,
+      "document_percent": 14.86,
+      "characters": 1374422,
+      "character_percent": 10.13
+    }
+  },
+  "exact_duplicate_documents": 0,
+  "duplicate_percentage": 0.0,
+  "empty_or_corrupted_documents": 0,
+  "unusual_character_summary": {
+    "replacement_chars": 0,
+    "control_chars": 0,
+    "private_use_chars": 0,
+    "surrogate_chars": 0,
+    "documents_with_unusual_chars": 0
+  },
+  "size_bytes": 24066746,
+  "size_mb": 22.9518,
+  "size_gb": 0.022414,
+  "clean_text_bytes": 21487129,
+  "clean_text_mb": 20.4917
+}

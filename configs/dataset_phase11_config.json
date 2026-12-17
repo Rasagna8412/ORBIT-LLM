@@ -1,0 +1,40 @@
+{
+  "phase": "phase_11_pilot_cleaning_dedup_split",
+  "supported_languages": ["en", "te", "hi", "ta", "mixed"],
+  "ingestion": {
+    "txt_split_mode": "blankline",
+    "max_stream_doc_chars": 500000,
+    "encoding_fallback": false,
+    "default_text_field": "text"
+  },
+  "cleaning": {
+    "min_chars": 80,
+    "max_chars": 500000,
+    "max_replacement_ratio": 0.0,
+    "collapse_whitespace": true,
+    "unicode_normalization": null
+  },
+  "deduplication": {
+    "exact_normalize": true,
+    "use_disk_index": true,
+    "enable_near_dedup": true,
+    "near_dedup_method": "dual_simhash",
+    "near_dedup_max_hamming": 3,
+    "near_dedup_ngram_size": 5,
+    "near_dedup_min_jaccard": 0.97,
+    "near_dedup_min_len_ratio": 0.90,
+    "near_dedup_min_chars": 200
+  },
+  "splitting": {
+    "seed": 42,
+    "val_ratio": 0.05,
+    "language_proportions": null,
+    "shard_max_docs": 50000,
+    "shard_max_mb": 128.0
+  },
+  "memory_safety": {
+    "max_rss_mb": 8192.0,
+    "max_system_ram_percent": 92.0,
+    "check_every_docs": 500
+  }
+}
