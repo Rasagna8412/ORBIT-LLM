@@ -6,9 +6,11 @@ import json
 from pathlib import Path
 from typing import Dict, Iterable, List, Optional
 
+from orbit.tokenizer.byte_encoder import bytes_to_unicode
+
 
 class TokenizerVocabulary:
-    """Bidirectional mapping between token strings and integer IDs."""
+    """Bidirectional mapping between token strings and contiguous integer IDs ``0 .. N-1``."""
 
     def __init__(
         self,
@@ -16,9 +18,21 @@ class TokenizerVocabulary:
         special_tokens: Optional[Dict[str, str]] = None,
     ) -> None:
         self.token_to_id: Dict[str, int] = dict(token_to_id)
-        self.id_to_token: Dict[int, str] = {idx: tok for tok, idx in self.token_to_id.items()}
-        if len(self.token_to_id) != len(self.id_to_token):
-            raise ValueError("Duplicate token IDs detected in vocabulary.")
+        self.id_to_token: Dict[int, str] = {}
+        for tok, idx in self.token_to_id.items():
+            if not isinstance(idx, int) or isinstance(idx, bool) or idx < 0:
+                raise ValueError(f"Vocabulary ID for token {tok!r} must be a non-negative int, got {idx!r}")
+            if idx in self.id_to_token:
+                raise ValueError(
+                    f"Duplicate token ID {idx} shared by {self.id_to_token[idx]!r} and {tok!r}."
+                )
+            self.id_to_token[idx] = tok
+
+        expected_size = len(self.token_to_id)
+        if expected_size > 0 and set(self.id_to_token.keys()) != set(range(expected_size)):
+            raise ValueError(
+                f"Vocabulary IDs must be contiguous 0..{expected_size - 1}; found non-contiguous IDs."
+            )
 
         self.special_tokens: Dict[str, str] = dict(
             special_tokens
@@ -61,6 +75,11 @@ class TokenizerVocabulary:
         tok = self.special_tokens.get("unk_token")
         return self.token_to_id.get(tok) if tok else None
 
+    def has_full_byte_fallback(self) -> bool:
+        """Return True iff all 256 reversible base byte symbols are present."""
+        base_symbols = set(bytes_to_unicode().values())
+        return base_symbols.issubset(self.token_to_id.keys())
+
     def get_id(self, token: str, default: Optional[int] = None) -> Optional[int]:
         if token in self.token_to_id:
             return self.token_to_id[token]
@@ -87,8 +106,9 @@ class TokenizerVocabulary:
     def save(self, path: str | Path) -> None:
         out_path = Path(path)
         out_path.parent.mkdir(parents=True, exist_ok=True)
+        ordered_dict = {tok: self.token_to_id[tok] for tok in self.ordered_tokens()}
         with out_path.open("w", encoding="utf-8") as f:
-            json.dump(self.token_to_id, f, ensure_ascii=False, indent=2)
+            json.dump(ordered_dict, f, ensure_ascii=False, indent=2)
 
     @classmethod
     def load(
@@ -99,6 +119,8 @@ class TokenizerVocabulary:
         in_path = Path(path)
         with in_path.open("r", encoding="utf-8") as f:
             raw = json.load(f)
+        if not isinstance(raw, dict):
+            raise ValueError(f"Vocabulary file {in_path} must contain a JSON object.")
         token_to_id = {str(k): int(v) for k, v in raw.items()}
         return cls(token_to_id=token_to_id, special_tokens=special_tokens)
 
@@ -108,11 +130,24 @@ class TokenizerVocabulary:
         base_byte_symbols: Iterable[str],
         special_tokens: Dict[str, str],
     ) -> "TokenizerVocabulary":
+        base_list = list(base_byte_symbols)
+        base_set = set(base_list)
         token_to_id: Dict[str, int] = {}
-        for tok in special_tokens.values():
+
+        for role, tok in special_tokens.items():
+            if not isinstance(tok, str) or not tok:
+                raise ValueError(f"Special token for {role!r} must be a non-empty string.")
+            if any(ch.isspace() for ch in tok):
+                raise ValueError(f"Special token {tok!r} cannot contain whitespace.")
+            if tok in base_set:
+                raise ValueError(
+                    f"Special token {tok!r} collides with a base byte symbol; choose a distinct token."
+                )
             if tok not in token_to_id:
                 token_to_id[tok] = len(token_to_id)
-        for sym in base_byte_symbols:
+
+        for sym in base_list:
             if sym not in token_to_id:
                 token_to_id[sym] = len(token_to_id)
+
         return cls(token_to_id=token_to_id, special_tokens=special_tokens)

@@ -1,0 +1,19 @@
+{
+  "manifest_version": "0.1",
+  "description": "Template manifest for registering verified multilingual datasets with explicit source and license metadata.",
+  "sources": [
+    {
+      "dataset_id": "example_en_corpus_01",
+      "name": "Example English Dataset",
+      "language": "en",
+      "source_url_or_origin": "https://example.org/dataset",
+      "license": "CC-BY-4.0",
+      "format": "txt",
+      "relative_path": "en/example.txt",
+      "text_field": "text",
+      "description": "Replace with actual verified dataset before running preparation.",
+      "date_added": "2026-12-17",
+      "notes": "Do not register datasets without verifying redistribution/training license."
+    }
+  ]
+}

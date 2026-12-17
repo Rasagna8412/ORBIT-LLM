@@ -1,0 +1,23 @@
+{
+  "baseline_vocab_size": 8000,
+  "profiles": [
+    {
+      "name": "baseline_8k",
+      "vocab_size": 8000,
+      "min_frequency": 2,
+      "notes": "Matches configs/model_config.json baseline (13.82M parameters)."
+    },
+    {
+      "name": "expanded_16k",
+      "vocab_size": 16000,
+      "min_frequency": 2,
+      "notes": "Mid-size multilingual vocabulary for English + Telugu + Hindi + Tamil."
+    },
+    {
+      "name": "experimental_32k",
+      "vocab_size": 32000,
+      "min_frequency": 2,
+      "notes": "Large experimental vocabulary target for broad multilingual/code coverage."
+    }
+  ]
+}

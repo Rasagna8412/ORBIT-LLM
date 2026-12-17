@@ -38,10 +38,15 @@ def main() -> int:
     parser.add_argument(
         "--output",
         type=Path,
-        default=PROJECT_ROOT / "checkpoints" / "tokenizer",
+        default=PROJECT_ROOT / "checkpoints" / "tokenizer_8k",
         help="Directory to save vocab.json, merges.txt, and tokenizer_config.json.",
     )
-    parser.add_argument("--vocab-size", type=int, default=1000, help="Target vocabulary size.")
+    parser.add_argument(
+        "--vocab-size",
+        type=int,
+        default=8000,
+        help="Target vocabulary size (e.g., 8000 baseline, 16000, 32000).",
+    )
     parser.add_argument("--min-frequency", type=int, default=2, help="Minimum merge pair frequency.")
     args = parser.parse_args()
 
@@ -52,7 +57,15 @@ def main() -> int:
         min_frequency=args.min_frequency,
     )
     saved_dir = tokenizer.save(args.output)
-    print(f"Trained ORBITTokenizer: vocab_size={tokenizer.vocab_size}, merges={len(tokenizer.merges)}")
+    print(
+        f"Trained ORBITTokenizer: target_vocab_size={args.vocab_size}, "
+        f"actual_vocab_size={tokenizer.vocab_size}, merges={len(tokenizer.merges)}"
+    )
+    if tokenizer.vocab_size < args.vocab_size:
+        print(
+            f"NOTE: Corpus exhausted eligible merges (min_frequency={args.min_frequency}) "
+            f"before reaching target {args.vocab_size}; actual vocab_size is {tokenizer.vocab_size}."
+        )
     print(f"Saved tokenizer artifacts to: {saved_dir}")
     return 0
 
