@@ -117,3 +117,11 @@ def train_val_split_tokens(
     if len(tokens) - split_idx < 2:
         split_idx = len(tokens) - 2
     return tokens[:split_idx], tokens[split_idx:]
+
+
+from orbit.data.storage import (  # noqa: E402, F401
+    DocumentMemmapDataset,
+    MemmapTokenDataset,
+    MultiShardMemmapDataset,
+    build_document_causal_mask,
+)

@@ -1,0 +1,23 @@
+{
+  "tokenizer_type": "ORBITByteLevelBPE",
+  "version": "0.1",
+  "vocab_size": 8000,
+  "target_vocab_size": 8000,
+  "reached_target_vocab": true,
+  "num_merges": 7740,
+  "special_tokens": {
+    "pad_token": "<|pad|>",
+    "bos_token": "<|bos|>",
+    "eos_token": "<|eos|>",
+    "unk_token": "<|unk|>"
+  },
+  "tokenizer_version": "production_v1",
+  "seed": 42,
+  "min_frequency": 2,
+  "training_manifest_sha256": "373d5cebbca63c89dd06f217d5bcfc2f2df65f6f2700f7e150a86e32bb80fbdb",
+  "num_byte_fallback_tokens": 256,
+  "byte_fallback_id_range": [
+    4,
+    259
+  ]
+}

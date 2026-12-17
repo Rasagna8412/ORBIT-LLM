@@ -1,0 +1,289 @@
+{
+  "tokenizer_version": "production_v1",
+  "target_vocab_size": 8000,
+  "actual_vocab_size": 8000,
+  "reached_target_vocab": true,
+  "num_bpe_merges": 7740,
+  "min_frequency": 2,
+  "seed": 42,
+  "training_corpus": {
+    "declared_language_docs": {
+      "en": 33616,
+      "hi": 13688,
+      "ta": 7934,
+      "te": 9728
+    },
+    "total_documents": 64966,
+    "total_utf8_bytes": 397395958,
+    "total_utf8_mb": 378.986,
+    "total_characters": 249484088,
+    "total_words": 39382727,
+    "by_detected_language": {
+      "en": {
+        "documents": 33580,
+        "bytes": 158658039,
+        "chars": 157865584,
+        "words": 25757326
+      },
+      "hi": {
+        "documents": 13481,
+        "bytes": 98282185,
+        "chars": 38608332,
+        "words": 7331183
+      },
+      "mixed": {
+        "documents": 442,
+        "bytes": 1799966,
+        "chars": 871819,
+        "words": 131042
+      },
+      "ta": {
+        "documents": 7814,
+        "bytes": 69393180,
+        "chars": 25924317,
+        "words": 2863971
+      },
+      "te": {
+        "documents": 9649,
+        "bytes": 69262588,
+        "chars": 26214036,
+        "words": 3299205
+      }
+    },
+    "by_source": {
+      "fineweb_edu_en_pilot": 16895,
+      "sangraha_verified_en_pilot": 14904,
+      "sangraha_verified_hi_pilot": 9077,
+      "sangraha_verified_ta_pilot": 5123,
+      "sangraha_verified_te_pilot": 6487,
+      "wiki_en_pilot": 1817,
+      "wiki_hi_pilot": 4611,
+      "wiki_ta_pilot": 2811,
+      "wiki_te_pilot": 3241
+    },
+    "num_pretoken_chunks": 49102336,
+    "unique_pretoken_chunks": 1713301,
+    "total_bytes_processed": 397395958
+  },
+  "runtime_metrics": {
+    "training_seconds": 602.381,
+    "polled_peak_rss_mb": 3314.18,
+    "os_peak_working_set_mb": 3314.18
+  },
+  "validation_suite_checks": {
+    "english_roundtrip": {
+      "passed": true,
+      "chars": 98,
+      "utf8_bytes": 98,
+      "token_count": 38
+    },
+    "telugu_roundtrip": {
+      "passed": true,
+      "chars": 104,
+      "utf8_bytes": 278,
+      "token_count": 45
+    },
+    "hindi_roundtrip": {
+      "passed": true,
+      "chars": 88,
+      "utf8_bytes": 226,
+      "token_count": 39
+    },
+    "tamil_roundtrip": {
+      "passed": true,
+      "chars": 88,
+      "utf8_bytes": 232,
+      "token_count": 34
+    },
+    "mixed_roundtrip": {
+      "passed": true,
+      "chars": 144,
+      "utf8_bytes": 260,
+      "token_count": 123
+    },
+    "long_documents": {
+      "passed": true,
+      "multi_paragraph_chars": 36250,
+      "multi_paragraph_tokens": 31000,
+      "unbroken_chars": 8000,
+      "unbroken_tokens": 7009
+    },
+    "empty_input": {
+      "passed": true,
+      "encode_empty": [],
+      "encode_empty_bos_eos": [
+        1,
+        2
+      ]
+    },
+    "special_tokens": {
+      "passed": true,
+      "pad_token_id": 0,
+      "bos_token_id": 1,
+      "eos_token_id": 2,
+      "unk_token_id": 3
+    },
+    "save_load_consistency": {
+      "passed": true,
+      "vocab_size": 8000,
+      "num_merges": 7740,
+      "byte_fallback_end_id": 259
+    },
+    "invalid_token_ids": {
+      "passed": true,
+      "bad_id_decode": "�����",
+      "non_str_encode_rejected": true,
+      "non_seq_decode_rejected": true
+    },
+    "model_embedding_compatibility": {
+      "passed": true,
+      "model_vocab_size": 8000,
+      "tokenizer_vocab_size": 8000,
+      "special_token_ids_match": true,
+      "batch_shape": [
+        5,
+        125
+      ],
+      "logits_shape": [
+        5,
+        125,
+        8000
+      ],
+      "logits_all_finite": true
+    }
+  },
+  "heldout_validation_metrics": {
+    "validation_files": [
+      "data\\validation\\val_00000.jsonl"
+    ],
+    "total_documents": 3419,
+    "all_roundtrip_failures": 0,
+    "per_language": {
+      "en": {
+        "documents": 1767,
+        "roundtrip_passed": 1767,
+        "roundtrip_exact_rate": 100.0,
+        "total_chars": 8650506,
+        "total_utf8_bytes": 8702750,
+        "total_utf8_mb": 8.2996,
+        "total_words": 1408723,
+        "total_pretoken_chunks": 1766295,
+        "total_tokens": 2621552,
+        "avg_tokens_per_word": 1.8609,
+        "subwords_per_pretoken_chunk": 1.4842,
+        "chars_per_token": 3.2998,
+        "utf8_bytes_per_token": 3.3197,
+        "unk_token_count": 0,
+        "single_byte_fallback_tokens": 534886,
+        "single_byte_fallback_percent": 20.4034,
+        "encode_seconds": 10.663,
+        "encode_mb_per_sec": 0.778,
+        "encode_tokens_per_sec": 245853.1,
+        "decode_seconds": 3.809,
+        "decode_mb_per_sec": 2.179,
+        "decode_tokens_per_sec": 688292.3
+      },
+      "hi": {
+        "documents": 710,
+        "roundtrip_passed": 710,
+        "roundtrip_exact_rate": 100.0,
+        "total_chars": 2239252,
+        "total_utf8_bytes": 5698110,
+        "total_utf8_mb": 5.4341,
+        "total_words": 428386,
+        "total_pretoken_chunks": 504834,
+        "total_tokens": 875029,
+        "avg_tokens_per_word": 2.0426,
+        "subwords_per_pretoken_chunk": 1.7333,
+        "chars_per_token": 2.5591,
+        "utf8_bytes_per_token": 6.5119,
+        "unk_token_count": 0,
+        "single_byte_fallback_tokens": 67040,
+        "single_byte_fallback_percent": 7.6615,
+        "encode_seconds": 6.932,
+        "encode_mb_per_sec": 0.784,
+        "encode_tokens_per_sec": 126222.6,
+        "decode_seconds": 1.988,
+        "decode_mb_per_sec": 2.733,
+        "decode_tokens_per_sec": 440065.6
+      },
+      "mixed": {
+        "documents": 23,
+        "roundtrip_passed": 23,
+        "roundtrip_exact_rate": 100.0,
+        "total_chars": 65072,
+        "total_utf8_bytes": 143941,
+        "total_utf8_mb": 0.1373,
+        "total_words": 10675,
+        "total_pretoken_chunks": 13003,
+        "total_tokens": 23224,
+        "avg_tokens_per_word": 2.1756,
+        "subwords_per_pretoken_chunk": 1.786,
+        "chars_per_token": 2.8019,
+        "utf8_bytes_per_token": 6.1979,
+        "unk_token_count": 0,
+        "single_byte_fallback_tokens": 2755,
+        "single_byte_fallback_percent": 11.8627,
+        "encode_seconds": 0.255,
+        "encode_mb_per_sec": 0.538,
+        "encode_tokens_per_sec": 91045.7,
+        "decode_seconds": 0.046,
+        "decode_mb_per_sec": 2.955,
+        "decode_tokens_per_sec": 499895.6
+      },
+      "ta": {
+        "documents": 411,
+        "roundtrip_passed": 411,
+        "roundtrip_exact_rate": 100.0,
+        "total_chars": 1234868,
+        "total_utf8_bytes": 3300211,
+        "total_utf8_mb": 3.1473,
+        "total_words": 136982,
+        "total_pretoken_chunks": 182037,
+        "total_tokens": 451647,
+        "avg_tokens_per_word": 3.2971,
+        "subwords_per_pretoken_chunk": 2.4811,
+        "chars_per_token": 2.7341,
+        "utf8_bytes_per_token": 7.3071,
+        "unk_token_count": 0,
+        "single_byte_fallback_tokens": 48940,
+        "single_byte_fallback_percent": 10.8359,
+        "encode_seconds": 7.615,
+        "encode_mb_per_sec": 0.413,
+        "encode_tokens_per_sec": 59313.8,
+        "decode_seconds": 0.89,
+        "decode_mb_per_sec": 3.537,
+        "decode_tokens_per_sec": 507506.5
+      },
+      "te": {
+        "documents": 508,
+        "roundtrip_passed": 508,
+        "roundtrip_exact_rate": 100.0,
+        "total_chars": 1374422,
+        "total_utf8_bytes": 3642117,
+        "total_utf8_mb": 3.4734,
+        "total_words": 172892,
+        "total_pretoken_chunks": 228507,
+        "total_tokens": 564876,
+        "avg_tokens_per_word": 3.2672,
+        "subwords_per_pretoken_chunk": 2.472,
+        "chars_per_token": 2.4331,
+        "utf8_bytes_per_token": 6.4476,
+        "unk_token_count": 0,
+        "single_byte_fallback_tokens": 60351,
+        "single_byte_fallback_percent": 10.6839,
+        "encode_seconds": 8.782,
+        "encode_mb_per_sec": 0.395,
+        "encode_tokens_per_sec": 64318.5,
+        "decode_seconds": 1.031,
+        "decode_mb_per_sec": 3.367,
+        "decode_tokens_per_sec": 547654.0
+      }
+    }
+  },
+  "integrity_checks": {
+    "protected_files_checked": 30,
+    "protected_files_mismatch_count": 0,
+    "protected_file_mismatches": []
+  }
+}

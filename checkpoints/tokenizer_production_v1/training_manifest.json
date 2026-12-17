@@ -1,0 +1,89 @@
+{
+  "tokenizer_version": "production_v1",
+  "training_data_scope": "data/training/ ONLY (validation/raw/cleaned/deduplicated excluded)",
+  "validation_excluded": true,
+  "seed": 42,
+  "split_metadata_path": "data\\manifests\\split_metadata.json",
+  "split_metadata_sha256": "98911206a93a5195f7c778dbf3b0ed7febee3b3b4a4ec7cb3bb30f3f872c9ebf",
+  "pilot_corpus_manifest_sha256": "b869bb16e5e57745ba8f14d3a4ee5418ee212cd8bce2500b9d78ca65fe78c2ae",
+  "phase11_validation_report_sha256": "d899a4a2068f900b652ddfba7dc41c471bb62bc43e0cc0e58c00327d2c801b74",
+  "training_shards": [
+    {
+      "relative_path": "data\\training\\train_00000.jsonl",
+      "size_bytes": 134235724,
+      "sha256": "01468124859058672f2b09f04b78c096e278a7c227a25fa8326eb9a3e84d7762"
+    },
+    {
+      "relative_path": "data\\training\\train_00001.jsonl",
+      "size_bytes": 134234657,
+      "sha256": "27aeda14a614912dc28a1798ee1841caea780f970a8d51b2d2703bc15b73102c"
+    },
+    {
+      "relative_path": "data\\training\\train_00002.jsonl",
+      "size_bytes": 134256273,
+      "sha256": "457ff22b3017b2dd0e08e14ed1c6c0a234977b607017416dd3e0bb26bee02715"
+    },
+    {
+      "relative_path": "data\\training\\train_00003.jsonl",
+      "size_bytes": 43661056,
+      "sha256": "8333ea3995fbd83250581917f2f23d46fdf552202130cdd25bd65205f0f7540e"
+    }
+  ],
+  "corpus_statistics": {
+    "declared_language_docs": {
+      "en": 33616,
+      "hi": 13688,
+      "ta": 7934,
+      "te": 9728
+    },
+    "total_documents": 64966,
+    "total_utf8_bytes": 397395958,
+    "total_utf8_mb": 378.986,
+    "total_characters": 249484088,
+    "total_words": 39382727,
+    "by_detected_language": {
+      "en": {
+        "documents": 33580,
+        "bytes": 158658039,
+        "chars": 157865584,
+        "words": 25757326
+      },
+      "hi": {
+        "documents": 13481,
+        "bytes": 98282185,
+        "chars": 38608332,
+        "words": 7331183
+      },
+      "mixed": {
+        "documents": 442,
+        "bytes": 1799966,
+        "chars": 871819,
+        "words": 131042
+      },
+      "ta": {
+        "documents": 7814,
+        "bytes": 69393180,
+        "chars": 25924317,
+        "words": 2863971
+      },
+      "te": {
+        "documents": 9649,
+        "bytes": 69262588,
+        "chars": 26214036,
+        "words": 3299205
+      }
+    },
+    "by_source": {
+      "fineweb_edu_en_pilot": 16895,
+      "sangraha_verified_en_pilot": 14904,
+      "sangraha_verified_hi_pilot": 9077,
+      "sangraha_verified_ta_pilot": 5123,
+      "sangraha_verified_te_pilot": 6487,
+      "wiki_en_pilot": 1817,
+      "wiki_hi_pilot": 4611,
+      "wiki_ta_pilot": 2811,
+      "wiki_te_pilot": 3241
+    }
+  },
+  "training_manifest_sha256": "373d5cebbca63c89dd06f217d5bcfc2f2df65f6f2700f7e150a86e32bb80fbdb"
+}

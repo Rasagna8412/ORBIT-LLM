@@ -6,6 +6,33 @@ import unicodedata
 from functools import lru_cache
 from typing import Dict, Iterable, List
 
+MAX_PRETOKEN_CHUNK_CHARS = 256
+_INDIC_JOINERS = ("\u200c", "\u200d")
+
+# Memoized character classes preserve exact _char_class() semantics while eliminating
+# repeated unicodedata.category() / str.isspace() lookups across large corpora.
+_CAT = unicodedata.category
+_CHAR_CLASS_CACHE: Dict[str, str] = {}
+
+
+def _classify_char_uncached(ch: str) -> str:
+    if ch == "\n" or ch == "\r":
+        return "NL"
+    if ch.isspace():
+        return "WS"
+    major = _CAT(ch)[0]
+    if major in ("L", "M"):
+        # Keep letters and combining marks (Telugu/Hindi/Tamil vowel signs, virama, etc.) together.
+        return "WORD"
+    if major == "N":
+        return "NUM"
+    return "PUNCT"
+
+
+for _cp in range(128):
+    _ch = chr(_cp)
+    _CHAR_CLASS_CACHE[_ch] = _classify_char_uncached(_ch)
+
 
 @lru_cache(maxsize=1)
 def bytes_to_unicode() -> Dict[int, str]:
@@ -38,65 +65,115 @@ def unicode_to_bytes() -> Dict[str, int]:
 
 def _char_class(ch: str) -> str:
     """Classify a Unicode character for lossless script-aware pre-tokenization."""
-    if ch == "\n" or ch == "\r":
-        return "NL"
-    if ch.isspace():
-        return "WS"
-    cat = unicodedata.category(ch)
-    major = cat[0]
-    if major in ("L", "M"):
-        # Keep letters and combining marks (e.g. Telugu/Hindi vowel signs) together.
-        return "WORD"
-    if major == "N":
-        return "NUM"
-    return "PUNCT"
+    cls = _CHAR_CLASS_CACHE.get(ch)
+    if cls is not None:
+        return cls
+    cls = _classify_char_uncached(ch)
+    if len(_CHAR_CLASS_CACHE) < 65_536:
+        _CHAR_CLASS_CACHE[ch] = cls
+    return cls
 
 
-def pretokenize(text: str) -> List[str]:
+def _continues_word(text: str, idx: int) -> bool:
+    """Keep ZWNJ/ZWJ inside a WORD run when followed immediately by a letter/mark."""
+    ch = text[idx]
+    cls = _char_class(ch)
+    if cls == "WORD":
+        return True
+    if ch in _INDIC_JOINERS and idx + 1 < len(text) and _char_class(text[idx + 1]) == "WORD":
+        return True
+    return False
+
+
+def pretokenize(text: str, max_chunk_chars: int = MAX_PRETOKEN_CHUNK_CHARS) -> List[str]:
     """Split text into lossless chunks preserving spaces, Indic aksharas, digits, and symbols.
 
     Invariant: ``"".join(pretokenize(text)) == text`` for any valid Python string.
+    Chunks are bounded by ``max_chunk_chars`` to prevent quadratic BPE blowup on
+    extremely long uninterrupted tokens.
     """
     if not text:
         return []
+    if max_chunk_chars < 2:
+        raise ValueError(f"max_chunk_chars must be >= 2, got {max_chunk_chars}")
 
     chunks: List[str] = []
     n = len(text)
+    cls_cache = _CHAR_CLASS_CACHE
+    joiners = _INDIC_JOINERS
     i = 0
+
     while i < n:
         ch = text[i]
-        cls = _char_class(ch)
+        cls = cls_cache.get(ch) or _char_class(ch)
+        limit = n if i + max_chunk_chars > n else i + max_chunk_chars
 
         if cls == "NL":
             j = i + 1
-            while j < n and _char_class(text[j]) == "NL":
+            while j < limit and (cls_cache.get(text[j]) or _char_class(text[j])) == "NL":
                 j += 1
             chunks.append(text[i:j])
             i = j
         elif cls == "WS":
             # Attach a single leading space to an immediately following WORD/NUM chunk
             # (GPT-2 style) when not followed by another space, otherwise keep whitespace run.
-            if i + 1 < n and ch == " " and _char_class(text[i + 1]) in ("WORD", "NUM"):
-                target_cls = _char_class(text[i + 1])
-                j = i + 2
-                while j < n and _char_class(text[j]) == target_cls:
-                    j += 1
-                chunks.append(text[i:j])
-                i = j
-            else:
-                j = i + 1
-                while j < n and _char_class(text[j]) == "WS":
-                    j += 1
-                chunks.append(text[i:j])
-                i = j
-        elif cls in ("WORD", "NUM"):
+            if i + 1 < n and ch == " ":
+                nxt_ch = text[i + 1]
+                target_cls = cls_cache.get(nxt_ch) or _char_class(nxt_ch)
+                if target_cls == "WORD":
+                    j = i + 2
+                    while j < limit:
+                        c2 = text[j]
+                        c2_cls = cls_cache.get(c2) or _char_class(c2)
+                        if c2_cls == "WORD":
+                            j += 1
+                        elif (
+                            c2 in joiners
+                            and j + 1 < n
+                            and (cls_cache.get(text[j + 1]) or _char_class(text[j + 1])) == "WORD"
+                        ):
+                            j += 1
+                        else:
+                            break
+                    chunks.append(text[i:j])
+                    i = j
+                    continue
+                if target_cls == "NUM":
+                    j = i + 2
+                    while j < limit and (cls_cache.get(text[j]) or _char_class(text[j])) == "NUM":
+                        j += 1
+                    chunks.append(text[i:j])
+                    i = j
+                    continue
             j = i + 1
-            while j < n and _char_class(text[j]) == cls:
+            while j < limit and (cls_cache.get(text[j]) or _char_class(text[j])) == "WS":
+                j += 1
+            chunks.append(text[i:j])
+            i = j
+        elif cls == "WORD":
+            j = i + 1
+            while j < limit:
+                c2 = text[j]
+                c2_cls = cls_cache.get(c2) or _char_class(c2)
+                if c2_cls == "WORD":
+                    j += 1
+                elif (
+                    c2 in joiners
+                    and j + 1 < n
+                    and (cls_cache.get(text[j + 1]) or _char_class(text[j + 1])) == "WORD"
+                ):
+                    j += 1
+                else:
+                    break
+            chunks.append(text[i:j])
+            i = j
+        elif cls == "NUM":
+            j = i + 1
+            while j < limit and (cls_cache.get(text[j]) or _char_class(text[j])) == "NUM":
                 j += 1
             chunks.append(text[i:j])
             i = j
         else:
-            # Keep punctuation/operators as individual tokens (except repeated identical punctuation? No, single chars allow flexible code BPE).
             chunks.append(ch)
             i += 1
 
@@ -113,10 +190,18 @@ def text_to_byte_tokens(text: str) -> List[str]:
 def byte_tokens_to_text(tokens: Iterable[str]) -> str:
     """Convert byte-level Unicode symbols back into a UTF-8 string safely."""
     u2b = unicode_to_bytes()
+    parts: List[str] = []
     buf = bytearray()
     for tok in tokens:
         for ch in tok:
             b = u2b.get(ch)
             if b is not None:
                 buf.append(b)
-    return buf.decode("utf-8", errors="replace")
+            else:
+                if buf:
+                    parts.append(buf.decode("utf-8", errors="replace"))
+                    buf.clear()
+                parts.append("\ufffd")
+    if buf:
+        parts.append(buf.decode("utf-8", errors="replace"))
+    return "".join(parts)
