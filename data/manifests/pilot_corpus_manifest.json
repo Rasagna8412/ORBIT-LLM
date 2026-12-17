@@ -1,0 +1,123 @@
+{
+  "manifest_version": "0.1",
+  "description": "ORBIT-LLM Phase 10 controlled multilingual pilot corpus manifest (en/hi/te/ta).",
+  "sources": [
+    {
+      "dataset_id": "wiki_te_pilot",
+      "name": "wikimedia/wikipedia (20231101.te)",
+      "language": "te",
+      "source_url_or_origin": "https://huggingface.co/datasets/wikimedia/wikipedia@b04c8d1ceb2f",
+      "license": "cc-by-sa-3.0 OR gfdl",
+      "format": "jsonl",
+      "relative_path": "te/wikipedia_te_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~35.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "wiki_ta_pilot",
+      "name": "wikimedia/wikipedia (20231101.ta)",
+      "language": "ta",
+      "source_url_or_origin": "https://huggingface.co/datasets/wikimedia/wikipedia@b04c8d1ceb2f",
+      "license": "cc-by-sa-3.0 OR gfdl",
+      "format": "jsonl",
+      "relative_path": "ta/wikipedia_ta_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~35.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "wiki_hi_pilot",
+      "name": "wikimedia/wikipedia (20231101.hi)",
+      "language": "hi",
+      "source_url_or_origin": "https://huggingface.co/datasets/wikimedia/wikipedia@b04c8d1ceb2f",
+      "license": "cc-by-sa-3.0 OR gfdl",
+      "format": "jsonl",
+      "relative_path": "hi/wikipedia_hi_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~50.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "wiki_en_pilot",
+      "name": "wikimedia/wikipedia (20231101.en)",
+      "language": "en",
+      "source_url_or_origin": "https://huggingface.co/datasets/wikimedia/wikipedia@b04c8d1ceb2f",
+      "license": "cc-by-sa-3.0 OR gfdl",
+      "format": "jsonl",
+      "relative_path": "en/wikipedia_en_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~40.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "sangraha_verified_te_pilot",
+      "name": "ai4bharat/sangraha (verified/tel)",
+      "language": "te",
+      "source_url_or_origin": "https://huggingface.co/datasets/ai4bharat/sangraha@8b813c3f62d3",
+      "license": "cc-by-4.0",
+      "format": "jsonl",
+      "relative_path": "te/sangraha_verified_te_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~35.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "sangraha_verified_ta_pilot",
+      "name": "ai4bharat/sangraha (verified/tam)",
+      "language": "ta",
+      "source_url_or_origin": "https://huggingface.co/datasets/ai4bharat/sangraha@8b813c3f62d3",
+      "license": "cc-by-4.0",
+      "format": "jsonl",
+      "relative_path": "ta/sangraha_verified_ta_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~35.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "sangraha_verified_hi_pilot",
+      "name": "ai4bharat/sangraha (verified/hin)",
+      "language": "hi",
+      "source_url_or_origin": "https://huggingface.co/datasets/ai4bharat/sangraha@8b813c3f62d3",
+      "license": "cc-by-4.0",
+      "format": "jsonl",
+      "relative_path": "hi/sangraha_verified_hi_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~50.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "sangraha_verified_en_pilot",
+      "name": "ai4bharat/sangraha (verified/eng)",
+      "language": "en",
+      "source_url_or_origin": "https://huggingface.co/datasets/ai4bharat/sangraha@8b813c3f62d3",
+      "license": "cc-by-4.0",
+      "format": "jsonl",
+      "relative_path": "en/sangraha_verified_en_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~40.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    },
+    {
+      "dataset_id": "fineweb_edu_en_pilot",
+      "name": "HuggingFaceFW/fineweb-edu (sample-10BT)",
+      "language": "en",
+      "source_url_or_origin": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu@87f09149ef47",
+      "license": "odc-by",
+      "format": "jsonl",
+      "relative_path": "en/fineweb_edu_en_pilot.jsonl",
+      "text_field": "text",
+      "description": "Controlled row-group streamed slice (~80.0 MB target clean text).",
+      "date_added": "2026-12-17",
+      "notes": ""
+    }
+  ]
+}
