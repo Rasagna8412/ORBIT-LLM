@@ -1,0 +1,415 @@
+{
+  "phase": "phase_13_tokenized_dataset_report",
+  "tokenizer_check": {
+    "tokenizer_dir": "checkpoints\\tokenizer_production_v1",
+    "vocab_size": 8000,
+    "num_merges": 7740,
+    "full_byte_fallback": true,
+    "model_vocab_size": 8000,
+    "special_token_ids": {
+      "pad_token_id": 0,
+      "bos_token_id": 1,
+      "eos_token_id": 2,
+      "unk_token_id": 3
+    }
+  },
+  "runtime_metrics": {
+    "total_elapsed_seconds": 935.773,
+    "polled_peak_rss_mb": 1118.54,
+    "os_peak_working_set_mb": 514.37,
+    "c_drive_free_gb": 67.165
+  },
+  "training": {
+    "split": "training",
+    "source_jsonl_files": [
+      "data\\training\\train_00000.jsonl",
+      "data\\training\\train_00001.jsonl",
+      "data\\training\\train_00002.jsonl",
+      "data\\training\\train_00003.jsonl"
+    ],
+    "num_documents": 64966,
+    "total_utf8_bytes": 397395958,
+    "total_utf8_mb": 378.9863,
+    "total_characters": 249484088,
+    "total_words": 39382727,
+    "total_tokens": 83172859,
+    "total_content_tokens_excl_bos_eos": 83042927,
+    "binary_storage_dtype": "uint16",
+    "binary_bytes": 166345718,
+    "binary_mb": 158.6396,
+    "min_token_id": 1,
+    "max_token_id": 7999,
+    "bos_eos_boundary_violations": 0,
+    "num_shards": 4,
+    "tokenization_seconds": 849.536,
+    "throughput_mb_per_sec": 0.446,
+    "throughput_tokens_per_sec": 97903.9,
+    "throughput_docs_per_sec": 76.5,
+    "document_token_length_stats": {
+      "count": 64966,
+      "total_tokens": 83172859,
+      "min_tokens": 26,
+      "mean_tokens": 1280.25,
+      "p50_tokens": 659,
+      "p95_tokens": 4179,
+      "p99_tokens": 11960,
+      "max_tokens": 140860
+    },
+    "by_detected_language": {
+      "en": {
+        "count": 33580,
+        "total_tokens": 47497702,
+        "min_tokens": 42,
+        "mean_tokens": 1414.46,
+        "p50_tokens": 701,
+        "p95_tokens": 4795,
+        "p99_tokens": 14575,
+        "max_tokens": 140860
+      },
+      "hi": {
+        "count": 13481,
+        "total_tokens": 15101057,
+        "min_tokens": 26,
+        "mean_tokens": 1120.17,
+        "p50_tokens": 594,
+        "p95_tokens": 4035,
+        "p99_tokens": 10215,
+        "max_tokens": 33600
+      },
+      "mixed": {
+        "count": 442,
+        "total_tokens": 340841,
+        "min_tokens": 36,
+        "mean_tokens": 771.13,
+        "p50_tokens": 416,
+        "p95_tokens": 2780,
+        "p99_tokens": 4815,
+        "max_tokens": 8924
+      },
+      "ta": {
+        "count": 7814,
+        "total_tokens": 9421831,
+        "min_tokens": 28,
+        "mean_tokens": 1205.76,
+        "p50_tokens": 580,
+        "p95_tokens": 4140,
+        "p99_tokens": 9597,
+        "max_tokens": 44464
+      },
+      "te": {
+        "count": 9649,
+        "total_tokens": 10811428,
+        "min_tokens": 35,
+        "mean_tokens": 1120.47,
+        "p50_tokens": 689,
+        "p95_tokens": 3228,
+        "p99_tokens": 7280,
+        "max_tokens": 50765
+      }
+    },
+    "by_declared_language": {
+      "en": {
+        "count": 33616,
+        "total_tokens": 47548377,
+        "min_tokens": 42,
+        "mean_tokens": 1414.46,
+        "p50_tokens": 701,
+        "p95_tokens": 4798,
+        "p99_tokens": 14568,
+        "max_tokens": 140860
+      },
+      "hi": {
+        "count": 13688,
+        "total_tokens": 15221810,
+        "min_tokens": 26,
+        "mean_tokens": 1112.06,
+        "p50_tokens": 590,
+        "p95_tokens": 3999,
+        "p99_tokens": 10142,
+        "max_tokens": 33600
+      },
+      "ta": {
+        "count": 7934,
+        "total_tokens": 9530370,
+        "min_tokens": 28,
+        "mean_tokens": 1201.21,
+        "p50_tokens": 578,
+        "p95_tokens": 4132,
+        "p99_tokens": 9547,
+        "max_tokens": 44464
+      },
+      "te": {
+        "count": 9728,
+        "total_tokens": 10872302,
+        "min_tokens": 35,
+        "mean_tokens": 1117.63,
+        "p50_tokens": 688,
+        "p95_tokens": 3226,
+        "p99_tokens": 7265,
+        "max_tokens": 50765
+      }
+    },
+    "by_source": {
+      "fineweb_edu_en_pilot": {
+        "documents": 16895,
+        "tokens": 23212480
+      },
+      "sangraha_verified_en_pilot": {
+        "documents": 14904,
+        "tokens": 12079001
+      },
+      "sangraha_verified_hi_pilot": {
+        "documents": 9077,
+        "tokens": 7595904
+      },
+      "sangraha_verified_ta_pilot": {
+        "documents": 5123,
+        "tokens": 4727737
+      },
+      "sangraha_verified_te_pilot": {
+        "documents": 6487,
+        "tokens": 5538828
+      },
+      "wiki_en_pilot": {
+        "documents": 1817,
+        "tokens": 12256896
+      },
+      "wiki_hi_pilot": {
+        "documents": 4611,
+        "tokens": 7625906
+      },
+      "wiki_ta_pilot": {
+        "documents": 2811,
+        "tokens": 4802633
+      },
+      "wiki_te_pilot": {
+        "documents": 3241,
+        "tokens": 5333474
+      }
+    }
+  },
+  "validation": {
+    "split": "validation",
+    "source_jsonl_files": [
+      "data\\validation\\val_00000.jsonl"
+    ],
+    "num_documents": 3419,
+    "total_utf8_bytes": 21487129,
+    "total_utf8_mb": 20.4917,
+    "total_characters": 13564120,
+    "total_words": 2157658,
+    "total_tokens": 4543166,
+    "total_content_tokens_excl_bos_eos": 4536328,
+    "binary_storage_dtype": "uint16",
+    "binary_bytes": 9086332,
+    "binary_mb": 8.6654,
+    "min_token_id": 1,
+    "max_token_id": 7999,
+    "bos_eos_boundary_violations": 0,
+    "num_shards": 1,
+    "tokenization_seconds": 24.163,
+    "throughput_mb_per_sec": 0.848,
+    "throughput_tokens_per_sec": 188021.6,
+    "throughput_docs_per_sec": 141.5,
+    "document_token_length_stats": {
+      "count": 3419,
+      "total_tokens": 4543166,
+      "min_tokens": 35,
+      "mean_tokens": 1328.8,
+      "p50_tokens": 660,
+      "p95_tokens": 4442,
+      "p99_tokens": 13444,
+      "max_tokens": 37737
+    },
+    "by_detected_language": {
+      "en": {
+        "count": 1767,
+        "total_tokens": 2625086,
+        "min_tokens": 43,
+        "mean_tokens": 1485.62,
+        "p50_tokens": 738,
+        "p95_tokens": 5275,
+        "p99_tokens": 15378,
+        "max_tokens": 37737
+      },
+      "hi": {
+        "count": 710,
+        "total_tokens": 876449,
+        "min_tokens": 35,
+        "mean_tokens": 1234.44,
+        "p50_tokens": 600,
+        "p95_tokens": 3961,
+        "p99_tokens": 10366,
+        "max_tokens": 34150
+      },
+      "mixed": {
+        "count": 23,
+        "total_tokens": 23270,
+        "min_tokens": 46,
+        "mean_tokens": 1011.74,
+        "p50_tokens": 350,
+        "p95_tokens": 6148,
+        "p99_tokens": 7848,
+        "max_tokens": 8179
+      },
+      "ta": {
+        "count": 411,
+        "total_tokens": 452469,
+        "min_tokens": 58,
+        "mean_tokens": 1100.9,
+        "p50_tokens": 557,
+        "p95_tokens": 3884,
+        "p99_tokens": 7409,
+        "max_tokens": 11358
+      },
+      "te": {
+        "count": 508,
+        "total_tokens": 565892,
+        "min_tokens": 39,
+        "mean_tokens": 1113.96,
+        "p50_tokens": 672,
+        "p95_tokens": 3040,
+        "p99_tokens": 7560,
+        "max_tokens": 15657
+      }
+    },
+    "by_declared_language": {
+      "en": {
+        "count": 1770,
+        "total_tokens": 2626268,
+        "min_tokens": 43,
+        "mean_tokens": 1483.77,
+        "p50_tokens": 736,
+        "p95_tokens": 5260,
+        "p99_tokens": 15369,
+        "max_tokens": 37737
+      },
+      "hi": {
+        "count": 720,
+        "total_tokens": 887206,
+        "min_tokens": 35,
+        "mean_tokens": 1232.23,
+        "p50_tokens": 596,
+        "p95_tokens": 3986,
+        "p99_tokens": 10356,
+        "max_tokens": 34150
+      },
+      "ta": {
+        "count": 418,
+        "total_tokens": 456025,
+        "min_tokens": 58,
+        "mean_tokens": 1090.97,
+        "p50_tokens": 558,
+        "p95_tokens": 3819,
+        "p99_tokens": 7399,
+        "max_tokens": 11358
+      },
+      "te": {
+        "count": 511,
+        "total_tokens": 573667,
+        "min_tokens": 39,
+        "mean_tokens": 1122.64,
+        "p50_tokens": 672,
+        "p95_tokens": 3122,
+        "p99_tokens": 7552,
+        "max_tokens": 15657
+      }
+    },
+    "by_source": {
+      "fineweb_edu_en_pilot": {
+        "documents": 878,
+        "tokens": 1287270
+      },
+      "sangraha_verified_en_pilot": {
+        "documents": 801,
+        "tokens": 674061
+      },
+      "sangraha_verified_hi_pilot": {
+        "documents": 483,
+        "tokens": 413508
+      },
+      "sangraha_verified_ta_pilot": {
+        "documents": 263,
+        "tokens": 217066
+      },
+      "sangraha_verified_te_pilot": {
+        "documents": 344,
+        "tokens": 305572
+      },
+      "wiki_en_pilot": {
+        "documents": 91,
+        "tokens": 664937
+      },
+      "wiki_hi_pilot": {
+        "documents": 237,
+        "tokens": 473698
+      },
+      "wiki_ta_pilot": {
+        "documents": 155,
+        "tokens": 238959
+      },
+      "wiki_te_pilot": {
+        "documents": 167,
+        "tokens": 268095
+      }
+    }
+  },
+  "reconstruction_and_provenance": {
+    "training": {
+      "split": "training",
+      "verified_documents": 64966,
+      "exact_reconstructions": 64966,
+      "reconstruction_mismatches": 0,
+      "bos_eos_verified": 64966,
+      "provenance_verified": 64966,
+      "verification_seconds": 56.646
+    },
+    "validation": {
+      "split": "validation",
+      "verified_documents": 3419,
+      "exact_reconstructions": 3419,
+      "reconstruction_mismatches": 0,
+      "bos_eos_verified": 3419,
+      "provenance_verified": 3419,
+      "verification_seconds": 3.25
+    }
+  },
+  "train_validation_overlap": {
+    "doc_hash_overlap": 0,
+    "source_id_doc_id_overlap": 0,
+    "reconstructed_text_sha256_overlap": 0
+  },
+  "memmap_and_boundary_masking_checks": {
+    "context_length": 256,
+    "single_shard_samples": 97602,
+    "single_shard_sample_shape": [
+      256
+    ],
+    "packed_train_windows": 324892,
+    "packed_val_windows": 17746,
+    "packed_eos_transition_masked": true,
+    "packed_4d_mask_shape": [
+      256,
+      256
+    ],
+    "doc_aligned_train_windows": 357006,
+    "doc_aligned_val_windows": 19414,
+    "doc_aligned_forward_logits_shape": [
+      4,
+      256,
+      8000
+    ],
+    "doc_aligned_loss_finite": true,
+    "packed_forward_logits_shape": [
+      2,
+      256,
+      8000
+    ],
+    "packed_loss_finite": true
+  },
+  "integrity_checks": {
+    "protected_files_checked": 60,
+    "protected_files_mismatch_count": 0,
+    "protected_file_mismatches": []
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "bin_file": "val_tokens_00000.bin",
+  "idx_file": "val_tokens_00000.idx.npy",
+  "docs_file": "val_tokens_00000.docs.jsonl",
+  "dtype": "uint16",
+  "vocab_size": 8000,
+  "total_tokens": 4543166,
+  "num_documents": 3419,
+  "min_token_id": 1,
+  "max_token_id": 7999,
+  "pad_token_id": 0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "unk_token_id": 3,
+  "split": "validation",
+  "tokenizer_version": "production_v1"
+}

@@ -1,0 +1,91 @@
+{
+  "manifest_version": "0.1",
+  "phase": "phase_13_tokenized_dataset",
+  "tokenizer_dir": "checkpoints\\tokenizer_production_v1",
+  "tokenizer_vocab_size": 8000,
+  "tokenizer_config_sha256": "55cb387b31b74eb79461c7171f7e460a43d6a5569cc18d80391d09a79e5c5e69",
+  "tokenizer_vocab_sha256": "eeb55e4ee004149b72da43fbc5a1143f6a5b19e7e5d4ea2cac7bcaeb300e1318",
+  "split_metadata_sha256": "98911206a93a5195f7c778dbf3b0ed7febee3b3b4a4ec7cb3bb30f3f872c9ebf",
+  "special_tokens": {
+    "pad_token_id": 0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "unk_token_id": 3
+  },
+  "storage_dtype": "uint16",
+  "max_tokens_per_shard": 25000000,
+  "training_shards": [
+    {
+      "shard_index": 0,
+      "bin_file": "data\\tokenized\\training\\train_tokens_00000.bin",
+      "idx_file": "data\\tokenized\\training\\train_tokens_00000.idx.npy",
+      "docs_file": "data\\tokenized\\training\\train_tokens_00000.docs.jsonl",
+      "meta_file": "data\\tokenized\\training\\train_tokens_00000.meta.json",
+      "bin_bytes": 49972380,
+      "bin_sha256": "b96b3248422d81288a058ac6c28ada57cfc814268193531856cd52de982dc7a6",
+      "dtype": "uint16",
+      "total_tokens": 24986190,
+      "num_documents": 19965,
+      "min_token_id": 1,
+      "max_token_id": 7999
+    },
+    {
+      "shard_index": 1,
+      "bin_file": "data\\tokenized\\training\\train_tokens_00001.bin",
+      "idx_file": "data\\tokenized\\training\\train_tokens_00001.idx.npy",
+      "docs_file": "data\\tokenized\\training\\train_tokens_00001.docs.jsonl",
+      "meta_file": "data\\tokenized\\training\\train_tokens_00001.meta.json",
+      "bin_bytes": 49999200,
+      "bin_sha256": "fac08534c59911b9b4eb9060a4ee08e64aae31ea1a4da8bacd97c4f679587919",
+      "dtype": "uint16",
+      "total_tokens": 24999600,
+      "num_documents": 15700,
+      "min_token_id": 1,
+      "max_token_id": 7997
+    },
+    {
+      "shard_index": 2,
+      "bin_file": "data\\tokenized\\training\\train_tokens_00002.bin",
+      "idx_file": "data\\tokenized\\training\\train_tokens_00002.idx.npy",
+      "docs_file": "data\\tokenized\\training\\train_tokens_00002.docs.jsonl",
+      "meta_file": "data\\tokenized\\training\\train_tokens_00002.meta.json",
+      "bin_bytes": 49998478,
+      "bin_sha256": "5d4a149eef938891fba87a889155aac44011875d124cb7d544c53cf0fe8bb812",
+      "dtype": "uint16",
+      "total_tokens": 24999239,
+      "num_documents": 23308,
+      "min_token_id": 1,
+      "max_token_id": 7997
+    },
+    {
+      "shard_index": 3,
+      "bin_file": "data\\tokenized\\training\\train_tokens_00003.bin",
+      "idx_file": "data\\tokenized\\training\\train_tokens_00003.idx.npy",
+      "docs_file": "data\\tokenized\\training\\train_tokens_00003.docs.jsonl",
+      "meta_file": "data\\tokenized\\training\\train_tokens_00003.meta.json",
+      "bin_bytes": 16375660,
+      "bin_sha256": "5a73a7d264e08a6849aa4117093aeca86986a89c480af950e6cd86fa9f63cf6d",
+      "dtype": "uint16",
+      "total_tokens": 8187830,
+      "num_documents": 5993,
+      "min_token_id": 1,
+      "max_token_id": 7997
+    }
+  ],
+  "validation_shards": [
+    {
+      "shard_index": 0,
+      "bin_file": "data\\tokenized\\validation\\val_tokens_00000.bin",
+      "idx_file": "data\\tokenized\\validation\\val_tokens_00000.idx.npy",
+      "docs_file": "data\\tokenized\\validation\\val_tokens_00000.docs.jsonl",
+      "meta_file": "data\\tokenized\\validation\\val_tokens_00000.meta.json",
+      "bin_bytes": 9086332,
+      "bin_sha256": "5d73aa61151c01ee5fe9ef5f224781a88470e89c20aa70be62560d804bfe5696",
+      "dtype": "uint16",
+      "total_tokens": 4543166,
+      "num_documents": 3419,
+      "min_token_id": 1,
+      "max_token_id": 7999
+    }
+  ]
+}

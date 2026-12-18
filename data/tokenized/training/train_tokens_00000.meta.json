@@ -1,0 +1,17 @@
+{
+  "bin_file": "train_tokens_00000.bin",
+  "idx_file": "train_tokens_00000.idx.npy",
+  "docs_file": "train_tokens_00000.docs.jsonl",
+  "dtype": "uint16",
+  "vocab_size": 8000,
+  "total_tokens": 24986190,
+  "num_documents": 19965,
+  "min_token_id": 1,
+  "max_token_id": 7999,
+  "pad_token_id": 0,
+  "bos_token_id": 1,
+  "eos_token_id": 2,
+  "unk_token_id": 3,
+  "split": "training",
+  "tokenizer_version": "production_v1"
+}
