@@ -4,8 +4,10 @@ from orbit.training.checkpoint import (
     ORBIT_CHECKPOINT_FORMAT,
     TRAINING_STAGES,
     CheckpointPayload,
+    find_latest_valid_checkpoint,
     load_checkpoint,
     save_checkpoint,
+    verify_checkpoint_integrity,
 )
 from orbit.training.dataloader import collate_lm_batch, create_dataloader
 from orbit.training.dataset import TextCorpusDataset, TokenizedDataset, train_val_split_tokens
@@ -35,8 +37,10 @@ __all__ = [
     "compute_perplexity",
     "configure_adamw",
     "create_dataloader",
+    "find_latest_valid_checkpoint",
     "load_checkpoint",
     "save_checkpoint",
     "shift_tokens_for_causal_lm",
     "train_val_split_tokens",
+    "verify_checkpoint_integrity",
 ]

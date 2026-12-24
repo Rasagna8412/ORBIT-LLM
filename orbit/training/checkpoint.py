@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 import time
 from dataclasses import dataclass
 from pathlib import Path
@@ -105,7 +106,13 @@ def save_checkpoint(
         "training_stage": training_stage,
         "experiment_metadata": meta,
     }
-    torch.save(payload, out_path)
+    tmp_path = out_path.with_name(f".{out_path.name}.{os.getpid()}.tmp")
+    try:
+        torch.save(payload, tmp_path)
+        os.replace(tmp_path, out_path)
+    finally:
+        if tmp_path.exists():
+            tmp_path.unlink(missing_ok=True)
     return out_path
 
 
@@ -151,3 +158,57 @@ def load_checkpoint(
         training_stage=stage,
         experiment_metadata=dict(raw.get("experiment_metadata") or {}),
     )
+
+
+def verify_checkpoint_integrity(
+    path: str | Path,
+    expected_config: Optional[ORBITConfig] = None,
+) -> CheckpointPayload:
+    """Load an ORBIT checkpoint and verify non-corrupt finite parameter tensors."""
+    payload = load_checkpoint(path, map_location="cpu", expected_config=expected_config)
+    if payload.step < 0 or payload.epoch < 0:
+        raise ValueError(
+            f"Corrupt ORBIT checkpoint '{path}': negative step ({payload.step}) or epoch ({payload.epoch})."
+        )
+    if not payload.model_state_dict:
+        raise ValueError(f"Corrupt ORBIT checkpoint '{path}': empty model_state_dict.")
+    for name, tensor in payload.model_state_dict.items():
+        if not isinstance(tensor, torch.Tensor):
+            raise ValueError(f"Corrupt ORBIT checkpoint '{path}': state entry '{name}' is not a Tensor.")
+        if tensor.is_floating_point() and not bool(torch.isfinite(tensor).all().item()):
+            raise ValueError(f"Corrupt ORBIT checkpoint '{path}': non-finite weights in '{name}'.")
+    return payload
+
+
+def find_latest_valid_checkpoint(
+    checkpoint_dir: str | Path,
+    training_stage: str = "pretraining",
+    expected_config: Optional[ORBITConfig] = None,
+) -> Optional[Path]:
+    """Locate the highest-step valid ORBIT checkpoint for a stage, skipping corrupt files."""
+    ckpt_dir = Path(checkpoint_dir)
+    if not ckpt_dir.is_dir():
+        return None
+
+    prefix = f"orbit_{training_stage}_"
+    candidates = [
+        p
+        for p in ckpt_dir.glob(f"{prefix}*.pt")
+        if p.is_file() and not p.name.startswith(".")
+    ]
+    if not candidates:
+        return None
+
+    candidates.sort(key=lambda p: (p.stat().st_mtime_ns, p.name), reverse=True)
+    best_path: Optional[Path] = None
+    best_rank: Optional[tuple[int, int]] = None
+    for cand in candidates:
+        try:
+            payload = verify_checkpoint_integrity(cand, expected_config=expected_config)
+        except Exception:
+            continue
+        rank = (payload.step, cand.stat().st_mtime_ns)
+        if best_rank is None or rank > best_rank:
+            best_rank = rank
+            best_path = cand
+    return best_path
