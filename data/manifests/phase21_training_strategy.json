@@ -1,0 +1,288 @@
+{
+  "phase": "phase_21_multi_epoch_training_strategy_and_readiness_audit",
+  "audit_only": true,
+  "baseline_reference": {
+    "checkpoint_path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+    "checkpoint_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+    "architecture": {
+      "parameters": 13817856,
+      "vocab_size": 8000,
+      "n_layers": 6,
+      "n_heads": 6,
+      "d_model": 384,
+      "context_length": 256,
+      "d_ff": 1536,
+      "tie_word_embeddings": true
+    },
+    "phase17_training": {
+      "epochs_completed": 1,
+      "steps_completed": 11157,
+      "valid_tokens_trained": 90678989,
+      "final_train_loss": 3.522473,
+      "full_val_loss": 3.662105,
+      "full_val_perplexity": 38.9432,
+      "per_language_val_loss": {
+        "en": 3.799628,
+        "hi": 3.62137,
+        "te": 3.247803,
+        "ta": 3.488501
+      },
+      "elapsed_seconds": 3871.248,
+      "peak_gpu_memory_mb": 862.47
+    },
+    "phase17_loss_progression_by_1000_steps": [
+      {"step_range": "1-1000", "mean_train_loss": 6.1918, "mean_grad_norm": 0.878, "lr_end": 0.00029854},
+      {"step_range": "1001-2000", "mean_train_loss": 4.8812, "mean_grad_norm": 0.8189, "lr_end": 0.00028702},
+      {"step_range": "2001-3000", "mean_train_loss": 4.5607, "mean_grad_norm": 0.8832, "lr_end": 0.00026497},
+      {"step_range": "3001-4000", "mean_train_loss": 4.3622, "mean_grad_norm": 0.9442, "lr_end": 0.0002343},
+      {"step_range": "4001-5000", "mean_train_loss": 4.1967, "mean_grad_norm": 1.017, "lr_end": 0.00019764},
+      {"step_range": "5001-6000", "mean_train_loss": 4.0575, "mean_grad_norm": 1.0708, "lr_end": 0.00015818},
+      {"step_range": "6001-7000", "mean_train_loss": 3.9694, "mean_grad_norm": 1.0916, "lr_end": 0.0001193},
+      {"step_range": "7001-8000", "mean_train_loss": 3.9033, "mean_grad_norm": 1.1057, "lr_end": 8.436e-05},
+      {"step_range": "8001-9000", "mean_train_loss": 3.8537, "mean_grad_norm": 1.1143, "lr_end": 5.638e-05},
+      {"step_range": "9001-10000", "mean_train_loss": 3.8192, "mean_grad_norm": 1.1245, "lr_end": 3.778e-05},
+      {"step_range": "10001-11000", "mean_train_loss": 3.8025, "mean_grad_norm": 1.1334, "lr_end": 3.014e-05},
+      {"step_range": "11001-11157", "mean_train_loss": 3.7898, "mean_grad_norm": 1.1434, "lr_end": 3.0e-05}
+    ]
+  },
+  "task1_checkpoint_resume_audit": {
+    "checkpoint_format": "ORBIT-LLM-CKPT-v0.1",
+    "step": 11157,
+    "epoch": 0,
+    "epoch_step": 11157,
+    "seed": 42,
+    "optimizer_state_preserved": true,
+    "optimizer_details": {
+      "param_groups": 2,
+      "state_tensors": 100,
+      "adamw_step": 11157,
+      "current_lr": 3e-05
+    },
+    "scheduler_state_preserved": true,
+    "scheduler_details": {
+      "last_epoch": 11157,
+      "step_count": 11158,
+      "last_lr": 3e-05
+    },
+    "amp_scaler_state_preserved": false,
+    "amp_scaler_applicable": false,
+    "amp_scaler_note": "Training used bfloat16 AMP (GradScaler disabled). Scalar scaler state is not needed unless switching to float16.",
+    "rng_states_preserved": false,
+    "rng_note": "Checkpoint saves scalar seed=42 rather than PyTorch/CUDA/Python/NumPy RNG tensors. Dropout masks reset to seed=42 on fresh init, while ResumableSeededSampler advances deterministically via seed + epoch.",
+    "safe_naive_resume_supported": false,
+    "exact_continuation_assessment": "Loading weights, AdamW state, and epoch=1 sampler offset works cleanly, BUT naive `--resume --max-steps 33471` triggers a 7.87x instantaneous LR spike (3.0e-5 -> 0.00023617) at step 11158 because LambdaLR recomputes cosine(step=11157 / total_steps=33471) without re-warmup."
+  },
+  "task2_training_configuration_and_code_audit": {
+    "issues_identified_before_multi_epoch_run": [
+      {
+        "id": "ISSUE-1",
+        "severity": "high",
+        "component": "orbit/training/scheduler.py & orbit/training/trainer.py",
+        "finding": "build_lr_scheduler binds a single-cycle cosine closure over total_steps. Extending max_steps from 11157 to 33471 with --resume causes LR at step 11158 to jump abruptly from 3.0e-5 to 2.36e-4 against stale AdamW moments."
+      },
+      {
+        "id": "ISSUE-2",
+        "severity": "high",
+        "component": "scripts/pretrain.py & configs/pretraining_config.json",
+        "finding": "configs/pretraining_config.json defaults to max_steps=5000, epochs=1, checkpoint_dir='checkpoints/pretraining_v1' (inside OneDrive), max_eval_batches=128 (100% Telugu val subset), pin_memory=true. Resuming without overriding --epochs >= 2 stops after 1 epoch regardless of max_steps, and resuming into C:\\orbit_runs\\pretraining_v1 overwrites Phase 17 orbit_pretraining_latest.pt."
+      },
+      {
+        "id": "ISSUE-3",
+        "severity": "medium",
+        "component": "orbit/training/trainer.py",
+        "finding": "ORBITTrainer has no best-checkpoint tracking (orbit_pretraining_best.pt), no automatic early stopping on val_loss divergence, no checkpoint retention pruning, and skips final evaluate() at max_steps whenever periodic eval_interval ran earlier."
+      },
+      {
+        "id": "ISSUE-4",
+        "severity": "low",
+        "component": "orbit/data/storage.py",
+        "finding": "DocumentMemmapDataset adds an overlapping tail window on documents > 257 tokens (7,506,130 overlapping tokens per epoch, ~8.28% of 90.68M), slightly upweighting final paragraphs across multiple epochs."
+      },
+      {
+        "id": "ISSUE-5",
+        "severity": "low",
+        "component": "orbit/training/dataloader.py & trainer.py",
+        "finding": "ResumableSeededSampler permutation is sequential in epochs (seed+1, seed+2) cleanly, while host free RAM (~4.39-6.6 GB free with Antigravity/OpenCode) requires external checkpoint directory and keeping save_interval >= 1000 to avoid OneDrive contention."
+      }
+    ]
+  },
+  "task3_dataset_quality_audit": {
+    "training_split": {
+      "documents": 64966,
+      "total_chars": 249484088,
+      "total_words": 39382727,
+      "tokenized_raw_tokens": 83172859,
+      "memmap_valid_pred_tokens_1_epoch": 90678989,
+      "declared_language_distribution": {
+        "en": {"docs": 33616, "doc_pct": 51.74, "token_pct": 57.17},
+        "hi": {"docs": 13688, "doc_pct": 21.07, "token_pct": 18.3},
+        "te": {"docs": 9728, "doc_pct": 14.97, "token_pct": 13.07},
+        "ta": {"docs": 7934, "doc_pct": 12.21, "token_pct": 11.46}
+      },
+      "detected_language_distribution": {"en": 33580, "hi": 13481, "te": 9649, "ta": 7814, "mixed": 442},
+      "language_label_accuracy": {
+        "cross_language_mislabels": 0,
+        "declared_to_mixed_code_switch_docs": 442,
+        "declared_to_mixed_pct": 0.68,
+        "breakdown": {"hi->mixed": 207, "ta->mixed": 120, "te->mixed": 79, "en->mixed": 36}
+      },
+      "word_length_distribution": {"min": 10, "p50": 310, "mean": 606.21, "p95": 1946, "p99": 5803, "max": 75241, "lt_30_words": 637, "gt_5000_words": 866},
+      "char_length_distribution": {"min": 80, "p50": 1936, "mean": 3840.23, "p95": 12295, "max": 485117},
+      "duplicates_and_near_duplicates": {
+        "exact_duplicates_within_train": 0,
+        "train_val_overlap": 0,
+        "phase11_near_dups_removed_prior": 10
+      },
+      "quality_and_artifact_prevalence": {
+        "wiki_boilerplate_header_docs": 9804,
+        "wiki_boilerplate_pct": 15.09,
+        "url_docs": 1683,
+        "url_pct": 2.59,
+        "wiki_markup_docs": 405,
+        "wiki_markup_pct": 0.62,
+        "citation_any_docs": 354,
+        "citation_heavy_ge5_docs": 85,
+        "citation_heavy_pct": 0.13,
+        "html_or_entity_docs": 285,
+        "html_or_entity_pct": 0.44,
+        "repetitive_line_docs_ge30pct": 54,
+        "repetitive_word_docs_ttr_lt25pct": 80
+      }
+    },
+    "validation_split": {
+      "documents": 3419,
+      "total_words": 2157658,
+      "exact_duplicates_within_val": 0,
+      "wiki_boilerplate_pct": 14.89,
+      "html_or_entity_pct": 0.47,
+      "wiki_markup_pct": 0.53,
+      "url_pct": 2.46,
+      "repetitive_line_docs_ge30pct": 3,
+      "repetitive_word_docs_ttr_lt25pct": 7
+    }
+  },
+  "task4_strategy_comparison": {
+    "strategy_A_continue_with_existing_optimizer": {
+      "pros": [
+        "Preserves 100% of Epoch 1 compute (~64.5 min) and AdamW exp_avg_sq curvature stats",
+        "Seamless global_step tracking"
+      ],
+      "cons": [
+        "Incompatible with single-cycle LambdaLR cosine extension (7.87x instantaneous LR jump from 3e-5 to 2.36e-4 against stale AdamW moments tuned at 3e-5)",
+        "Would overwrite Phase 17 latest checkpoint if pointed at pretraining_v1"
+      ],
+      "verdict": "Not recommended without implementing a dedicated stage-2 LR scheduler with warmup."
+    },
+    "strategy_B_resume_weights_fresh_optimizer_stage2": {
+      "pros": [
+        "Preserves Epoch 1 weights (val_loss=3.662105) and saves ~64.5 min compute",
+        "Fresh AdamW + 400-step linear warmup to conservative peak LR=2.0e-4 eliminates any LR discontinuity shock",
+        "Deterministic ResumableSeededSampler continues cleanly on Epochs 1 and 2 (seeds 43, 44) into isolated C:\\orbit_runs\\pretraining_v2",
+        "Practical ~2.1-2.4 hr total runtime on RTX 3050 Laptop"
+      ],
+      "cons": [
+        "Requires adding clean --init-from-weights (weights-only resume with start_epoch override) and best-checkpoint tracking to pretrain.py/trainer.py",
+        "Short initial AdamW second-moment warmup (~400 steps) instead of one unbroken 3-epoch curve"
+      ],
+      "verdict": "RECOMMENDED strategy for ORBIT-LLM Phase 22."
+    },
+    "strategy_C_restart_from_random_init_3_epochs": {
+      "pros": [
+        "Cleanest single-cycle 33,471-step cosine curve from scratch without stage-2 re-warmup",
+        "Zero checkpoint-compatibility edge cases"
+      ],
+      "cons": [
+        "Discards 64.5 min of Phase 17 training",
+        "Requires ~3.2-3.6 hours continuous GPU execution on laptop hardware"
+      ],
+      "verdict": "Viable fallback if full from-scratch single-cosine purity is preferred over time efficiency."
+    }
+  },
+  "task5_proposed_training_plan": {
+    "strategy": "Strategy B — Load Phase 17 step-11157 weights (with fresh AdamW optimizer & cosine LR) into isolated C:\\orbit_runs\\pretraining_v2",
+    "additional_epochs": 2,
+    "additional_optimizer_steps": 22314,
+    "cumulative_epochs_after_phase22": 3,
+    "additional_valid_tokens": 181357978,
+    "cumulative_valid_tokens": 272036967,
+    "cumulative_tokens_per_parameter": 19.69,
+    "hyperparameters": {
+      "batch_size": 8,
+      "gradient_accumulation_steps": 4,
+      "effective_batch_windows": 32,
+      "context_length": 256,
+      "vocab_size": 8000,
+      "optimizer": "AdamW",
+      "learning_rate": 0.0002,
+      "min_learning_rate": 2e-05,
+      "lr_schedule": "cosine",
+      "warmup_steps": 400,
+      "weight_decay": 0.01,
+      "betas": [0.9, 0.95],
+      "eps": 1e-08,
+      "max_grad_norm": 1.0,
+      "use_amp": true,
+      "amp_dtype": "bfloat16",
+      "num_workers": 0,
+      "pin_memory": false,
+      "eval_interval": 2000,
+      "max_eval_batches": 0,
+      "save_interval": 1000,
+      "log_interval": 10,
+      "checkpoint_dir": "C:\\orbit_runs\\pretraining_v2",
+      "log_dir": "C:\\orbit_runs\\pretraining_v2\\logs"
+    },
+    "resource_estimates": {
+      "expected_peak_gpu_vram_alloc_mb": 862.5,
+      "expected_peak_gpu_vram_resv_mb": 960.0,
+      "expected_host_process_rss_gb": "1.55 - 1.85",
+      "expected_runtime_hours": "2.1 - 2.4 hours (based on Phase 17 measured 3,871s per 11,157 steps)",
+      "checkpoint_storage": {
+        "files": "22 periodic + latest + best = 24 files",
+        "size_per_file_mib": 158.25,
+        "total_mib": 3798.0,
+        "total_gib": 3.71
+      }
+    },
+    "early_stopping_and_best_selection": {
+      "baseline_val_loss_to_beat": 3.662105,
+      "best_checkpoint_rule": "Persist orbit_pretraining_best.pt whenever full 2,427-batch validation loss sets a new minimum.",
+      "early_stopping_rule": "Stop training if full validation loss fails to improve or rises monotonically for 3 consecutive evaluations (6,000 steps) while train_loss keeps dropping, or abort on sustained post-warmup grad_norm > 5.0 / NaN."
+    }
+  },
+  "task6_evaluation_plan": {
+    "quantitative_validation_script": "scripts/validate_pretrained_checkpoint.py",
+    "validation_targets": [
+      "Overall full 19,414-window / 4,931,671-token validation loss & perplexity (baseline: 3.662105 / 38.9432)",
+      "Per-language validation loss & perplexity: EN (< 3.7996 / 44.68), HI (< 3.6214 / 37.39), TE (< 3.2478 / 25.73), TA (< 3.4885 / 32.74)"
+    ],
+    "generation_and_repetition_scripts": [
+      "scripts/test_multilingual_generation.py",
+      "scripts/diagnose_inference_repetition.py"
+    ],
+    "identical_benchmark_prompts": {
+      "en": ["Artificial intelligence has become an important", "The history of mathematics begins with"],
+      "hi": ["भारत में विज्ञान और तकनीक का विकास", "प्रकृति और पर्यावरण का संरक्षण हम सभी के लिए"],
+      "te": ["భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం", "తెలుగు భాష మరియు సాహిత్యం ఎంతో"],
+      "ta": ["அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி", "தமிழ் இலக்கியம் மற்றும் வரலாறு மிகவும்"]
+    },
+    "metrics_compared": [
+      "Unigram/Bigram/Trigram repetition & Distinct-1/2/3 across greedy, T=0.7, T=0.8, T=1.0, T=1.2, and runtime rep_penalty=1.15/1.30",
+      "Longest repeated token sequence",
+      "Grammatical structure, sentence well-formedness, topic persistence across 40-96 tokens, lexical coinage rate, semantic coherence, and Wikipedia boilerplate drift"
+    ]
+  },
+  "expected_risks": [
+    "Multi-epoch repetition & Wikipedia boilerplate reinforcement (~15.09% of training docs contain Wiki footer headings; capped by stopping at 3 total epochs / ~19.7x params and tracking full val_loss)",
+    "Small-model capacity ceiling (13.82M params, d_model=384, ctx=256 will improve fluency and perplexity over Epochs 2-3, but cannot match much larger LLMs on world knowledge or complex reasoning)",
+    "Windows host free RAM (~4.39-6.6 GB free with Antigravity & OpenCode open; keep checkpoints outside OneDrive and avoid launching heavy concurrent workloads)",
+    "Thermal throttling over a ~2.2-hour RTX 3050 laptop session (checkpoint every 1,000 steps enables interruption and clean resume)"
+  ],
+  "exact_pre_phase22_implementation_steps": [
+    "1. Add clean --init-from-weights PATH and --start-epoch N support in scripts/pretrain.py (loads model_state_dict with verify_checkpoint_integrity while keeping fresh AdamW, fresh Stage-2 cosine LR schedule, and C:\\orbit_runs\\pretraining_v2 isolated from pretraining_v1).",
+    "2. Add best-checkpoint saving (orbit_pretraining_best.pt), optional early-stopping patience on full val_loss, and always-evaluate-final-step behavior in orbit/training/trainer.py.",
+    "3. Run unit tests + preflight check (--preflight-only) targeting C:\\orbit_runs\\pretraining_v2.",
+    "4. Launch 22,314-step Phase 22 continuation on CUDA only after explicit user approval.",
+    "5. Re-run Phase 18 validation and Phase 19/20 generation/diagnostics on orbit_pretraining_best.pt vs Phase 17 baseline."
+  ]
+}

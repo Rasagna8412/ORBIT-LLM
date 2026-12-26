@@ -1,0 +1,2668 @@
+{
+  "phase": "phase_20_inference_diagnostics_and_repetition_analysis",
+  "baseline": {
+    "checkpoint": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+    "checkpoint_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+    "parameters": 13817856,
+    "vocab_size": 8000,
+    "context_length": 256,
+    "languages": [
+      "en",
+      "hi",
+      "te",
+      "ta"
+    ],
+    "training_steps": 11157,
+    "epochs": 1,
+    "full_validation_loss": 3.662105
+  },
+  "code_audit_findings": {
+    "actual_module_paths": {
+      "sampler": "orbit/generation/sampler.py (note: orbit/inference/sampler.py does not exist)",
+      "generator": "orbit/generation/generator.py (AutoregressiveGenerator)",
+      "engine": "orbit/inference/engine.py (ORBITInference)",
+      "loader": "orbit/inference/model_loader.py (load_model_bundle)"
+    },
+    "temperature_scaling": "Applied as logits.float() / temperature for temperature/top_k/top_p; ignored cleanly for greedy.",
+    "top_k_top_p_interaction": "In sample_next_token(), strategy='top_p' applies BOTH top_k (when top_k > 0) AND top_p sequentially before softmax.",
+    "random_seed_handling": "Creates isolated per-call torch.Generator(device=device) in AutoregressiveGenerator.generate().",
+    "eos_handling": "Halts immediately when stop_on_eos=True and next_tok == eos_token_id (2); skip_special_tokens=True strips EOS text in ORBITInference.",
+    "repetition_handling": "None implemented in baseline sampler.py, generator.py, or engine.py (no repetition_penalty, frequency/presence penalty, or no_repeat_ngram_size).",
+    "inference_precision_and_cache": "Runs in model.dtype (float32) without KV-cache (recomputes seq[:, -256:] every step)."
+  },
+  "summary_by_decoding_setting": {
+    "greedy": {
+      "mean_distinct_1": 0.0729,
+      "mean_distinct_2": 0.0763,
+      "mean_distinct_3": 0.0771,
+      "mean_trigram_repetition": 0.9228,
+      "max_longest_repeated_seq": 48,
+      "mean_tokens_per_sec": 71.03
+    },
+    "temp_0.7_k40_p0.9": {
+      "mean_distinct_1": 0.3281,
+      "mean_distinct_2": 0.4737,
+      "mean_distinct_3": 0.5798,
+      "mean_trigram_repetition": 0.4202,
+      "max_longest_repeated_seq": 22,
+      "mean_tokens_per_sec": 63.79
+    },
+    "temp_0.8_k40_p0.9": {
+      "mean_distinct_1": 0.5417,
+      "mean_distinct_2": 0.7526,
+      "mean_distinct_3": 0.8617,
+      "mean_trigram_repetition": 0.1383,
+      "max_longest_repeated_seq": 5,
+      "mean_tokens_per_sec": 64.92
+    },
+    "temp_1.0_k40_p0.9": {
+      "mean_distinct_1": 0.6452,
+      "mean_distinct_2": 0.8577,
+      "mean_distinct_3": 0.9387,
+      "mean_trigram_repetition": 0.0613,
+      "max_longest_repeated_seq": 5,
+      "mean_tokens_per_sec": 64.75
+    },
+    "temp_1.2_k40_p0.9": {
+      "mean_distinct_1": 0.7022,
+      "mean_distinct_2": 0.9156,
+      "mean_distinct_3": 0.9627,
+      "mean_trigram_repetition": 0.0373,
+      "max_longest_repeated_seq": 7,
+      "mean_tokens_per_sec": 66.61
+    },
+    "temp_0.8_k20_p0.8": {
+      "mean_distinct_1": 0.3586,
+      "mean_distinct_2": 0.518,
+      "mean_distinct_3": 0.6248,
+      "mean_trigram_repetition": 0.3752,
+      "max_longest_repeated_seq": 13,
+      "mean_tokens_per_sec": 66.75
+    },
+    "temp_0.8_k80_p0.95": {
+      "mean_distinct_1": 0.5547,
+      "mean_distinct_2": 0.7158,
+      "mean_distinct_3": 0.7952,
+      "mean_trigram_repetition": 0.2048,
+      "max_longest_repeated_seq": 10,
+      "mean_tokens_per_sec": 65.52
+    },
+    "temp_0.8_k0_p0.92_pure_top_p": {
+      "mean_distinct_1": 0.7708,
+      "mean_distinct_2": 0.9263,
+      "mean_distinct_3": 0.9681,
+      "mean_trigram_repetition": 0.0319,
+      "max_longest_repeated_seq": 6,
+      "mean_tokens_per_sec": 65.04
+    },
+    "greedy_runtime_rep1.2": {
+      "mean_distinct_1": 0.6536,
+      "mean_distinct_2": 0.7631,
+      "mean_distinct_3": 0.8005,
+      "mean_trigram_repetition": 0.1995,
+      "max_longest_repeated_seq": 20,
+      "mean_tokens_per_sec": 71.93
+    },
+    "temp_0.8_k40_p0.9_runtime_rep1.15": {
+      "mean_distinct_1": 0.75,
+      "mean_distinct_2": 0.9079,
+      "mean_distinct_3": 0.9574,
+      "mean_trigram_repetition": 0.0426,
+      "max_longest_repeated_seq": 6,
+      "mean_tokens_per_sec": 63.08
+    },
+    "temp_0.8_k40_p0.9_runtime_rep1.30": {
+      "mean_distinct_1": 0.9167,
+      "mean_distinct_2": 1.0,
+      "mean_distinct_3": 1.0,
+      "mean_trigram_repetition": 0.0,
+      "max_longest_repeated_seq": 1,
+      "mean_tokens_per_sec": 63.34
+    }
+  },
+  "decoding_experiments_by_language": {
+    "en": [
+      {
+        "setting": "greedy",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.0,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.6969,
+        "tokens_per_second": 56.57,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 80,
+          "distinct_1": 0.1146,
+          "distinct_2": 0.1263,
+          "distinct_3": 0.1277,
+          "unigram_repetition": 0.8854,
+          "bigram_repetition": 0.8737,
+          "trigram_repetition": 0.8723,
+          "longest_repeated_token_sequence": 48,
+          "longest_repeated_phrase_preview": " role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major role in the world.\nThe world has been a major",
+          "repeated_3gram_phrase_fraction": 1.0,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " role in the",
+              "count": 8
+            },
+            {
+              "phrase": " in the world",
+              "count": 8
+            },
+            {
+              "phrase": " the world.",
+              "count": 8
+            },
+            {
+              "phrase": " world.\n",
+              "count": 8
+            },
+            {
+              "phrase": ".\nThe",
+              "count": 8
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "role in",
+              "count": 8
+            },
+            {
+              "phrase": "in the",
+              "count": 8
+            },
+            {
+              "phrase": "the world.",
+              "count": 8
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.7_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.7,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world. In many countries, the world's largest-leveland and the world's largest political and international development has become the largest world. The world's largest-leveland is the largest of the world's largest national world.\n\nThe world's largest world's largest market is the world's largest world's largest market in the world, and is the largest country's largest city in the world's largest",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.6385,
+        "tokens_per_second": 58.59,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 62,
+          "distinct_1": 0.3229,
+          "distinct_2": 0.5053,
+          "distinct_3": 0.6702,
+          "unigram_repetition": 0.6771,
+          "bigram_repetition": 0.4947,
+          "trigram_repetition": 0.3298,
+          "longest_repeated_token_sequence": 9,
+          "longest_repeated_phrase_preview": " world's largest world's largest market",
+          "repeated_3gram_phrase_fraction": 0.4574,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "'s largest",
+              "count": 10
+            },
+            {
+              "phrase": " world's",
+              "count": 9
+            },
+            {
+              "phrase": " the world'",
+              "count": 5
+            },
+            {
+              "phrase": " in the world",
+              "count": 3
+            },
+            {
+              "phrase": "s largest-",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "world's largest",
+              "count": 7
+            },
+            {
+              "phrase": "the world's",
+              "count": 5
+            },
+            {
+              "phrase": "in the",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world. In many countries, people have found an important role in the world that has been the world that is not to understand the world.\nThe ICC World Bank has a 'power' to see the 'guji'. (B)\nThe world's first world was the world's first world's most popularity and political, but it was a huge impact on the world's world's economy",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5011,
+        "tokens_per_second": 63.95,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 64,
+          "distinct_1": 0.5625,
+          "distinct_2": 0.7789,
+          "distinct_3": 0.883,
+          "unigram_repetition": 0.4375,
+          "bigram_repetition": 0.2211,
+          "trigram_repetition": 0.117,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " world's first world",
+          "repeated_3gram_phrase_fraction": 0.2021,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " world's",
+              "count": 5
+            },
+            {
+              "phrase": " role in the",
+              "count": 2
+            },
+            {
+              "phrase": " in the world",
+              "count": 2
+            },
+            {
+              "phrase": " the world.",
+              "count": 2
+            },
+            {
+              "phrase": " the world that",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "role in",
+              "count": 2
+            },
+            {
+              "phrase": "in the",
+              "count": 2
+            },
+            {
+              "phrase": "the world.",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_1.0_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.0,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the industry. In many countries, people have developed an important role in understanding the most part of the world, and that we have had to learn a world with their own political and economic distress. In the United States, we have become the first biggest influence on the world. We have founded a long way to know what the world would.\nIt is the last and final, though, that is the country's greatest place, to see it",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5084,
+        "tokens_per_second": 63.64,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 79,
+          "distinct_1": 0.6562,
+          "distinct_2": 0.9368,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.3438,
+          "bigram_repetition": 0.0632,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 2,
+          "longest_repeated_phrase_preview": " role in",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "role in",
+              "count": 2
+            },
+            {
+              "phrase": "we have",
+              "count": 2
+            },
+            {
+              "phrase": "is the",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_1.2_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.2,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role, it’s not yet an issue that they’re looking at an internet that’s the latest caut of the IT platform — it is just a major issue of $200 million to see the $25 million,\" he is an $99 billion, and his $3.992 million in his previous year. He has already been looking at a long-scale programmet for the $6.7",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5003,
+        "tokens_per_second": 63.99,
+        "repetition_metrics": {
+          "token_count": 95,
+          "word_count": 60,
+          "distinct_1": 0.6421,
+          "distinct_2": 0.9255,
+          "distinct_3": 0.9892,
+          "unigram_repetition": 0.3579,
+          "bigram_repetition": 0.0745,
+          "trigram_repetition": 0.0108,
+          "longest_repeated_token_sequence": 3,
+          "longest_repeated_phrase_preview": " the $",
+          "repeated_3gram_phrase_fraction": 0.0215,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " the $",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "looking at",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k20_p0.8",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 20,
+          "top_p": 0.8,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world. In the first place, the world is a global warming and economic impact on the world, and the world's global warming world.\nIn the world, the world's largest climate is the world's largest, and the world's largest climate. The world's largest world's world is the world's largest world, and its population, in the world.\nIn the world, the world's largest climate",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5162,
+        "tokens_per_second": 63.32,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 65,
+          "distinct_1": 0.2812,
+          "distinct_2": 0.4632,
+          "distinct_3": 0.617,
+          "unigram_repetition": 0.7188,
+          "bigram_repetition": 0.5368,
+          "trigram_repetition": 0.383,
+          "longest_repeated_token_sequence": 13,
+          "longest_repeated_phrase_preview": " world.\nIn the world, the world's largest climate",
+          "repeated_3gram_phrase_fraction": 0.5851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " world's",
+              "count": 8
+            },
+            {
+              "phrase": " the world'",
+              "count": 6
+            },
+            {
+              "phrase": "'s largest",
+              "count": 6
+            },
+            {
+              "phrase": ", the world",
+              "count": 3
+            },
+            {
+              "phrase": " the world,",
+              "count": 3
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "the world's",
+              "count": 6
+            },
+            {
+              "phrase": "world's largest",
+              "count": 5
+            },
+            {
+              "phrase": "world. In",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k80_p0.95",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 80,
+          "top_p": 0.95,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the concept of the \"massist\" and \"fall\" () of the \"massist\", \"massist\", \"killer\", \"joire\", \"blist\", \"fall\", \"fall\", \"fall\", \"hadd\", \"we\", \"fall,\", ",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5576,
+        "tokens_per_second": 61.63,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 23,
+          "distinct_1": 0.2917,
+          "distinct_2": 0.4316,
+          "distinct_3": 0.5319,
+          "unigram_repetition": 0.7083,
+          "bigram_repetition": 0.5684,
+          "trigram_repetition": 0.4681,
+          "longest_repeated_token_sequence": 10,
+          "longest_repeated_phrase_preview": "\", \"fall\", \"",
+          "repeated_3gram_phrase_fraction": 0.6064,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "\", ",
+              "count": 11
+            },
+            {
+              "phrase": ", \"",
+              "count": 10
+            },
+            {
+              "phrase": " \"f",
+              "count": 5
+            },
+            {
+              "phrase": "\"fall",
+              "count": 5
+            },
+            {
+              "phrase": "fall\"",
+              "count": 4
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "of the",
+              "count": 2
+            },
+            {
+              "phrase": "\"fall\", \"fall\",",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k0_p0.92_pure_top_p",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 0,
+          "top_p": 0.92,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in imperial diverse understanding. As a result of information on an institutional part of the domestic and domestic level, those with a society is appreciated by the vacation of the classroom that provides a clear explanation of the “waspreme” or “funity” in the reality of the the sum of political, reflecting the ties of the world.\nA great to see the",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5509,
+        "tokens_per_second": 61.9,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 62,
+          "distinct_1": 0.7292,
+          "distinct_2": 0.9263,
+          "distinct_3": 0.9894,
+          "unigram_repetition": 0.2708,
+          "bigram_repetition": 0.0737,
+          "trigram_repetition": 0.0106,
+          "longest_repeated_token_sequence": 3,
+          "longest_repeated_phrase_preview": "ation of the",
+          "repeated_3gram_phrase_fraction": 0.0213,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "ation of the",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "of the",
+              "count": 5
+            }
+          ]
+        }
+      },
+      {
+        "setting": "greedy_runtime_rep1.2",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.2,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world.\nThe most important part of the world is a greatest role in the world, and it is a very important role in the world. It is a great way to be a greatest role in the world. The world is a greatest role in the world. It is a greatest role in the world. It is a greatest role in the world. It is a greatest role in the world. It is a greatest role in",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4301,
+        "tokens_per_second": 67.13,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 80,
+          "distinct_1": 0.25,
+          "distinct_2": 0.3263,
+          "distinct_3": 0.3936,
+          "unigram_repetition": 0.75,
+          "bigram_repetition": 0.6737,
+          "trigram_repetition": 0.6064,
+          "longest_repeated_token_sequence": 20,
+          "longest_repeated_phrase_preview": " is a greatest role in the world. It is a greatest role in the world. It",
+          "repeated_3gram_phrase_fraction": 0.7234,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " role in the",
+              "count": 8
+            },
+            {
+              "phrase": " in the world",
+              "count": 8
+            },
+            {
+              "phrase": " the world.",
+              "count": 7
+            },
+            {
+              "phrase": " is a great",
+              "count": 7
+            },
+            {
+              "phrase": " a greatest",
+              "count": 7
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "role in",
+              "count": 9
+            },
+            {
+              "phrase": "in the",
+              "count": 8
+            },
+            {
+              "phrase": "is a",
+              "count": 8
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.15",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.15,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the world. In many countries, people have found an important role in human history and economic context and politicians to understand the global world and society. However, the world is a \"significantly important” as the world's leading role in cultural history. The world is a good way to help humanity in the world, it is the world's largest sense of ancestor's greatest place, to see if",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.592,
+        "tokens_per_second": 60.3,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 68,
+          "distinct_1": 0.6042,
+          "distinct_2": 0.8737,
+          "distinct_3": 0.9574,
+          "unigram_repetition": 0.3958,
+          "bigram_repetition": 0.1263,
+          "trigram_repetition": 0.0426,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": " the world's",
+          "repeated_3gram_phrase_fraction": 0.0851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " in the world",
+              "count": 2
+            },
+            {
+              "phrase": " world is a",
+              "count": 2
+            },
+            {
+              "phrase": " the world'",
+              "count": 2
+            },
+            {
+              "phrase": " world's",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "role in",
+              "count": 3
+            },
+            {
+              "phrase": "in the",
+              "count": 2
+            },
+            {
+              "phrase": "world is",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.30",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.3,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "Artificial intelligence has become an important",
+        "generated_text": " role in the industry. In many countries, people have developed and communications with other industrial companies to use core data such as a network that provides a strategic stability of their food products (such as it), which are not necessarily related to environmental security - a new product can be used as well as they could also help provide more energy efficiently and sustainable resources for developing the country's development and climate change to reduce energy",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5926,
+        "tokens_per_second": 60.28,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 76,
+          "distinct_1": 0.8542,
+          "distinct_2": 1.0,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.1458,
+          "bigram_repetition": 0.0,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 1,
+          "longest_repeated_phrase_preview": " a",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": []
+        }
+      }
+    ],
+    "hi": [
+      {
+        "setting": "greedy",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.0,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " हुआ।\nभारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.3737,
+        "tokens_per_second": 69.88,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 94,
+          "distinct_1": 0.0625,
+          "distinct_2": 0.0632,
+          "distinct_3": 0.0638,
+          "unigram_repetition": 0.9375,
+          "bigram_repetition": 0.9368,
+          "trigram_repetition": 0.9362,
+          "longest_repeated_token_sequence": 46,
+          "longest_repeated_phrase_preview": " में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत में भारत",
+          "repeated_3gram_phrase_fraction": 0.9574,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " में भारत में",
+              "count": 45
+            },
+            {
+              "phrase": " भारत में भारत",
+              "count": 45
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "भारत में",
+              "count": 46
+            },
+            {
+              "phrase": "में भारत",
+              "count": 46
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.7_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.7,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और पर्यावरण है। यहाँ के क्षेत्र में सबसे बड़ी संख्या में लगभग एक है। देश की राजधानी और दक्षिण में एक है। यहां का सबसे बड़ा स्थान है। यह शहर के सबसे बड़े शहर है।\n\nबाहरी कड़ियाँ\nयह शहर है। यह शहर का एक शहर है। यह शहर की राजधानी है।\n\nइन्हें भी देखें\nरैयूरोला\nबाहरी कड़ियाँ\nरैयूरोला\nरै",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4099,
+        "tokens_per_second": 68.09,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 59,
+          "distinct_1": 0.4688,
+          "distinct_2": 0.6737,
+          "distinct_3": 0.7872,
+          "unigram_repetition": 0.5312,
+          "bigram_repetition": 0.3263,
+          "trigram_repetition": 0.2128,
+          "longest_repeated_token_sequence": 8,
+          "longest_repeated_phrase_preview": "\nरैयूरोला\n",
+          "repeated_3gram_phrase_fraction": 0.383,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " है। यह",
+              "count": 3
+            },
+            {
+              "phrase": "। यह शहर",
+              "count": 3
+            },
+            {
+              "phrase": " शहर है।",
+              "count": 3
+            },
+            {
+              "phrase": "\nरै",
+              "count": 3
+            },
+            {
+              "phrase": " एक है।",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "यह शहर",
+              "count": 4
+            },
+            {
+              "phrase": "है। यह",
+              "count": 3
+            },
+            {
+              "phrase": "शहर है।",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और पर्यावरण है। यहाँ के क्षेत्र में सबसे बड़ी आंकड़ है। यह देश की राजधानी और दक्षिण में एक नगर है। यहाँ से इसका स्थान है। यह शहर के सबसे बड़े शहर है।\n\nबाहरी कड़ियाँ\nयह शहर है। यह शहर का एक शहर है, जो ज़िले का एक नगर है। यह शहर की राजधानी भी है। यहाँ से ३,६,७ किलोमीटर है। इसकी राजधानी है। यहाँ की राजधानी नदी",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4055,
+        "tokens_per_second": 68.3,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 68,
+          "distinct_1": 0.5104,
+          "distinct_2": 0.7368,
+          "distinct_3": 0.8723,
+          "unigram_repetition": 0.4896,
+          "bigram_repetition": 0.2632,
+          "trigram_repetition": 0.1277,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": " है। यह शहर",
+          "repeated_3gram_phrase_fraction": 0.2021,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " है। यहाँ",
+              "count": 4
+            },
+            {
+              "phrase": " है। यह",
+              "count": 4
+            },
+            {
+              "phrase": "। यह शहर",
+              "count": 3
+            },
+            {
+              "phrase": " एक नगर है",
+              "count": 2
+            },
+            {
+              "phrase": " नगर है।",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "है। यहाँ",
+              "count": 4
+            },
+            {
+              "phrase": "है। यह",
+              "count": 4
+            },
+            {
+              "phrase": "यह शहर",
+              "count": 4
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_1.0_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.0,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और पर्यटक राज्य में से एक है। इस क्षेत्र में कृषि में कृषि में कृषि और कृषि में कृषि को एक है। भारत की राजधानी की राजधानी के पास स्थित है। यह साक्ष्यक (प्रभुत्विक) के साथ एक है।\n\nपद की राजधानी राजमार्गों से ज्येष्ठा के लिए आकरेशानी की राजधानी है। सातवें भटक, कृषि और",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4638,
+        "tokens_per_second": 65.58,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 54,
+          "distinct_1": 0.5938,
+          "distinct_2": 0.7789,
+          "distinct_3": 0.8936,
+          "unigram_repetition": 0.4062,
+          "bigram_repetition": 0.2211,
+          "trigram_repetition": 0.1064,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " कृषि में कृषि",
+          "repeated_3gram_phrase_fraction": 0.1596,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " में कृषि",
+              "count": 4
+            },
+            {
+              "phrase": " एक है।",
+              "count": 3
+            },
+            {
+              "phrase": " कृषि में",
+              "count": 3
+            },
+            {
+              "phrase": "ि में कृष",
+              "count": 3
+            },
+            {
+              "phrase": " कृषि और",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "में कृषि",
+              "count": 4
+            },
+            {
+              "phrase": "की राजधानी",
+              "count": 4
+            },
+            {
+              "phrase": "एक है।",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_1.2_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.2,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और पर्यटक राज्य में लाया गया . यह भी नहीं किया जा रहा है कि ये राज्य में कई राज्य हैं। यह सबसे अधिक महसूसिक जीवन की ताजाही से जुड़ा जा सकता है।\nबल मीडिया को पुनः मीडिया में बदलने से पहले की सिफारू करना है।\nजब यह रोगी के विकास के बाद एक महान सभा का केंद्र था, एक प्रमुख राज्य में स्थित",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4323,
+        "tokens_per_second": 67.03,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 64,
+          "distinct_1": 0.75,
+          "distinct_2": 0.9368,
+          "distinct_3": 0.9787,
+          "unigram_repetition": 0.25,
+          "bigram_repetition": 0.0632,
+          "trigram_repetition": 0.0213,
+          "longest_repeated_token_sequence": 3,
+          "longest_repeated_phrase_preview": " मीडिया",
+          "repeated_3gram_phrase_fraction": 0.0426,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " है।\n",
+              "count": 2
+            },
+            {
+              "phrase": " मीडिया",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "राज्य में",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k20_p0.8",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 20,
+          "top_p": 0.8,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और सामाजिक विकास में से एक है। इस क्षेत्र में राज्य का मुख्यालय और देश की राजधानी और दक्षिण में एक राज्य है। भारत में स्थित एक नगर है। भारत के सबसे बड़े शहर है।\n\nबाहरी कड़ियाँ\nभारत में पुन: एक नगर है। यह क्षेत्रफल 54 किलोमीटर है।\n\nसन्दर्भ\n\nबाहरी कड़ियाँ\nभारत के जिले",
+        "tokens_generated": 82,
+        "stopped_on_eos": true,
+        "elapsed_seconds": 1.1182,
+        "tokens_per_second": 73.33,
+        "repetition_metrics": {
+          "token_count": 81,
+          "word_count": 54,
+          "distinct_1": 0.5802,
+          "distinct_2": 0.7875,
+          "distinct_3": 0.8608,
+          "unigram_repetition": 0.4198,
+          "bigram_repetition": 0.2125,
+          "trigram_repetition": 0.1392,
+          "longest_repeated_token_sequence": 9,
+          "longest_repeated_phrase_preview": "\n\nबाहरी कड़ियाँ\nभारत",
+          "repeated_3gram_phrase_fraction": 0.2785,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " है। भारत",
+              "count": 2
+            },
+            {
+              "phrase": " एक नगर है",
+              "count": 2
+            },
+            {
+              "phrase": " नगर है।",
+              "count": 2
+            },
+            {
+              "phrase": " है।\n\n",
+              "count": 2
+            },
+            {
+              "phrase": "\n\nबाह",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "है। भारत",
+              "count": 2
+            },
+            {
+              "phrase": "भारत में",
+              "count": 2
+            },
+            {
+              "phrase": "एक नगर",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k80_p0.95",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 80,
+          "top_p": 0.95,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और हमें युवाओं से पता चलता है कि आंकड़ों के लोगों में कोई अनुभव नहीं हैं। लेकिन बाइस (बाइस ) में यह कहा जाता है कि आज मस्जे और फाउस (बाइस ) द्वारा आंकड़ों का उपयोग करने से जोड़ों की तुलना कर सकें।\nबाइस (हैं कि)\nअमेरियन ",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4298,
+        "tokens_per_second": 67.14,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 47,
+          "distinct_1": 0.6562,
+          "distinct_2": 0.8105,
+          "distinct_3": 0.8723,
+          "unigram_repetition": 0.3438,
+          "bigram_repetition": 0.1895,
+          "trigram_repetition": 0.1277,
+          "longest_repeated_token_sequence": 8,
+          "longest_repeated_phrase_preview": "स (बाइस )",
+          "repeated_3gram_phrase_fraction": 0.2128,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "ाइस ",
+              "count": 4
+            },
+            {
+              "phrase": "स (",
+              "count": 3
+            },
+            {
+              "phrase": "बाइस",
+              "count": 3
+            },
+            {
+              "phrase": " आंकड़",
+              "count": 2
+            },
+            {
+              "phrase": "ंकड़ों",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "है कि",
+              "count": 2
+            },
+            {
+              "phrase": "(बाइस )",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k0_p0.92_pure_top_p",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 0,
+          "top_p": 0.92,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " और हमें युवाओं से उपयोग के लिए जाना जाता है। इसके उद्देश्य की लिस्ट्सम में विज्ञान और वितराओं को प्राप्त करते हुए, चीनी के वितरित विवादक का निर्माण करना महत्वपूर्ण बनाता है। इसकी वितराओं का कहना है कि संसार के प्रतिदिन व्याख्य में ही नहीं होता है।\n\nजनसांख्यिकी\nविश्व एक स्थिर यह है",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.461,
+        "tokens_per_second": 65.71,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 53,
+          "distinct_1": 0.7708,
+          "distinct_2": 0.9263,
+          "distinct_3": 0.9681,
+          "unigram_repetition": 0.2292,
+          "bigram_repetition": 0.0737,
+          "trigram_repetition": 0.0319,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": " वितराओं",
+          "repeated_3gram_phrase_fraction": 0.0532,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " वितर",
+              "count": 3
+            },
+            {
+              "phrase": "ितराओं",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "greedy_runtime_rep1.2",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.2,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " हुआ।\nउत्तर प्रदेश के राज्यों की जनसंख्या के लिए एक है, जो कि भारत सरकार ने इस क्षेत्र को लेकर देश की जनसंख्या के लिए एक है।\nइस क्षेत्र में भारतीय जनसंख्या के अनुसार, भारत सरकार ने यह राज्य सरकार द्वारा किया था।\nअगर आपातकालीन राष्ट्रपति (जोनेस) के साथ-साथ सैन्यिकों से जुड़े हैं।\nआपको बता",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.2961,
+        "tokens_per_second": 74.07,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 55,
+          "distinct_1": 0.6979,
+          "distinct_2": 0.8421,
+          "distinct_3": 0.9043,
+          "unigram_repetition": 0.3021,
+          "bigram_repetition": 0.1579,
+          "trigram_repetition": 0.0957,
+          "longest_repeated_token_sequence": 8,
+          "longest_repeated_phrase_preview": " की जनसंख्या के लिए एक है",
+          "repeated_3gram_phrase_fraction": 0.1702,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " जनसंख्या",
+              "count": 3
+            },
+            {
+              "phrase": "संख्या के",
+              "count": 3
+            },
+            {
+              "phrase": " की जनसं",
+              "count": 2
+            },
+            {
+              "phrase": "ख्या के लिए",
+              "count": 2
+            },
+            {
+              "phrase": " के लिए एक",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "जनसंख्या के",
+              "count": 3
+            },
+            {
+              "phrase": "की जनसंख्या",
+              "count": 2
+            },
+            {
+              "phrase": "के लिए",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.15",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.15,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " एक ही बेटी, लंबे (जिसके) है। यह देश की राजधानी और कला के रूप में सबसे अधिक है। भारत को निष्कार में से जुड़ा हुआ था। मस्जिदिया ने भारत को पुनः मस्जिदिया का निर्माण किया था। इसने राज्यों में कुछ लोगों ने भी मस्जिदिया के खिलाफ चर्चा कर दिया था।\nयह भारत की स्थापना की थी कि",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.3918,
+        "tokens_per_second": 68.98,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 57,
+          "distinct_1": 0.7188,
+          "distinct_2": 0.8737,
+          "distinct_3": 0.9362,
+          "unigram_repetition": 0.2812,
+          "bigram_repetition": 0.1263,
+          "trigram_repetition": 0.0638,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " मस्जिदिया",
+          "repeated_3gram_phrase_fraction": 0.0957,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " मस्ज",
+              "count": 3
+            },
+            {
+              "phrase": "स्जिद",
+              "count": 3
+            },
+            {
+              "phrase": "्जिदिया",
+              "count": 3
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "भारत को",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.30",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.3,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "भारत में विज्ञान और तकनीक का विकास",
+        "generated_text": " एक ही बेटी, लंबे (जिसके) है। यह देश की राजधानी शृंखला के लिए सबसे अधिक है :\nउपन्य भारतीय जापान - भारत को मस्जिद काव्य बनाता है जिसे यही नहीं था।\n\nइन्हें भी देखें\nहिन्दू धर्म\nबाहरी कड़ियाँ\nमहाराष्ट्र से ज़िला\nनिर्देश्वर\nप्राचीन भाषाएँ",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.3988,
+        "tokens_per_second": 68.63,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 44,
+          "distinct_1": 0.8854,
+          "distinct_2": 1.0,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.1146,
+          "bigram_repetition": 0.0,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 1,
+          "longest_repeated_phrase_preview": " है",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": []
+        }
+      }
+    ],
+    "te": [
+      {
+        "setting": "greedy",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.0,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": ", విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.2194,
+        "tokens_per_second": 78.72,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 25,
+          "distinct_1": 0.0417,
+          "distinct_2": 0.0421,
+          "distinct_3": 0.0426,
+          "unigram_repetition": 0.9583,
+          "bigram_repetition": 0.9579,
+          "trigram_repetition": 0.9574,
+          "longest_repeated_token_sequence": 48,
+          "longest_repeated_phrase_preview": ", విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు, విద్యార్థులు",
+          "repeated_3gram_phrase_fraction": 1.0,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": ", విద్యార్థ",
+              "count": 24
+            },
+            {
+              "phrase": " విద్యార్థులు",
+              "count": 24
+            },
+            {
+              "phrase": "ార్థులు,",
+              "count": 23
+            },
+            {
+              "phrase": "ులు, విద్య",
+              "count": 23
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "విద్యార్థులు, విద్యార్థులు,",
+              "count": 22
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.7_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.7,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల శాస్త్రం మరియు విద్యార్థుల నుండి విద్యార్థులు బ్లాప్, ప్రతి శాస్త్రాలు మరియు శాస్త్రం మరియు విద్యార్థులు, విద్యార్థులు అనుసంధించడానికి ప్రాధాన్యతలు మరియు విద్యార్థులు, విద్యార్థులు, విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు, విద్యార్థుల నుండి అనుసంధాలు, విద్యార్థులు, విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు, విద్యార్థులు",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5044,
+        "tokens_per_second": 63.81,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 35,
+          "distinct_1": 0.2708,
+          "distinct_2": 0.4,
+          "distinct_3": 0.4894,
+          "unigram_repetition": 0.7292,
+          "bigram_repetition": 0.6,
+          "trigram_repetition": 0.5106,
+          "longest_repeated_token_sequence": 19,
+          "longest_repeated_phrase_preview": ", విద్యార్థులు, విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు, విద్యార్థ",
+          "repeated_3gram_phrase_fraction": 0.6489,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " విద్యార్థులు",
+              "count": 13
+            },
+            {
+              "phrase": " మరియు విద్యార్థ",
+              "count": 8
+            },
+            {
+              "phrase": ", విద్యార్థ",
+              "count": 7
+            },
+            {
+              "phrase": "ార్థులు,",
+              "count": 6
+            },
+            {
+              "phrase": "ులు, విద్య",
+              "count": 6
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "మరియు విద్యార్థులు,",
+              "count": 4
+            },
+            {
+              "phrase": "విద్యార్థులు, విద్యార్థులు",
+              "count": 4
+            },
+            {
+              "phrase": "విద్యార్థులు మరియు",
+              "count": 4
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల శాస్త్రం మరియు విద్యాసంస్థానాన్ని సమర్పించడానికి సమాచారం.\nమార్చి 13:19 - శాస్త్రం, బృందం - ప్రాణిక శాస్త్రం, సతారం, శాస్త్రం - అమెరికా, పాకిస్థాన్, వృత్తం, శాస్త్రం, పత్రిక, పత్రిక, సంపదాయాలు, ప్రజల హృదయాణం",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.535,
+        "tokens_per_second": 62.54,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 27,
+          "distinct_1": 0.5938,
+          "distinct_2": 0.7895,
+          "distinct_3": 0.8936,
+          "unigram_repetition": 0.4062,
+          "bigram_repetition": 0.2105,
+          "trigram_repetition": 0.1064,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": " శాస్త్రం,",
+          "repeated_3gram_phrase_fraction": 0.1702,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " శాస్త్రం",
+              "count": 5
+            },
+            {
+              "phrase": "ాస్త్రం,",
+              "count": 3
+            },
+            {
+              "phrase": "ం -",
+              "count": 2
+            },
+            {
+              "phrase": ", శాస్త్ర",
+              "count": 2
+            },
+            {
+              "phrase": ", పత్రిక",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_1.0_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.0,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల శాస్త్రం మరియు విద్యాసంస్థానాన్ని సమర్పించేందుకు సమస్యలకు అనవసరాలు మరియు శాస్త్రం మరియు విద్యార్థులను నూనెలో, మానాశ్వతను కూడా ఒక స్థాయి. సతమతం, విద్యార్థులను అర్థం అవసరమైన అవసరాలను, మరియు నలం అనుసరిస్తుంది, అనుసరించి, మరియు విద్యార్థులు మరియు నిరోధన మరియు విద్యార్థులు మరియు విద్య",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5081,
+        "tokens_per_second": 63.66,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 34,
+          "distinct_1": 0.5521,
+          "distinct_2": 0.8,
+          "distinct_3": 0.8936,
+          "unigram_repetition": 0.4479,
+          "bigram_repetition": 0.2,
+          "trigram_repetition": 0.1064,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " శాస్త్రం మరియు విద్య",
+          "repeated_3gram_phrase_fraction": 0.1915,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " మరియు విద్యార్థ",
+              "count": 4
+            },
+            {
+              "phrase": " శాస్త్రం",
+              "count": 2
+            },
+            {
+              "phrase": "ాస్త్రం మరియు",
+              "count": 2
+            },
+            {
+              "phrase": "ం మరియు విద్య",
+              "count": 2
+            },
+            {
+              "phrase": " విద్యార్థులను",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "శాస్త్రం మరియు",
+              "count": 2
+            },
+            {
+              "phrase": "మరియు విద్యార్థులు",
+              "count": 2
+            },
+            {
+              "phrase": "విద్యార్థులు మరియు",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_1.2_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.2,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు అంగీకరణలో ఒక బాంధా ప్లేస్ మెరిస్ట్రిక్ ప్రాబెట్లో ఒక రేబ్స్లో , ఒక నూనెలో, మళ్లీ కెరిస్ట్రిక్ ప్రాబెట్లలో, అది నల్లీ , అటు ప్లేస్ వ్రాస్ట్ నినేట్.\nఒక రాయసర్ బోర్సింగ్ - ప్రొసైట్ మండేని",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5296,
+        "tokens_per_second": 62.76,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 28,
+          "distinct_1": 0.6458,
+          "distinct_2": 0.8842,
+          "distinct_3": 0.9255,
+          "unigram_repetition": 0.3542,
+          "bigram_repetition": 0.1158,
+          "trigram_repetition": 0.0745,
+          "longest_repeated_token_sequence": 7,
+          "longest_repeated_phrase_preview": "ెరిస్ట్రిక్ ప్రాబెట",
+          "repeated_3gram_phrase_fraction": 0.1489,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " ప్లే",
+              "count": 2
+            },
+            {
+              "phrase": "్లేస్",
+              "count": 2
+            },
+            {
+              "phrase": "ెరిస్ట్ర",
+              "count": 2
+            },
+            {
+              "phrase": "ిస్ట్రిక్",
+              "count": 2
+            },
+            {
+              "phrase": "్ట్రిక్ ప్ర",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k20_p0.8",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 20,
+          "top_p": 0.8,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల శాస్త్రం మరియు విద్యార్థుల నుండి విద్యార్థులు, శాస్త్రాలు, వ్యాపారాలు మరియు విద్యార్థులు మరియు విద్యార్థులు శాస్త్రం.\nభారతీయ భాషను అనుసంధం మరియు విద్యార్థులు, విద్యార్థులు, విద్యార్థుల శాస్త్రాలు మరియు విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు, విద్యార్థులు మరియు విద్యార్థులు, విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు మరియు విద్య",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5343,
+        "tokens_per_second": 62.57,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 38,
+          "distinct_1": 0.25,
+          "distinct_2": 0.3579,
+          "distinct_3": 0.4468,
+          "unigram_repetition": 0.75,
+          "bigram_repetition": 0.6421,
+          "trigram_repetition": 0.5532,
+          "longest_repeated_token_sequence": 11,
+          "longest_repeated_phrase_preview": " విద్యార్థులు మరియు విద్యార్థులు మరియు విద్యార్థులు",
+          "repeated_3gram_phrase_fraction": 0.7021,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " విద్యార్థులు",
+              "count": 13
+            },
+            {
+              "phrase": " మరియు విద్యార్థ",
+              "count": 11
+            },
+            {
+              "phrase": "ార్థులు మరియు",
+              "count": 7
+            },
+            {
+              "phrase": "ులు మరియు విద్య",
+              "count": 7
+            },
+            {
+              "phrase": "ార్థులు,",
+              "count": 5
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "విద్యార్థులు మరియు",
+              "count": 7
+            },
+            {
+              "phrase": "మరియు విద్యార్థులు",
+              "count": 6
+            },
+            {
+              "phrase": "మరియు విద్యార్థులు,",
+              "count": 3
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k80_p0.95",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 80,
+          "top_p": 0.95,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల శాస్త్రం మరియు విద్యాసంస్థానాన్ని సమర్పించడానికి సమాచారం.\nమార్చి ఇంటి విద్యాశ్వత విద్యార్థులు గురించి అనుసంధించడానికి ప్రాధాన్యతలు మరియు విద్యార్థులు, అది ప్రజలు అర్థం కోసం అంశాలు మరియు పద్ధతిని, విద్యార్థుల నుండి అనుసంధం, అనుసంధం, ఇతర విద్యార్థులు మరియు నిరోధనలు మరియు విద్యార్థులను భ",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4493,
+        "tokens_per_second": 66.24,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 34,
+          "distinct_1": 0.5833,
+          "distinct_2": 0.8,
+          "distinct_3": 0.8936,
+          "unigram_repetition": 0.4167,
+          "bigram_repetition": 0.2,
+          "trigram_repetition": 0.1064,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " అనుసంధం,",
+          "repeated_3gram_phrase_fraction": 0.1809,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " మరియు విద్యార్థ",
+              "count": 3
+            },
+            {
+              "phrase": " విద్యార్థులు",
+              "count": 3
+            },
+            {
+              "phrase": " అనుసంధ",
+              "count": 3
+            },
+            {
+              "phrase": " విద్యార్థుల",
+              "count": 2
+            },
+            {
+              "phrase": "లు మరియు విద్య",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k0_p0.92_pure_top_p",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 0,
+          "top_p": 0.92,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు విద్యార్థుల లైఫ్ షాపులియా పరిశోధకులు పూర్తిగా నాణ్యత, ఉపరేణీయ విద్యార్థుల శాస్త్రం, సాహిత్య మానాశ్వతను లోపం చేయబడింది. 1913లో భాషల రచయిత. అమెరికా పాకిస్థాన్, వృత్తం అనియజేస్తూ దేశంలోని అత్యంత మానాశ్వత నిరోధన వలన రాజకీయ సంఘాల ద్వారా న",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.484,
+        "tokens_per_second": 64.69,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 30,
+          "distinct_1": 0.8125,
+          "distinct_2": 0.9368,
+          "distinct_3": 0.9574,
+          "unigram_repetition": 0.1875,
+          "bigram_repetition": 0.0632,
+          "trigram_repetition": 0.0426,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " మానాశ్వత",
+          "repeated_3gram_phrase_fraction": 0.0851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " విద్యార్థుల",
+              "count": 2
+            },
+            {
+              "phrase": " మానాశ",
+              "count": 2
+            },
+            {
+              "phrase": "ానాశ్వ",
+              "count": 2
+            },
+            {
+              "phrase": "ాశ్వత",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "greedy_runtime_rep1.2",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.2,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": ", స్త్రీలు, క్షేత్రాలు, ముస్లింలు, బృందాలతో పాటు వెలువడినప్పుడు, ఆహారం కోసం కూడా తయారు చేయడానికి ఒక వ్యక్తి.\nమొదటి నుండి పిలవబడ్డాయి. ఈ విధంగా, అమెరికా, గాంధీ, జైపూర్, హిందూ, దక్షిణ భారతీయ ప్రదేశ్ రాష్ట్రంలోని న్యాయస్థాన్",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4309,
+        "tokens_per_second": 67.09,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 28,
+          "distinct_1": 0.8958,
+          "distinct_2": 1.0,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.1042,
+          "bigram_repetition": 0.0,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 1,
+          "longest_repeated_phrase_preview": ",",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.15",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.15,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " మరియు అమెరికా, ఒక ప్రణాళికులు ఎర్రైన్లలో ఉంది.\nగోదావరి రాత్రి యొక్క విద్యాశ్వత విద్యార్థులకు బృందాలను (సైషియం) తో కలిగి ఉంది. ఈ భాషలతో విద్యార్థులుగా పిలిచేసిన తరువాత, ఇటీవితమైన శాసనాలు అనుకూలంగా ఉన్నాయి.\n\nజూన్‌రుగురు\nజూన్‌",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5993,
+        "tokens_per_second": 60.03,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 27,
+          "distinct_1": 0.8646,
+          "distinct_2": 0.9474,
+          "distinct_3": 0.9787,
+          "unigram_repetition": 0.1354,
+          "bigram_repetition": 0.0526,
+          "trigram_repetition": 0.0213,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": "జూన్‌",
+          "repeated_3gram_phrase_fraction": 0.0426,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "జూన్",
+              "count": 2
+            },
+            {
+              "phrase": "ూన్‌",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.30",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.3,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "భారతదేశంలో విద్య మరియు విజ్ఞాన శాస్త్రం",
+        "generated_text": " నుండి, నూతనానికి ఒక బాంధా ప్లేస్ మెరుగుతున్నది. ఇలా కూడా వెల్లడించడానికి తగిలిన వారికి మాత్రమే కాదు - ప్రాణిక పర్యాటక ప్రాంతాలలో అంటే ప్రజలు కలిగి ఉంది.\nఎన్ని దశలో భాగంగా సైబ్రిటర్ లో ఉండవచ్చు, అనుకూలమైన ఆర్థిక యొక్క స్థిరపాటు మరియు హాజరాతో ఎ",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.6001,
+        "tokens_per_second": 60.0,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 34,
+          "distinct_1": 0.9583,
+          "distinct_2": 1.0,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.0417,
+          "bigram_repetition": 0.0,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 1,
+          "longest_repeated_phrase_preview": "ే",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": []
+        }
+      }
+    ],
+    "ta": [
+      {
+        "setting": "greedy",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.0,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " மற்றும் தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம்",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.2159,
+        "tokens_per_second": 78.96,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 17,
+          "distinct_1": 0.0729,
+          "distinct_2": 0.0737,
+          "distinct_3": 0.0745,
+          "unigram_repetition": 0.9271,
+          "bigram_repetition": 0.9263,
+          "trigram_repetition": 0.9255,
+          "longest_repeated_token_sequence": 47,
+          "longest_repeated_phrase_preview": " தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம், தொழில்நுட்பம்",
+          "repeated_3gram_phrase_fraction": 0.9894,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " தொழில்நுட",
+              "count": 16
+            },
+            {
+              "phrase": "்நுட்ப",
+              "count": 16
+            },
+            {
+              "phrase": "ுட்பம்",
+              "count": 16
+            },
+            {
+              "phrase": "்பம்,",
+              "count": 15
+            },
+            {
+              "phrase": "ம், தொழில",
+              "count": 15
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "தொழில்நுட்பம், தொழில்நுட்பம்,",
+              "count": 14
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.7_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.7,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " மற்றும் கல்லூரி, தேசிய தலைநகரம் மற்றும் தொழில்நுட்பத் தொழில்நுட்பப் பயன்படுத்தப்படும். மேலும், கல்லூரி, கல்லூரி, கல்லூரி, கல்லூரி, தேசிய தலைநகரம், கல்லூரி, கல்லூரி, கல்லூரி, தேசிய தலைநகரம், கல்லூரி ஆகியவை தேசிய தலைநகரம் ஆகியவை தேசிய தலைநகர",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4849,
+        "tokens_per_second": 64.65,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 27,
+          "distinct_1": 0.25,
+          "distinct_2": 0.3158,
+          "distinct_3": 0.3723,
+          "unigram_repetition": 0.75,
+          "bigram_repetition": 0.6842,
+          "trigram_repetition": 0.6277,
+          "longest_repeated_token_sequence": 22,
+          "longest_repeated_phrase_preview": ", கல்லூரி, கல்லூரி, கல்லூரி, தேசிய தலைநகரம்",
+          "repeated_3gram_phrase_fraction": 0.8085,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " கல்லூர",
+              "count": 9
+            },
+            {
+              "phrase": "ல்லூரி",
+              "count": 9
+            },
+            {
+              "phrase": "ூரி,",
+              "count": 8
+            },
+            {
+              "phrase": ", கல்ல",
+              "count": 8
+            },
+            {
+              "phrase": " தேசிய தலை",
+              "count": 5
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "கல்லூரி, கல்லூரி,",
+              "count": 5
+            },
+            {
+              "phrase": "கல்லூரி, தேசிய",
+              "count": 3
+            },
+            {
+              "phrase": "தேசிய தலைநகரம்",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " மற்றும் கல்லூரி, தேசிய தலைநகரம் மற்றும் தொழில்நுட்பத் தொழில்நுட்பப் பயன்படுத்தப்படும். மேலும், கல்லூரி, கல்லூரி, பி.மு.பி. (இராமநாதம், ) மற்றும் கல்லூரி ஆகியவற்றின் தலைநகரம் கொண்டுள்ளது.\nநிலையில், ஆறு, ஆறு, ஆறு ஆகியவற்றின் அடிப்படையில், அக்காலத்தில்",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4793,
+        "tokens_per_second": 64.9,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 26,
+          "distinct_1": 0.5,
+          "distinct_2": 0.7053,
+          "distinct_3": 0.7979,
+          "unigram_repetition": 0.5,
+          "bigram_repetition": 0.2947,
+          "trigram_repetition": 0.2021,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": " கல்லூரி,",
+          "repeated_3gram_phrase_fraction": 0.3404,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " கல்லூர",
+              "count": 4
+            },
+            {
+              "phrase": "ல்லூரி",
+              "count": 4
+            },
+            {
+              "phrase": "ூரி,",
+              "count": 3
+            },
+            {
+              "phrase": ", ஆறு",
+              "count": 3
+            },
+            {
+              "phrase": " மற்றும் கல்ல",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_1.0_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.0,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும்.\nஅறிவியல்\n\nதனிதலுக்கு எதிராக மத்திய அரசியல் சட்டமன்றத்துக்கு எதிராக அறியப் பிரசனிதாவை வழங்கப்பட்டதாக தமிழக அரசு ஆற்றலைத் தெரிவித்துள்ளார்.\nஉசாத்தியம் (அறிவியல் இயக்கங்கள்)\nஇந்தக் கல்வியை உருவாக்கியவர்.\nநிலையில் எண் புத்தகங்களின் தலைப்புக்கு விற்பனையை அறிந்துள்ள ஒரு குறிப்ப",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4518,
+        "tokens_per_second": 66.13,
+        "repetition_metrics": {
+          "token_count": 95,
+          "word_count": 29,
+          "distinct_1": 0.7789,
+          "distinct_2": 0.9149,
+          "distinct_3": 0.9677,
+          "unigram_repetition": 0.2211,
+          "bigram_repetition": 0.0851,
+          "trigram_repetition": 0.0323,
+          "longest_repeated_token_sequence": 4,
+          "longest_repeated_phrase_preview": "அறிவியல்",
+          "repeated_3gram_phrase_fraction": 0.0645,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "அறிவ",
+              "count": 2
+            },
+            {
+              "phrase": "றிவியல்",
+              "count": 2
+            },
+            {
+              "phrase": "ுக்கு எதிராக",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_1.2_k40_p0.9",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 1.2,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும். சமூகக் கூடிய ஒரு முக்கியக் கூட்டமாக பயன்படுத்தப் பறிமைக் கூட்டம் ஏற்படும் என்றும் தவிர்கின்றனர். [நார்நிலையைக் கட்டுப்படுத்தி]:\n- சென்னை: காய்வு போன்ற ஆட்சித் தேர்ச்சி பெற்றுக் கூட்டத்தை ஒழுங்கி. [முன்னாள் எச்சரிக்கை.]\n- சென்னை: சென்னை விற்பனுக்கு வந்தே! ஒரு ம",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.3213,
+        "tokens_per_second": 72.66,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 32,
+          "distinct_1": 0.7708,
+          "distinct_2": 0.9158,
+          "distinct_3": 0.9574,
+          "unigram_repetition": 0.2292,
+          "bigram_repetition": 0.0842,
+          "trigram_repetition": 0.0426,
+          "longest_repeated_token_sequence": 5,
+          "longest_repeated_phrase_preview": "\n- சென்னை:",
+          "repeated_3gram_phrase_fraction": 0.0851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": ". [",
+              "count": 2
+            },
+            {
+              "phrase": "\n- செ",
+              "count": 2
+            },
+            {
+              "phrase": "- சென்னை",
+              "count": 2
+            },
+            {
+              "phrase": " சென்னை:",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "- சென்னை:",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k20_p0.8",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 20,
+          "top_p": 0.8,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " மற்றும் கல்லூரி, தேசியப் பிரதிநிதி மற்றும் தொழில்நுட்பத் தலைவர்கள் மற்றும் சமூகப் பிரதிநிதி மற்றும் தொழில்நுட்பத் தலைவர்கள், சபை மற்றும் கல்லூரி ஆகியோர் தேசியப் பிரதிநிதி, தேசியப் பிரதிநிதி ஆகியோர் தலைவரும், சபை ஆகியோர், சபை ஆகியோர், அரசியல் மற்றும் அரசியல் மற்றும் தொழில்நுட்பங்களை, அரசியல் மற்றும்",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4162,
+        "tokens_per_second": 67.79,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 34,
+          "distinct_1": 0.3229,
+          "distinct_2": 0.4632,
+          "distinct_3": 0.5745,
+          "unigram_repetition": 0.6771,
+          "bigram_repetition": 0.5368,
+          "trigram_repetition": 0.4255,
+          "longest_repeated_token_sequence": 13,
+          "longest_repeated_phrase_preview": "ப் பிரதிநிதி மற்றும் தொழில்நுட்பத் தலைவர்கள்",
+          "repeated_3gram_phrase_fraction": 0.7021,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "ப் பிரதிந",
+              "count": 4
+            },
+            {
+              "phrase": " பிரதிநித",
+              "count": 4
+            },
+            {
+              "phrase": "ிநிதி",
+              "count": 4
+            },
+            {
+              "phrase": " தேசியப்",
+              "count": 3
+            },
+            {
+              "phrase": "ேசியப் பிரத",
+              "count": 3
+            }
+          ],
+          "top_repeated_word_bigrams": [
+            {
+              "phrase": "அரசியல் மற்றும்",
+              "count": 3
+            },
+            {
+              "phrase": "தேசியப் பிரதிநிதி",
+              "count": 2
+            },
+            {
+              "phrase": "பிரதிநிதி மற்றும்",
+              "count": 2
+            }
+          ]
+        }
+      },
+      {
+        "setting": "temp_0.8_k80_p0.95",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 80,
+          "top_p": 0.95,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும்.\nஅறிவியல் மற்றும் தொழில்நுட்பம் மற்றும் சமூகப் பயனர்களின் சமூகத்தைத் துணுக்கப் பறைவதற்கு எதிர்பார்த்துப் பதிப்பகம் சார்ந்தோர் கூட்டமைப்பில் கைவிட இயங்கினார். \"அறிவியல் சட்டம் என்ற தலைவரும் பதிப்பகம் செய்தார்.\nஅறிவியல் சட்டத்தைக் கணக்கான சமூகப் பெருக்களைக் கணக்கான",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4311,
+        "tokens_per_second": 67.08,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 28,
+          "distinct_1": 0.6875,
+          "distinct_2": 0.8211,
+          "distinct_3": 0.883,
+          "unigram_repetition": 0.3125,
+          "bigram_repetition": 0.1789,
+          "trigram_repetition": 0.117,
+          "longest_repeated_token_sequence": 6,
+          "longest_repeated_phrase_preview": ".\nஅறிவியல்",
+          "repeated_3gram_phrase_fraction": 0.2128,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": "அறிவ",
+              "count": 3
+            },
+            {
+              "phrase": "றிவியல்",
+              "count": 3
+            },
+            {
+              "phrase": ".\nஅ",
+              "count": 2
+            },
+            {
+              "phrase": "\nஅற",
+              "count": 2
+            },
+            {
+              "phrase": " சமூகப்",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k0_p0.92_pure_top_p",
+        "mode": "engine",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 0,
+          "top_p": 0.92,
+          "repetition_penalty": 1.0,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும்.\nஅறிவியல் மற்றும் தொழில்நுட்பம் மற்றும் சமூகப் பயனர்களின் சமூகத்தை மூலம் இந்தியாவின் பிரிவுகளின் ஆற்றல் காரணமாக அகராதபை ஒன்று வரைவோர் கூட்டமைப்புகளை கண்டறிய வேண்டியதாகும்.\nஅறிவியல் சட்டம் மாநிலங்கள், கல்வி, மேற்கு ஆகிய மற்றும் அரசியல் சட்டங்கள் பொதுத் தேர்வுக் கொண்டது.\nமலங்கா, ஈடுபாட",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4146,
+        "tokens_per_second": 67.86,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 33,
+          "distinct_1": 0.7708,
+          "distinct_2": 0.9158,
+          "distinct_3": 0.9574,
+          "unigram_repetition": 0.2292,
+          "bigram_repetition": 0.0842,
+          "trigram_repetition": 0.0426,
+          "longest_repeated_token_sequence": 6,
+          "longest_repeated_phrase_preview": ".\nஅறிவியல்",
+          "repeated_3gram_phrase_fraction": 0.0851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": ".\nஅ",
+              "count": 2
+            },
+            {
+              "phrase": "\nஅற",
+              "count": 2
+            },
+            {
+              "phrase": "அறிவ",
+              "count": 2
+            },
+            {
+              "phrase": "றிவியல்",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "greedy_runtime_rep1.2",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "greedy",
+          "temperature": 1.0,
+          "top_k": 0,
+          "top_p": 1.0,
+          "repetition_penalty": 1.2,
+          "seed": null,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": ", விண்ணப்பம், கிளம்பு, புவியியல் போன்றவற்றை உருவாக்கும்.\n\nபொதுவாகப் பொருளாதாரங்கள்\nகுறிப்புகள்\nசெல்க் (மூட்டல்)\nஇரண்டாம் நூற்றாண்டில் உள்ள துணை\nநான்கு வகையானது\nவாழ்வியல்\nஐக்கிய அமெரிக்கா (மூட்டல்)\nஆங்கிலேயின் (மூட்ட",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.2084,
+        "tokens_per_second": 79.44,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 23,
+          "distinct_1": 0.7708,
+          "distinct_2": 0.8842,
+          "distinct_3": 0.9043,
+          "unigram_repetition": 0.2292,
+          "bigram_repetition": 0.1158,
+          "trigram_repetition": 0.0957,
+          "longest_repeated_token_sequence": 8,
+          "longest_repeated_phrase_preview": " (மூட்டல்)\n",
+          "repeated_3gram_phrase_fraction": 0.1596,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " (ம",
+              "count": 3
+            },
+            {
+              "phrase": "(மூ",
+              "count": 3
+            },
+            {
+              "phrase": "மூட்ட",
+              "count": 3
+            },
+            {
+              "phrase": "ூட்டல்",
+              "count": 2
+            },
+            {
+              "phrase": "ட்டல்)",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.15",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.15,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும்.\nபிரிக்கல்\n\nதேசியக் கட்டமைப்பு\nகடலாக்கம் (சென்னை) என்பது குறிக்கும் , ஆண்கள், அம்பாட்டு (சென்னை) ஆகியவற்றை கொண்டுள்ளது. இதுவே அறிமுகமான - கலைமை (கிள்) என்பன இடத்தில் பக்கமும் பல முறை ஆகும். அவ்வளவில் நிலப்பகுதி என்பது மிகுதாய்வு, அல்லது ஒரு ம",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.5232,
+        "tokens_per_second": 63.02,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 32,
+          "distinct_1": 0.8125,
+          "distinct_2": 0.9368,
+          "distinct_3": 0.9574,
+          "unigram_repetition": 0.1875,
+          "bigram_repetition": 0.0632,
+          "trigram_repetition": 0.0426,
+          "longest_repeated_token_sequence": 6,
+          "longest_repeated_phrase_preview": " (சென்னை)",
+          "repeated_3gram_phrase_fraction": 0.0851,
+          "top_repeated_token_3grams": [
+            {
+              "phrase": " (ச",
+              "count": 2
+            },
+            {
+              "phrase": "(செ",
+              "count": 2
+            },
+            {
+              "phrase": "சென்னை",
+              "count": 2
+            },
+            {
+              "phrase": "ென்னை)",
+              "count": 2
+            }
+          ],
+          "top_repeated_word_bigrams": []
+        }
+      },
+      {
+        "setting": "temp_0.8_k40_p0.9_runtime_rep1.30",
+        "mode": "runtime_penalty",
+        "sampling": {
+          "strategy": "top_p",
+          "temperature": 0.8,
+          "top_k": 40,
+          "top_p": 0.9,
+          "repetition_penalty": 1.3,
+          "seed": 42,
+          "max_tokens": 96
+        },
+        "prompt": "அறிவியல் மற்றும் தொழில்நுட்ப வளர்ச்சி",
+        "generated_text": " ஏற்படும்.\nபிரிக்கல்\n\nதேசியக் கட்டமைப்பு\nகடலாக்கம் (சென்னை) என்பது குறிக்கும் இடங்களில் புவியியல், இக்கோக்கு ஒரே நேரத்தைத் திறன் மூலம் கைவிட இயங்குகின்றன. இது உலகத்தில் பல வகைகளிலும் சின்காலத்துக்கும் பயன்பாடுகள் ஆகியவை குறிப்பிடப்படுகின்றது. பொதுவாக எரிமீடு அல்லது விற்றச்செய்யும் என ஒரு குறிப்ப",
+        "tokens_generated": 96,
+        "stopped_on_eos": false,
+        "elapsed_seconds": 1.4891,
+        "tokens_per_second": 64.47,
+        "repetition_metrics": {
+          "token_count": 96,
+          "word_count": 32,
+          "distinct_1": 0.9688,
+          "distinct_2": 1.0,
+          "distinct_3": 1.0,
+          "unigram_repetition": 0.0312,
+          "bigram_repetition": 0.0,
+          "trigram_repetition": 0.0,
+          "longest_repeated_token_sequence": 1,
+          "longest_repeated_phrase_preview": "\n",
+          "repeated_3gram_phrase_fraction": 0.0,
+          "top_repeated_token_3grams": [],
+          "top_repeated_word_bigrams": []
+        }
+      }
+    ]
+  },
+  "eos_investigation": {
+    "corpus_eos_statistics": {
+      "eos_token_id": 2,
+      "training_eos_target_count": 64966,
+      "training_valid_target_tokens": 90678989,
+      "training_eos_target_pct": 0.0716,
+      "approx_tokens_per_eos": 1395.8
+    },
+    "validation_document_end_vs_mid_eos": {
+      "validation_docs_tested": 250,
+      "doc_end_mean_p_eos": 0.7414,
+      "doc_end_median_p_eos": 0.9539,
+      "doc_end_eos_top1_pct": 82.4,
+      "doc_end_eos_top10_pct": 93.2,
+      "doc_end_eos_top40_pct": 95.2,
+      "doc_end_median_rank": 0,
+      "mid_doc_mean_p_eos": 0.01296,
+      "mid_doc_median_p_eos": 5e-05,
+      "mid_doc_median_rank": 216
+    },
+    "generation_step_eos_trace": {
+      "en": {
+        "steps": 96,
+        "mean_p_eos": 2.6e-05,
+        "max_p_eos": 0.001164,
+        "min_eos_rank": 69,
+        "median_eos_rank": 4438,
+        "steps_eos_is_argmax": 0,
+        "steps_eos_in_top40": 0,
+        "steps_eos_survived_top_k_top_p": 0
+      },
+      "hi": {
+        "steps": 96,
+        "mean_p_eos": 7.6e-05,
+        "max_p_eos": 0.00256,
+        "min_eos_rank": 5,
+        "median_eos_rank": 912,
+        "steps_eos_is_argmax": 0,
+        "steps_eos_in_top40": 1,
+        "steps_eos_survived_top_k_top_p": 0
+      },
+      "te": {
+        "steps": 96,
+        "mean_p_eos": 2e-05,
+        "max_p_eos": 0.000266,
+        "min_eos_rank": 277,
+        "median_eos_rank": 1376,
+        "steps_eos_is_argmax": 0,
+        "steps_eos_in_top40": 0,
+        "steps_eos_survived_top_k_top_p": 0
+      },
+      "ta": {
+        "steps": 96,
+        "mean_p_eos": 3.2e-05,
+        "max_p_eos": 0.000684,
+        "min_eos_rank": 169,
+        "median_eos_rank": 1452,
+        "steps_eos_is_argmax": 0,
+        "steps_eos_in_top40": 0,
+        "steps_eos_survived_top_k_top_p": 0
+      }
+    },
+    "eos_stopping_logic_verified": {
+      "forced_eos_at_step_3_halted": true,
+      "forced_eos_generated_ids": [
+        161,
+        228,
+        2
+      ],
+      "stop_on_eos_default_in_engine": true,
+      "eos_suppressed_by_config_or_sampler": false
+    }
+  },
+  "immutability_verification": {
+    "files_checked": 44,
+    "mismatch_count": 0,
+    "mismatches": []
+  }
+}
