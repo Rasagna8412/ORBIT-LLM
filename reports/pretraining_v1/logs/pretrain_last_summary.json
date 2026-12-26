@@ -1,0 +1,28 @@
+{
+  "status": "completed",
+  "training_stage": "pretraining",
+  "device": "cuda",
+  "amp_enabled": true,
+  "amp_dtype": "torch.bfloat16",
+  "steps_completed": 11157,
+  "epochs_completed": 1,
+  "initial_loss": 9.066886901855469,
+  "final_loss": 3.52247268812997,
+  "final_val_loss": 3.6816995485237,
+  "interrupted": false,
+  "last_checkpoint_path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+  "peak_gpu_memory_mb": 862.47,
+  "elapsed_seconds": 3871.248,
+  "memory_after": {
+    "system_ram_total_mb": 24260.71,
+    "system_ram_available_mb": 6815.77,
+    "system_ram_percent": 71.9,
+    "process_rss_mb": 573.5,
+    "gpu_allocated_mb": 177.96,
+    "gpu_reserved_mb": 960.0,
+    "gpu_peak_allocated_mb": 862.47,
+    "gpu_peak_reserved_mb": 960.0,
+    "gpu_free_mb": 4157.0,
+    "gpu_total_mb": 6143.5
+  }
+}
