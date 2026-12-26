@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "training_stage": "pretraining",
+  "device": "cuda",
+  "amp_enabled": true,
+  "amp_dtype": "torch.bfloat16",
+  "steps_completed": 22314,
+  "epochs_completed": 3,
+  "start_epoch": 1,
+  "initial_loss": 3.6998459100723267,
+  "final_loss": 3.6741078338197224,
+  "final_val_loss": 3.4516955450511677,
+  "best_val_loss": 3.4516955450511677,
+  "best_checkpoint_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+  "stopped_early": false,
+  "stop_reason": null,
+  "interrupted": false,
+  "last_checkpoint_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_latest.pt",
+  "peak_gpu_memory_mb": 862.97,
+  "elapsed_seconds": 8091.395,
+  "source_checkpoint_provenance": {
+    "mode": "init_from_weights_only",
+    "source_path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+    "source_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+    "source_step": 11157,
+    "source_epoch": 0,
+    "source_training_stage": "pretraining",
+    "source_parameter_count": 13817856,
+    "source_last_train_loss": 3.522473,
+    "source_tokenizer_metadata": {
+      "tokenizer_type": "ORBITByteLevelBPE",
+      "version": "0.1",
+      "vocab_size": 8000,
+      "target_vocab_size": 8000,
+      "reached_target_vocab": true,
+      "num_merges": 7740,
+      "special_tokens": {
+        "pad_token": "<|pad|>",
+        "bos_token": "<|bos|>",
+        "eos_token": "<|eos|>",
+        "unk_token": "<|unk|>"
+      }
+    },
+    "stage2_start_epoch": 1,
+    "old_optimizer_loaded": false,
+    "old_scheduler_loaded": false
+  },
+  "memory_after": {
+    "system_ram_total_mb": 24260.71,
+    "system_ram_available_mb": 6228.98,
+    "system_ram_percent": 74.3,
+    "process_rss_mb": 644.27,
+    "gpu_allocated_mb": 177.96,
+    "gpu_reserved_mb": 960.0,
+    "gpu_peak_allocated_mb": 862.97,
+    "gpu_peak_reserved_mb": 960.0,
+    "gpu_free_mb": 4157.0,
+    "gpu_total_mb": 6143.5
+  }
+}

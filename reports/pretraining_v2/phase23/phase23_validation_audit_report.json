@@ -1,0 +1,666 @@
+{
+  "phase": "phase_23_v0_2_full_validation_and_checkpoint_integrity_audit",
+  "exact_commands": {
+    "standalone_validation_command": "C:\\Users\\LOQ\\orbit_venv_gpu\\Scripts\\python.exe scripts/validate_pretrained_checkpoint.py --checkpoint C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt --report C:\\orbit_runs\\pretraining_v2\\reports\\phase23_best_checkpoint_validation.json --batch-size 8 --device auto",
+    "raw_validation_report_path": "C:\\orbit_runs\\pretraining_v2\\reports\\phase23_best_checkpoint_validation.json"
+  },
+  "stage2_checkpoints_inspection": {
+    "best_vs_latest_weights_identical": true,
+    "best": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "bytes": 165948549,
+      "valid_and_loadable": true,
+      "strict_load_missing_keys": [],
+      "strict_load_unexpected_keys": [],
+      "model_architecture": {
+        "model_name": "ORBIT-LLM",
+        "version": "0.1",
+        "vocab_size": 8000,
+        "n_layers": 6,
+        "n_heads": 6,
+        "d_model": 384,
+        "context_length": 256,
+        "d_ff": 1536,
+        "dropout": 0.1,
+        "activation": "gelu",
+        "normalization": "layernorm",
+        "norm_eps": 1e-05,
+        "positional_encoding": "learned",
+        "bias": true,
+        "tie_word_embeddings": true,
+        "init_std": 0.02,
+        "pad_token_id": 0,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "unk_token_id": 3
+      },
+      "model_parameter_count": 13817856,
+      "state_dict_keys": 101,
+      "state_dict_tensor_elements_checked": 16889856,
+      "token_embedding_shape": [
+        8000,
+        384
+      ],
+      "lm_head_shape": [
+        8000,
+        384
+      ],
+      "tied_weights_after_load": true,
+      "vocab_size": 8000,
+      "tokenizer_vocab_size": 8000,
+      "global_step": 22314,
+      "epoch": 2,
+      "seed": 42,
+      "training_stage": "pretraining",
+      "last_train_loss": 3.600393,
+      "best_val_loss": 3.4516955450511677,
+      "patience_best_val_loss": 3.4518353306823335,
+      "no_improve_evals": 0,
+      "training_config": {
+        "seed": 42,
+        "device": "auto",
+        "batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "learning_rate": 0.0001,
+        "min_learning_rate": 1e-05,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-08,
+        "max_grad_norm": 1.0,
+        "epochs": 2,
+        "max_steps": 22314,
+        "warmup_steps": 400,
+        "scheduler": "cosine",
+        "use_amp": true,
+        "amp_dtype": "bfloat16",
+        "num_workers": 0,
+        "pin_memory": false,
+        "val_split": 0.0,
+        "eval_interval": 2000,
+        "max_eval_batches": null,
+        "final_full_eval": true,
+        "early_stopping_patience": 3,
+        "early_stopping_min_delta": 0.0,
+        "start_epoch": 1,
+        "save_interval": 1000,
+        "log_interval": 10,
+        "ignore_index": -100,
+        "checkpoint_dir": "C:\\orbit_runs\\pretraining_v2",
+        "log_dir": "C:\\orbit_runs\\pretraining_v2\\logs",
+        "training_stage": "pretraining"
+      },
+      "source_checkpoint_provenance": {
+        "mode": "init_from_weights_only",
+        "source_path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+        "source_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+        "source_step": 11157,
+        "source_epoch": 0,
+        "source_training_stage": "pretraining",
+        "source_parameter_count": 13817856,
+        "source_last_train_loss": 3.522473,
+        "source_tokenizer_metadata": {
+          "tokenizer_type": "ORBITByteLevelBPE",
+          "version": "0.1",
+          "vocab_size": 8000,
+          "target_vocab_size": 8000,
+          "reached_target_vocab": true,
+          "num_merges": 7740,
+          "special_tokens": {
+            "pad_token": "<|pad|>",
+            "bos_token": "<|bos|>",
+            "eos_token": "<|eos|>",
+            "unk_token": "<|unk|>"
+          }
+        },
+        "stage2_start_epoch": 1,
+        "old_optimizer_loaded": false,
+        "old_scheduler_loaded": false
+      },
+      "optimizer_present": true,
+      "optimizer_param_groups": 2,
+      "optimizer_lr": 1e-05,
+      "optimizer_tensors_checked": 300,
+      "optimizer_nan_count": 0,
+      "optimizer_inf_count": 0,
+      "scheduler_present": true,
+      "scheduler_last_lr": [
+        1e-05,
+        1e-05
+      ],
+      "scheduler_step_count": 22315,
+      "param_nan_count": 0,
+      "param_inf_count": 0,
+      "param_min": -0.558217465877533,
+      "param_max": 3.4662833213806152
+    },
+    "latest": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_latest.pt",
+      "sha256": "d31cc507d4c57d507df126aac596271d61f887a117d93159f7f55e98fea89a07",
+      "bytes": 165949361,
+      "valid_and_loadable": true,
+      "strict_load_missing_keys": [],
+      "strict_load_unexpected_keys": [],
+      "model_architecture": {
+        "model_name": "ORBIT-LLM",
+        "version": "0.1",
+        "vocab_size": 8000,
+        "n_layers": 6,
+        "n_heads": 6,
+        "d_model": 384,
+        "context_length": 256,
+        "d_ff": 1536,
+        "dropout": 0.1,
+        "activation": "gelu",
+        "normalization": "layernorm",
+        "norm_eps": 1e-05,
+        "positional_encoding": "learned",
+        "bias": true,
+        "tie_word_embeddings": true,
+        "init_std": 0.02,
+        "pad_token_id": 0,
+        "bos_token_id": 1,
+        "eos_token_id": 2,
+        "unk_token_id": 3
+      },
+      "model_parameter_count": 13817856,
+      "state_dict_keys": 101,
+      "state_dict_tensor_elements_checked": 16889856,
+      "token_embedding_shape": [
+        8000,
+        384
+      ],
+      "lm_head_shape": [
+        8000,
+        384
+      ],
+      "tied_weights_after_load": true,
+      "vocab_size": 8000,
+      "tokenizer_vocab_size": 8000,
+      "global_step": 22314,
+      "epoch": 2,
+      "seed": 42,
+      "training_stage": "pretraining",
+      "last_train_loss": 3.674108,
+      "best_val_loss": 3.4516955450511677,
+      "patience_best_val_loss": 3.4516955450511677,
+      "no_improve_evals": 0,
+      "training_config": {
+        "seed": 42,
+        "device": "auto",
+        "batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "learning_rate": 0.0001,
+        "min_learning_rate": 1e-05,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-08,
+        "max_grad_norm": 1.0,
+        "epochs": 2,
+        "max_steps": 22314,
+        "warmup_steps": 400,
+        "scheduler": "cosine",
+        "use_amp": true,
+        "amp_dtype": "bfloat16",
+        "num_workers": 0,
+        "pin_memory": false,
+        "val_split": 0.0,
+        "eval_interval": 2000,
+        "max_eval_batches": null,
+        "final_full_eval": true,
+        "early_stopping_patience": 3,
+        "early_stopping_min_delta": 0.0,
+        "start_epoch": 1,
+        "save_interval": 1000,
+        "log_interval": 10,
+        "ignore_index": -100,
+        "checkpoint_dir": "C:\\orbit_runs\\pretraining_v2",
+        "log_dir": "C:\\orbit_runs\\pretraining_v2\\logs",
+        "training_stage": "pretraining"
+      },
+      "source_checkpoint_provenance": {
+        "mode": "init_from_weights_only",
+        "source_path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+        "source_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+        "source_step": 11157,
+        "source_epoch": 0,
+        "source_training_stage": "pretraining",
+        "source_parameter_count": 13817856,
+        "source_last_train_loss": 3.522473,
+        "source_tokenizer_metadata": {
+          "tokenizer_type": "ORBITByteLevelBPE",
+          "version": "0.1",
+          "vocab_size": 8000,
+          "target_vocab_size": 8000,
+          "reached_target_vocab": true,
+          "num_merges": 7740,
+          "special_tokens": {
+            "pad_token": "<|pad|>",
+            "bos_token": "<|bos|>",
+            "eos_token": "<|eos|>",
+            "unk_token": "<|unk|>"
+          }
+        },
+        "stage2_start_epoch": 1,
+        "old_optimizer_loaded": false,
+        "old_scheduler_loaded": false
+      },
+      "optimizer_present": true,
+      "optimizer_param_groups": 2,
+      "optimizer_lr": 1e-05,
+      "optimizer_tensors_checked": 300,
+      "optimizer_nan_count": 0,
+      "optimizer_inf_count": 0,
+      "scheduler_present": true,
+      "scheduler_last_lr": [
+        1e-05,
+        1e-05
+      ],
+      "scheduler_step_count": 22315,
+      "param_nan_count": 0,
+      "param_inf_count": 0,
+      "param_min": -0.558217465877533,
+      "param_max": 3.4662833213806152
+    }
+  },
+  "v0_2_best_validation": {
+    "execution_environment": {
+      "device": "cuda",
+      "amp_enabled": true,
+      "amp_dtype": "torch.bfloat16",
+      "batch_size": 8,
+      "hardware": {
+        "os_name": "Windows",
+        "os_release": "11",
+        "python_version": "3.14.3",
+        "pytorch_version": "2.14.1+cu126",
+        "cuda_available": true,
+        "torch_cuda_version": "12.6",
+        "cudnn_version": 91002,
+        "gpu_count": 1,
+        "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+        "gpu_total_memory_mb": 6143.5,
+        "gpu_free_memory_mb": 5153.0,
+        "gpu_compute_capability": "8.6",
+        "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+        "cpu_physical_cores": 4,
+        "cpu_logical_cores": 8,
+        "ram_total_gb": 23.69,
+        "ram_available_gb": 5.45,
+        "recommended_device": "cuda",
+        "amp_bf16_supported": true,
+        "amp_fp16_supported": true,
+        "nvidia_smi_detected_gpu": null,
+        "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+      },
+      "memory_stats": {
+        "system_ram_total_mb": 24260.71,
+        "system_ram_available_mb": 4756.32,
+        "system_ram_percent": 80.4,
+        "process_rss_mb": 1492.64,
+        "gpu_allocated_mb": 61.49,
+        "gpu_reserved_mb": 350.0,
+        "gpu_peak_allocated_mb": 257.18,
+        "gpu_peak_reserved_mb": 350.0,
+        "gpu_free_mb": 4775.0,
+        "gpu_total_mb": 6143.5
+      }
+    },
+    "overall_validation": {
+      "documents": 3419,
+      "windows": 19414,
+      "batches": 2427,
+      "valid_tokens": 4931671,
+      "raw_tokens": 4543166,
+      "val_loss": 3.451696,
+      "perplexity": 31.5538,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 70.861
+    },
+    "per_language_validation_declared": {
+      "en": {
+        "windows": 11111,
+        "batches": 1389,
+        "valid_tokens": 2828700,
+        "val_loss": 3.598569,
+        "perplexity": 36.5459,
+        "perplexity_mathematically_valid": true,
+        "elapsed_seconds": 41.825,
+        "documents": 1770
+      },
+      "hi": {
+        "windows": 3836,
+        "batches": 480,
+        "valid_tokens": 966679,
+        "val_loss": 3.407584,
+        "perplexity": 30.1922,
+        "perplexity_mathematically_valid": true,
+        "elapsed_seconds": 14.058,
+        "documents": 720
+      },
+      "te": {
+        "windows": 2486,
+        "batches": 311,
+        "valid_tokens": 633037,
+        "val_loss": 3.0189,
+        "perplexity": 20.4688,
+        "perplexity_mathematically_valid": true,
+        "elapsed_seconds": 8.808,
+        "documents": 511
+      },
+      "ta": {
+        "windows": 1981,
+        "batches": 248,
+        "valid_tokens": 503255,
+        "val_loss": 3.25529,
+        "perplexity": 25.9271,
+        "perplexity_mathematically_valid": true,
+        "elapsed_seconds": 7.217,
+        "documents": 418
+      }
+    },
+    "detected_mixed_subset_validation": {
+      "windows": 101,
+      "batches": 13,
+      "valid_tokens": 24653,
+      "val_loss": 3.64631,
+      "perplexity": 38.333,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 0.349
+    },
+    "consistency_checks": {
+      "sum_declared_valid_tokens": 4931671,
+      "overall_valid_tokens": 4931671,
+      "token_count_match": true,
+      "reweighted_lang_loss": 3.451696,
+      "trainer_vs_reweighted_abs_diff": 0.0,
+      "weights_mutated_during_validation": false,
+      "grads_populated_during_validation": false
+    },
+    "stage2_eval_trajectory": [
+      {
+        "step": 2000,
+        "train_loss": 3.833529,
+        "val_loss": 3.657904,
+        "val_perplexity": 38.78,
+        "learning_rate": 9.882137964801888e-05
+      },
+      {
+        "step": 4000,
+        "train_loss": 3.532702,
+        "val_loss": 3.620209,
+        "val_perplexity": 37.3454,
+        "learning_rate": 9.413885128122279e-05
+      },
+      {
+        "step": 6000,
+        "train_loss": 3.69903,
+        "val_loss": 3.586359,
+        "val_perplexity": 36.1024,
+        "learning_rate": 8.626076102213461e-05
+      },
+      {
+        "step": 8000,
+        "train_loss": 3.718147,
+        "val_loss": 3.555513,
+        "val_perplexity": 35.0058,
+        "learning_rate": 7.583032971633031e-05
+      },
+      {
+        "step": 10000,
+        "train_loss": 3.497285,
+        "val_loss": 3.529641,
+        "val_perplexity": 34.1117,
+        "learning_rate": 6.369916868376164e-05
+      },
+      {
+        "step": 12000,
+        "train_loss": 3.665808,
+        "val_loss": 3.506794,
+        "val_perplexity": 33.3412,
+        "learning_rate": 5.08577483811723e-05
+      },
+      {
+        "step": 14000,
+        "train_loss": 3.694932,
+        "val_loss": 3.489063,
+        "val_perplexity": 32.7553,
+        "learning_rate": 3.835452966059417e-05
+      },
+      {
+        "step": 16000,
+        "train_loss": 3.486945,
+        "val_loss": 3.475642,
+        "val_perplexity": 32.3186,
+        "learning_rate": 2.7210360297742144e-05
+      },
+      {
+        "step": 18000,
+        "train_loss": 3.477144,
+        "val_loss": 3.463893,
+        "val_perplexity": 31.9411,
+        "learning_rate": 1.8335126039678606e-05
+      },
+      {
+        "step": 20000,
+        "train_loss": 3.671798,
+        "val_loss": 3.456711,
+        "val_perplexity": 31.7125,
+        "learning_rate": 1.245346134683904e-05
+      },
+      {
+        "step": 22000,
+        "train_loss": 3.74192,
+        "val_loss": 3.451835,
+        "val_perplexity": 31.5583,
+        "learning_rate": 1.0045585309472894e-05
+      },
+      {
+        "step": 22314,
+        "train_loss": 3.674108,
+        "val_loss": 3.451696,
+        "val_perplexity": 31.5538,
+        "learning_rate": 1e-05
+      }
+    ]
+  },
+  "v0_1_vs_v0_2_comparison": {
+    "validation_settings": {
+      "dataset_dir": "data/tokenized/validation",
+      "dataset_class": "DocumentMemmapDataset",
+      "context_length": 256,
+      "stride": 256,
+      "v0_1_device": "cuda",
+      "v0_2_device": "cuda",
+      "v0_1_amp_dtype": "torch.bfloat16",
+      "v0_2_amp_dtype": "torch.bfloat16",
+      "v0_1_batch_size": 8,
+      "v0_2_batch_size": 8,
+      "settings_identical": true
+    },
+    "overall": {
+      "documents": 3419,
+      "windows": 19414,
+      "batches": 2427,
+      "valid_tokens": 4931671,
+      "tokens_match_v1_v2": true,
+      "v0_1_val_loss": 3.662105,
+      "v0_2_val_loss": 3.451696,
+      "val_loss_delta": -0.210409,
+      "val_loss_rel_pct": -5.7456,
+      "v0_1_perplexity": 38.9432,
+      "v0_2_perplexity": 31.5538,
+      "perplexity_delta": -7.3894,
+      "perplexity_rel_pct": -18.9748,
+      "v0_1_elapsed_seconds": 56.145,
+      "v0_2_elapsed_seconds": 70.861
+    },
+    "per_language_declared": {
+      "en": {
+        "documents": 1770,
+        "windows": 11111,
+        "batches": 1389,
+        "valid_tokens": 2828700,
+        "tokens_match_v1_v2": true,
+        "v0_1_val_loss": 3.799628,
+        "v0_2_val_loss": 3.598569,
+        "val_loss_delta": -0.201059,
+        "val_loss_rel_pct": -5.2915,
+        "v0_1_perplexity": 44.6846,
+        "v0_2_perplexity": 36.5459,
+        "perplexity_delta": -8.1387,
+        "perplexity_rel_pct": -18.2137,
+        "v0_1_elapsed_seconds": 35.098,
+        "v0_2_elapsed_seconds": 41.825
+      },
+      "hi": {
+        "documents": 720,
+        "windows": 3836,
+        "batches": 480,
+        "valid_tokens": 966679,
+        "tokens_match_v1_v2": true,
+        "v0_1_val_loss": 3.62137,
+        "v0_2_val_loss": 3.407584,
+        "val_loss_delta": -0.213786,
+        "val_loss_rel_pct": -5.9035,
+        "v0_1_perplexity": 37.3887,
+        "v0_2_perplexity": 30.1922,
+        "perplexity_delta": -7.1965,
+        "perplexity_rel_pct": -19.2478,
+        "v0_1_elapsed_seconds": 11.891,
+        "v0_2_elapsed_seconds": 14.058
+      },
+      "te": {
+        "documents": 511,
+        "windows": 2486,
+        "batches": 311,
+        "valid_tokens": 633037,
+        "tokens_match_v1_v2": true,
+        "v0_1_val_loss": 3.247803,
+        "v0_2_val_loss": 3.0189,
+        "val_loss_delta": -0.228903,
+        "val_loss_rel_pct": -7.0479,
+        "v0_1_perplexity": 25.7337,
+        "v0_2_perplexity": 20.4688,
+        "perplexity_delta": -5.2649,
+        "perplexity_rel_pct": -20.4592,
+        "v0_1_elapsed_seconds": 7.87,
+        "v0_2_elapsed_seconds": 8.808
+      },
+      "ta": {
+        "documents": 418,
+        "windows": 1981,
+        "batches": 248,
+        "valid_tokens": 503255,
+        "tokens_match_v1_v2": true,
+        "v0_1_val_loss": 3.488501,
+        "v0_2_val_loss": 3.25529,
+        "val_loss_delta": -0.233211,
+        "val_loss_rel_pct": -6.6851,
+        "v0_1_perplexity": 32.7368,
+        "v0_2_perplexity": 25.9271,
+        "perplexity_delta": -6.8097,
+        "perplexity_rel_pct": -20.8014,
+        "v0_1_elapsed_seconds": 6.464,
+        "v0_2_elapsed_seconds": 7.217
+      }
+    },
+    "detected_mixed_subset": {
+      "documents": null,
+      "windows": 101,
+      "batches": 13,
+      "valid_tokens": 24653,
+      "tokens_match_v1_v2": true,
+      "v0_1_val_loss": 3.847824,
+      "v0_2_val_loss": 3.64631,
+      "val_loss_delta": -0.201514,
+      "val_loss_rel_pct": -5.2371,
+      "v0_1_perplexity": 46.8909,
+      "v0_2_perplexity": 38.333,
+      "perplexity_delta": -8.5579,
+      "perplexity_rel_pct": -18.2507,
+      "v0_1_elapsed_seconds": 0.347,
+      "v0_2_elapsed_seconds": 0.349
+    },
+    "training_run_comparison": {
+      "v0_1_steps": 11157,
+      "v0_2_steps": 22314,
+      "v0_1_epochs_completed": 1,
+      "v0_2_epochs_completed": 3,
+      "v0_1_elapsed_seconds": 3871.248,
+      "v0_2_elapsed_seconds": 8091.395,
+      "v0_1_peak_gpu_memory_mb": 862.47,
+      "v0_2_peak_gpu_memory_mb": 862.97
+    }
+  },
+  "immutability_and_integrity_verification": {
+    "phase17_checkpoint": {
+      "path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+      "expected_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+      "actual_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+      "bytes": 165948081,
+      "matches_expected": true
+    },
+    "configs": {
+      "pretraining_config_json": {
+        "sha256": "28a25162ed3b73dfda825891cab0ada9416c152730155deedcb6ba9ee6ee7757",
+        "expected_sha256": "28a25162ed3b73dfda825891cab0ada9416c152730155deedcb6ba9ee6ee7757",
+        "matches_expected": true
+      },
+      "model_config_json": {
+        "sha256": "26bf0dcf4aca32d3e3178bc907f52abadac91f14d656f38e45ada7eb5d44f13a",
+        "expected_sha256": "26bf0dcf4aca32d3e3178bc907f52abadac91f14d656f38e45ada7eb5d44f13a",
+        "matches_expected": true
+      },
+      "pretraining_stage2_config_json": {
+        "sha256": "391f7560c36c659d7d20c23d152baa48d9cac8daf9a256cce4ef65cb623d067e",
+        "expected_sha256": "391f7560c36c659d7d20c23d152baa48d9cac8daf9a256cce4ef65cb623d067e",
+        "matches_expected": true
+      }
+    },
+    "tokenizer_production_v1": {
+      "vocab_size": 8000,
+      "vocab_json_sha256": "eeb55e4ee004149b72da43fbc5a1143f6a5b19e7e5d4ea2cac7bcaeb300e1318",
+      "vocab_matches_manifest": true,
+      "tokenizer_config_sha256": "55cb387b31b74eb79461c7171f7e460a43d6a5569cc18d80391d09a79e5c5e69",
+      "config_matches_manifest": true,
+      "merges_txt_sha256": "018e5c4fc22db02fafca2da39dc20475ac8fa2af446e0d94451607effe3ca1fe"
+    },
+    "datasets": {
+      "split_metadata_sha256": "98911206a93a5195f7c778dbf3b0ed7febee3b3b4a4ec7cb3bb30f3f872c9ebf",
+      "split_metadata_matches_manifest": true,
+      "training_shards_match_manifest": true,
+      "validation_shards_match_manifest": true,
+      "raw_text_train_files": [
+        ".gitkeep",
+        "train_00000.jsonl",
+        "train_00001.jsonl",
+        "train_00002.jsonl",
+        "train_00003.jsonl"
+      ],
+      "raw_text_val_files": [
+        ".gitkeep",
+        "val_00000.jsonl"
+      ]
+    },
+    "validation_script_immutability_check": {
+      "files_checked": 37,
+      "mismatch_count": 0,
+      "mismatches": []
+    },
+    "existing_manifests_sha256": {
+      "data/manifests/phase18_validation_report.json": "744a4360c4be96b68f0e233bd41dfadb1ba0d7857abb5aad4db77977307773bf",
+      "data/manifests/phase19_generation_report.json": "05fbf1b8f74d892f67ddaf2b3c7c163ed647e8deb581c498523c828313768f7b",
+      "data/manifests/phase20_inference_diagnostics.json": "049f26db94f58f03355f8d3270c1a4e22f106931277eecfbdbe74b0c6b577a16",
+      "data/manifests/phase21_training_strategy.json": "ccaaf892ae27e84ddb569a1eddd35a481cd8912e9d5b13b91d70aaca70e92a7a",
+      "data/manifests/tokenized_dataset_manifest.json": "db635233ebb1eb847afc1597efe93f11d3205f554c8492372890de94c28e2fa6",
+      "data/manifests/tokenized_dataset_report.json": "fb2125aa6d71b75ae0829b96e1f3404f1212627d942a02ef188c8e343dbce6b6"
+    }
+  }
+}

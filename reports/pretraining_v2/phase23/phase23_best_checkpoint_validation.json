@@ -1,0 +1,226 @@
+{
+  "phase": "phase_18_final_pretrained_checkpoint_validation",
+  "checkpoint": {
+    "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "bytes": 165948549,
+    "step": 22314,
+    "epoch": 2,
+    "seed": 42,
+    "training_stage": "pretraining",
+    "parameter_count": 13817856,
+    "last_recorded_train_loss": 3.600393
+  },
+  "tokenizer_and_model_compatibility": {
+    "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+    "tokenizer_vocab_size": 8000,
+    "model_vocab_size": 8000,
+    "context_length": 256,
+    "special_tokens_match": true,
+    "compatible": true
+  },
+  "execution_environment": {
+    "device": "cuda",
+    "amp_enabled": true,
+    "amp_dtype": "torch.bfloat16",
+    "batch_size": 8,
+    "hardware": {
+      "os_name": "Windows",
+      "os_release": "11",
+      "python_version": "3.14.3",
+      "pytorch_version": "2.14.1+cu126",
+      "cuda_available": true,
+      "torch_cuda_version": "12.6",
+      "cudnn_version": 91002,
+      "gpu_count": 1,
+      "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "gpu_total_memory_mb": 6143.5,
+      "gpu_free_memory_mb": 5153.0,
+      "gpu_compute_capability": "8.6",
+      "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+      "cpu_physical_cores": 4,
+      "cpu_logical_cores": 8,
+      "ram_total_gb": 23.69,
+      "ram_available_gb": 5.45,
+      "recommended_device": "cuda",
+      "amp_bf16_supported": true,
+      "amp_fp16_supported": true,
+      "nvidia_smi_detected_gpu": null,
+      "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+    },
+    "memory_stats": {
+      "system_ram_total_mb": 24260.71,
+      "system_ram_available_mb": 4756.32,
+      "system_ram_percent": 80.4,
+      "process_rss_mb": 1492.64,
+      "gpu_allocated_mb": 61.49,
+      "gpu_reserved_mb": 350.0,
+      "gpu_peak_allocated_mb": 257.18,
+      "gpu_peak_reserved_mb": 350.0,
+      "gpu_free_mb": 4775.0,
+      "gpu_total_mb": 6143.5
+    }
+  },
+  "overall_validation": {
+    "documents": 3419,
+    "windows": 19414,
+    "batches": 2427,
+    "valid_tokens": 4931671,
+    "raw_tokens": 4543166,
+    "val_loss": 3.451696,
+    "perplexity": 31.5538,
+    "perplexity_mathematically_valid": true,
+    "elapsed_seconds": 70.861
+  },
+  "per_language_validation_declared": {
+    "en": {
+      "windows": 11111,
+      "batches": 1389,
+      "valid_tokens": 2828700,
+      "val_loss": 3.598569,
+      "perplexity": 36.5459,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 41.825,
+      "documents": 1770
+    },
+    "hi": {
+      "windows": 3836,
+      "batches": 480,
+      "valid_tokens": 966679,
+      "val_loss": 3.407584,
+      "perplexity": 30.1922,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 14.058,
+      "documents": 720
+    },
+    "te": {
+      "windows": 2486,
+      "batches": 311,
+      "valid_tokens": 633037,
+      "val_loss": 3.0189,
+      "perplexity": 20.4688,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 8.808,
+      "documents": 511
+    },
+    "ta": {
+      "windows": 1981,
+      "batches": 248,
+      "valid_tokens": 503255,
+      "val_loss": 3.25529,
+      "perplexity": 25.9271,
+      "perplexity_mathematically_valid": true,
+      "elapsed_seconds": 7.217,
+      "documents": 418
+    }
+  },
+  "detected_mixed_subset_validation": {
+    "windows": 101,
+    "batches": 13,
+    "valid_tokens": 24653,
+    "val_loss": 3.64631,
+    "perplexity": 38.333,
+    "perplexity_mathematically_valid": true,
+    "elapsed_seconds": 0.349
+  },
+  "consistency_checks": {
+    "sum_declared_valid_tokens": 4931671,
+    "overall_valid_tokens": 4931671,
+    "token_count_match": true,
+    "reweighted_lang_loss": 3.451696,
+    "trainer_vs_reweighted_abs_diff": 0.0,
+    "weights_mutated_during_validation": false,
+    "grads_populated_during_validation": false
+  },
+  "phase17_mid_run_validation_trajectory": [
+    {
+      "step": 2000,
+      "train_loss": 3.833529,
+      "val_loss": 3.657904,
+      "val_perplexity": 38.78,
+      "learning_rate": 9.882137964801888e-05
+    },
+    {
+      "step": 4000,
+      "train_loss": 3.532702,
+      "val_loss": 3.620209,
+      "val_perplexity": 37.3454,
+      "learning_rate": 9.413885128122279e-05
+    },
+    {
+      "step": 6000,
+      "train_loss": 3.69903,
+      "val_loss": 3.586359,
+      "val_perplexity": 36.1024,
+      "learning_rate": 8.626076102213461e-05
+    },
+    {
+      "step": 8000,
+      "train_loss": 3.718147,
+      "val_loss": 3.555513,
+      "val_perplexity": 35.0058,
+      "learning_rate": 7.583032971633031e-05
+    },
+    {
+      "step": 10000,
+      "train_loss": 3.497285,
+      "val_loss": 3.529641,
+      "val_perplexity": 34.1117,
+      "learning_rate": 6.369916868376164e-05
+    },
+    {
+      "step": 12000,
+      "train_loss": 3.665808,
+      "val_loss": 3.506794,
+      "val_perplexity": 33.3412,
+      "learning_rate": 5.08577483811723e-05
+    },
+    {
+      "step": 14000,
+      "train_loss": 3.694932,
+      "val_loss": 3.489063,
+      "val_perplexity": 32.7553,
+      "learning_rate": 3.835452966059417e-05
+    },
+    {
+      "step": 16000,
+      "train_loss": 3.486945,
+      "val_loss": 3.475642,
+      "val_perplexity": 32.3186,
+      "learning_rate": 2.7210360297742144e-05
+    },
+    {
+      "step": 18000,
+      "train_loss": 3.477144,
+      "val_loss": 3.463893,
+      "val_perplexity": 31.9411,
+      "learning_rate": 1.8335126039678606e-05
+    },
+    {
+      "step": 20000,
+      "train_loss": 3.671798,
+      "val_loss": 3.456711,
+      "val_perplexity": 31.7125,
+      "learning_rate": 1.245346134683904e-05
+    },
+    {
+      "step": 22000,
+      "train_loss": 3.74192,
+      "val_loss": 3.451835,
+      "val_perplexity": 31.5583,
+      "learning_rate": 1.0045585309472894e-05
+    },
+    {
+      "step": 22314,
+      "train_loss": 3.674108,
+      "val_loss": 3.451696,
+      "val_perplexity": 31.5538,
+      "learning_rate": 1e-05
+    }
+  ],
+  "immutability_verification": {
+    "files_checked": 37,
+    "mismatch_count": 0,
+    "mismatches": []
+  }
+}
