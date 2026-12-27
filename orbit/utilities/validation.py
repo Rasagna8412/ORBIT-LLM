@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+import math
 from pathlib import Path
 from typing import Any, Dict
 
@@ -88,4 +89,23 @@ def validate_generation_config(cfg: Dict[str, Any]) -> Dict[str, Any]:
     top_p = cfg.get("top_p", 1.0)
     if not (0.0 < top_p <= 1.0):
         raise ValueError(f"Generation config 'top_p' must be in (0.0, 1.0], got {top_p!r}")
+    rep_pen = cfg.get("repetition_penalty", 1.0)
+    if isinstance(rep_pen, bool) or not isinstance(rep_pen, (int, float)):
+        raise ValueError(
+            f"Generation config 'repetition_penalty' must be finite and >= 1.0, got {rep_pen!r}"
+        )
+    if not math.isfinite(float(rep_pen)) or float(rep_pen) < 1.0:
+        raise ValueError(
+            f"Generation config 'repetition_penalty' must be finite and >= 1.0, got {rep_pen!r}"
+        )
+    ngram = cfg.get("no_repeat_ngram_size", 0)
+    if isinstance(ngram, bool) or not isinstance(ngram, int) or ngram < 0:
+        raise ValueError(
+            f"Generation config 'no_repeat_ngram_size' must be an int >= 0, got {ngram!r}"
+        )
+    penalize_prompt = cfg.get("penalize_prompt_tokens", False)
+    if not isinstance(penalize_prompt, bool):
+        raise ValueError(
+            f"Generation config 'penalize_prompt_tokens' must be bool, got {penalize_prompt!r}"
+        )
     return cfg

@@ -192,6 +192,9 @@ async function handleGenerate(evt) {
     temperature: Number(el("temperature-input").value) || 0.8,
     top_k: Number(el("topk-input").value) || 0,
     top_p: Number(el("topp-input").value) || 0.9,
+    repetition_penalty: Number(el("rep-penalty-input")?.value) || 1.0,
+    no_repeat_ngram_size: Number(el("no-repeat-ngram-input")?.value) || 0,
+    penalize_prompt_tokens: Boolean(el("penalize-prompt-checkbox")?.checked),
     seed: seedRaw === "" ? null : Number(seedRaw),
     stop_on_eos: el("eos-checkbox").checked,
   };
@@ -273,6 +276,9 @@ function setupEvents() {
   });
   el("topp-input").addEventListener("input", (e) => {
     el("topp-val").textContent = Number(e.target.value).toFixed(2);
+  });
+  el("rep-penalty-input")?.addEventListener("input", (e) => {
+    el("rep-penalty-val").textContent = Number(e.target.value).toFixed(2);
   });
 
   el("clear-chat-btn").addEventListener("click", () => {

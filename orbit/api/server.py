@@ -241,6 +241,9 @@ def create_app(
                     seed=req.seed,
                     stop_on_eos=req.stop_on_eos,
                     truncate_prompt=True,
+                    repetition_penalty=req.repetition_penalty,
+                    no_repeat_ngram_size=req.no_repeat_ngram_size,
+                    penalize_prompt_tokens=req.penalize_prompt_tokens,
                 )
             except ValueError as exc:
                 raise HTTPException(status_code=400, detail=str(exc)) from exc
@@ -256,6 +259,9 @@ def create_app(
                 "tokens_per_second": res.tokens_per_second,
                 "stopped_on_eos": res.stopped_on_eos,
                 "strategy": req.strategy,
+                "repetition_penalty": req.repetition_penalty,
+                "no_repeat_ngram_size": req.no_repeat_ngram_size,
+                "penalize_prompt_tokens": req.penalize_prompt_tokens,
             }
             return GenerateResponse(**payload)
 

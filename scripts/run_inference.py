@@ -34,6 +34,9 @@ def main() -> int:
     parser.add_argument("--temperature", type=float, default=0.8)
     parser.add_argument("--top-k", type=int, default=40)
     parser.add_argument("--top-p", type=float, default=0.9)
+    parser.add_argument("--repetition-penalty", type=float, default=1.0, help="Token repetition penalty (>= 1.0, 1.0 disables).")
+    parser.add_argument("--no-repeat-ngram-size", type=int, default=0, help="Block repeated n-grams of this size (0 disables).")
+    parser.add_argument("--penalize-prompt-tokens", action="store_true", help="Apply repetition controls to prompt tokens too.")
     parser.add_argument("--seed", type=int, default=42)
     parser.add_argument("--device", type=str, default="auto")
     args = parser.parse_args()
@@ -59,6 +62,9 @@ def main() -> int:
         top_k=args.top_k,
         top_p=args.top_p,
         seed=args.seed,
+        repetition_penalty=args.repetition_penalty,
+        no_repeat_ngram_size=args.no_repeat_ngram_size,
+        penalize_prompt_tokens=args.penalize_prompt_tokens,
     )
 
     print("=" * 72)

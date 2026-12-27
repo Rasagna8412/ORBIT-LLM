@@ -58,6 +58,9 @@ class GenerateRequest(BaseModel):
     temperature: float = Field(default=0.8, gt=0.0, le=5.0)
     top_k: int = Field(default=40, ge=0, le=10000)
     top_p: float = Field(default=0.9, gt=0.0, le=1.0)
+    repetition_penalty: float = Field(default=1.0, ge=1.0, le=5.0, allow_inf_nan=False)
+    no_repeat_ngram_size: int = Field(default=0, ge=0, le=20)
+    penalize_prompt_tokens: bool = False
     seed: Optional[int] = Field(default=None, ge=0)
     stop_on_eos: bool = True
 
