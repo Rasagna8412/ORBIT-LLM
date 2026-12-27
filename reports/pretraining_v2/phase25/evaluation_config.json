@@ -1,0 +1,338 @@
+{
+  "phase": "phase_25_inference_engine_improvements_evaluation",
+  "device": "auto",
+  "prompt_source": "C:\\orbit_runs\\pretraining_v2\\reports\\phase24\\evaluation_config.json",
+  "prompts": [
+    {
+      "id": "en_gk_1",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "The solar system consists of the Sun and the planets that orbit around"
+    },
+    {
+      "id": "en_gk_2",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "Water freezes at zero degrees Celsius and boils at one hundred degrees under"
+    },
+    {
+      "id": "en_exp_1",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "Photosynthesis is the biological process by which green plants convert sunlight into"
+    },
+    {
+      "id": "en_exp_2",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "Electricity flows smoothly through a closed circuit when a voltage source pushes"
+    },
+    {
+      "id": "en_desc_1",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "Early morning mist drifted slowly across the quiet mountain valley while tall pine trees"
+    },
+    {
+      "id": "en_desc_2",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "A coastal harbor at sunset is filled with fishing boats returning safely toward"
+    },
+    {
+      "id": "en_reas_1",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "If a train departs at nine in the morning and travels for three hours without stopping, it arrives"
+    },
+    {
+      "id": "en_reas_2",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "When dark storm clouds gather rapidly and cool winds begin blowing from the west, people usually expect"
+    },
+    {
+      "id": "en_cont_1",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "Engineers spent several months inspecting the old stone bridge before deciding that the central arch"
+    },
+    {
+      "id": "en_cont_2",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "After discovering an unfamiliar brass key hidden inside the wooden drawer, Meera carefully"
+    },
+    {
+      "id": "hi_gk_1",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "सौरमंडल में सूर्य केंद्र में स्थित है और सभी ग्रह उसकी परिक्रमा"
+    },
+    {
+      "id": "hi_gk_2",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "पृथ्वी का लगभग तीन-चौथाई भाग जल से ढका हुआ है और महासागरों का पानी"
+    },
+    {
+      "id": "hi_exp_1",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "प्रकाश संश्लेषण वह प्रक्रिया है जिसके द्वारा हरे पौधे सूर्य के प्रकाश की सहायता से अपना भोजन"
+    },
+    {
+      "id": "hi_exp_2",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "जब किसी तार में विद्युत धारा प्रवाहित होती है, तो उसके चारों ओर एक चुंबकीय क्षेत्र"
+    },
+    {
+      "id": "hi_desc_1",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "सुबह की हल्की धूप में पहाड़ों के बीच बसा छोटा सा गाँव बहुत शांत और सुंदर दिखाई"
+    },
+    {
+      "id": "hi_desc_2",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "बरसात के मौसम में नदी का किनारा हरियाली से भर जाता है और ठंडी हवा चलने"
+    },
+    {
+      "id": "hi_reas_1",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "यदि किसी टोकरी में दस सेब हैं और उनमें से चार सेब निकाल लिए जाएँ, तो टोकरी में"
+    },
+    {
+      "id": "hi_reas_2",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "जब आसमान में घने काले बादल छा जाते हैं और तेज हवा चलने लगती है, तब किसान समझ जाते हैं कि"
+    },
+    {
+      "id": "hi_cont_1",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "पुरानी लाइब्रेरी की सबसे ऊपरी अलमारी में रखी धूल भरी किताब को खोलते ही आरव ने देखा कि"
+    },
+    {
+      "id": "hi_cont_2",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "रेलवे स्टेशन पर शाम की गाड़ी आने में अभी समय था, इसलिए सभी यात्री शांत बैठकर"
+    },
+    {
+      "id": "te_gk_1",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "సౌర కుటుంబంలో సూర్యుడు మధ్యలో ఉంటాడు మరియు గ్రహాలన్నీ సూర్యుని చుట్టూ క్రమంగా"
+    },
+    {
+      "id": "te_gk_2",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "మానవ శరీరం ఆరోగ్యంగా ఉండాలంటే శుభ్రమైన నీరు, సమతుల్య ఆహారం మరియు తగినంత"
+    },
+    {
+      "id": "te_exp_1",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "కిరణజన్య సంయోగక్రియ ద్వారా ఆకుపచ్చని మొక్కలు సూర్యరశ్మిని ఉపయోగించుకుని తమకు కావలసిన ఆహారాన్ని"
+    },
+    {
+      "id": "te_exp_2",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "నీటిని వేడి చేసినప్పుడు అది క్రమంగా ఆవిరిగా మారి పైకి లేస్తుంది మరియు చల్లబడినప్పుడు తిరిగి"
+    },
+    {
+      "id": "te_desc_1",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "ఉదయాన్నే పచ్చని కొండల మధ్య నుండి వచ్చే చల్లని గాలి, పక్షుల కిలకిలరావాలు గ్రామానికి ఎంతో"
+    },
+    {
+      "id": "te_desc_2",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "సాయంత్రం వేళ సముద్ర తీరంలో అస్తమిస్తున్న సూర్యుని ఎర్రటి కిరణాలు నీటిపై పడి"
+    },
+    {
+      "id": "te_reas_1",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "ఒక బుట్టలో ఎనిమిది మామిడి పండ్లు ఉండి, వాటిలో మూడు పండ్లను స్నేహితులకు ఇస్తే మిగిలిన"
+    },
+    {
+      "id": "te_reas_2",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "వేసవి కాలంలో ఎండ తీవ్రంగా ఉండి ఉష్ణోగ్రత బాగా పెరిగినప్పుడు ప్రజలు నీడ ఉన్న ప్రదేశాలను మరియు"
+    },
+    {
+      "id": "te_cont_1",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "పురాతన దేవాలయ ప్రాంగణంలో ఉన్న రాతి శాసనాన్ని పరిశోధకులు జాగ్రత్తగా పరిశీలించిన తరువాత"
+    },
+    {
+      "id": "te_cont_2",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "వర్షం తగ్గుముఖం పట్టడంతో బడి నుండి ఇంటికి బయలుదేరిన పిల్లలు ఆనందంగా"
+    },
+    {
+      "id": "ta_gk_1",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "சூரிய குடும்பத்தின் மையத்தில் சூரியன் உள்ளது மற்றும் கோள்கள் அனைத்தும் அதனைச் சுற்றி"
+    },
+    {
+      "id": "ta_gk_2",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "மனித உடல் ஆரோக்கியமாக செயல்படுவதற்கு சுத்தமான குடிநீர், சத்தான உணவு மற்றும் போதிய"
+    },
+    {
+      "id": "ta_exp_1",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "ஒளிச்சேர்க்கை என்பது பசுமைத் தாவரங்கள் சூரிய ஒளியின் உதவியால் தங்களுக்குத் தேவையான உணவைத்"
+    },
+    {
+      "id": "ta_exp_2",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "நீரை அதிக வெப்பத்தில் கொதிக்க வைக்கும்போது அது நீராவியாக மாறி மேலே சென்று குளிர்ந்த பிறகு"
+    },
+    {
+      "id": "ta_desc_1",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "அதிகாலை நேரத்தில் பசுமையான மலைத்தொடர்களின் மீது தவழும் வெண்மையான பனிமூட்டம் பார்ப்பதற்கு"
+    },
+    {
+      "id": "ta_desc_2",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "மாலை நேரக் கடற்கரையில் வீசும் குளிர்ந்த காற்றும் அலைகளின் சத்தமும் மனதிற்கு"
+    },
+    {
+      "id": "ta_reas_1",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "ஒரு கூடையில் பன்னிரண்டு பழங்கள் இருந்து, அவற்றில் ஐந்து பழங்களை எடுத்துக் கொண்டால் மீதமுள்ள"
+    },
+    {
+      "id": "ta_reas_2",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "வானத்தில் கருமேகங்கள் சூழ்ந்து குளிர்ந்த காற்று வேகமாக வீசத் தொடங்கும்போது விரைவில் மழை"
+    },
+    {
+      "id": "ta_cont_1",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "பழமையான நூலகத்தின் மூலையில் இருந்த மரப்பெட்டியைத் திறந்து பார்த்தபோது உள்ளே"
+    },
+    {
+      "id": "ta_cont_2",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "நீண்ட பயணத்திற்குப் பிறகு மலை உச்சியை அடைந்த நண்பர்கள் அங்கிருந்த இயற்கை காட்சியை"
+    }
+  ],
+  "configs": [
+    {
+      "config_id": "A_balanced_baseline",
+      "label": "Balanced (rep_pen=1.0, ngram=0)",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "B_rep_pen_1.15",
+      "label": "Balanced + rep_pen=1.15",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "C_rep_pen_1.20",
+      "label": "Balanced + rep_pen=1.20",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.2,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "D_no_repeat_ngram_3",
+      "label": "Balanced + ngram=3",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 3,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "E_rep_1.15_ngram_3",
+      "label": "Balanced + rep_pen=1.15 + ngram=3",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 3,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    }
+  ],
+  "hardware": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "python_version": "3.14.3",
+    "pytorch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "torch_cuda_version": "12.6",
+    "cudnn_version": 91002,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mb": 6143.5,
+    "gpu_free_memory_mb": 5153.0,
+    "gpu_compute_capability": "8.6",
+    "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_physical_cores": 4,
+    "cpu_logical_cores": 8,
+    "ram_total_gb": 23.69,
+    "ram_available_gb": 3.96,
+    "recommended_device": "cuda",
+    "amp_bf16_supported": true,
+    "amp_fp16_supported": true,
+    "nvidia_smi_detected_gpu": null,
+    "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+  }
+}
