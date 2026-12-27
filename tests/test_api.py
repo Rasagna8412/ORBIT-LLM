@@ -37,6 +37,9 @@ def test_api_health_info_generate_metrics() -> None:
             "prompt": "Hello ORBIT",
             "max_new_tokens": 8,
             "strategy": "greedy",
+            "repetition_penalty": 1.15,
+            "no_repeat_ngram_size": 3,
+            "penalize_prompt_tokens": False,
             "seed": 42,
             "stop_on_eos": False,
         },
@@ -52,6 +55,8 @@ def test_api_health_info_generate_metrics() -> None:
     m = r_metrics.json()
     assert m["total_requests"] == 1
     assert m["total_tokens_generated"] == 8
+    assert m["last_generation"]["repetition_penalty"] == 1.15
+    assert m["last_generation"]["no_repeat_ngram_size"] == 3
 
 
 def test_api_validation_and_checkpoint_loading(tmp_path: Path) -> None:
@@ -60,8 +65,10 @@ def test_api_validation_and_checkpoint_loading(tmp_path: Path) -> None:
 
     # Empty prompt rejected
     assert client.post("/generate", json={"prompt": "", "max_new_tokens": 4}).status_code == 422
-    # Out-of-bounds temperature rejected
+    # Out-of-bounds temperature / repetition_penalty / no_repeat_ngram_size rejected
     assert client.post("/generate", json={"prompt": "hi", "temperature": -1.0}).status_code == 422
+    assert client.post("/generate", json={"prompt": "hi", "repetition_penalty": 0.5}).status_code == 422
+    assert client.post("/generate", json={"prompt": "hi", "no_repeat_ngram_size": -1}).status_code == 422
     # Path traversal rejected
     assert (
         client.post(

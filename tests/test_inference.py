@@ -48,6 +48,36 @@ def test_local_inference_engine_end_to_end(tmp_path: Path) -> None:
     assert details.tokens_per_second > 0
     assert details.is_trained is False
 
+    # Verify repetition_penalty and no_repeat_ngram_size through ORBITInference.generate & generate_with_metrics
+    rep_run1 = engine.generate_with_metrics(
+        "ORBIT-LLM test",
+        max_tokens=12,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=40,
+        top_p=0.9,
+        seed=77,
+        stop_on_eos=False,
+        repetition_penalty=1.15,
+        no_repeat_ngram_size=3,
+        penalize_prompt_tokens=False,
+    )
+    rep_run2 = engine.generate(
+        "ORBIT-LLM test",
+        max_tokens=12,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=40,
+        top_p=0.9,
+        seed=77,
+        stop_on_eos=False,
+        repetition_penalty=1.15,
+        no_repeat_ngram_size=3,
+        penalize_prompt_tokens=False,
+    )
+    assert rep_run1.tokens_generated == 12
+    assert rep_run1.generated_text == rep_run2
+
     # Save checkpoint and reload via load_model_bundle
     ckpt_path = save_checkpoint(
         path=tmp_path / "ckpt.pt",

@@ -8,8 +8,11 @@ import torch
 from orbit.generation import (
     AutoregressiveGenerator,
     GenerationConfig,
+    apply_no_repeat_ngram_blocking,
+    apply_repetition_penalty,
     apply_top_k,
     apply_top_p,
+    compute_blocked_ngram_tokens,
     sample_next_token,
 )
 from orbit.model import ORBITConfig, ORBITModel
@@ -110,3 +113,198 @@ def test_generator_stops_on_eos(gen_model: ORBITModel) -> None:
     assert res.stopped_on_eos is True
     assert res.generated_ids == [2]
     assert res.tokens_generated == 1
+
+
+def test_repetition_penalty_positive_negative_and_empty_history() -> None:
+    # Tokens: 0 (+4.0), 1 (-2.0), 2 (0.0), 3 (+3.0 unpenalized)
+    logits = torch.tensor([[4.0, -2.0, 0.0, 3.0]])
+
+    # Penalty=1.0 is a strict no-op; empty history is also a no-op
+    assert torch.equal(apply_repetition_penalty(logits, [0, 1], repetition_penalty=1.0), logits)
+    assert torch.equal(apply_repetition_penalty(logits, [], repetition_penalty=2.0), logits)
+    assert torch.equal(apply_repetition_penalty(logits, None, repetition_penalty=2.0), logits)
+
+    # Penalty=2.0 divides positive logit (4.0 -> 2.0) and multiplies negative logit (-2.0 -> -4.0);
+    # zero stays zero and unpenalized token 3 stays 3.0 (overtaking token 0!).
+    pen = apply_repetition_penalty(logits, [0, 1, 2], repetition_penalty=2.0)
+    assert torch.allclose(pen, torch.tensor([[2.0, -4.0, 0.0, 3.0]]))
+    picked = sample_next_token(logits, strategy="greedy", repetition_penalty=2.0, penalty_history=[0, 1, 2])
+    assert int(picked.item()) == 3
+
+
+def test_compute_and_apply_no_repeat_ngrams_sizes_and_safe_fallback() -> None:
+    assert compute_blocked_ngram_tokens([], no_repeat_ngram_size=3) == set()
+    assert compute_blocked_ngram_tokens([1, 2, 3, 1, 2], no_repeat_ngram_size=0) == set()
+    # n=1 blocks every token in history
+    assert compute_blocked_ngram_tokens([5, 6, 5], no_repeat_ngram_size=1) == {5, 6}
+    # n=2 blocks tokens following the last token 2 -> {3}
+    assert compute_blocked_ngram_tokens([1, 2, 3, 4, 2], no_repeat_ngram_size=2) == {3}
+    # n=3 blocks tokens following (1, 2) -> {3}
+    assert compute_blocked_ngram_tokens([1, 2, 3, 4, 1, 2], no_repeat_ngram_size=3) == {3}
+    # n=4 checks 3-token suffix (2, 3, 4) -> {5}
+    assert compute_blocked_ngram_tokens([2, 3, 4, 5, 9, 2, 3, 4], no_repeat_ngram_size=4) == {5}
+
+    logits = torch.tensor([[1.0, 5.0, 4.0, 2.0]])
+    blocked_n1 = apply_no_repeat_ngram_blocking(logits, [0, 1], no_repeat_ngram_size=1)
+    assert torch.isneginf(blocked_n1[0, 0]) and torch.isneginf(blocked_n1[0, 1])
+    assert torch.isfinite(blocked_n1[0, 2]) and torch.isfinite(blocked_n1[0, 3])
+    with pytest.raises(ValueError):
+        apply_no_repeat_ngram_blocking(logits, [0, 1, 9], no_repeat_ngram_size=1)
+
+    logits5 = torch.tensor([[1.0, 5.0, 4.0, 2.0, 0.5]])
+    masked = apply_no_repeat_ngram_blocking(logits5, [1, 2, 1], no_repeat_ngram_size=2)
+    assert torch.isneginf(masked[0, 2])
+    assert torch.isfinite(masked[0, 3])
+
+    # Safe fallback when ALL candidate tokens in vocabulary become blocked (n=1, history=[0,1,2,3])
+    tiny_logits = torch.tensor([[1.0, 2.0, 3.0, 4.0]])
+    safe = apply_no_repeat_ngram_blocking(tiny_logits, [0, 1, 2, 3], no_repeat_ngram_size=1)
+    assert torch.isfinite(safe).all()
+    next_tok = sample_next_token(
+        tiny_logits,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=2,
+        top_p=0.9,
+        no_repeat_ngram_size=1,
+        ngram_history=[0, 1, 2, 3],
+        generator=torch.Generator().manual_seed(7),
+    )
+    assert 0 <= int(next_tok.item()) < 4
+
+
+def test_repetition_controls_exclude_prompt_by_default_and_block_loops(gen_model: ORBITModel) -> None:
+    # Force model logits to strongly prefer token 5, with 6 second, 7 third
+    with torch.no_grad():
+        gen_model.lm_head.weight.zero_()
+        gen_model.final_norm.weight.fill_(1.0)
+        if hasattr(gen_model.final_norm, "bias") and gen_model.final_norm.bias is not None:
+            gen_model.final_norm.bias.fill_(1.0)
+        gen_model.lm_head.weight[5].fill_(10.0)
+        gen_model.lm_head.weight[6].fill_(8.0)
+        gen_model.lm_head.weight[7].fill_(4.0)
+
+    generator = AutoregressiveGenerator(gen_model)
+
+    # Without controls, greedy loops on token 5
+    base = generator.generate([1, 5, 5], GenerationConfig(max_new_tokens=6, strategy="greedy", stop_on_eos=False))
+    assert base.generated_ids == [5, 5, 5, 5, 5, 5]
+
+    # Prompt has [1, 5, 5]; with penalize_prompt_tokens=False (default), step 0 STILL emits 5 (not penalized/blocked yet),
+    # then n=2 on generated history [5] blocks 5 on step 1 -> forces 6!
+    gen_excl = generator.generate(
+        [1, 5, 5],
+        GenerationConfig(
+            max_new_tokens=5,
+            strategy="greedy",
+            no_repeat_ngram_size=1,
+            penalize_prompt_tokens=False,
+            stop_on_eos=False,
+        ),
+    )
+    assert gen_excl.generated_ids[0] == 5
+    assert gen_excl.generated_ids[1] == 6
+    assert len(set(gen_excl.generated_ids)) == len(gen_excl.generated_ids)
+
+    # With penalize_prompt_tokens=True, prompt token 5 IS penalized/blocked even on step 0!
+    gen_incl = generator.generate(
+        [1, 5, 5],
+        GenerationConfig(
+            max_new_tokens=3,
+            strategy="greedy",
+            no_repeat_ngram_size=1,
+            penalize_prompt_tokens=True,
+            stop_on_eos=False,
+        ),
+    )
+    assert gen_incl.generated_ids[0] == 6
+
+    # Check n=3 no-repeat blocking over multi-step generation never produces a repeated 3-gram
+    cfg3 = GenerationConfig(
+        max_new_tokens=12,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=40,
+        top_p=0.9,
+        repetition_penalty=1.15,
+        no_repeat_ngram_size=3,
+        seed=42,
+        stop_on_eos=False,
+    )
+    res3 = generator.generate([1, 4, 5], cfg3)
+    trigrams = [tuple(res3.generated_ids[i : i + 3]) for i in range(len(res3.generated_ids) - 2)]
+    assert len(trigrams) == len(set(trigrams))
+
+    # Fixed-seed reproducibility with both controls active
+    res3_dup = generator.generate([1, 4, 5], cfg3)
+    assert res3.generated_ids == res3_dup.generated_ids
+
+
+def test_repetition_controls_preserve_eos_and_work_with_topk_topp(gen_model: ORBITModel) -> None:
+    # Make token 2 (EOS) highest unless blocked, verify EOS stops when not previously generated
+    with torch.no_grad():
+        gen_model.lm_head.weight.zero_()
+        gen_model.final_norm.weight.fill_(1.0)
+        if hasattr(gen_model.final_norm, "bias") and gen_model.final_norm.bias is not None:
+            gen_model.final_norm.bias.fill_(1.0)
+        gen_model.lm_head.weight[2].fill_(10.0)
+
+    generator = AutoregressiveGenerator(gen_model)
+    res = generator.generate(
+        [1, 2, 2],  # even with EOS in prompt, prompt excluded by default
+        GenerationConfig(
+            max_new_tokens=8,
+            strategy="top_p",
+            top_k=10,
+            top_p=0.9,
+            repetition_penalty=1.2,
+            no_repeat_ngram_size=3,
+            seed=11,
+            stop_on_eos=True,
+        ),
+    )
+    assert res.stopped_on_eos is True
+    assert res.generated_ids == [2]
+
+
+def test_invalid_repetition_and_ngram_values_rejected() -> None:
+    for bad_pen in (0.99, 0.0, -1.5, float("nan"), float("inf"), True):
+        with pytest.raises(ValueError):
+            GenerationConfig(repetition_penalty=bad_pen)  # type: ignore[arg-type]
+        with pytest.raises(ValueError):
+            apply_repetition_penalty(torch.zeros((1, 8)), [1], repetition_penalty=bad_pen)  # type: ignore[arg-type]
+
+    for bad_ngram in (-1, 2.5, True):
+        with pytest.raises(ValueError):
+            GenerationConfig(no_repeat_ngram_size=bad_ngram)  # type: ignore[arg-type]
+        with pytest.raises(ValueError):
+            compute_blocked_ngram_tokens([1, 2], no_repeat_ngram_size=bad_ngram)  # type: ignore[arg-type]
+
+    with pytest.raises(ValueError):
+        GenerationConfig(penalize_prompt_tokens="yes")  # type: ignore[arg-type]
+
+
+@pytest.mark.parametrize(
+    "device_name",
+    ["cpu"] + (["cuda"] if torch.cuda.is_available() else []),
+)
+def test_repetition_controls_cpu_and_cuda_parity(gen_model: ORBITModel, device_name: str) -> None:
+    model = gen_model.to(torch.device(device_name))
+    generator = AutoregressiveGenerator(model)
+    cfg = GenerationConfig(
+        max_new_tokens=16,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=20,
+        top_p=0.9,
+        repetition_penalty=1.2,
+        no_repeat_ngram_size=3,
+        seed=123,
+        stop_on_eos=False,
+    )
+    r1 = generator.generate([1, 3, 4], cfg)
+    r2 = generator.generate([1, 3, 4], cfg)
+    assert r1.generated_ids == r2.generated_ids
+    assert r1.tokens_generated == 16
+    trigrams = [tuple(r1.generated_ids[i : i + 3]) for i in range(len(r1.generated_ids) - 2)]
+    assert len(trigrams) == len(set(trigrams))
