@@ -5,18 +5,27 @@ __pycache__/
 
 # Virtual environments
 .venv/
+.venv_gpu/
 venv/
 env/
 ENV/
 
 # Checkpoints and logs
 checkpoints/*.pt
+checkpoints/**/*.pt
 checkpoints/*.pth
+checkpoints/**/*.pth
 checkpoints/*.safetensors
+checkpoints/**/*.safetensors
 !checkpoints/.gitkeep
 logs/*.log
+logs/**/*.log
 logs/*.jsonl
+logs/**/*.jsonl
 !logs/.gitkeep
+
+# Local virtual environment outside standard names
+orbit_venv_gpu/
 
 # IDE / OS
 .vscode/
@@ -29,3 +38,24 @@ Thumbs.db
 *.egg-info/
 dist/
 build/
+
+# Large dataset payloads (preserve directory placeholders and templates)
+data/raw/**/*
+!data/raw/**/.gitkeep
+data/cleaned/**/*
+!data/cleaned/**/.gitkeep
+data/deduplicated/**/*
+!data/deduplicated/**/.gitkeep
+data/training/*.jsonl
+data/training/*.bin
+data/training/*.meta.json
+data/validation/*.jsonl
+data/validation/*.bin
+data/validation/*.meta.json
+data/manifests/*.sqlite*
+
+# Tokenized binary shards & large sidecars (preserve .meta.json and .gitkeep)
+data/tokenized/**/*.bin
+data/tokenized/**/*.npy
+data/tokenized/**/*.docs.jsonl
+data/hf_cache/
