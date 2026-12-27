@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import math
 import time
 from dataclasses import asdict, dataclass
 from typing import Any, Dict, List, Optional
@@ -24,18 +25,47 @@ class GenerationConfig:
     seed: Optional[int] = None
     stop_on_eos: bool = True
     truncate_prompt: bool = False
+    repetition_penalty: float = 1.0
+    no_repeat_ngram_size: int = 0
+    penalize_prompt_tokens: bool = False
 
     def __post_init__(self) -> None:
         if self.max_new_tokens <= 0:
             raise ValueError(f"max_new_tokens must be > 0, got {self.max_new_tokens}")
         if self.strategy.lower() not in VALID_STRATEGIES:
             raise ValueError(f"Invalid strategy: {self.strategy!r}")
-        if self.temperature <= 0.0:
+        if isinstance(self.temperature, bool) or not isinstance(self.temperature, (int, float)):
+            raise ValueError(f"temperature must be > 0, got {self.temperature!r}")
+        if not math.isfinite(float(self.temperature)) or float(self.temperature) <= 0.0:
             raise ValueError(f"temperature must be > 0, got {self.temperature}")
-        if self.top_k < 0:
+        if isinstance(self.top_k, bool) or not isinstance(self.top_k, int) or self.top_k < 0:
             raise ValueError(f"top_k must be >= 0, got {self.top_k}")
-        if not (0.0 < self.top_p <= 1.0):
+        if isinstance(self.top_p, bool) or not isinstance(self.top_p, (int, float)):
+            raise ValueError(f"top_p must be in (0.0, 1.0], got {self.top_p!r}")
+        if not math.isfinite(float(self.top_p)) or not (0.0 < float(self.top_p) <= 1.0):
             raise ValueError(f"top_p must be in (0.0, 1.0], got {self.top_p}")
+        if isinstance(self.repetition_penalty, bool) or not isinstance(
+            self.repetition_penalty, (int, float)
+        ):
+            raise ValueError(
+                f"repetition_penalty must be finite and >= 1.0, got {self.repetition_penalty!r}"
+            )
+        if not math.isfinite(float(self.repetition_penalty)) or float(self.repetition_penalty) < 1.0:
+            raise ValueError(
+                f"repetition_penalty must be finite and >= 1.0, got {self.repetition_penalty!r}"
+            )
+        if (
+            isinstance(self.no_repeat_ngram_size, bool)
+            or not isinstance(self.no_repeat_ngram_size, int)
+            or self.no_repeat_ngram_size < 0
+        ):
+            raise ValueError(
+                f"no_repeat_ngram_size must be an integer >= 0, got {self.no_repeat_ngram_size!r}"
+            )
+        if not isinstance(self.penalize_prompt_tokens, bool):
+            raise ValueError(
+                f"penalize_prompt_tokens must be a bool, got {self.penalize_prompt_tokens!r}"
+            )
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -118,12 +148,18 @@ class AutoregressiveGenerator:
                 model_input = seq[:, -max_ctx:]
                 logits = self.model(model_input).logits[:, -1, :]
 
+                active_history = seq[0].tolist() if cfg.penalize_prompt_tokens else generated
+
                 next_tok_tensor = sample_next_token(
                     logits=logits,
                     strategy=cfg.strategy,
                     temperature=cfg.temperature,
                     top_k=cfg.top_k,
                     top_p=cfg.top_p,
+                    repetition_penalty=cfg.repetition_penalty,
+                    penalty_history=active_history,
+                    no_repeat_ngram_size=cfg.no_repeat_ngram_size,
+                    ngram_history=active_history,
                     generator=rng,
                 )
                 next_tok = int(next_tok_tensor.item())

@@ -118,6 +118,9 @@ class ORBITInference:
         seed: Optional[int] = None,
         stop_on_eos: bool = True,
         truncate_prompt: bool = True,
+        repetition_penalty: float = 1.0,
+        no_repeat_ngram_size: int = 0,
+        penalize_prompt_tokens: bool = False,
     ) -> InferenceResponse:
         if not isinstance(prompt, str):
             raise TypeError(f"prompt must be str, got {type(prompt).__name__}")
@@ -136,6 +139,9 @@ class ORBITInference:
             seed=seed,
             stop_on_eos=stop_on_eos,
             truncate_prompt=truncate_prompt,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
+            penalize_prompt_tokens=penalize_prompt_tokens,
         )
         result = self.generator.generate(prompt_ids, config=gen_cfg)
         generated_text = self.tokenizer.decode(result.generated_ids, skip_special_tokens=True)
@@ -171,6 +177,9 @@ class ORBITInference:
         stop_on_eos: bool = True,
         truncate_prompt: bool = True,
         return_details: bool = False,
+        repetition_penalty: float = 1.0,
+        no_repeat_ngram_size: int = 0,
+        penalize_prompt_tokens: bool = False,
     ) -> str: ...
 
     def generate(
@@ -185,6 +194,9 @@ class ORBITInference:
         stop_on_eos: bool = True,
         truncate_prompt: bool = True,
         return_details: bool = False,
+        repetition_penalty: float = 1.0,
+        no_repeat_ngram_size: int = 0,
+        penalize_prompt_tokens: bool = False,
     ) -> str | InferenceResponse:
         resp = self.generate_with_metrics(
             prompt=prompt,
@@ -196,5 +208,8 @@ class ORBITInference:
             seed=seed,
             stop_on_eos=stop_on_eos,
             truncate_prompt=truncate_prompt,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
+            penalize_prompt_tokens=penalize_prompt_tokens,
         )
         return resp if return_details else resp.generated_text
