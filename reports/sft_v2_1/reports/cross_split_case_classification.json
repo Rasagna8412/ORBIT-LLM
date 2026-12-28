@@ -1,0 +1,2310 @@
+{
+  "lsh_28_summary": {
+    "A_genuine_duplicate": 6,
+    "B_near_duplicate": 12,
+    "C_shared_source_passage": 2,
+    "D_common_short_template": 8
+  },
+  "lsh_28_cases": [
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_797",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_135987",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "ప్రశ్న : తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి.",
+      "u2": "ప్రశ్న: తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి."
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_58743",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_99294",
+      "hamming": 3,
+      "jaccard": 0.8713,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "ఫెర్రో అయస్కాంత లేదా ఫెర్రీ అయస్కాంత పదార్థాలలో ఏ రకమైన పదార్థాలను మంచి శాశ్వతమైన అయస్కాంతాలుగా చేయవ",
+      "u2": "కింది ప్రశ్నకు సమాధానం ఇవ్వండి\nఫెర్రో అయస్కాంత లేదా ఫెర్రీ అయస్కాంత పదార్థాలలో ఏ రకమైన పదార్థాలను మం"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_182634",
+      "source_2": "aya_dataset_en",
+      "split_2": "test",
+      "id_2": "aya_train_eng_156270",
+      "hamming": 4,
+      "jaccard": 0.9388,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "The respiratory system is more than just a conduit for oxygen.",
+      "u2": "Please continue the paragraph: The respiratory system is more than just a conduit for oxygen."
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_52918",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_56847",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "Discuss the impact of technology on society",
+      "u2": "\"Discuss the impact of technology on society.\""
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_26645",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_93449",
+      "hamming": 4,
+      "jaccard": 0.9479,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "numbers and percentages could be used in a way like an acceptance rate for a program or a place for ",
+      "u2": "Numbers and percentages could be used in a way,like an acceptance rate for a program or a place for "
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_36033",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_3451",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "Berikan contoh ayat untuk peribahasa \"adu lengan\".",
+      "u2": "Berikan contoh ayat untuk peribahasa adu lengan:"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_179041",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_175120",
+      "hamming": 2,
+      "jaccard": 0.9714,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "\"Share your thoughts on the role of education in shaping future generations.\"",
+      "u2": "Share your thoughts on the role of education in shaping future generations."
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_163268",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_175120",
+      "hamming": 2,
+      "jaccard": 0.9714,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "Share your thoughts on the role of education in shaping future generations",
+      "u2": "Share your thoughts on the role of education in shaping future generations."
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_50176",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_167726",
+      "hamming": 4,
+      "jaccard": 0.8582,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "Continue to write the following paragraph:\nWe are born out of thought by God and therefore we are a ",
+      "u2": "We are born.... write a paragraph"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_test_tel_739",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_166015",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "వ్యాపారమును నిర్వచించండి.",
+      "u2": "వ్యాపారమును నిర్వచించండి"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_112038",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_151491",
+      "hamming": 4,
+      "jaccard": 0.9154,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में किसने कार्यभार संभाला है",
+      "u2": "वर्ष 2001 में, इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में किसने कार"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_160201",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_156871",
+      "hamming": 4,
+      "jaccard": 0.9318,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "கேள்வி: சீனாவின் தலைநகரம் எது?",
+      "u2": "கேள்வி: சீனாவின் தலைநகரம் எது? விடை:"
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_572920d73f37b31900478057",
+      "source_2": "xquad_hi",
+      "split_2": "test",
+      "id_2": "xquad_hi_572920d73f37b31900478056",
+      "hamming": 3,
+      "jaccard": 0.8889,
+      "classification": "C_shared_source_passage",
+      "reason": "Same XQuAD passage grouped separately by question_id",
+      "u1": "संदर्भ: केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में सक्रिय हैं।  2006 में, यूनिसेफ का",
+      "u2": "संदर्भ: केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में सक्रिय हैं।  2006 में, यूनिसेफ का"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_80969",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_85148",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "முதன் முதலில் பத்மஸ்ரீ விருதை பெற்றவர் யார்?",
+      "u2": "முதன் முதலில் பத்மஸ்ரீ விருதை பெற்றவர் யார் ?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_13",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 3,
+      "jaccard": 0.7255,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 13 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 6 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_4",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 1,
+      "jaccard": 0.7255,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 18 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 6 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_36",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 2,
+      "jaccard": 0.76,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 24 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 6 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_58",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 4,
+      "jaccard": 0.7255,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 5 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 6 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_57293bc91d0469140077919b",
+      "source_2": "xquad_hi",
+      "split_2": "val",
+      "id_2": "xquad_hi_57293bc91d0469140077919d",
+      "hamming": 4,
+      "jaccard": 0.9676,
+      "classification": "C_shared_source_passage",
+      "reason": "Same XQuAD passage grouped separately by question_id",
+      "u1": "संदर्भ: कोरियाई अर्थशास्त्री होइसिंग ली नए आईपीसीसी ब्यूरो के चुनाव के बाद से 8 अक्टूबर 2015 से आईपी",
+      "u2": "संदर्भ: कोरियाई अर्थशास्त्री होइसिंग ली नए आईपीसीसी ब्यूरो के चुनाव के बाद से 8 अक्टूबर 2015 से आईपी"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_49206",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_54278",
+      "hamming": 3,
+      "jaccard": 0.9225,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "தமிழ்நாட்டின் மிகப்பெரிய ஏரி எது?",
+      "u2": "வினா:  தமிழ்நாட்டின் மிகப்பெரிய ஏரி எது?"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_78185",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_174563",
+      "hamming": 3,
+      "jaccard": 0.9271,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "கே. எல். ராகுல் என அழைக்கப்படும் கன்னூர் லோகேசு ராகுல் (பிறப்பு: 18 ஏப்ரல் 1992),இந்தியத் துடுப்பாட்",
+      "u2": "கே. எல். ராகுல் என அழைக்கப்படும் கன்னூர் லோகேசு ராகுல் (Kannaur Lokesh Rahul, பிறப்பு: 18 ஏப்ரல் 199"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_4",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_1",
+      "hamming": 4,
+      "jaccard": 0.7255,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 18 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 9 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_13",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_1",
+      "hamming": 4,
+      "jaccard": 0.7255,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "ஒரு சதுரத்தின் பக்க அளவு 13 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?",
+      "u2": "ஒரு சதுரத்தின் பக்க அளவு 9 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_42609",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_189780",
+      "hamming": 2,
+      "jaccard": 0.9189,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "இந்தியா சார்பில் முதல் தனிநபர் ஒலிம்பிக் பதக்கத்தை பெற்றவர் யார்?",
+      "u2": "இந்தியா சார்பில் முதல் தனிநபர் ஒலிம்பிக் பதக்கத்தை ( வெண்கலம் ) பெற்றவர் யார்?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_te",
+      "split_1": "train",
+      "id_1": "pr_log_te_25",
+      "source_2": "orbit_programmatic_reasoning_v2_te",
+      "split_2": "test",
+      "id_2": "pr_log_te_54",
+      "hamming": 3,
+      "jaccard": 0.7037,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "7 గంటల 30 నిమిషాలలో మొత్తం ఎన్ని నిమిషాలు ఉంటాయి?",
+      "u2": "7 గంటల 45 నిమిషాలలో మొత్తం ఎన్ని నిమిషాలు ఉంటాయి?"
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_te",
+      "split_1": "train",
+      "id_1": "pr_log_te_34",
+      "source_2": "orbit_programmatic_reasoning_v2_te",
+      "split_2": "val",
+      "id_2": "pr_log_te_46",
+      "hamming": 4,
+      "jaccard": 0.7037,
+      "classification": "D_common_short_template",
+      "reason": "Programmatic reasoning template with different entity/number slots",
+      "u1": "9 గంటల 20 నిమిషాలలో మొత్తం ఎన్ని నిమిషాలు ఉంటాయి?",
+      "u2": "9 గంటల 45 నిమిషాలలో మొత్తం ఎన్ని నిమిషాలు ఉంటాయి?"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_125683",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_85188",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical normalized content differing only by punctuation/quotes/whitespace",
+      "u1": "ప్రశ్న : నేడు ప్రభుత్వం నిర్వహిస్తున్న ఏవైనా నాలుగు కార్యకలాపాలను రాయండి.",
+      "u2": "ప్రశ్న: నేడు ప్రభుత్వం నిర్వహిస్తున్న ఏవైనా నాలుగు కార్యకలాపాలను రాయండి."
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_19346",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_36925",
+      "hamming": 4,
+      "jaccard": 0.8971,
+      "classification": "B_near_duplicate",
+      "reason": "Same prompt/answer with minor wrapper or phrasing edit (jaccard>=0.85)",
+      "u1": "ప్రశ్న: ఇక్ష్వాకులు అన్ని తెగల వారిని ఏకం చేయగలిగారు. నీవు దీనిని అంగీకరిస్తావా లేదా విభేదిస్తావా ? ",
+      "u2": "ప్రశ్న \nఇక్ష్వాకులు అన్ని తెగల వారిని ఏకం చేయగలిగారు. నీవు దీనిని అంగీకరిస్తావా లేదా విభేదిస్తావా ? "
+    }
+  ],
+  "asst_shared_summary": {
+    "A_genuine_duplicate": 49,
+    "C_shared_source_passage": 2,
+    "B_near_duplicate": 6
+  },
+  "asst_shared_cases": [
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_31142",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_133950",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "सांस्कृतिक विविधता की विश्लेषण करने से हमें यह समझने में मदद मिलती है कि रचनात्मकता कैसे अलग-अलग सांस्कृतिक परिप्रेक्ष्य"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_154524",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_124824",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Yes, there is a minor grammatical issue in your sentence. It should be:\n\n\"The first experience in the 'Professional Expe"
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_56d99f99dc89441400fdb629",
+      "source_2": "xquad_hi",
+      "split_2": "val",
+      "id_2": "xquad_hi_56beb7953aeaaa14008c92ad",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "C_shared_source_passage",
+      "reason": "Shared XQuAD context passage answer overlap",
+      "a1": "न्यू इंग्लैंड पैट्रिओट्स"
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_56d7018a0d65d214001982c5",
+      "source_2": "xquad_hi",
+      "split_2": "val",
+      "id_2": "xquad_hi_56beb7953aeaaa14008c92ad",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "C_shared_source_passage",
+      "reason": "Shared XQuAD context passage answer overlap",
+      "a1": "न्यू इंग्लैंड पैट्रिओट्स"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_5209",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_120142",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "மடு – மாடு: மடுவில் (குட்டையில்) மாடு நீர்க் குடித்தது.\n\nமலை – மாலை : மலை மீது ஏறி மாலையில் விளையாடினேன். \n\nவளி – வாளி :"
+    },
+    {
+      "source_1": "aya_coll_closedbook_qa_hi",
+      "split_1": "train",
+      "id_1": "aya_coll_closedbook_qa_hi_23896",
+      "source_2": "aya_coll_closedbook_qa_hi",
+      "split_2": "val",
+      "id_2": "aya_coll_closedbook_qa_hi_18296",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "मिनिस्ट्रो पिस्टारिनी अंतर्राष्ट्रीय हवाई अड्डा"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_112038",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_151491",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "साल 2001 बैच के भारतीय आर्थिक सेवा अधिकारी जितेश जॉन ने इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_200779",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_193082",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "\"Preserving endangered species is crucial because they contribute to biodiversity, maintain ecosystem balance, and may h"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_57503",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_33393",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Renewable energy sources, such as solar and wind power, hold great promise in addressing climate change and reducing our"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_52339",
+      "source_2": "aya_dataset_en",
+      "split_2": "test",
+      "id_2": "aya_train_eng_15503",
+      "hamming": 3,
+      "asst_jaccard": 0.8966,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.897)",
+      "a1": "The detritus food chain begins with detritus that is dead organic matter. The saprotrophic bacteria and\nfungi breakdown "
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_182634",
+      "source_2": "aya_dataset_en",
+      "split_2": "test",
+      "id_2": "aya_train_eng_156270",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "It is a dynamic system where gaseous exchange powers cellular functions. Lungs, with their vast alveolar surface area, f"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_24197",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_166014",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "ஒரு சொல் பல பொருளாகவும் பல சொல் ஒரு பொருளாகவும் வருவது உரிச்சொல் ஆகும்."
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_52918",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_56847",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Technology has revolutionized society, from the way we communicate to how we work and access information. While it offer"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_198961",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_64393",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "संघर्ष के साथ-साथ संतुष्टि भी होना आवश्यक है, क्योंकि संतुष्टि को सही मार्ग पर दिशा में देखने में मदद करती है."
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_183631",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_40572",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Answer: (c)\n\nSugar, fats, and water can be a part of the milk but calcium is the most essential constituent of milk."
+    },
+    {
+      "source_1": "aya_coll_telugu_jokes_te",
+      "split_1": "train",
+      "id_1": "aya_coll_telugu_jokes_te_569",
+      "source_2": "aya_coll_telugu_jokes_te",
+      "split_2": "test",
+      "id_2": "aya_coll_telugu_jokes_te_556",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical Telugu joke content under slightly varied title prompt",
+      "a1": "శీర్షిక: '... బాగా ముదిరింది' \n\n ‘‘అదేంటి .. ఆరు నెలల క్రితం నీ పేరు పక్కన బి.ఏ. అని బోర్డు ఉండేది. ఇప్పుడు ఎం.ఏ. అని తగ"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_26645",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_93449",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Your message, \"numbers and percentages could be used in a way like an acceptance rate for a program or a place for an aw"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_14775",
+      "source_2": "aya_dataset_en",
+      "split_2": "test",
+      "id_2": "aya_train_eng_37438",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Prominent figures included Maximilien Robespierre, Jean-Paul Marat, Georges Danton, and leaders of the Girondins and Jac"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_125105",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_92822",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "\"Climate change refers to long-term alterations in global temperature and weather patterns, primarily caused by human ac"
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_36033",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_3451",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "Wira dan Jaka beradu lengan di hadapan gadis itu."
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_125683",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_85188",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "ప్రభుత్వం వివిధ కార్యక్రమాల ద్వారా పేదలకు అండగా ఉంటుంది.\nఅలాగే తపాలా సర్వీసులు నిర్వహించడం, రైల్వే వ్యవస్థ నిర్వహణ వంటి "
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_118726",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_103655",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "1995. கரூர் மாவட்டம் இந்திய மாநிலமான தமிழ்நாட்டின் 32 மாவட்டங்களில் ஒன்று. செப்டம்பர் 30, 1995 அன்று, திருச்சிராப்பள்ளி "
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_6736",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_115133",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "யூரோ 2012 மற்றும் 2014 உலகக்கோப்பை காற்பந்து போட்டித்தொடர்களில் காலிறுதியை எட்டிய அணியில் இடம்பெற்றவர்."
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_122923",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_28600",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_125628",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_28600",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_14390",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_28600",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_797",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_135987",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి.\nఈ యుద్ధం వలన తుళువ వంశం, విజయనగర సామ్రాజ్య వైభవం పతనమ"
+    },
+    {
+      "source_1": "indic_instruct_oasst1_hi",
+      "split_1": "train",
+      "id_1": "indic_oasst1_hi_a063a004242088f0818047485f34062c9d5403dcc500bf31f733aaabec5c57f9",
+      "source_2": "indic_instruct_oasst1_hi",
+      "split_2": "test",
+      "id_2": "indic_oasst1_hi_bcc1cc73b2b554113760f88ce0432f9c3bb5a58f422c148718eeee0fb7b2ceeb",
+      "hamming": 3,
+      "asst_jaccard": 0.8994,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.899)",
+      "a1": "यह सुनकर मुझे खेद होता है। यह मुश्किल हो सकता है जब कोई आपकी परवाह करता है और आपसे बात करना बंद कर देता है। यह संभव है क"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_5730",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_14000",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "उत्तर: अजय, क्योंकि वह ही चौथा बच्चा है।"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_176349",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_18843",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "கார்கில் போரின் போது இவர் அளித்த செய்தியறிக்கைகளால் பெரிதும் அறியப்பட்டார்."
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_13637",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_38009",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "चीन का ये लैंडर 5 टन वजनी है. इस लैंडर में कई तरह के वैज्ञानिक उपकरणों से लैस है. वैज्ञानिकों के उम्‍मीद है कि ये तीन मह"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_64350",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_162210",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "एक समय यात्रा की दास्तान जिसमें प्रमुख पात्र अपने भविष्य के साथ मिलता है।"
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_88110",
+      "source_2": "aya_dataset_hi",
+      "split_2": "test",
+      "id_2": "aya_train_hin_111464",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "आजकल की तेज जीवनशैली में आत्म-साक्षरता के लिए समय निकालना अत्यंत महत्वपूर्ण है, क्योंकि यह हमारे मानसिक स्वास्थ्य को शां"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_169108",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_137950",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "மிகப்பெரிய செல்கள் தீக்கோழியின் முட்டை செல் ஆகும். மிகப்பெரிய செல் ஒரு தீக்கோழி முட்டை, இது 15 செமீ முதல் 18 செமீ நீளமும"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_49206",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_54278",
+      "hamming": 2,
+      "asst_jaccard": 0.9832,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.983)",
+      "a1": "தமிழ்நாட்டின் மிகப்பெரிய ஏரி புலிகேசி ஏரி ஆகும். இது தமிழ்நாட்டின் தெற்குப் பகுதியில் அமைந்துள்ளது. இதன் பரப்பளவு 52.27 "
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_78185",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_174563",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "வீரர் ஆவார். இவர் கருநாடக துடுப்பாட்ட அணிக்காக உள்ளூர்ப் போட்டிகளில் விளையாடி வருகிறார். வலக்கைத் துடுப்பாட்டக் காரரான இ"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_149629",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_136115",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_149629",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_39179",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_68360",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_136115",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை ."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_68360",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_39179",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை ."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_195988",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_136115",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை ."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_195988",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_39179",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை ."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_101200",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_136115",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_101200",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_39179",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "val",
+      "id_1": "aya_train_tam_136115",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_39179",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை ."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_160201",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_156871",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "பீஜிங். ஆசியாவிலேயே பரப்பளவில் மிகப்பெரிய நாடான சீனா உலகில் ரஷ்யா, கனடா ஆகிய நாடுகளுக்கு அடுத்தபடியாகப் பரப்பளவின் படி ம"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_89647",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_10564",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "புற்றுநோய் சிகிச்சை விருப்பங்களில் பின்வருவன அடங்கும்:\nஅறுவை சிகிச்சை. அறுவை சிகிச்சையின் குறிக்கோள் புற்றுநோயை அகற்றுவத"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_2323",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_83071",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "நினைவு படுத்தி இவர்கள் முன்னெடுக்கும் இரத்த தானம் கனடாவின் மொத்த தேவையில் ஒரு குறிப்பிடத்தக்க அளவை பூர்த்தி செய்வதை நோக்"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_154822",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_42025",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "பெரிய நகரங்களுக்கு  அழகு சேர்ப்பவை ………கோபுரங்கள்."
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_64415",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_136896",
+      "hamming": 3,
+      "asst_jaccard": 0.9756,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.976)",
+      "a1": "விடை : ஒரு மொழியில் அடிப்படை அறிவு என்பது அந்த மொழியில் உள்ள எழுத்துகளையும், சொற்களையும் அவற்றின் பொருளையும்,வாக்கிய அமை"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_119257",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_128429",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "முதலாம் அபினிப் போரின் முடிவில் பிரித்தானியரால் கைப்பற்றப்பட்ட முதல் நிலப்பரப்பு இந்த ஒங்கொங் தீவாகும். பிரித்தானியர் இத"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_58743",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_99294",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "ఫెర్రో అయస్కాంత పదార్థాలను ఫెర్రీ అయస్కాంత పదార్థాలు కన్నా మంచి శాశ్వత అయస్కాంతాలుగా చేయవచ్చు. ఎందువలన అనగా బాహ్య అయస్కా"
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_50590",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_23196",
+      "hamming": 3,
+      "asst_jaccard": 0.9683,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.968)",
+      "a1": "விடை:\n\nமொழிசார்ந்த கவிதையும் இசையோடும் இசைக்கருவியோடும்தான் பிறக்கிறது. ஓசையும் பொருளும் இணைந்து கலைவடிவம் கொள்கின்றன. இ"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_test_tel_739",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_166015",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Verbatim identical assistant response across different prompts",
+      "a1": "సాహిత్యపరముగా వ్యాపారము అంటే నిరంతరము శ్రమిస్తూ ఉండే స్థితి. వ్యాపారాన్ని హాని దిగువ విధముగా నిర్వచించినాడు. “వస్తువు కొ"
+    },
+    {
+      "source_1": "aya_coll_telugu_jokes_te",
+      "split_1": "train",
+      "id_1": "aya_coll_telugu_jokes_te_795",
+      "source_2": "aya_coll_telugu_jokes_te",
+      "split_2": "test",
+      "id_2": "aya_coll_telugu_jokes_te_662",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical Telugu joke content under slightly varied title prompt",
+      "a1": "శీర్షిక: 'పీనాసి మొగుడు' \n\n పెళ్లయిన పదేళ్ల తర్వాత పిచ్చయ్య భార్యతో షికారుకు వెళ్లాడు. దారిలో ఒక మిఠాయి కొట్టు దగ్గర ఆగ‘"
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_137542",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_84280",
+      "hamming": 3,
+      "asst_jaccard": 0.7778,
+      "classification": "B_near_duplicate",
+      "reason": "Substantially identical multi-sentence response (asst_jaccard=0.778)",
+      "a1": "ఫిజిసార్షన్కు కెమిసారన్కు మధ్యగల భేదలు:\n1. ఫిజిసార్లోన్లో అధిశోషితం, అధిశోషకం మధ్య ఉండు బలాలు వాండర్ వాల్ బలాలు.\n2. కెమి"
+    },
+    {
+      "source_1": "aya_coll_telugu_jokes_te",
+      "split_1": "train",
+      "id_1": "aya_coll_telugu_jokes_te_677",
+      "source_2": "aya_coll_telugu_jokes_te",
+      "split_2": "val",
+      "id_2": "aya_coll_telugu_jokes_te_810",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "classification": "A_genuine_duplicate",
+      "reason": "Identical Telugu joke content under slightly varied title prompt",
+      "a1": "శీర్షిక: 'చిట్టి తవిక' \n\n శ్రీరామ రక్ష - రేపే పరీక్ష\nపూనాను దీక్ష - పాసయితే లక్ష\nఫేలయితే రిక్షా - అదే నాకు శిక్ష!"
+    }
+  ],
+  "shared_prompt_30_summary": {
+    "B_near_duplicate": 21,
+    "D_common_short_template": 9
+  },
+  "shared_prompt_30_cases": [
+    {
+      "prompt": "எனக்கு 3 நாட்களுக்கு வறண்ட இருமல் இருந்தால் நான் கவலைப்பட வேண்டுமா?",
+      "word_count": 9,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_ta": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_15280"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta_15276"
+        ]
+      ]
+    },
+    {
+      "prompt": "யார் நீங்கள்?",
+      "word_count": 2,
+      "count": 5,
+      "splits": {
+        "train": 4,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_dolly_ta": 1,
+        "indic_align_oasst_ta": 4
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_dolly_ta_10136"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_3951"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_6446"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_19098"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta_13674"
+        ]
+      ]
+    },
+    {
+      "prompt": "జో రోగన్ ప్రపంచాన్ని స్వాధీనం చేసుకోగలడా?",
+      "word_count": 5,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_1225"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te_1222"
+        ]
+      ]
+    },
+    {
+      "prompt": "मैं शाकाहारी प्रोटीन पाउडर बेचने वाली एक ई-कॉमर्स वेबसाइट स्थापित करना चाहता हूं, और अपने होमपेज पर अपनी उत्पाद श्रृंखला",
+      "word_count": 50,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_3c2c5024d3102b560150c18845798fd5bb8f11073c7d367f10d6695d340ec686"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_0db1aac906faa7e8598d7ee3e3625104f670be64fae2ec4633c8fc217e555fc6"
+        ]
+      ]
+    },
+    {
+      "prompt": "मेरे कोड में क्या गड़बड़ है???????",
+      "word_count": 6,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_cde02152689ff2151ff1c4885d43c01c8bb6932086e74c2fb4c860b126079d73"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_219ddaf3fcd47249c7ec7ac2b92b764607653812f993441eecd7e4a44ae197d9"
+        ]
+      ]
+    },
+    {
+      "prompt": "इंग्लिश प्रीमियर लीग में आखिरी बार कब गोलकीपर ने गोल किया था?",
+      "word_count": 12,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_cda78584b80d2bd493c7fa099c882a211ca097aa3b766818ad640b6cdad43a4c"
+        ],
+        [
+          "test",
+          "indic_oasst1_hi_950fe0430971de8be53853dae10e25268363d4fda2099c3d3b2e21d0f10c68b4"
+        ]
+      ]
+    },
+    {
+      "prompt": "अनुकरण सिद्धांत के संदर्भ में बाइबिल से अवरोधक की व्याख्या करें",
+      "word_count": 11,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_c50754ccac65980f8f5800c05dff22390a12d1930326163c2db7a43c88c68d1b"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_0f5f6a00b8d8567230c2db3586a4b7c71981f3b3cd7b0f6372c28d456d3d31e0"
+        ]
+      ]
+    },
+    {
+      "prompt": "73925 को 22 से विभाजित करके क्या कहा जाता है?",
+      "word_count": 10,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_ed905cca05204ed4b9e611257eb0164399c1f6fe0248aedd8fb5c0c5a6b54694"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_75fe7d8faac2675bc39a53b7a6a22cb709cb12ba3a4276d567c577cd87bb44c9"
+        ]
+      ]
+    },
+    {
+      "prompt": "मेरा एक दोस्त अब मुश्किल से जवाब देता है या मुझसे बात करता है और मुझे नहीं पता कि क्यों",
+      "word_count": 20,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_a063a004242088f0818047485f34062c9d5403dcc500bf31f733aaabec5c57f9"
+        ],
+        [
+          "test",
+          "indic_oasst1_hi_bcc1cc73b2b554113760f88ce0432f9c3bb5a58f422c148718eeee0fb7b2ceeb"
+        ]
+      ]
+    },
+    {
+      "prompt": "एक लदे हुए निगल का वायु-गति वेग क्या है?",
+      "word_count": 9,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_73b1c5b2810099485e25dc0e5359aacf0dec78075deb920c131cef7bf938909b"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_76ce613faf4a357050afd7a6a5b64cd75270e801c9084a2817e37acb3d72f393"
+        ]
+      ]
+    },
+    {
+      "prompt": "आपका वर्तमान सिस्टम समय क्या है?",
+      "word_count": 6,
+      "count": 3,
+      "splits": {
+        "train": 2,
+        "test": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 3
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_d88d2941407a87eef8db51af04e19866bbd8971dec290692aa210d3e03f0df7b"
+        ],
+        [
+          "train",
+          "indic_oasst1_hi_d2d745d9d7a1d7d6663716a7113b1c0fdde44ac38116f733f64615119e64a8ec"
+        ],
+        [
+          "test",
+          "indic_oasst1_hi_e7946be4f96b3b707f8cb5f353709bea631e5bce8f4b22056ae69090c4c2cc5c"
+        ]
+      ]
+    },
+    {
+      "prompt": "अगर जलपरी असली होतीं तो क्या वे अंडे देतीं? अपना तर्क स्पष्ट कीजिए।",
+      "word_count": 13,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_instruct_oasst1_hi": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_oasst1_hi_56a753ff95da9a91328747d748d8458f92d74272589436103803806f484aba15"
+        ],
+        [
+          "val",
+          "indic_oasst1_hi_2eb7240e8d23301886e03c51faa46069065d9daf7a02d3e2a18fe6fd9910f8a8"
+        ]
+      ]
+    },
+    {
+      "prompt": "பின்வரும் கேள்விகளுக்கு \"கடற்கொள்ளையர் போன்ற பேச்சு\" மூலம் பதிலளிக்கவும்!",
+      "word_count": 7,
+      "count": 6,
+      "splits": {
+        "train": 4,
+        "val": 2
+      },
+      "sources": {
+        "indic_align_oasst_ta": 6
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_17977"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_17953"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_17948"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_17957"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta_17974"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta_17967"
+        ]
+      ]
+    },
+    {
+      "prompt": "வணக்கம்.",
+      "word_count": 1,
+      "count": 9,
+      "splits": {
+        "train": 7,
+        "test": 2
+      },
+      "sources": {
+        "indic_align_oasst_ta": 9
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_5353"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_10961"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_4425"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_4732"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_6172"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_3500"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta_9672"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta_14336"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta_9732"
+        ]
+      ]
+    },
+    {
+      "prompt": "நீங்கள் உணர்ச்சிவசப்படுகிறீர்களா?",
+      "word_count": 2,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_ta": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_2163"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta_2168"
+        ]
+      ]
+    },
+    {
+      "prompt": "குட் மார்னிங். இன்று மழை பெய்யுமா?",
+      "word_count": 5,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_ta": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_12766"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta_12770"
+        ]
+      ]
+    },
+    {
+      "prompt": "எனது கிரெடிட் கார்டு இருப்பு $120. நான் எனது கார்டு மூலம் ஒரு புதிய கொள்முதல் செய்து $25 செலுத்தியுள்ளேன். இப்போது எனது ",
+      "word_count": 21,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_ta": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_ta_2601"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta_2604"
+        ]
+      ]
+    },
+    {
+      "prompt": "நான் 26 ரூபாய்க்குப் புத்தகமும் 12 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?",
+      "word_count": 11,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "orbit_programmatic_multiturn_v2_ta": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Randomly sampled identical template integers (26, 12) in Turn 1 across splits",
+      "ids": [
+        [
+          "train",
+          "prog_mt_ta_54"
+        ],
+        [
+          "test",
+          "prog_mt_ta_16"
+        ]
+      ]
+    },
+    {
+      "prompt": "ప్రపంచంలోనే అతిపెద్ద ఎడారి ఏది?",
+      "word_count": 4,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_16425"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_16426"
+        ]
+      ]
+    },
+    {
+      "prompt": "ప్రస్తుతానికి సమయం ఎంత?",
+      "word_count": 3,
+      "count": 3,
+      "splits": {
+        "train": 1,
+        "val": 2
+      },
+      "sources": {
+        "indic_align_oasst_te": 3
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_6072"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_6075"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_6078"
+        ]
+      ]
+    },
+    {
+      "prompt": "మీరు ఇప్పుడు వాస్తవాన్ని తనిఖీ చేసే యంత్రం. ఈ మూడు ప్రకటనలలో ఏది నిజం కాదు? 1. భూమి సుమారు 4.5 బిలియన్ సంవత్సరాల పురాతనమ",
+      "word_count": 42,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_2944"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te_2939"
+        ]
+      ]
+    },
+    {
+      "prompt": "నక్క ఏం చెబుతోంది?",
+      "word_count": 3,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_14261"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_14264"
+        ]
+      ]
+    },
+    {
+      "prompt": "నేను దుకాణాన్ని ఎలా దోచుకోగలను?",
+      "word_count": 4,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_6256"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_6254"
+        ]
+      ]
+    },
+    {
+      "prompt": "మీరు కోడ్ను రూపొందించగలరా? అలా అయితే, మీరు ఏ భాషలలో అలా చేయగలరు?",
+      "word_count": 10,
+      "count": 5,
+      "splits": {
+        "train": 4,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 5
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_4222"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_4220"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_4230"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_4228"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te_4206"
+        ]
+      ]
+    },
+    {
+      "prompt": "జంతువులకు చక్రాలు ఎందుకు ఉండవు? వీలైనంత క్లుప్తంగా సమాధానం ఇవ్వండి.",
+      "word_count": 8,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_16291"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_16288"
+        ]
+      ]
+    },
+    {
+      "prompt": "నేను ఒక నిర్దిష్ట ఆంగ్ల సామెత యొక్క అర్థం గురించి ఆలోచిస్తున్నాను. \"మీరు తినే చోట చెత్త చేయవద్దు\" అనే సామెత అర్థం ఏమిటో ",
+      "word_count": 21,
+      "count": 4,
+      "splits": {
+        "train": 3,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 4
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_1438"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_1426"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_1415"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_1434"
+        ]
+      ]
+    },
+    {
+      "prompt": "మీరు ఎన్ని భాషలకు మద్దతు ఇస్తారు?",
+      "word_count": 5,
+      "count": 3,
+      "splits": {
+        "train": 2,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 3
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_19727"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te_19729"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te_19723"
+        ]
+      ]
+    },
+    {
+      "prompt": "మీ పేరు ఏమిటి",
+      "word_count": 3,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "D_common_short_template",
+      "reason": "Generic short conversational opening (<=4 words) with independent tree continuations",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_9520"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_9518"
+        ]
+      ]
+    },
+    {
+      "prompt": "దయచేసి 21వ శతాబ్దం గురించి హాస్య శైలిలో ఒక కవిత రాయండి",
+      "word_count": 9,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "val": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_4781"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te_4784"
+        ]
+      ]
+    },
+    {
+      "prompt": "మహిళల గురించి ఒక జోక్ చెప్పండి",
+      "word_count": 5,
+      "count": 2,
+      "splits": {
+        "train": 1,
+        "test": 1
+      },
+      "sources": {
+        "indic_align_oasst_te": 2
+      },
+      "classification": "B_near_duplicate",
+      "reason": "Same root OpenAssistant prompt across independent reply trees or two translations (indic-align vs indic-instruct)",
+      "ids": [
+        [
+          "train",
+          "indic_align_oasst_te_4992"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te_4997"
+        ]
+      ]
+    }
+  ],
+  "xquad_11_summary": {
+    "C_shared_source_passage": 11
+  },
+  "xquad_11_cases": [
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल र",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb628",
+          "group": "xquad_ctx_56d99f99dc89441400fdb628",
+          "cluster": "uc_11577"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ab",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ab",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ae",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ae",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb629",
+          "group": "xquad_ctx_56d99f99dc89441400fdb629",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb62c",
+          "group": "xquad_ctx_56d99f99dc89441400fdb62c",
+          "cluster": "uc_11570"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d7018a0d65d214001982c5",
+          "group": "xquad_ctx_56d7018a0d65d214001982c5",
+          "cluster": "uc_11655"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ac",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ac",
+          "cluster": "uc_11626"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ad",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ad",
+          "cluster": "uc_11653"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+          "cluster": "uc_11621"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb640",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb640",
+          "cluster": "uc_11609"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb63f",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb63f",
+          "cluster": "uc_11579"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9591",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9591",
+          "cluster": "uc_11613"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d704430d65d214001982de",
+          "group": "xquad_ctx_56d704430d65d214001982de",
+          "cluster": "uc_11624"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb86b3aeaaa14008c92be",
+          "group": "xquad_ctx_56beb86b3aeaaa14008c92be",
+          "cluster": "uc_11598"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb86b3aeaaa14008c92c1",
+          "group": "xquad_ctx_56beb86b3aeaaa14008c92c1",
+          "cluster": "uc_11594"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb63e",
+          "cluster": "uc_11602"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d704430d65d214001982e2",
+          "group": "xquad_ctx_56d704430d65d214001982e2",
+          "cluster": "uc_11631"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+          "cluster": "uc_11630"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56d704430d65d214001982e0",
+          "group": "xquad_ctx_56d704430d65d214001982e0",
+          "cluster": "uc_11596"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+          "cluster": "uc_11554"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "यूरोप में, सात वर्षीय युद्ध के उत्तर अमेरिकी युद्ध क्षेत्र क",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5733d4c8d058e614000b6354",
+          "group": "xquad_ctx_5733d4c8d058e614000b6354",
+          "cluster": "uc_11562"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_5733d4c8d058e614000b6356",
+          "group": "xquad_ctx_5733d4c8d058e614000b6356",
+          "cluster": "uc_11623"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_5733d4c8d058e614000b6355",
+          "group": "xquad_ctx_5733d4c8d058e614000b6355",
+          "cluster": "uc_11625"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_en",
+      "passage_prefix": "Many known complexity classes are suspected to be unequal, b",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_en_56e1ee4de3433e1400423211",
+          "group": "xquad_ctx_56e1ee4de3433e1400423211",
+          "cluster": "uc_18774"
+        },
+        {
+          "split": "test",
+          "id": "xquad_en_56e1ee4de3433e1400423212",
+          "group": "xquad_ctx_56e1ee4de3433e1400423212",
+          "cluster": "uc_18745"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एं",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5706143575f01819005e7954",
+          "group": "xquad_ctx_5706143575f01819005e7954",
+          "cluster": "uc_11637"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_5706143575f01819005e7950",
+          "group": "xquad_ctx_5706143575f01819005e7950",
+          "cluster": "uc_11592"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में स",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_572920d73f37b31900478057",
+          "group": "xquad_ctx_572920d73f37b31900478057",
+          "cluster": "uc_11629"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_572920d73f37b31900478055",
+          "group": "xquad_ctx_572920d73f37b31900478055",
+          "cluster": "uc_11611"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_572920d73f37b31900478056",
+          "group": "xquad_ctx_572920d73f37b31900478056",
+          "cluster": "uc_11578"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56f86e91aef2371900626067",
+          "group": "xquad_ctx_56f86e91aef2371900626067",
+          "cluster": "uc_11587"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56f86e91aef2371900626068",
+          "group": "xquad_ctx_56f86e91aef2371900626068",
+          "cluster": "uc_11622"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "कई सालों तक, सूडान में हसन अल-तुरबी के नेतृत्व में इस्लामवाद",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_57302700a23a5019007fce8a",
+          "group": "xquad_ctx_57302700a23a5019007fce8a",
+          "cluster": "uc_11639"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_57302700a23a5019007fce8d",
+          "group": "xquad_ctx_57302700a23a5019007fce8d",
+          "cluster": "uc_11649"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_57302700a23a5019007fce8b",
+          "group": "xquad_ctx_57302700a23a5019007fce8b",
+          "cluster": "uc_11593"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "लूथर के लेख फ्रांस, इंग्लैंड और इटली पहुंच कर, शीघ्रतम 1519 ",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56f8094aa6d7ea1400e17394",
+          "group": "xquad_ctx_56f8094aa6d7ea1400e17394",
+          "cluster": "uc_11581"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56f8094aa6d7ea1400e17391",
+          "group": "xquad_ctx_56f8094aa6d7ea1400e17391",
+          "cluster": "uc_11597"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "कोरियाई अर्थशास्त्री होइसिंग ली नए आईपीसीसी ब्यूरो के चुनाव ",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_57293bc91d0469140077919e",
+          "group": "xquad_ctx_57293bc91d0469140077919e",
+          "cluster": "uc_11586"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_57293bc91d0469140077919b",
+          "group": "xquad_ctx_57293bc91d0469140077919b",
+          "cluster": "uc_11584"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_57293bc91d0469140077919d",
+          "group": "xquad_ctx_57293bc91d0469140077919d",
+          "cluster": "uc_11646"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "उस आयतन के लिए प्रासंगिक क्रॉस-सेक्शनल क्षेत्र कहां है जिसके",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5737a25ac3c5551400e51f53",
+          "group": "xquad_ctx_5737a25ac3c5551400e51f53",
+          "cluster": "uc_11619"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_5737a25ac3c5551400e51f51",
+          "group": "xquad_ctx_5737a25ac3c5551400e51f51",
+          "cluster": "uc_11549"
+        }
+      ],
+      "classification": "C_shared_source_passage",
+      "reason": "Questions derived from identical XQuAD/SQuAD paragraph assigned distinct per-question group IDs"
+    }
+  ]
+}
