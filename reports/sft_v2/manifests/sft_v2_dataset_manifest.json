@@ -1,0 +1,82 @@
+{
+  "phase": "phase32_sft_v2",
+  "seed": 42,
+  "elapsed_sec": 415.75,
+  "global_near_dedup_dropped": 27,
+  "split_meta": {
+    "total_records": 19170,
+    "total_clusters": 18395,
+    "max_cluster_size": 6,
+    "multi_lang_clusters": 586,
+    "split_counts": {
+      "train": 17252,
+      "val": 959,
+      "test": 959
+    },
+    "val_by_lang": {
+      "en": 244,
+      "hi": 220,
+      "ta": 245,
+      "te": 250
+    },
+    "test_by_lang": {
+      "en": 244,
+      "hi": 220,
+      "ta": 245,
+      "te": 250
+    }
+  },
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\train.jsonl",
+      "count": 17252,
+      "sha256": "695f3551f8c22b6d648a319c891d9294f2d7f186e751700ffd03530b235382e7",
+      "by_language": {
+        "hi": 3957,
+        "en": 4388,
+        "ta": 4407,
+        "te": 4500
+      },
+      "supervised_tokens_by_language": {
+        "en": 345230,
+        "hi": 287295,
+        "ta": 340857,
+        "te": 334379
+      }
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\val.jsonl",
+      "count": 959,
+      "sha256": "351cd552c4155ef98a4f7c3c2cff3c85d3ba714215c8045b15eae239674f93b7",
+      "by_language": {
+        "en": 244,
+        "hi": 220,
+        "ta": 245,
+        "te": 250
+      },
+      "supervised_tokens_by_language": {
+        "en": 18714,
+        "hi": 15713,
+        "ta": 16703,
+        "te": 18517
+      }
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\test.jsonl",
+      "count": 959,
+      "sha256": "fa2a8092f2d3381dfd5da05ef322bc889d327100d77e2dc41a31d23cb6a30fc6",
+      "by_language": {
+        "en": 244,
+        "hi": 220,
+        "ta": 245,
+        "te": 250
+      },
+      "supervised_tokens_by_language": {
+        "en": 17930,
+        "hi": 14678,
+        "ta": 19066,
+        "te": 18231
+      }
+    }
+  }
+}
