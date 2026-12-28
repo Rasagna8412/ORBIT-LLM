@@ -1,0 +1,136 @@
+{
+  "hardware": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "python_version": "3.14.3",
+    "pytorch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "torch_cuda_version": "12.6",
+    "cudnn_version": 91002,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mb": 6143.5,
+    "gpu_free_memory_mb": 5153.0,
+    "gpu_compute_capability": "8.6",
+    "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_physical_cores": 4,
+    "cpu_logical_cores": 8,
+    "ram_total_gb": 23.69,
+    "ram_available_gb": 4.38,
+    "recommended_device": "cuda",
+    "amp_bf16_supported": true,
+    "amp_fp16_supported": true,
+    "nvidia_smi_detected_gpu": null,
+    "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+  },
+  "config": {
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "context_length": 256,
+    "amp_dtype": "bfloat16",
+    "pin_memory": false,
+    "num_workers": 0,
+    "epochs": 3,
+    "steps_per_epoch": 675,
+    "planned_max_steps": 2025
+  },
+  "dataset_memory_and_throughput": {
+    "train_examples": 21600,
+    "val_examples": 1200,
+    "train_supervised_tokens": 1438339,
+    "val_supervised_tokens": 80716,
+    "train_load_seconds": 15.033,
+    "val_load_seconds": 0.7,
+    "rss_start_mb": 518.29,
+    "rss_after_train_ds_mb": 873.75,
+    "rss_after_val_ds_mb": 876.42,
+    "rss_peak_end_mb": 1947.68,
+    "system_ram_available_start_gb": 4.39,
+    "system_ram_available_end_gb": 3.09,
+    "batch_collate_median_ms": 0.271,
+    "batch_collate_mean_ms": 0.277,
+    "sample_100_batches_mean_seq_len": 219.86,
+    "sample_100_batches_max_seq_len": 256,
+    "padding_efficiency_non_pad_fraction": 0.5636,
+    "supervised_fraction_of_non_pad": 0.5058,
+    "supervised_fraction_of_padded_tensor": 0.2851
+  },
+  "gpu_non_training_validation": {
+    "optimizer_step_executed": false,
+    "weights_unchanged_verified": true,
+    "sft_checkpoint_dir_exists": false,
+    "parameter_count": 13817856,
+    "vram_model_only_mb": 61.49,
+    "peak_vram_fwd_bwd_allocated_mb": 754.29,
+    "peak_vram_fwd_bwd_reserved_mb": 982.0,
+    "estimated_adamw_m_v_state_mb": 105.42,
+    "estimated_total_training_vram_mb": 859.72,
+    "gpu_total_vram_mb": 6143.5,
+    "estimated_vram_headroom_mb": 5283.78,
+    "accum_step_latencies_ms": [
+      352.85,
+      252.87,
+      234.53,
+      234.38,
+      233.99
+    ],
+    "median_accum_step_ms": 234.53,
+    "non_training_accum_losses": [
+      3.35396,
+      3.359262,
+      3.359345,
+      3.340048,
+      3.369107
+    ],
+    "non_training_grad_norms": [
+      3.1603,
+      3.257,
+      3.2416,
+      3.1942,
+      3.1968
+    ],
+    "full_val_eval_seconds": 4.707
+  },
+  "projected_3_epoch_duration": {
+    "train_step_seconds_total": 474.9,
+    "val_eval_count": 10,
+    "val_eval_seconds_total": 47.1,
+    "projected_total_seconds": 522.0,
+    "projected_total_minutes": 8.7
+  },
+  "v0_2_baseline_sft_masked_validation": {
+    "overall": {
+      "examples": 1200,
+      "supervised_tokens": 80716,
+      "loss": 3.366127,
+      "perplexity": 28.9661
+    },
+    "by_language": {
+      "en": {
+        "examples": 300,
+        "supervised_tokens": 21903,
+        "loss": 3.44181,
+        "perplexity": 31.2435
+      },
+      "hi": {
+        "examples": 300,
+        "supervised_tokens": 25257,
+        "loss": 3.155585,
+        "perplexity": 23.4668
+      },
+      "ta": {
+        "examples": 300,
+        "supervised_tokens": 15997,
+        "loss": 3.579313,
+        "perplexity": 35.8489
+      },
+      "te": {
+        "examples": 300,
+        "supervised_tokens": 17559,
+        "loss": 3.380342,
+        "perplexity": 29.3808
+      }
+    }
+  }
+}
