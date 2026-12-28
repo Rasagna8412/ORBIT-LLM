@@ -1,0 +1,50 @@
+{
+  "within_corpus_dup_exact_conv": 0,
+  "within_corpus_dup_strip_norm_conv": 0,
+  "cross_split_id_overlap": 0,
+  "cross_split_group_id_overlap": 0,
+  "cross_split_unified_cluster_overlap": 0,
+  "cross_split_passage_hash_overlap": 0,
+  "cross_split_xquad_qid_overlap": 0,
+  "cross_split_xquad_raw_text_passage_overlap": 0,
+  "cross_split_exact_conv_overlap": 0,
+  "cross_split_strip_norm_conv_overlap": 0,
+  "cross_split_exact_prompt_overlap": 0,
+  "cross_split_exact_asst_ge18ch_overlap": 0,
+  "cross_split_strict_lsh_ham4_jac65_natural": 0,
+  "cross_split_wide_lsh_ham6_jac55_natural": 0,
+  "cross_split_asst_lsh_ham5_jac62_natural": 0,
+  "cross_split_synthetic_template_lsh_notes": 0,
+  "natural_lsh_details": [],
+  "natural_asst_lsh_details": [],
+  "external_contamination": {
+    "phase27_48": {
+      "checked": 48,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_prompt_overlap": 0,
+      "lsh_prompt_ge72_hits": 0
+    },
+    "phase26_80": {
+      "checked": 80,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_prompt_overlap": 0,
+      "lsh_prompt_ge72_hits": 0
+    },
+    "phase30_v2_test": {
+      "checked": 1200,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_prompt_overlap": 0,
+      "lsh_prompt_ge72_hits": 0
+    },
+    "phase30_v1_test": {
+      "checked": 1200,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_prompt_overlap": 0,
+      "lsh_prompt_ge72_hits": 0
+    }
+  }
+}

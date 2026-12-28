@@ -1,0 +1,346 @@
+{
+  "total_records": 17292,
+  "supervised_tokens_total": 1475996,
+  "supervised_token_exposure_max_min_ratio": 1.0877,
+  "overall_provenance_counts": {
+    "native_human_authored": 8872,
+    "native_human_edited": 1670,
+    "programmatic_synthetic": 668,
+    "machine_translated_human_origin": 5880,
+    "human_translated": 202
+  },
+  "overall_provenance_pct": {
+    "native_human_authored": 51.31,
+    "native_human_edited": 9.66,
+    "programmatic_synthetic": 3.86,
+    "machine_translated_human_origin": 34.0,
+    "human_translated": 1.17
+  },
+  "overall_synthetic_total": 668,
+  "overall_synthetic_pct": 3.86,
+  "synthetic_max_template_count_per_lang": [
+    [
+      [
+        "en",
+        "mt_science_followup"
+      ],
+      10
+    ],
+    [
+      [
+        "hi",
+        "mt_science_followup"
+      ],
+      10
+    ],
+    [
+      [
+        "te",
+        "mt_science_followup"
+      ],
+      10
+    ],
+    [
+      [
+        "ta",
+        "mt_science_followup"
+      ],
+      10
+    ],
+    [
+      [
+        "en",
+        "st_fraction"
+      ],
+      8
+    ]
+  ],
+  "by_language": {
+    "en": {
+      "total": 4362,
+      "by_split": {
+        "train": 3926,
+        "val": 218,
+        "test": 218
+      },
+      "supervised_tokens_total": 368317,
+      "supervised_tokens_by_split": {
+        "train": 333243,
+        "val": 17616,
+        "test": 17458
+      },
+      "response_tokens": {
+        "p10": 18.0,
+        "p25": 37.0,
+        "median": 69.0,
+        "mean": 83.35,
+        "p75": 123.0,
+        "p90": 172.0,
+        "le_12_count": 161,
+        "le_12_pct": 3.69
+      },
+      "provenance_counts": {
+        "native_human_authored": 4004,
+        "native_human_edited": 191,
+        "programmatic_synthetic": 167
+      },
+      "provenance_pct": {
+        "native_human_authored": 91.79,
+        "native_human_edited": 4.38,
+        "programmatic_synthetic": 3.83
+      },
+      "multiturn_total": 368,
+      "multiturn_pct": 8.44,
+      "multiturn_by_provenance": {
+        "native_human_authored": 297,
+        "programmatic_synthetic": 71
+      },
+      "synthetic_total": 167,
+      "synthetic_pct": 3.83,
+      "by_source": {
+        "databricks_dolly_15k_en": 1450,
+        "aya_dataset_en": 1800,
+        "oasst1_en": 450,
+        "tydiqa_en": 100,
+        "orbit_programmatic_reasoning_v2_1_en": 96,
+        "xquad_en": 65,
+        "indic_align_oasst_en": 150,
+        "gsm8k_en": 180,
+        "orbit_programmatic_multiturn_v2_1_en": 71
+      },
+      "by_task": {
+        "open_qa": 503,
+        "summarization": 28,
+        "general_instruction": 2415,
+        "brainstorming": 204,
+        "closed_qa": 63,
+        "general_qa": 300,
+        "simple_numerical_reasoning": 36,
+        "classification": 237,
+        "multi_turn_dialogue": 150,
+        "arithmetic_word_problem": 180,
+        "multiturn_followup_reasoning": 61,
+        "information_extraction": 39,
+        "creative_writing": 76,
+        "basic_arithmetic": 24,
+        "everyday_logic": 12,
+        "multiturn_explanation": 10,
+        "comparison_reasoning": 8,
+        "unit_conversion": 16
+      }
+    },
+    "hi": {
+      "total": 4383,
+      "by_split": {
+        "train": 3945,
+        "val": 219,
+        "test": 219
+      },
+      "supervised_tokens_total": 366340,
+      "supervised_tokens_by_split": {
+        "train": 328616,
+        "val": 18254,
+        "test": 19470
+      },
+      "response_tokens": {
+        "p10": 16.0,
+        "p25": 31.0,
+        "median": 70.0,
+        "mean": 82.45,
+        "p75": 126.0,
+        "p90": 172.0,
+        "le_12_count": 312,
+        "le_12_pct": 7.12
+      },
+      "provenance_counts": {
+        "machine_translated_human_origin": 3320,
+        "programmatic_synthetic": 167,
+        "native_human_authored": 462,
+        "native_human_edited": 232,
+        "human_translated": 202
+      },
+      "provenance_pct": {
+        "machine_translated_human_origin": 75.75,
+        "programmatic_synthetic": 3.81,
+        "native_human_authored": 10.54,
+        "native_human_edited": 5.29,
+        "human_translated": 4.61
+      },
+      "multiturn_total": 561,
+      "multiturn_pct": 12.8,
+      "multiturn_by_provenance": {
+        "machine_translated_human_origin": 490,
+        "programmatic_synthetic": 71
+      },
+      "synthetic_total": 167,
+      "synthetic_pct": 3.81,
+      "by_source": {
+        "indic_instruct_dolly_hi": 2300,
+        "indic_instruct_oasst1_hi": 650,
+        "orbit_programmatic_reasoning_v2_1_hi": 96,
+        "aya_dataset_hi": 694,
+        "aya_coll_closedbook_qa_hi": 70,
+        "indic_align_oasst_hi": 300,
+        "xquad_hi": 202,
+        "orbit_programmatic_multiturn_v2_1_hi": 71
+      },
+      "by_task": {
+        "classification": 465,
+        "brainstorming": 409,
+        "general_instruction": 1546,
+        "closed_qa": 55,
+        "general_qa": 430,
+        "simple_numerical_reasoning": 36,
+        "open_qa": 801,
+        "multihop_reasoning_qa": 70,
+        "multi_turn_dialogue": 300,
+        "summarization": 17,
+        "information_extraction": 39,
+        "creative_writing": 84,
+        "basic_arithmetic": 24,
+        "everyday_logic": 12,
+        "multiturn_followup_reasoning": 61,
+        "unit_conversion": 16,
+        "multiturn_explanation": 10,
+        "comparison_reasoning": 8
+      }
+    },
+    "te": {
+      "total": 4267,
+      "by_split": {
+        "train": 3841,
+        "val": 213,
+        "test": 213
+      },
+      "supervised_tokens_total": 386238,
+      "supervised_tokens_by_split": {
+        "train": 347317,
+        "val": 19937,
+        "test": 18984
+      },
+      "response_tokens": {
+        "p10": 17.0,
+        "p25": 39.0,
+        "median": 86.0,
+        "mean": 89.42,
+        "p75": 130.0,
+        "p90": 171.0,
+        "le_12_count": 205,
+        "le_12_pct": 4.8
+      },
+      "provenance_counts": {
+        "machine_translated_human_origin": 980,
+        "native_human_authored": 2500,
+        "programmatic_synthetic": 167,
+        "native_human_edited": 620
+      },
+      "provenance_pct": {
+        "machine_translated_human_origin": 22.97,
+        "native_human_authored": 58.59,
+        "programmatic_synthetic": 3.91,
+        "native_human_edited": 14.53
+      },
+      "multiturn_total": 431,
+      "multiturn_pct": 10.1,
+      "multiturn_by_provenance": {
+        "machine_translated_human_origin": 360,
+        "programmatic_synthetic": 71
+      },
+      "synthetic_total": 167,
+      "synthetic_pct": 3.91,
+      "by_source": {
+        "indic_align_dolly_te": 550,
+        "aya_dataset_te": 2350,
+        "tydiqa_te": 150,
+        "orbit_programmatic_reasoning_v2_1_te": 96,
+        "aya_coll_telugu_poems_te": 240,
+        "aya_coll_closedbook_qa_te": 70,
+        "indic_align_oasst_te": 360,
+        "aya_coll_telugu_jokes_te": 330,
+        "orbit_programmatic_multiturn_v2_1_te": 71,
+        "aya_coll_telugu_riddles_te": 50
+      },
+      "by_task": {
+        "general_instruction": 3050,
+        "simple_numerical_reasoning": 36,
+        "literature_explanation": 240,
+        "multihop_reasoning_qa": 70,
+        "multi_turn_dialogue": 360,
+        "humor_dialogue": 330,
+        "multiturn_followup_reasoning": 61,
+        "basic_arithmetic": 24,
+        "unit_conversion": 16,
+        "everyday_logic": 62,
+        "multiturn_explanation": 10,
+        "comparison_reasoning": 8
+      }
+    },
+    "ta": {
+      "total": 4280,
+      "by_split": {
+        "train": 3852,
+        "val": 214,
+        "test": 214
+      },
+      "supervised_tokens_total": 355101,
+      "supervised_tokens_by_split": {
+        "train": 318777,
+        "val": 18787,
+        "test": 17537
+      },
+      "response_tokens": {
+        "p10": 20.0,
+        "p25": 35.0,
+        "median": 69.0,
+        "mean": 81.87,
+        "p75": 117.0,
+        "p90": 168.0,
+        "le_12_count": 65,
+        "le_12_pct": 1.52
+      },
+      "provenance_counts": {
+        "native_human_authored": 1906,
+        "machine_translated_human_origin": 1580,
+        "native_human_edited": 627,
+        "programmatic_synthetic": 167
+      },
+      "provenance_pct": {
+        "native_human_authored": 44.53,
+        "machine_translated_human_origin": 36.92,
+        "native_human_edited": 14.65,
+        "programmatic_synthetic": 3.9
+      },
+      "multiturn_total": 431,
+      "multiturn_pct": 10.07,
+      "multiturn_by_provenance": {
+        "machine_translated_human_origin": 360,
+        "programmatic_synthetic": 71
+      },
+      "synthetic_total": 167,
+      "synthetic_pct": 3.9,
+      "by_source": {
+        "aya_dataset_ta": 2400,
+        "indic_align_dolly_ta": 1150,
+        "indic_align_oasst_ta": 360,
+        "thirukkural_instruct_ta": 120,
+        "aya_coll_closedbook_qa_ta": 70,
+        "orbit_programmatic_multiturn_v2_1_ta": 71,
+        "orbit_programmatic_reasoning_v2_1_ta": 96,
+        "aya_coll_tamil_stories_ta": 13
+      },
+      "by_task": {
+        "general_instruction": 3670,
+        "multi_turn_dialogue": 360,
+        "multihop_reasoning_qa": 70,
+        "multiturn_followup_reasoning": 61,
+        "everyday_logic": 12,
+        "comparison_reasoning": 8,
+        "simple_numerical_reasoning": 36,
+        "basic_arithmetic": 24,
+        "creative_writing": 13,
+        "unit_conversion": 16,
+        "multiturn_explanation": 10
+      }
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "total_records": 17292,
+  "within_dup_ids": 0,
+  "splits": {
+    "train": {
+      "bytes": 25755172,
+      "sha256": "ef1c5e7b8c56b81f66ee90dc66babb8a84e672bcec9c5cc536331bced5df9331",
+      "matches_manifest": true,
+      "count": 15564,
+      "utf8_errors": 0,
+      "json_errors": 0,
+      "by_language": {
+        "ta": 3852,
+        "en": 3926,
+        "hi": 3945,
+        "te": 3841
+      }
+    },
+    "val": {
+      "bytes": 1431786,
+      "sha256": "14fdcda62b8c34e0d9b1d9a12118d0f07c79281aac0b63948c2faddc5e19b0a7",
+      "matches_manifest": true,
+      "count": 864,
+      "utf8_errors": 0,
+      "json_errors": 0,
+      "by_language": {
+        "te": 213,
+        "hi": 219,
+        "en": 218,
+        "ta": 214
+      }
+    },
+    "test": {
+      "bytes": 1427697,
+      "sha256": "43bdaaf938bcfb7704628c09f732f2e98eddd75bc56e928fc48df485c07e6033",
+      "matches_manifest": true,
+      "count": 864,
+      "utf8_errors": 0,
+      "json_errors": 0,
+      "by_language": {
+        "hi": 219,
+        "ta": 214,
+        "te": 213,
+        "en": 218
+      }
+    }
+  },
+  "defect_counts": {
+    "ta_quiz_prefix": 100
+  }
+}
