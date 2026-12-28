@@ -1,0 +1,75 @@
+{
+  "by_language": {
+    "en": {
+      "total_multiturn_ge2_exchanges": 403,
+      "min_exchanges": 2,
+      "max_exchanges": 3,
+      "by_split": {
+        "train": 373,
+        "val": 10,
+        "test": 20
+      },
+      "by_source": {
+        "oasst1_en": 160,
+        "indic_align_oasst_en": 183,
+        "orbit_programmatic_multiturn_v2_en": 60
+      },
+      "human_origin_translated": 0,
+      "native_human": 343,
+      "programmatic_synthetic": 60
+    },
+    "hi": {
+      "total_multiturn_ge2_exchanges": 381,
+      "min_exchanges": 2,
+      "max_exchanges": 3,
+      "by_split": {
+        "train": 347,
+        "val": 20,
+        "test": 14
+      },
+      "by_source": {
+        "indic_align_oasst_hi": 161,
+        "indic_instruct_oasst1_hi": 160,
+        "orbit_programmatic_multiturn_v2_hi": 60
+      },
+      "human_origin_translated": 321,
+      "native_human": 0,
+      "programmatic_synthetic": 60
+    },
+    "te": {
+      "total_multiturn_ge2_exchanges": 420,
+      "min_exchanges": 2,
+      "max_exchanges": 3,
+      "by_split": {
+        "train": 367,
+        "val": 29,
+        "test": 24
+      },
+      "by_source": {
+        "indic_align_oasst_te": 330,
+        "orbit_programmatic_multiturn_v2_te": 90
+      },
+      "human_origin_translated": 330,
+      "native_human": 0,
+      "programmatic_synthetic": 90
+    },
+    "ta": {
+      "total_multiturn_ge2_exchanges": 420,
+      "min_exchanges": 2,
+      "max_exchanges": 3,
+      "by_split": {
+        "train": 368,
+        "val": 28,
+        "test": 24
+      },
+      "by_source": {
+        "indic_align_oasst_ta": 330,
+        "orbit_programmatic_multiturn_v2_ta": 90
+      },
+      "human_origin_translated": 330,
+      "native_human": 0,
+      "programmatic_synthetic": 90
+    }
+  },
+  "total_multiturn": 1624
+}

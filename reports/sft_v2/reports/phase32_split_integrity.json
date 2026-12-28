@@ -1,0 +1,56 @@
+{
+  "total_processed_records": 19170,
+  "split_counts": {
+    "train": 17252,
+    "val": 959,
+    "test": 959
+  },
+  "json_errors": 0,
+  "schema_errors": 0,
+  "unicode_errors": 0,
+  "script_mismatches": {},
+  "hi_standalone_da_start_artifacts": 0,
+  "hi_translated_ai_boilerplate_hits": 0,
+  "within_corpus_exact_duplicates": 0,
+  "cross_split_id_overlap": 0,
+  "cross_split_group_id_overlap": 0,
+  "cross_split_unified_cluster_overlap": 0,
+  "cross_split_context_passage_overlap": 0,
+  "cross_split_exact_text_overlap": 0,
+  "cross_split_near_duplicate_pairs": 0,
+  "external_benchmark_or_phase30_test_contamination": 0,
+  "sft_dataset_checks": {
+    "train": {
+      "records": 17252,
+      "skipped": 0,
+      "total_supervised_tokens": 1307761,
+      "total_eos_targets": 18718,
+      "vocab_range_valid_8k": true,
+      "prompt_masked_neg100": true,
+      "padding_masked_neg100": true,
+      "eos_supervised": true
+    },
+    "val": {
+      "records": 959,
+      "skipped": 0,
+      "total_supervised_tokens": 69647,
+      "total_eos_targets": 1046,
+      "vocab_range_valid_8k": true,
+      "prompt_masked_neg100": true,
+      "padding_masked_neg100": true,
+      "eos_supervised": true
+    },
+    "test": {
+      "records": 959,
+      "skipped": 0,
+      "total_supervised_tokens": 69905,
+      "total_eos_targets": 1041,
+      "vocab_range_valid_8k": true,
+      "prompt_masked_neg100": true,
+      "padding_masked_neg100": true,
+      "eos_supervised": true
+    }
+  },
+  "protected_assets_checked": 132,
+  "protected_asset_mismatches": 0
+}

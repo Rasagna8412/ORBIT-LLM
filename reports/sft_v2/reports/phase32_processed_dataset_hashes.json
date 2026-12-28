@@ -1,0 +1,23 @@
+{
+  "phase": "phase32_sft_v2",
+  "files": {
+    "train.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\train.jsonl",
+      "bytes": 26049721,
+      "records": 17252,
+      "sha256": "695f3551f8c22b6d648a319c891d9294f2d7f186e751700ffd03530b235382e7"
+    },
+    "val.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\val.jsonl",
+      "bytes": 1432121,
+      "records": 959,
+      "sha256": "351cd552c4155ef98a4f7c3c2cff3c85d3ba714215c8045b15eae239674f93b7"
+    },
+    "test.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\test.jsonl",
+      "bytes": 1453960,
+      "records": 959,
+      "sha256": "fa2a8092f2d3381dfd5da05ef322bc889d327100d77e2dc41a31d23cb6a30fc6"
+    }
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "by_language": {
+    "ta": {
+      "closed_book_factual_qa": 10,
+      "multihop_reasoning_qa": 60,
+      "everyday_logic": 48,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21,
+      "multiturn_followup_reasoning": 87,
+      "simple_numerical_reasoning": 64,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3
+    },
+    "te": {
+      "closed_book_factual_qa": 23,
+      "multihop_reasoning_qa": 47,
+      "everyday_logic": 98,
+      "multiturn_followup_reasoning": 87,
+      "simple_numerical_reasoning": 64,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3
+    },
+    "hi": {
+      "closed_book_factual_qa": 19,
+      "multihop_reasoning_qa": 51,
+      "simple_numerical_reasoning": 64,
+      "everyday_logic": 48,
+      "multiturn_followup_reasoning": 57,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21
+    },
+    "en": {
+      "multiturn_followup_reasoning": 57,
+      "arithmetic_word_problem": 180,
+      "simple_numerical_reasoning": 64,
+      "basic_arithmetic": 49,
+      "everyday_logic": 48,
+      "comparison_reasoning": 28,
+      "unit_conversion": 21,
+      "multiturn_explanation": 3
+    }
+  },
+  "by_category": {
+    "closed_book_factual_qa": 52,
+    "multihop_reasoning_qa": 158,
+    "multiturn_followup_reasoning": 288,
+    "arithmetic_word_problem": 180,
+    "simple_numerical_reasoning": 256,
+    "basic_arithmetic": 196,
+    "everyday_logic": 242,
+    "comparison_reasoning": 112,
+    "unit_conversion": 84,
+    "multiturn_explanation": 12
+  },
+  "total_reasoning_examples": 1580,
+  "reasoning_pct_of_dataset": 8.24
+}
