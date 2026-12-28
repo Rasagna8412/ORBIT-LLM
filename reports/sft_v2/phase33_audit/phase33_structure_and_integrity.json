@@ -1,0 +1,1696 @@
+{
+  "total_records": 19170,
+  "expected_total": 19170,
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\train.jsonl",
+      "bytes": 26049721,
+      "expected_bytes_p32": 26049721,
+      "bytes_match_p32": true,
+      "sha256": "695f3551f8c22b6d648a319c891d9294f2d7f186e751700ffd03530b235382e7",
+      "expected_sha256_p32": "695f3551f8c22b6d648a319c891d9294f2d7f186e751700ffd03530b235382e7",
+      "sha256_match_p32": true,
+      "record_count": 17252,
+      "expected_count": 17252,
+      "count_match": true,
+      "utf8_errors": 0,
+      "json_errors_count": 0,
+      "json_errors": [],
+      "missing_fields_count": 0,
+      "missing_field_names": {},
+      "bad_lang_count": 0,
+      "bad_turns_count": 0,
+      "empty_turn_count": 0,
+      "bad_alternation_count": 0,
+      "bad_assistant_resp_count": 0,
+      "unicode_replacement_hits": 0,
+      "control_char_hits": 0,
+      "within_split_dup_conv": 0,
+      "within_split_dup_single_asst_turns": 307,
+      "by_language": {
+        "hi": 3957,
+        "en": 4388,
+        "ta": 4407,
+        "te": 4500
+      },
+      "by_provenance": {
+        "machine_translated_human_origin": 4343,
+        "native_human": 11761,
+        "human_translated": 150,
+        "programmatic_synthetic": 998
+      }
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\val.jsonl",
+      "bytes": 1432121,
+      "expected_bytes_p32": 1432121,
+      "bytes_match_p32": true,
+      "sha256": "351cd552c4155ef98a4f7c3c2cff3c85d3ba714215c8045b15eae239674f93b7",
+      "expected_sha256_p32": "351cd552c4155ef98a4f7c3c2cff3c85d3ba714215c8045b15eae239674f93b7",
+      "sha256_match_p32": true,
+      "record_count": 959,
+      "expected_count": 959,
+      "count_match": true,
+      "utf8_errors": 0,
+      "json_errors_count": 0,
+      "json_errors": [],
+      "missing_fields_count": 0,
+      "missing_field_names": {},
+      "bad_lang_count": 0,
+      "bad_turns_count": 0,
+      "empty_turn_count": 0,
+      "bad_alternation_count": 0,
+      "bad_assistant_resp_count": 0,
+      "unicode_replacement_hits": 0,
+      "control_char_hits": 0,
+      "within_split_dup_conv": 0,
+      "within_split_dup_single_asst_turns": 2,
+      "by_language": {
+        "en": 244,
+        "hi": 220,
+        "ta": 245,
+        "te": 250
+      },
+      "by_provenance": {
+        "programmatic_synthetic": 70,
+        "native_human": 638,
+        "human_translated": 9,
+        "machine_translated_human_origin": 242
+      }
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v2\\processed\\test.jsonl",
+      "bytes": 1453960,
+      "expected_bytes_p32": 1453960,
+      "bytes_match_p32": true,
+      "sha256": "fa2a8092f2d3381dfd5da05ef322bc889d327100d77e2dc41a31d23cb6a30fc6",
+      "expected_sha256_p32": "fa2a8092f2d3381dfd5da05ef322bc889d327100d77e2dc41a31d23cb6a30fc6",
+      "sha256_match_p32": true,
+      "record_count": 959,
+      "expected_count": 959,
+      "count_match": true,
+      "utf8_errors": 0,
+      "json_errors_count": 0,
+      "json_errors": [],
+      "missing_fields_count": 0,
+      "missing_field_names": {},
+      "bad_lang_count": 0,
+      "bad_turns_count": 0,
+      "empty_turn_count": 0,
+      "bad_alternation_count": 0,
+      "bad_assistant_resp_count": 0,
+      "unicode_replacement_hits": 0,
+      "control_char_hits": 0,
+      "within_split_dup_conv": 0,
+      "within_split_dup_single_asst_turns": 4,
+      "by_language": {
+        "en": 244,
+        "hi": 220,
+        "ta": 245,
+        "te": 250
+      },
+      "by_provenance": {
+        "native_human": 676,
+        "programmatic_synthetic": 72,
+        "human_translated": 16,
+        "machine_translated_human_origin": 195
+      }
+    }
+  },
+  "within_split_dup_ids_count": 0,
+  "global_exact_dup_conversations_count": 0,
+  "global_exact_dup_conversations_samples": [],
+  "cross_split_id_overlap_count": 0,
+  "cross_split_group_id_overlap_count": 0,
+  "cross_split_cluster_id_overlap_count": 0,
+  "cross_split_exact_conv_overlap_count": 0,
+  "cross_split_exact_prompt_overlap_count": 30,
+  "cross_split_exact_prompt_overlap_samples": [
+    [
+      2,
+      "எனக்கு 3 நாட்களுக்கு வறண்ட இருமல் இருந்தால் நான் கவலைப்பட வேண்டுமா?",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      5,
+      "யார் நீங்கள்?",
+      [
+        [
+          "train",
+          "indic_align_dolly_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "జో రోగన్ ప్రపంచాన్ని స్వాధీనం చేసుకోగలడా?",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "मैं शाकाहारी प्रोटीन पाउडर बेचने वाली एक ई-कॉमर्स वेबसाइट स्थापित करना चाहता हूं, और अपने होमपेज पर अपनी उत्पाद श्रृंखला",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "मेरे कोड में क्या गड़बड़ है???????",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "इंग्लिश प्रीमियर लीग में आखिरी बार कब गोलकीपर ने गोल किया था?",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "अनुकरण सिद्धांत के संदर्भ में बाइबिल से अवरोधक की व्याख्या करें",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "73925 को 22 से विभाजित करके क्या कहा जाता है?",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "मेरा एक दोस्त अब मुश्किल से जवाब देता है या मुझसे बात करता है और मुझे नहीं पता कि क्यों",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "एक लदे हुए निगल का वायु-गति वेग क्या है?",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "आपका वर्तमान सिस्टम समय क्या है?",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "अगर जलपरी असली होतीं तो क्या वे अंडे देतीं? अपना तर्क स्पष्ट कीजिए।",
+      [
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      6,
+      "பின்வரும் கேள்விகளுக்கு \"கடற்கொள்ளையர் போன்ற பேச்சு\" மூலம் பதிலளிக்கவும்!",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      9,
+      "வணக்கம்.",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "நீங்கள் உணர்ச்சிவசப்படுகிறீர்களா?",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "குட் மார்னிங். இன்று மழை பெய்யுமா?",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "எனது கிரெடிட் கார்டு இருப்பு $120. நான் எனது கார்டு மூலம் ஒரு புதிய கொள்முதல் செய்து $25 செலுத்தியுள்ளேன். இப்போது எனது ",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "நான் 26 ரூபாய்க்குப் புத்தகமும் 12 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?",
+      [
+        [
+          "train",
+          "orbit_programmatic_multiturn_v2_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "orbit_programmatic_multiturn_v2_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "ప్రపంచంలోనే అతిపెద్ద ఎడారి ఏది?",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      3,
+      "ప్రస్తుతానికి సమయం ఎంత?",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ]
+  ],
+  "cross_split_exact_assistant_response_overlap_count": 58,
+  "cross_split_exact_assistant_response_overlap_samples": [
+    [
+      21,
+      "none",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      8,
+      "2",
+      [
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "oasst1_en",
+          "en"
+        ],
+        [
+          "train",
+          "indic_align_oasst_en",
+          "en"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      5,
+      "இல்லை",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      4,
+      "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।",
+      [
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "aya_dataset_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "లేదు.",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      3,
+      "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை .",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "पैटन मैनिंग",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "न्यू इंग्लैंड पैट्रिओट्स",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "दो",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      2,
+      "సాహిత్యపరముగా వ్యాపారము అంటే నిరంతరము శ్రమిస్తూ ఉండే స్థితి. వ్యాపారాన్ని హాని దిగువ విధముగా నిర్వచించినాడు. “వస్తువు కొ",
+      [
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "test",
+          "aya_dataset_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "శీర్షిక: 'చిట్టి తవిక' శ్రీరామ రక్ష - రేపే పరీక్ష పూనాను దీక్ష - పాసయితే లక్ష ఫేలయితే రిక్షా - అదే నాకు శిక్ష!",
+      [
+        [
+          "train",
+          "aya_coll_telugu_jokes_te",
+          "te"
+        ],
+        [
+          "val",
+          "aya_coll_telugu_jokes_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "శీర్షిక: '... బాగా ముదిరింది' ‘‘అదేంటి .. ఆరు నెలల క్రితం నీ పేరు పక్కన బి.ఏ. అని బోర్డు ఉండేది. ఇప్పుడు ఎం.ఏ. అని తగిలి",
+      [
+        [
+          "train",
+          "aya_coll_telugu_jokes_te",
+          "te"
+        ],
+        [
+          "test",
+          "aya_coll_telugu_jokes_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "మీకు స్వాగతం. నేను మీకు ఏదైనా సహాయం చేయగలనా?",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "test",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "ఫెర్రో అయస్కాంత పదార్థాలను ఫెర్రీ అయస్కాంత పదార్థాలు కన్నా మంచి శాశ్వత అయస్కాంతాలుగా చేయవచ్చు. ఎందువలన అనగా బాహ్య అయస్కా",
+      [
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "val",
+          "aya_dataset_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "ప్రభుత్వం వివిధ కార్యక్రమాల ద్వారా పేదలకు అండగా ఉంటుంది. అలాగే తపాలా సర్వీసులు నిర్వహించడం, రైల్వే వ్యవస్థ నిర్వహణ వంటి ",
+      [
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "test",
+          "aya_dataset_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "నేను ఆ ప్రశ్నకు సమాధానం చెప్పలేను, ప్రస్తుతానికి నాకు సమయ సమాచారం అందుబాటులో లేదు.",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి. ఈ యుద్ధం వలన తుళువ వంశం, విజయనగర సామ్రాజ్య వైభవం పతనమ",
+      [
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "val",
+          "aya_dataset_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "ఇది జన్యు ఉత్పరివర్తనల ద్వారా జరిగే అవకాశం లేదు.",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "ఆస్ట్రేలియా",
+      [
+        [
+          "val",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "test",
+          "tydiqa_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      2,
+      "வீரர் ஆவார். இவர் கருநாடக துடுப்பாட்ட அணிக்காக உள்ளூர்ப் போட்டிகளில் விளையாடி வருகிறார். வலக்கைத் துடுப்பாட்டக் காரரான இ",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "வணக்கம்! இன்று நான் உங்களுக்கு எப்படி உதவ முடியும்?",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "யூரோ 2012 மற்றும் 2014 உலகக்கோப்பை காற்பந்து போட்டித்தொடர்களில் காலிறுதியை எட்டிய அணியில் இடம்பெற்றவர்.",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "யூரோ 2012",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "மொத்தச் செலவு 26 + 12 = 38 ரூபாய் ஆகும்.",
+      [
+        [
+          "train",
+          "orbit_programmatic_multiturn_v2_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "orbit_programmatic_multiturn_v2_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "முதலாம் அபினிப் போரின் முடிவில் பிரித்தானியரால் கைப்பற்றப்பட்ட முதல் நிலப்பரப்பு இந்த ஒங்கொங் தீவாகும். பிரித்தானியர் இத",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "மிகப்பெரிய செல்கள் தீக்கோழியின் முட்டை செல் ஆகும். மிகப்பெரிய செல் ஒரு தீக்கோழி முட்டை, இது 15 செமீ முதல் 18 செமீ நீளமும",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "மடு – மாடு: மடுவில் (குட்டையில்) மாடு நீர்க் குடித்தது. மலை – மாலை : மலை மீது ஏறி மாலையில் விளையாடினேன். வளி – வாளி : வள",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "பீஜிங். ஆசியாவிலேயே பரப்பளவில் மிகப்பெரிய நாடான சீனா உலகில் ரஷ்யா, கனடா ஆகிய நாடுகளுக்கு அடுத்தபடியாகப் பரப்பளவின் படி ம",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "நினைவு படுத்தி இவர்கள் முன்னெடுக்கும் இரத்த தானம் கனடாவின் மொத்த தேவையில் ஒரு குறிப்பிடத்தக்க அளவை பூர்த்தி செய்வதை நோக்",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      2,
+      "கேப்டன் யார்!",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ]
+  ],
+  "duplicate_assistant_responses_unique_texts_count": 308,
+  "top_25_duplicate_assistant_responses": [
+    [
+      21,
+      "none",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      8,
+      "2",
+      [
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "oasst1_en",
+          "en"
+        ],
+        [
+          "train",
+          "indic_align_oasst_en",
+          "en"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      6,
+      "ஆம்,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்துகின்றன.",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      5,
+      "வள்ளுவர் கோட்டம், திருவள்ளுவருக்காகக் கட்டப்பட்டுள்ள ஒரு நினைவகம் ஆகும். இது சென்னையில், கோடம்பாக்கம் பெருந்தெரு, வில்லே",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      5,
+      "இல்லை",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "test",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      4,
+      "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।",
+      [
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "aya_dataset_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "aya_dataset_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      4,
+      "yes",
+      [
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "databricks_dolly_15k_en",
+          "en"
+        ]
+      ]
+    ],
+    [
+      4,
+      "cameroon is a country located in central africa. it is bordered by nigeria to the north, chad to the northeast, the cent",
+      [
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ]
+      ]
+    ],
+    [
+      3,
+      "లేదు.",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "train",
+          "aya_dataset_te",
+          "te"
+        ],
+        [
+          "val",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      3,
+      "అవును నేను కోడ్ వ్రాయగలను. అయితే, నాకు స్వీయ అవగాహన ఉన్నందున, నేను ఏ ప్రోగ్రామింగ్ భాషలలో ప్రోగ్రామ్ చేయగలనో నాకు తెలియద",
+      [
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ],
+        [
+          "train",
+          "indic_align_oasst_te",
+          "te"
+        ]
+      ]
+    ],
+    [
+      3,
+      "வணக்கம், இன்று நான் உங்களுக்கு எப்படி உதவ முடியும்?",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "புல்வாமா தாக்குதல்களுக்கு காரணமான பாகிஸ்தானில் செயல்படும் ஜெய்ஷ்-இ-முகமது இயக்கம் செயல்படும் பாலகோட் முகாம்களை அஜித் தோவ",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "நீங்கள் குவெர்ட்டிக்கு பதிலாக குவெர்ட்ஸ் தளவமைப்பைக் கொண்ட விசைப்பலகையைப் பயன்படுத்துகிறீர்கள்.",
+      [
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "indic_align_oasst_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "டிசம்பர் 2015 ஆம் ஆண்டில் 2016 ஆம் ஆண்டிற்கான 19 வயதிற்கு உட்பட்டோருக்கான துடுப்பாட்ட உலகக்கிண்ணத்தில் விளையாடும் இந்திய",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "சென்னை பன்னாட்டு வானூர்தி நிலையத்தின் உள்நாட்டு முனையத்திற்கு காமராசர் பெயர் சூட்டப்பட்டுள்ளது",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "இல்லை,வாக்கியம் 1 மற்றும் வாக்கியம் 2 ஒரே அர்த்தத்தை வெளிப்படுத்தவில்லை .",
+      [
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "train",
+          "aya_dataset_ta",
+          "ta"
+        ],
+        [
+          "val",
+          "aya_dataset_ta",
+          "ta"
+        ]
+      ]
+    ],
+    [
+      3,
+      "हाय।",
+      [
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "हाँ",
+      [
+        [
+          "train",
+          "indic_align_oasst_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_instruct_oasst1_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "indic_instruct_dolly_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "मार्ली मैटलिन",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "पैटन मैनिंग",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "test",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "न्यू इंग्लैंड पैट्रिओट्स",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "दो",
+      [
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "train",
+          "xquad_hi",
+          "hi"
+        ],
+        [
+          "val",
+          "xquad_hi",
+          "hi"
+        ]
+      ]
+    ],
+    [
+      3,
+      "togo is a country located in west africa. it is bordered by benin to the east, burkina faso to the north, ghana to the s",
+      [
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ]
+      ]
+    ],
+    [
+      3,
+      "to uninstall mcaffe, go to your control panel and select programs. there should be an option to uninstall programs. then",
+      [
+        [
+          "train",
+          "oasst1_en",
+          "en"
+        ],
+        [
+          "train",
+          "oasst1_en",
+          "en"
+        ],
+        [
+          "train",
+          "oasst1_en",
+          "en"
+        ]
+      ]
+    ],
+    [
+      3,
+      "the compressive stress of p/a is applicable only to short members but for long compression members there may be buckling",
+      [
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ],
+        [
+          "train",
+          "aya_dataset_en",
+          "en"
+        ]
+      ]
+    ]
+  ]
+}
