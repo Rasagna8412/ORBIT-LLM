@@ -1,0 +1,116 @@
+{
+  "audit_date": "2026-12-28",
+  "training_executed": false,
+  "format_verified": {
+    "name": "compact_role",
+    "user_prefix": "U: ",
+    "assistant_prefix": "\nA: ",
+    "turn_separator": "\n"
+  },
+  "examples_audited": [
+    {
+      "case": "single_en",
+      "input_len": 29,
+      "prompt_positions_masked_100_count": 11,
+      "all_prompt_positions_minus_100": true,
+      "assistant_supervised_tokens": 18,
+      "eos_targets_supervised": 1,
+      "decoded_supervised_assistant": "Rain falls when water vapor cools into droplets.",
+      "decoded_exact_match": true
+    },
+    {
+      "case": "single_hi",
+      "input_len": 20,
+      "prompt_positions_masked_100_count": 11,
+      "all_prompt_positions_minus_100": true,
+      "assistant_supervised_tokens": 9,
+      "eos_targets_supervised": 1,
+      "decoded_supervised_assistant": "सूर्य एक तारा है।",
+      "decoded_exact_match": true
+    },
+    {
+      "case": "single_te",
+      "input_len": 21,
+      "prompt_positions_masked_100_count": 12,
+      "all_prompt_positions_minus_100": true,
+      "assistant_supervised_tokens": 9,
+      "eos_targets_supervised": 1,
+      "decoded_supervised_assistant": "జీవించడానికి నీరు అవసరం.",
+      "decoded_exact_match": true
+    },
+    {
+      "case": "single_ta",
+      "input_len": 31,
+      "prompt_positions_masked_100_count": 15,
+      "all_prompt_positions_minus_100": true,
+      "assistant_supervised_tokens": 16,
+      "eos_targets_supervised": 1,
+      "decoded_supervised_assistant": "மேகம் குளிர்ந்து மழையாகப் பொழிகிறது.",
+      "decoded_exact_match": true
+    },
+    {
+      "case": "multi_turn_2_turns",
+      "input_len": 34,
+      "turn1_user_all_minus_100": true,
+      "turn1_asst_exact_with_eos": true,
+      "turn2_user_all_minus_100": true,
+      "turn2_asst_exact_with_eos": true,
+      "eos_targets_supervised": 2
+    }
+  ],
+  "truncation_safety_verified": {
+    "drop_trailing_turns_kept_turns": 1,
+    "drop_trailing_turns_eos_targets": 1,
+    "truncate_tail_preserves_eos": true,
+    "truncate_tail_supervised_tokens": 8,
+    "unfit_long_prompt_rejected": true
+  },
+  "batch_collation_and_model_invariance": {
+    "batch_shape": [
+      5,
+      34
+    ],
+    "total_padded_positions": 35,
+    "padding_inputs_all_pad_token_id": true,
+    "padding_targets_all_ignore_index_minus_100": true,
+    "nonpad_positions_all_mask_true": true,
+    "total_supervised_tokens_in_batch": 58,
+    "padded_token_perturbation_max_valid_logit_diff": 0.0,
+    "padded_token_perturbation_loss_diff": 0.0,
+    "manual_valid_token_cross_entropy_diff": 4.76837158203125e-07
+  },
+  "implementation_audit_findings": {
+    "prompt_masking": "encode_sft_turns sets loss_mask=0 on BOS, user_prefix, user text, turn_separator, and assistant_prefix; shifting aligns input prompt end 'A: ' -> target[first_assistant_token]. Verified 0 leaked prompt tokens.",
+    "padding_masking": "collate_sft_batch calls collate_lm_batch, assigning inputs=pad_token_id(0), targets=-100, attention_mask=False. CausalSelfAttention applies ~key_keep | eye diagonal guard.",
+    "eos_supervision": "Each assistant turn appends [eos_id] with loss_mask=1; all single-turn have >=1 EOS target and k-turn have k EOS targets.",
+    "loss_normalization": "ORBITModel.forward uses F.cross_entropy(..., ignore_index=-100); ORBITTrainer accumulates microbatches weighted strictly by valid_count / total_valid_tokens where valid_count = sum(targets != -100).",
+    "checkpoint_resume_verification": {
+      "atomic_write": "save_checkpoint writes .tmp then os.replace.",
+      "saved_fields": [
+        "model_state_dict",
+        "model_config",
+        "tokenizer_metadata",
+        "optimizer_state_dict",
+        "scheduler_state_dict",
+        "step",
+        "epoch",
+        "seed",
+        "training_stage",
+        "experiment_metadata.epoch_step",
+        "best_val_loss",
+        "patience_best_val_loss",
+        "best_checkpoint_path",
+        "no_improve_evals",
+        "source_checkpoint"
+      ],
+      "sft_launcher_resume_note": "scripts/sft.py restores step/epoch/epoch_step via ORBITTrainer.resume_from_checkpoint and passes start_epoch + skip_samples=prev_epoch_step*bs*grad_accum to ResumableSeededSampler. Tested in isolated tmp_path unit test (tests/test_sft.py); real SFT resume path audited by inspection without starting training.",
+      "source_ckpt_checked_readonly": {
+        "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+        "step": 22314,
+        "epoch": 2,
+        "training_stage": "pretraining",
+        "architecture_compatible": true
+      }
+    }
+  }
+}

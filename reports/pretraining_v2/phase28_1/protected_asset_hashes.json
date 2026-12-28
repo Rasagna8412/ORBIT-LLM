@@ -1,0 +1,254 @@
+{
+  "audit_date": "2026-12-28",
+  "sft_v1_subdirectories": [
+    "filtered",
+    "processed",
+    "raw"
+  ],
+  "protected_assets": [
+    {
+      "path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+      "exists": true,
+      "bytes": 165948081,
+      "sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b"
+    },
+    {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "exists": true,
+      "bytes": 165948549,
+      "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8"
+    },
+    {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_latest.pt",
+      "exists": true,
+      "bytes": 165949361,
+      "sha256": "d31cc507d4c57d507df126aac596271d61f887a117d93159f7f55e98fea89a07"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+      "exists": true,
+      "bytes": 447,
+      "sha256": "26bf0dcf4aca32d3e3178bc907f52abadac91f14d656f38e45ada7eb5d44f13a"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\generation_config.json",
+      "exists": true,
+      "bytes": 235,
+      "sha256": "a477569696f68a4b93742cb80cba82e71e3a18c0a7736202ed1544652ad0ae85"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\pretraining_config.json",
+      "exists": true,
+      "bytes": 917,
+      "sha256": "28a25162ed3b73dfda825891cab0ada9416c152730155deedcb6ba9ee6ee7757"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\pretraining_v2_config.json",
+      "exists": false
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\sft_config.json",
+      "exists": true,
+      "bytes": 1324,
+      "sha256": "52c8627b0286c368996d09ab77001adfab19c6d01c1d2472b4fdc3563cec9c27"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1\\vocab.json",
+      "exists": true,
+      "bytes": 198220,
+      "sha256": "eeb55e4ee004149b72da43fbc5a1143f6a5b19e7e5d4ea2cac7bcaeb300e1318"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1\\merges.txt",
+      "exists": true,
+      "bytes": 118114,
+      "sha256": "018e5c4fc22db02fafca2da39dc20475ac8fa2af446e0d94451607effe3ca1fe"
+    },
+    {
+      "path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1\\tokenizer_config.json",
+      "exists": true,
+      "bytes": 587,
+      "sha256": "55cb387b31b74eb79461c7171f7e460a43d6a5569cc18d80391d09a79e5c5e69"
+    },
+    {
+      "path": "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\sft_eval_benchmark.json",
+      "exists": true,
+      "bytes": 44330,
+      "sha256": "9fc5638925163b31e743db3db929b1c87baa5be82caa63bd95dacb013f3de262"
+    }
+  ],
+  "phase23_to_28_reports_preserved": {
+    "counts_by_folder": {
+      "root_phase23": 3,
+      "phase24": 4,
+      "phase25": 4,
+      "phase26": 6,
+      "phase27": 4,
+      "phase28": 9
+    },
+    "files": {
+      "root_phase23": [
+        {
+          "file": "phase23_best_checkpoint_validation.json",
+          "bytes": 6452,
+          "sha256": "65ef4fd35ffae41f98cb50fa75d6556fb702acb6d2c4f06609883080befee9db"
+        },
+        {
+          "file": "phase23_validation_audit_report.json",
+          "bytes": 22335,
+          "sha256": "3121713ae30dbb5f6d837c693ee12bc03c9a39674e62fed0e5834655e60f4cec"
+        },
+        {
+          "file": "phase23_validation_audit_report.md",
+          "bytes": 3741,
+          "sha256": "93fc8af9a83c46e5a8026ef36b769d0c3011885189320f2f86c4aded214e8706"
+        }
+      ],
+      "phase24": [
+        {
+          "file": "phase24/evaluation_config.json",
+          "bytes": 15067,
+          "sha256": "2bf6405c4154f35b21e42cea8294bbca7a71caebc9f1cb11d4635633c5260d13"
+        },
+        {
+          "file": "phase24/generated_samples.json",
+          "bytes": 503546,
+          "sha256": "5404c6f1aa494c39bedd5eeedff0400c8bbd09a74aecdb26656a85d4bf2f2d1e"
+        },
+        {
+          "file": "phase24/phase24_evaluation_report.md",
+          "bytes": 17228,
+          "sha256": "cb2c17e70afae57a4b3fe776803995bb499e4e336addfba1b184fb4eb84b0ea8"
+        },
+        {
+          "file": "phase24/phase24_metrics.json",
+          "bytes": 46844,
+          "sha256": "79310a3151ef12158733cf1ff9cd1d3a3a16cb20eef6a41e8595e188f90e4c3e"
+        }
+      ],
+      "phase25": [
+        {
+          "file": "phase25/evaluation_config.json",
+          "bytes": 15373,
+          "sha256": "f2f55b7f2f217f85bece5b8b5880e192554b7da36de2b2680ee5f0944670c3a8"
+        },
+        {
+          "file": "phase25/generated_samples.json",
+          "bytes": 815249,
+          "sha256": "a90c8aa95dc2c5edfa46968aa874fca401457f25dbdc0daaabcd307d12085cf3"
+        },
+        {
+          "file": "phase25/phase25_evaluation_report.md",
+          "bytes": 10039,
+          "sha256": "3f3b02cbd60568ad8088af9fd78702b091a115c3601c680d08cd043777261e85"
+        },
+        {
+          "file": "phase25/phase25_metrics.json",
+          "bytes": 46159,
+          "sha256": "f74c4e454932ab4754b9b56ab792809a0b5a4df376ff6e8d84ef2a19ba9c0905"
+        }
+      ],
+      "phase26": [
+        {
+          "file": "phase26/evaluation_config.json",
+          "bytes": 28181,
+          "sha256": "6a9fc7527a556a230dd9213cc3fba51390d899ecd6c36a44d8e19b45526e1d28"
+        },
+        {
+          "file": "phase26/phase26_audit_report.md",
+          "bytes": 4360,
+          "sha256": "47fbbabe947a098a09e7c21257b742f4346d8c4821de94cbba98905da852f7e2"
+        },
+        {
+          "file": "phase26/phase26_eos_investigation.md",
+          "bytes": 6402,
+          "sha256": "40da20c497ee40edb7127847b91dfb388c4ad7e319090061424cd232bb7cd33a"
+        },
+        {
+          "file": "phase26/phase26_evaluation_report.md",
+          "bytes": 24604,
+          "sha256": "bde4ca58d5a3359bd5c584412ba17e4951ababfd529c8fe7457eccb0b9988af2"
+        },
+        {
+          "file": "phase26/phase26_generated_samples.json",
+          "bytes": 2873775,
+          "sha256": "0b4f2f19e35673ff418d3597abba60c6370fca34c8211f78e75b5324395dcf37"
+        },
+        {
+          "file": "phase26/phase26_metrics.json",
+          "bytes": 77226,
+          "sha256": "f043ee44f6e5f67d7f32125882caf2bc34d69146b4370729eefcfd87236bcf8e"
+        }
+      ],
+      "phase27": [
+        {
+          "file": "phase27/phase27_readiness_summary.json",
+          "bytes": 3057,
+          "sha256": "10d4d178385ae6801c7fe34de4934f0b89d9222755dcebaa9b128077b6451067"
+        },
+        {
+          "file": "phase27/phase27_sft_readiness_audit_and_design.md",
+          "bytes": 23401,
+          "sha256": "81be2140c73c94c8b4abdd15987781ad358c14144dee47884870144581f283cb"
+        },
+        {
+          "file": "phase27/phase27_v0_2_baseline_eval.json",
+          "bytes": 55393,
+          "sha256": "ccf1bdf48b67a73ea4dc00b27a4497d6de106a3e59c6ace249d5372a71f5d859"
+        },
+        {
+          "file": "phase27/sft_eval_benchmark.json",
+          "bytes": 44330,
+          "sha256": "9fc5638925163b31e743db3db929b1c87baa5be82caa63bd95dacb013f3de262"
+        }
+      ],
+      "phase28": [
+        {
+          "file": "phase28/conversation_format_experiment.json",
+          "bytes": 31262,
+          "sha256": "09b4a5385461fef779655f96d90198747e91140055a9e6bf184de2270e3380ff"
+        },
+        {
+          "file": "phase28/hardware_validation.json",
+          "bytes": 3918,
+          "sha256": "369cce3ce1b5f226d7f28934e715b33e8db3d36172d9a334d4cae7d802133c2f"
+        },
+        {
+          "file": "phase28/phase28_conversation_format_comparison.md",
+          "bytes": 5334,
+          "sha256": "0414ba9bfd0f7ddcb25e5dc820691af333fe0536f2eaa12b451be425aeb90a85"
+        },
+        {
+          "file": "phase28/phase28_dataset_quality_report.md",
+          "bytes": 6840,
+          "sha256": "ec195f64405f5447a6e3cf4c9d7d60a8aec1be56fb7f70158218fd25faf283a3"
+        },
+        {
+          "file": "phase28/phase28_dataset_source_audit.md",
+          "bytes": 7796,
+          "sha256": "bde707b56b09ad4bd079558217340e440e1c4a21365f7f87ffae0ef00849a94e"
+        },
+        {
+          "file": "phase28/phase28_final_report.md",
+          "bytes": 10084,
+          "sha256": "2f38f561cc1c28c684cc53d8190c4ab7746757c541150d5d116be9a3ede6c165"
+        },
+        {
+          "file": "phase28/phase28_hardware_validation.md",
+          "bytes": 4645,
+          "sha256": "c8272b8786bd2aa6e1b64fdc265cdb24ed3978fe5a1f852806424354abcdbedf"
+        },
+        {
+          "file": "phase28/phase28_multilingual_balance_report.md",
+          "bytes": 4195,
+          "sha256": "074410f915dbd1d7e1f1a9d5d086dd9ea462d4036383bd48341ec8abc169ff0d"
+        },
+        {
+          "file": "phase28/phase28_pipeline_test_report.md",
+          "bytes": 6137,
+          "sha256": "2f33919f526688ae67a99eaf856316854cd8e3495cc8791cc50bbd89fbf28207"
+        }
+      ]
+    }
+  }
+}

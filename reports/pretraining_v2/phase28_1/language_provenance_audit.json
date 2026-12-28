@@ -1,0 +1,170 @@
+{
+  "audit_date": "2026-12-28",
+  "hindi_audit": {
+    "total_hi_samples": 6000,
+    "native_hi_samples": 922,
+    "native_hi_pct": 15.37,
+    "translated_hi_samples": 5078,
+    "translated_hi_pct": 84.63,
+    "sources": {
+      "aya_dataset_hi": 754,
+      "indic_instruct_dolly_hi": 3591,
+      "indic_instruct_oasst1_hi": 1487,
+      "xquad_hi": 168
+    },
+    "task_types": {
+      "instruction_response": 5832,
+      "extractive_qa": 168
+    },
+    "multi_turn_samples": 207,
+    "chrf_pp_verification": {
+      "translated_records_with_chrf": 5078,
+      "translated_records_missing_chrf": 0,
+      "records_below_55_threshold": 0,
+      "min_chrf_pp": 55.02,
+      "median_chrf_pp": 85.22,
+      "max_chrf_pp": 100.0
+    },
+    "representative_translated_samples": [
+      {
+        "id": "indic_dolly_hi_dolly-9629",
+        "source_id": "indic_instruct_dolly_hi",
+        "license": "cc-by-sa-3.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 81.6088335967,
+        "user_preview": "साल्ट लेक सिटी में रहना कैसा लगता है?",
+        "assistant_preview": "साल्ट लेक सिटी उत्तरी यूटा में सुंदर वैसैच पर्वत श्रृंखला के बगल में स्थित है। निवासी पूरे वर्ष स्की रिसॉर्ट्स, राष्ट्रीय उद्यानों, बाइक ट्रेल्स, पहाड़ों और स्थानीय झीलों तक पहुंच "
+      },
+      {
+        "id": "indic_oasst1_hi_5684f6eedf87dd06118ed31fab77e6d47afc4c33d695862b624f377ee9ea7d5e",
+        "source_id": "indic_instruct_oasst1_hi",
+        "license": "apache-2.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 62.7468482437,
+        "user_preview": "नोडेज में प्रारंभिक सर्वर",
+        "assistant_preview": "क्षमा करें, मुझे यकीन नहीं है कि इसका क्या मतलब है। क्या आप विस्तार से बता सकते हैं?"
+      },
+      {
+        "id": "indic_oasst1_hi_39d2080d304612b37096e57ec40f5bc7df4d738e63b1cb87ae5659289222b662",
+        "source_id": "indic_instruct_oasst1_hi",
+        "license": "apache-2.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 58.0113517885,
+        "user_preview": "हाय ओपन असिस्टेंट, क्या आप मुझे बता सकते हैं कि एक औसत पटकथा में कितने दृश्य, पात्र और स्थान हैं?",
+        "assistant_preview": "यह एक जटिल प्रश्न है जिसके लिए अब तक लिखे गए सभी नाटकों में एक बड़े अध्ययन की आवश्यकता होगी, और यदि कई संभावित श्रेणियों के तहत विश्लेषण किया जाए तो यह अधिक सार्थक होगा।"
+      },
+      {
+        "id": "indic_dolly_hi_dolly-1479",
+        "source_id": "indic_instruct_dolly_hi",
+        "license": "cc-by-sa-3.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 92.1162484403,
+        "user_preview": "1809 में चर्च का कौन सा संस्करण मौजूद था?\n\nसंदर्भ:\nइस क्षेत्र को 1779 से कैनरी आइलैंडर्स और एकेडियंस द्वारा बसाया गया था और पैरिश का गठन 1793 में किया गया था, जिसका पहला चर्च \"एक झ",
+        "assistant_preview": "चर्च का मूल संस्करण अभी भी 1809 में मौजूद था, यह 10 साल बाद था कि एक अधिक स्थायी ने इसे बदल दिया।"
+      },
+      {
+        "id": "indic_dolly_hi_dolly-1046",
+        "source_id": "indic_instruct_dolly_hi",
+        "license": "cc-by-sa-3.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 99.319505765,
+        "user_preview": "जर्मनी की राजधानी क्या है?",
+        "assistant_preview": "जर्मनी की राजधानी बर्लिन है।"
+      },
+      {
+        "id": "indic_dolly_hi_dolly-13617",
+        "source_id": "indic_instruct_dolly_hi",
+        "license": "cc-by-sa-3.0",
+        "is_translated": true,
+        "is_human_written": false,
+        "chrf_pp": 82.4953016129,
+        "user_preview": "यहूदी पसाह के दिन मतज़ा क्यों खाते हैं?",
+        "assistant_preview": "निर्गमन की पुस्तक यहूदियों को मटज़ा खाने का आदेश देती है। बाइबिल में कहा गया है कि पलायन के समय, यहूदियों ने मिस्र को इतनी जल्दी में छोड़ दिया कि उनके आटे को उठने का समय नहीं मिला।"
+      }
+    ],
+    "representative_native_samples": [
+      {
+        "id": "aya_train_hin_89190",
+        "source_id": "aya_dataset_hi",
+        "license": "apache-2.0",
+        "is_translated": false,
+        "is_human_written": true,
+        "user_preview": "एक प्राकृतिक आपदा में सहायता करने वाले सेवा संगठन की कहानी।",
+        "assistant_preview": "संगठन ने आपदा के समय में लोगों की सहायता करने के लिए तत्परता से काम किया।"
+      },
+      {
+        "id": "aya_train_hin_150048",
+        "source_id": "aya_dataset_hi",
+        "license": "apache-2.0",
+        "is_translated": false,
+        "is_human_written": true,
+        "user_preview": "एक अत्यंत संवेदनशील व्यक्ति का वर्णन कीजिए, जो हमेशा दूसरों की मदद करने के लिए तत्पर होते हैं।",
+        "assistant_preview": "उनकी संवेदनशीलता की शक्ति ने बड़ी संख्या में लोगों की मदद की, जो आगे बढ़कर अपने सपनों को हासिल कर पाए। उनकी इस मानवीयता ने अनगिनत लोगों की जिंदगी में एक नया रोशनी का संचार किया।"
+      },
+      {
+        "id": "aya_train_hin_180109",
+        "source_id": "aya_dataset_hi",
+        "license": "apache-2.0",
+        "is_translated": false,
+        "is_human_written": true,
+        "user_preview": "कृपया रिक्त स्थानों को पूरा करें: \"जब से मैंने __________ की पढ़ाई शुरू की है, मेरे मन में __________ से लेकर __________ तक कई सवाल आए हैं.\"",
+        "assistant_preview": "एक संगत पूर्ण वाक्य यह हो सकता है: \"जब से मैंने विज्ञान की पढ़ाई शुरू की है, मेरे मन में प्रश्नों से लेकर जिज्ञासाओं तक कई सवाल आए हैं.\""
+      },
+      {
+        "id": "aya_train_hin_107598",
+        "source_id": "aya_dataset_hi",
+        "license": "apache-2.0",
+        "is_translated": false,
+        "is_human_written": true,
+        "user_preview": "अंतरिक्ष में पहला विकलांग यात्री लॉन्च करेगी यूरोपीय अंतरिक्ष एजेंसी",
+        "assistant_preview": "यूरोपीय अंतरिक्ष एजेंसी ने दुनिया के पहले शारीरिक रूप से अक्षम अंतरिक्ष यात्री को नियुक्त करने और लॉन्च करने की अपनी योजना की घोषणा की है. इस आर्टिकल में पढ़ें सारी महत्त्वपूर्ण जा"
+      }
+    ]
+  },
+  "telugu_audit": {
+    "total_te_samples": 6000,
+    "multi_turn_samples": 0,
+    "zero_multi_turn_confirmed": true,
+    "sources": {
+      "tydiqa_te": 1716,
+      "aya_dataset_te": 4284
+    },
+    "instruction_response_samples": 4284,
+    "instruction_response_pct": 71.4,
+    "extractive_qa_samples": 1716,
+    "extractive_qa_pct": 28.6
+  },
+  "tamil_audit": {
+    "total_ta_samples": 6000,
+    "multi_turn_samples": 0,
+    "zero_multi_turn_confirmed": true,
+    "sources": {
+      "aya_dataset_ta": 5400,
+      "thirukkural_instruct_ta": 600
+    },
+    "instruction_response_samples": 6000,
+    "instruction_response_pct": 100.0,
+    "extractive_qa_samples": 0,
+    "extractive_qa_pct": 0.0
+  },
+  "english_audit": {
+    "total_en_samples": 6000,
+    "multi_turn_samples": 217,
+    "sources": {
+      "oasst1_en": 1383,
+      "aya_dataset_en": 2694,
+      "databricks_dolly_15k_en": 1096,
+      "tydiqa_en": 500,
+      "xquad_en": 327
+    },
+    "instruction_response_samples": 5173,
+    "instruction_response_pct": 86.22,
+    "extractive_qa_samples": 827,
+    "extractive_qa_pct": 13.78
+  }
+}

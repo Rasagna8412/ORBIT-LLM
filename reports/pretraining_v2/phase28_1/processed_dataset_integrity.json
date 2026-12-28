@@ -1,0 +1,195 @@
+{
+  "audit_date": "2026-12-28",
+  "total_records_verified": 24000,
+  "unique_record_ids": 24000,
+  "unique_normalized_conversation_hashes": 24000,
+  "exact_duplicate_conversations_found": 0,
+  "unique_first_prompts": 24000,
+  "duplicate_first_prompts_found": 0,
+  "unique_near_duplicate_fingerprints": 23995,
+  "same_near_dup_fingerprint_rows_in_corpus": 5,
+  "near_dup_fingerprint_collision_note": "4 template/suffix collisions (e.g., '-தமிழில் மொழிபெயர்க்கவும்' in train vs test, plus 2 within-train Tamil/Telugu template questions) where len < 40 chars or shared Tamil template suffix bypassed filter Stage 2 near_duplicate check; none are identical records.",
+  "cross_split_near_duplicate_leaks": 1,
+  "cross_split_conversation_group_leaks": 0,
+  "independent_simhash_jaccard_085_within_pairs": 207,
+  "independent_simhash_jaccard_085_cross_split_pairs": 39,
+  "independent_simhash_jaccard_085_cross_split_breakdown": {
+    "train_vs_val": 17,
+    "train_vs_test": 21,
+    "val_vs_test": 1,
+    "root_causes": [
+      "xquad shared context paragraphs received per-QA group IDs (xquad_ctx_<qid>) instead of shared paragraph hash",
+      "aya_dataset annotators wrote minor prefix wrappers ('வினா:', 'Continue the paragraph:') around the same passage",
+      "tydiqa_te passages overlapped with aya_dataset_te re-annotations"
+    ]
+  },
+  "independent_simhash_jaccard_085_samples": [
+    {
+      "a": "train:aya_test_eng_822",
+      "b": "train:aya_train_eng_59414",
+      "jaccard": 0.9531
+    },
+    {
+      "a": "train:tydiqa_train_telugu--4551977721151251202-0",
+      "b": "train:tydiqa_train_telugu-5987592382740709739-0",
+      "jaccard": 0.9777
+    },
+    {
+      "a": "train:aya_train_tam_111372",
+      "b": "train:aya_train_tam_71091",
+      "jaccard": 0.8983
+    },
+    {
+      "a": "train:aya_train_eng_109010",
+      "b": "train:aya_train_eng_152632",
+      "jaccard": 0.9888
+    },
+    {
+      "a": "train:aya_train_eng_167309",
+      "b": "train:aya_train_eng_62176",
+      "jaccard": 0.9834
+    },
+    {
+      "a": "train:aya_train_tam_61807",
+      "b": "train:aya_train_tam_70618",
+      "jaccard": 0.9451
+    },
+    {
+      "a": "train:aya_train_tam_74447",
+      "b": "train:aya_train_tam_19286",
+      "jaccard": 0.867
+    },
+    {
+      "a": "train:aya_train_tam_125902",
+      "b": "train:aya_train_tam_49940",
+      "jaccard": 0.9707
+    },
+    {
+      "a": "train:xquad_en_5725edfe38643c19005acea2",
+      "b": "train:xquad_en_5725edfe38643c19005ace9f",
+      "jaccard": 0.8766
+    },
+    {
+      "a": "train:aya_train_tel_111786",
+      "b": "train:aya_train_tel_53416",
+      "jaccard": 0.9729
+    }
+  ],
+  "total_supervised_tokens_verified": 1601637,
+  "manifest_supervised_tokens": 1601637,
+  "supervised_tokens_match_manifest": true,
+  "total_eos_targets_verified": 24426,
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\train.jsonl",
+      "records": 21600,
+      "manifest_records": 21600,
+      "records_match": true,
+      "bytes": 28328983,
+      "manifest_bytes": 28328983,
+      "bytes_match": true,
+      "sha256": "deda7fbfebdd599fafa67d2b1d34914fa452188ae7c4aa54000f189bcea42c01",
+      "manifest_sha256": "deda7fbfebdd599fafa67d2b1d34914fa452188ae7c4aa54000f189bcea42c01",
+      "sha256_match": true,
+      "by_language": {
+        "en": 5400,
+        "ta": 5400,
+        "hi": 5400,
+        "te": 5400
+      },
+      "supervised_tokens": 1438339,
+      "eos_targets": 21985,
+      "missing_provenance_records": 0,
+      "unfit_context_records": 0,
+      "duplicate_ids_with_previous": 0
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\val.jsonl",
+      "records": 1200,
+      "manifest_records": 1200,
+      "records_match": true,
+      "bytes": 1571281,
+      "manifest_bytes": 1571281,
+      "bytes_match": true,
+      "sha256": "6a3699764e87a484de61bb12847932d8d288857418f71f80e005048a177e0e71",
+      "manifest_sha256": "6a3699764e87a484de61bb12847932d8d288857418f71f80e005048a177e0e71",
+      "sha256_match": true,
+      "by_language": {
+        "en": 300,
+        "te": 300,
+        "ta": 300,
+        "hi": 300
+      },
+      "supervised_tokens": 80716,
+      "eos_targets": 1220,
+      "missing_provenance_records": 0,
+      "unfit_context_records": 0,
+      "duplicate_ids_with_previous": 0
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\test.jsonl",
+      "records": 1200,
+      "manifest_records": 1200,
+      "records_match": true,
+      "bytes": 1602361,
+      "manifest_bytes": 1602361,
+      "bytes_match": true,
+      "sha256": "ecbe0f1941ca41707f4cb5b4621ee04d57ce9a8a9808b1aa806d50e7afa24735",
+      "manifest_sha256": "ecbe0f1941ca41707f4cb5b4621ee04d57ce9a8a9808b1aa806d50e7afa24735",
+      "sha256_match": true,
+      "by_language": {
+        "ta": 300,
+        "te": 300,
+        "hi": 300,
+        "en": 300
+      },
+      "supervised_tokens": 82582,
+      "eos_targets": 1221,
+      "missing_provenance_records": 0,
+      "unfit_context_records": 0,
+      "duplicate_ids_with_previous": 0
+    }
+  },
+  "language_totals": {
+    "en": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "supervised_tokens": 443571,
+      "supervised_token_pct": 27.69,
+      "eos_targets": 6218,
+      "multi_turn_samples": 217,
+      "mean_input_tokens": 134.34,
+      "mean_assistant_tokens": 73.93
+    },
+    "hi": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "supervised_tokens": 503833,
+      "supervised_token_pct": 31.46,
+      "eos_targets": 6208,
+      "multi_turn_samples": 207,
+      "mean_input_tokens": 141.5,
+      "mean_assistant_tokens": 83.97
+    },
+    "ta": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "supervised_tokens": 317521,
+      "supervised_token_pct": 19.82,
+      "eos_targets": 6000,
+      "multi_turn_samples": 0,
+      "mean_input_tokens": 95.57,
+      "mean_assistant_tokens": 52.92
+    },
+    "te": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "supervised_tokens": 336712,
+      "supervised_token_pct": 21.02,
+      "eos_targets": 6000,
+      "multi_turn_samples": 0,
+      "mean_input_tokens": 140.96,
+      "mean_assistant_tokens": 56.12
+    }
+  }
+}

@@ -1,0 +1,339 @@
+{
+  "audit_date": "2026-12-28",
+  "reported_total": 96163,
+  "actual_total_jsonl_lines": 96163,
+  "manifest_by_language": {
+    "en": 28441,
+    "hi": 32003,
+    "ta": 19400,
+    "te": 16319
+  },
+  "actual_by_language": {
+    "en": 28441,
+    "hi": 32003,
+    "ta": 19400,
+    "te": 16319
+  },
+  "discrepancy_investigation": {
+    "prompt_cited_hi_count": 27003,
+    "prompt_cited_total": 91163,
+    "actual_verified_hi_count": 32003,
+    "actual_verified_total": 96163,
+    "difference_hi": 5000,
+    "difference_total": 5000,
+    "any_stale_27003_or_91163_in_repo_or_reports": [],
+    "finding": "No 5,000 raw records are missing from disk or from Phase 28 manifests/reports. Actual Hindi raw JSONL line sum across all 5 Hindi files is 32,003 (aya_dataset_hi=1,153 + indicqa_hi=1,052 + xquad_hi=1,190 + indic_instruct_dolly_hi=15,011 + indic_instruct_oasst1_hi=13,597 = 32,003), matching dataset_source_manifest.json, phase28_dataset_quality_report.md, phase28_final_report.md, and filter_audit.json (retained+rejected=96,163 with 0 delta across all 16 sources). The value 27,003 (and resulting sum 91,163) in the audit prompt differs from actual HI (32,003) by exactly 5,000."
+  },
+  "filter_audit_reconciliation": {
+    "total_raw_candidates": 96163,
+    "total_retained": 45652,
+    "total_rejected": 50511,
+    "retained_plus_rejected": 96163
+  },
+  "per_source_reconciliation": [
+    {
+      "source_id": "aya_dataset_en",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 4194,
+      "actual_jsonl_lines": 4194,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "en": 4194
+      },
+      "filter_retained": 2694,
+      "filter_rejected": 1500,
+      "filter_total_accounted": 4194,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "aya_dataset_hi",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1153,
+      "actual_jsonl_lines": 1153,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "hi": 1153
+      },
+      "filter_retained": 754,
+      "filter_rejected": 399,
+      "filter_total_accounted": 1153,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "aya_dataset_ta",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 14133,
+      "actual_jsonl_lines": 14133,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "ta": 14133
+      },
+      "filter_retained": 7084,
+      "filter_rejected": 7049,
+      "filter_total_accounted": 14133,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "aya_dataset_te",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 8689,
+      "actual_jsonl_lines": 8689,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "te": 8689
+      },
+      "filter_retained": 4284,
+      "filter_rejected": 4405,
+      "filter_total_accounted": 8689,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "databricks_dolly_15k_en",
+      "dataset_name": "databricks/databricks-dolly-15k",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 15011,
+      "actual_jsonl_lines": 15011,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "en": 15011
+      },
+      "filter_retained": 10237,
+      "filter_rejected": 4774,
+      "filter_total_accounted": 15011,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "oasst1_en",
+      "dataset_name": "OpenAssistant/oasst1",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 3910,
+      "actual_jsonl_lines": 3910,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "en": 3910
+      },
+      "filter_retained": 1383,
+      "filter_rejected": 2527,
+      "filter_total_accounted": 3910,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "tydiqa_en",
+      "dataset_name": "google-research-datasets/tydiqa",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 4136,
+      "actual_jsonl_lines": 4136,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "en": 4136
+      },
+      "filter_retained": 2703,
+      "filter_rejected": 1433,
+      "filter_total_accounted": 4136,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "tydiqa_te",
+      "dataset_name": "google-research-datasets/tydiqa",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 6232,
+      "actual_jsonl_lines": 6232,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "te": 6232
+      },
+      "filter_retained": 3405,
+      "filter_rejected": 2827,
+      "filter_total_accounted": 6232,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "indicqa_hi",
+      "dataset_name": "ai4bharat/IndicQA",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1052,
+      "actual_jsonl_lines": 1052,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "hi": 1052
+      },
+      "filter_retained": 0,
+      "filter_rejected": 1052,
+      "filter_total_accounted": 1052,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "indicqa_te",
+      "dataset_name": "ai4bharat/IndicQA",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1398,
+      "actual_jsonl_lines": 1398,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "te": 1398
+      },
+      "filter_retained": 0,
+      "filter_rejected": 1398,
+      "filter_total_accounted": 1398,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "indicqa_ta",
+      "dataset_name": "ai4bharat/IndicQA",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1277,
+      "actual_jsonl_lines": 1277,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "ta": 1277
+      },
+      "filter_retained": 0,
+      "filter_rejected": 1277,
+      "filter_total_accounted": 1277,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "xquad_en",
+      "dataset_name": "google/xquad",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1190,
+      "actual_jsonl_lines": 1190,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "en": 1190
+      },
+      "filter_retained": 327,
+      "filter_rejected": 863,
+      "filter_total_accounted": 1190,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "xquad_hi",
+      "dataset_name": "google/xquad",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 1190,
+      "actual_jsonl_lines": 1190,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "hi": 1190
+      },
+      "filter_retained": 168,
+      "filter_rejected": 1022,
+      "filter_total_accounted": 1190,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "indic_instruct_dolly_hi",
+      "dataset_name": "ai4bharat/indic-instruct-data-v0.1 (dolly/hi)",
+      "language": "hi",
+      "is_human_written": false,
+      "is_translated": true,
+      "manifest_records": 15011,
+      "actual_jsonl_lines": 15011,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "hi": 15011
+      },
+      "filter_retained": 8719,
+      "filter_rejected": 6292,
+      "filter_total_accounted": 15011,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "indic_instruct_oasst1_hi",
+      "dataset_name": "ai4bharat/indic-instruct-data-v0.1 (oasst1/hi)",
+      "language": "hi",
+      "is_human_written": false,
+      "is_translated": true,
+      "manifest_records": 13597,
+      "actual_jsonl_lines": 13597,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "hi": 13597
+      },
+      "filter_retained": 1487,
+      "filter_rejected": 12110,
+      "filter_total_accounted": 13597,
+      "raw_vs_filter_delta": 0
+    },
+    {
+      "source_id": "thirukkural_instruct_ta",
+      "dataset_name": "aitamilnadu/thirukkural_instruct",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "manifest_records": 3990,
+      "actual_jsonl_lines": 3990,
+      "parse_errors": 0,
+      "bytes_match": true,
+      "sha256_match": true,
+      "record_internal_languages": {
+        "ta": 3990
+      },
+      "filter_retained": 2407,
+      "filter_rejected": 1583,
+      "filter_total_accounted": 3990,
+      "raw_vs_filter_delta": 0
+    }
+  ]
+}
