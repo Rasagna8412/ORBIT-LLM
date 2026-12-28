@@ -1,0 +1,266 @@
+{
+  "baseline_step_0": {
+    "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "checkpoint_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "step": 0,
+    "trainer_amp_eval": {
+      "val_loss": 3.3706507943227293,
+      "val_perplexity": 29.09745735731721,
+      "is_full_eval": true
+    },
+    "fp32_per_language_eval": {
+      "overall": {
+        "examples": 1200,
+        "supervised_tokens": 79428,
+        "loss": 3.370517,
+        "perplexity": 29.0936
+      },
+      "by_language": {
+        "en": {
+          "examples": 300,
+          "supervised_tokens": 21873,
+          "loss": 3.439988,
+          "perplexity": 31.1866
+        },
+        "hi": {
+          "examples": 300,
+          "supervised_tokens": 25361,
+          "loss": 3.154331,
+          "perplexity": 23.4373
+        },
+        "ta": {
+          "examples": 300,
+          "supervised_tokens": 15677,
+          "loss": 3.595554,
+          "perplexity": 36.4359
+        },
+        "te": {
+          "examples": 300,
+          "supervised_tokens": 16517,
+          "loss": 3.396867,
+          "perplexity": 29.8704
+        }
+      }
+    }
+  },
+  "sft_latest": {
+    "checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+    "checkpoint_sha256": "a46674739255735c16fffb83a263f2929f5da02f949d173f9b22eb29d5b24737",
+    "global_step": 2025,
+    "epoch": 2,
+    "experiment_metadata": {
+      "epoch_step": 675,
+      "history_len": 2025,
+      "last_train_loss": 2.80546,
+      "training_config": {
+        "seed": 42,
+        "device": "cuda",
+        "batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "learning_rate": 3e-05,
+        "min_learning_rate": 3e-06,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-08,
+        "max_grad_norm": 1.0,
+        "epochs": 3,
+        "max_steps": 2025,
+        "warmup_steps": 150,
+        "scheduler": "cosine",
+        "use_amp": true,
+        "amp_dtype": "bfloat16",
+        "num_workers": 0,
+        "pin_memory": false,
+        "val_split": 0.1,
+        "eval_interval": 225,
+        "max_eval_batches": null,
+        "final_full_eval": true,
+        "early_stopping_patience": 3,
+        "early_stopping_min_delta": 0.0,
+        "start_epoch": 0,
+        "save_interval": 675,
+        "log_interval": 10,
+        "ignore_index": -100,
+        "checkpoint_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints",
+        "log_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\logs",
+        "training_stage": "instruction_tuning"
+      },
+      "best_val_loss": 2.8926964247791633,
+      "patience_best_val_loss": 2.8926964247791633,
+      "best_checkpoint_path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "no_improve_evals": 0,
+      "source_checkpoint": {
+        "mode": "phase29_sft_init_from_v0_2_best",
+        "source_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+        "source_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+        "source_step": 22314,
+        "source_epoch": 2,
+        "source_training_stage": "pretraining",
+        "strict_load_missing_keys": [],
+        "strict_load_unexpected_keys": [],
+        "total_parameters": 13817856,
+        "dataset_hashes": {
+          "train.jsonl": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab",
+          "val.jsonl": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc",
+          "test.jsonl": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+        },
+        "seed": 42
+      },
+      "saved_at": 1798447721.6945112,
+      "parameter_count": 13817856,
+      "orbit_version": "0.1"
+    },
+    "trainer_amp_eval": {
+      "val_loss": 2.8926964247791633,
+      "val_perplexity": 18.04189267828897,
+      "is_full_eval": true
+    },
+    "fp32_per_language_eval": {
+      "overall": {
+        "examples": 1200,
+        "supervised_tokens": 79428,
+        "loss": 2.892633,
+        "perplexity": 18.0408
+      },
+      "by_language": {
+        "en": {
+          "examples": 300,
+          "supervised_tokens": 21873,
+          "loss": 3.086494,
+          "perplexity": 21.9002
+        },
+        "hi": {
+          "examples": 300,
+          "supervised_tokens": 25361,
+          "loss": 2.791103,
+          "perplexity": 16.299
+        },
+        "ta": {
+          "examples": 300,
+          "supervised_tokens": 15677,
+          "loss": 2.786016,
+          "perplexity": 16.2163
+        },
+        "te": {
+          "examples": 300,
+          "supervised_tokens": 16517,
+          "loss": 2.893001,
+          "perplexity": 18.0474
+        }
+      }
+    }
+  },
+  "sft_best": {
+    "checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+    "checkpoint_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+    "global_step": 2025,
+    "epoch": 2,
+    "experiment_metadata": {
+      "epoch_step": 675,
+      "history_len": 2024,
+      "last_train_loss": 2.998902,
+      "training_config": {
+        "seed": 42,
+        "device": "cuda",
+        "batch_size": 8,
+        "gradient_accumulation_steps": 4,
+        "learning_rate": 3e-05,
+        "min_learning_rate": 3e-06,
+        "weight_decay": 0.01,
+        "betas": [
+          0.9,
+          0.95
+        ],
+        "eps": 1e-08,
+        "max_grad_norm": 1.0,
+        "epochs": 3,
+        "max_steps": 2025,
+        "warmup_steps": 150,
+        "scheduler": "cosine",
+        "use_amp": true,
+        "amp_dtype": "bfloat16",
+        "num_workers": 0,
+        "pin_memory": false,
+        "val_split": 0.1,
+        "eval_interval": 225,
+        "max_eval_batches": null,
+        "final_full_eval": true,
+        "early_stopping_patience": 3,
+        "early_stopping_min_delta": 0.0,
+        "start_epoch": 0,
+        "save_interval": 675,
+        "log_interval": 10,
+        "ignore_index": -100,
+        "checkpoint_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints",
+        "log_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\logs",
+        "training_stage": "instruction_tuning"
+      },
+      "best_val_loss": 2.8926964247791633,
+      "patience_best_val_loss": 2.894750045035285,
+      "best_checkpoint_path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "no_improve_evals": 0,
+      "source_checkpoint": {
+        "mode": "phase29_sft_init_from_v0_2_best",
+        "source_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+        "source_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+        "source_step": 22314,
+        "source_epoch": 2,
+        "source_training_stage": "pretraining",
+        "strict_load_missing_keys": [],
+        "strict_load_unexpected_keys": [],
+        "total_parameters": 13817856,
+        "dataset_hashes": {
+          "train.jsonl": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab",
+          "val.jsonl": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc",
+          "test.jsonl": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+        },
+        "seed": 42
+      },
+      "saved_at": 1798447721.0073538,
+      "parameter_count": 13817856,
+      "orbit_version": "0.1"
+    },
+    "trainer_amp_eval": {
+      "val_loss": 2.8926964247791633,
+      "val_perplexity": 18.04189267828897,
+      "is_full_eval": true
+    },
+    "fp32_per_language_eval": {
+      "overall": {
+        "examples": 1200,
+        "supervised_tokens": 79428,
+        "loss": 2.892633,
+        "perplexity": 18.0408
+      },
+      "by_language": {
+        "en": {
+          "examples": 300,
+          "supervised_tokens": 21873,
+          "loss": 3.086494,
+          "perplexity": 21.9002
+        },
+        "hi": {
+          "examples": 300,
+          "supervised_tokens": 25361,
+          "loss": 2.791103,
+          "perplexity": 16.299
+        },
+        "ta": {
+          "examples": 300,
+          "supervised_tokens": 15677,
+          "loss": 2.786016,
+          "perplexity": 16.2163
+        },
+        "te": {
+          "examples": 300,
+          "supervised_tokens": 16517,
+          "loss": 2.893001,
+          "perplexity": 18.0474
+        }
+      }
+    }
+  }
+}

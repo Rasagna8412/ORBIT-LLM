@@ -1,0 +1,73 @@
+{
+  "evaluation_split": "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl",
+  "test_split_untouched": true,
+  "baseline_checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+  "baseline_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+  "sft_best_checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+  "sft_best_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+  "bf16_trainer_val": {
+    "step_0_loss": 3.370651,
+    "step_0_ppl": 29.0975,
+    "step_2025_best_loss": 2.892696,
+    "step_2025_best_ppl": 18.0419,
+    "delta_loss": -0.477955,
+    "delta_ppl": -11.0556
+  },
+  "fp32_per_language_val": {
+    "overall": {
+      "examples": 1200,
+      "supervised_tokens": 79428,
+      "pre_sft_loss": 3.370517,
+      "pre_sft_ppl": 29.0936,
+      "post_sft_loss": 2.892633,
+      "post_sft_ppl": 18.0408,
+      "delta_loss": -0.477884,
+      "delta_ppl": -11.0528,
+      "ppl_reduction_pct": 37.99
+    },
+    "en": {
+      "examples": 300,
+      "supervised_tokens": 21873,
+      "pre_sft_loss": 3.439988,
+      "pre_sft_ppl": 31.1866,
+      "post_sft_loss": 3.086494,
+      "post_sft_ppl": 21.9002,
+      "delta_loss": -0.353494,
+      "delta_ppl": -9.2864,
+      "ppl_reduction_pct": 29.78
+    },
+    "hi": {
+      "examples": 300,
+      "supervised_tokens": 25361,
+      "pre_sft_loss": 3.154331,
+      "pre_sft_ppl": 23.4373,
+      "post_sft_loss": 2.791103,
+      "post_sft_ppl": 16.299,
+      "delta_loss": -0.363228,
+      "delta_ppl": -7.1383,
+      "ppl_reduction_pct": 30.46
+    },
+    "ta": {
+      "examples": 300,
+      "supervised_tokens": 15677,
+      "pre_sft_loss": 3.595554,
+      "pre_sft_ppl": 36.4359,
+      "post_sft_loss": 2.786016,
+      "post_sft_ppl": 16.2163,
+      "delta_loss": -0.809538,
+      "delta_ppl": -20.2196,
+      "ppl_reduction_pct": 55.49
+    },
+    "te": {
+      "examples": 300,
+      "supervised_tokens": 16517,
+      "pre_sft_loss": 3.396867,
+      "pre_sft_ppl": 29.8704,
+      "post_sft_loss": 2.893001,
+      "post_sft_ppl": 18.0474,
+      "delta_loss": -0.503866,
+      "delta_ppl": -11.823,
+      "ppl_reduction_pct": 39.58
+    }
+  }
+}

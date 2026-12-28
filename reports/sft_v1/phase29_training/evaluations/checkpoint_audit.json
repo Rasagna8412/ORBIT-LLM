@@ -1,0 +1,80 @@
+[
+  {
+    "filename": "orbit_instruction_tuning_best.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+    "size_mb": 158.26,
+    "sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+    "global_step": 2025,
+    "epoch": 2,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  {
+    "filename": "orbit_instruction_tuning_initial_step_0.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_initial_step_0.pt",
+    "size_mb": 52.75,
+    "sha256": "023025ce5401b37d1e071ca7a608a35e107f616759b166e87986349ea57ae00a",
+    "global_step": 0,
+    "epoch": 0,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  {
+    "filename": "orbit_instruction_tuning_latest.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+    "size_mb": 158.26,
+    "sha256": "a46674739255735c16fffb83a263f2929f5da02f949d173f9b22eb29d5b24737",
+    "global_step": 2025,
+    "epoch": 2,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  {
+    "filename": "orbit_instruction_tuning_step_1350.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_step_1350.pt",
+    "size_mb": 158.27,
+    "sha256": "8025b87b6f4f63a07ab5fe515051d4713e2b74fc8b0b5945ef7434ea2e717387",
+    "global_step": 1350,
+    "epoch": 1,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  {
+    "filename": "orbit_instruction_tuning_step_2025.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_step_2025.pt",
+    "size_mb": 158.27,
+    "sha256": "f50c51400892075dc47f591ef6a06b59d1dc88de807583329b4c84cc38158875",
+    "global_step": 2025,
+    "epoch": 2,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  },
+  {
+    "filename": "orbit_instruction_tuning_step_675.pt",
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_step_675.pt",
+    "size_mb": 158.27,
+    "sha256": "a5e7a8f4d3eb924c73e1ac8cb7b5725fbd421d4385e356e6240c4ca658761655",
+    "global_step": 675,
+    "epoch": 0,
+    "training_stage": "instruction_tuning",
+    "has_optimizer_state": true,
+    "has_scheduler_state": true,
+    "nan_count": 0,
+    "inf_count": 0
+  }
+]
