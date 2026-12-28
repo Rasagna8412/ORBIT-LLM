@@ -1,0 +1,206 @@
+{
+  "audit_date": "2026-12-28",
+  "comparison_by_split_and_source": {
+    "train": {
+      "aya_dataset_en": {
+        "original_count": 2445,
+        "remediated_count": 2452,
+        "delta": 7
+      },
+      "aya_dataset_hi": {
+        "original_count": 670,
+        "remediated_count": 670,
+        "delta": 0
+      },
+      "aya_dataset_ta": {
+        "original_count": 4867,
+        "remediated_count": 4871,
+        "delta": 4
+      },
+      "aya_dataset_te": {
+        "original_count": 3844,
+        "remediated_count": 3850,
+        "delta": 6
+      },
+      "databricks_dolly_15k_en": {
+        "original_count": 963,
+        "remediated_count": 964,
+        "delta": 1
+      },
+      "indic_instruct_dolly_hi": {
+        "original_count": 3244,
+        "remediated_count": 3237,
+        "delta": -7
+      },
+      "indic_instruct_oasst1_hi": {
+        "original_count": 1344,
+        "remediated_count": 1341,
+        "delta": -3
+      },
+      "oasst1_en": {
+        "original_count": 1254,
+        "remediated_count": 1252,
+        "delta": -2
+      },
+      "thirukkural_instruct_ta": {
+        "original_count": 533,
+        "remediated_count": 529,
+        "delta": -4
+      },
+      "tydiqa_en": {
+        "original_count": 440,
+        "remediated_count": 440,
+        "delta": 0
+      },
+      "tydiqa_te": {
+        "original_count": 1556,
+        "remediated_count": 1550,
+        "delta": -6
+      },
+      "xquad_en": {
+        "original_count": 298,
+        "remediated_count": 292,
+        "delta": -6
+      },
+      "xquad_hi": {
+        "original_count": 142,
+        "remediated_count": 152,
+        "delta": 10
+      }
+    },
+    "val": {
+      "aya_dataset_en": {
+        "original_count": 129,
+        "remediated_count": 127,
+        "delta": -2
+      },
+      "aya_dataset_hi": {
+        "original_count": 42,
+        "remediated_count": 41,
+        "delta": -1
+      },
+      "aya_dataset_ta": {
+        "original_count": 276,
+        "remediated_count": 273,
+        "delta": -3
+      },
+      "aya_dataset_te": {
+        "original_count": 227,
+        "remediated_count": 225,
+        "delta": -2
+      },
+      "databricks_dolly_15k_en": {
+        "original_count": 66,
+        "remediated_count": 65,
+        "delta": -1
+      },
+      "indic_instruct_dolly_hi": {
+        "original_count": 168,
+        "remediated_count": 170,
+        "delta": 2
+      },
+      "indic_instruct_oasst1_hi": {
+        "original_count": 79,
+        "remediated_count": 80,
+        "delta": 1
+      },
+      "oasst1_en": {
+        "original_count": 60,
+        "remediated_count": 62,
+        "delta": 2
+      },
+      "thirukkural_instruct_ta": {
+        "original_count": 24,
+        "remediated_count": 27,
+        "delta": 3
+      },
+      "tydiqa_en": {
+        "original_count": 29,
+        "remediated_count": 29,
+        "delta": 0
+      },
+      "tydiqa_te": {
+        "original_count": 73,
+        "remediated_count": 75,
+        "delta": 2
+      },
+      "xquad_en": {
+        "original_count": 16,
+        "remediated_count": 17,
+        "delta": 1
+      },
+      "xquad_hi": {
+        "original_count": 11,
+        "remediated_count": 9,
+        "delta": -2
+      }
+    },
+    "test": {
+      "aya_dataset_en": {
+        "original_count": 120,
+        "remediated_count": 115,
+        "delta": -5
+      },
+      "aya_dataset_hi": {
+        "original_count": 42,
+        "remediated_count": 43,
+        "delta": 1
+      },
+      "aya_dataset_ta": {
+        "original_count": 257,
+        "remediated_count": 256,
+        "delta": -1
+      },
+      "aya_dataset_te": {
+        "original_count": 213,
+        "remediated_count": 209,
+        "delta": -4
+      },
+      "databricks_dolly_15k_en": {
+        "original_count": 67,
+        "remediated_count": 67,
+        "delta": 0
+      },
+      "indic_instruct_dolly_hi": {
+        "original_count": 179,
+        "remediated_count": 184,
+        "delta": 5
+      },
+      "indic_instruct_oasst1_hi": {
+        "original_count": 64,
+        "remediated_count": 66,
+        "delta": 2
+      },
+      "oasst1_en": {
+        "original_count": 69,
+        "remediated_count": 69,
+        "delta": 0
+      },
+      "thirukkural_instruct_ta": {
+        "original_count": 43,
+        "remediated_count": 44,
+        "delta": 1
+      },
+      "tydiqa_en": {
+        "original_count": 31,
+        "remediated_count": 31,
+        "delta": 0
+      },
+      "tydiqa_te": {
+        "original_count": 87,
+        "remediated_count": 91,
+        "delta": 4
+      },
+      "xquad_en": {
+        "original_count": 13,
+        "remediated_count": 18,
+        "delta": 5
+      },
+      "xquad_hi": {
+        "original_count": 15,
+        "remediated_count": 7,
+        "delta": -8
+      }
+    }
+  }
+}

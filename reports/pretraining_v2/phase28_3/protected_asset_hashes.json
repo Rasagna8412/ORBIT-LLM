@@ -1,0 +1,88 @@
+{
+  "audit_date": "2026-12-28",
+  "hash_mismatches_after_all_phase28_3_steps": 0,
+  "sft_v1_subdirectories": [
+    "filtered",
+    "processed",
+    "processed_v2",
+    "raw"
+  ],
+  "key_protected_assets": {
+    "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt": {
+      "exists": true,
+      "bytes": 165948081,
+      "sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b"
+    },
+    "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt": {
+      "exists": true,
+      "bytes": 165948549,
+      "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8"
+    },
+    "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_latest.pt": {
+      "exists": true,
+      "bytes": 165949361,
+      "sha256": "d31cc507d4c57d507df126aac596271d61f887a117d93159f7f55e98fea89a07"
+    },
+    "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json": {
+      "exists": true,
+      "bytes": 447,
+      "sha256": "26bf0dcf4aca32d3e3178bc907f52abadac91f14d656f38e45ada7eb5d44f13a"
+    },
+    "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\generation_config.json": {
+      "exists": true,
+      "bytes": 235,
+      "sha256": "a477569696f68a4b93742cb80cba82e71e3a18c0a7736202ed1544652ad0ae85"
+    },
+    "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\sft_config.json": {
+      "exists": true,
+      "bytes": 1324,
+      "sha256": "52c8627b0286c368996d09ab77001adfab19c6d01c1d2472b4fdc3563cec9c27"
+    },
+    "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1\\vocab.json": {
+      "exists": true,
+      "bytes": 198220,
+      "sha256": "eeb55e4ee004149b72da43fbc5a1143f6a5b19e7e5d4ea2cac7bcaeb300e1318"
+    },
+    "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1\\merges.txt": {
+      "exists": true,
+      "bytes": 118114,
+      "sha256": "018e5c4fc22db02fafca2da39dc20475ac8fa2af446e0d94451607effe3ca1fe"
+    },
+    "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\sft_eval_benchmark.json": {
+      "exists": true,
+      "bytes": 44330,
+      "sha256": "9fc5638925163b31e743db3db929b1c87baa5be82caa63bd95dacb013f3de262"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed\\train.jsonl": {
+      "exists": true,
+      "bytes": 28328983,
+      "sha256": "deda7fbfebdd599fafa67d2b1d34914fa452188ae7c4aa54000f189bcea42c01"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed\\val.jsonl": {
+      "exists": true,
+      "bytes": 1571281,
+      "sha256": "6a3699764e87a484de61bb12847932d8d288857418f71f80e005048a177e0e71"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed\\test.jsonl": {
+      "exists": true,
+      "bytes": 1602361,
+      "sha256": "ecbe0f1941ca41707f4cb5b4621ee04d57ce9a8a9808b1aa806d50e7afa24735"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed_v2\\train.jsonl": {
+      "exists": true,
+      "bytes": 28335766,
+      "sha256": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl": {
+      "exists": true,
+      "bytes": 1566565,
+      "sha256": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc"
+    },
+    "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl": {
+      "exists": true,
+      "bytes": 1600294,
+      "sha256": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+    }
+  },
+  "total_reports_preserved_phase23_to_28_2": 41
+}

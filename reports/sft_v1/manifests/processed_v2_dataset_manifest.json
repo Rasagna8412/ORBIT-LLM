@@ -1,0 +1,51 @@
+{
+  "phase": "phase28_3_remediated_sft_corpus_v2",
+  "seed": 42,
+  "remediation_strategy": "Option 2: Source-Stratified Unified Cluster Reassignment",
+  "source_corpus_preserved": "C:\\orbit_runs\\sft_v1\\processed",
+  "format": "B_compact_role (<|bos|>U: {user}\\nA: {assistant}<|eos|>)",
+  "max_input_length": 256,
+  "total_records": 24000,
+  "split_counts_by_language": {
+    "en": {
+      "train": 5400,
+      "val": 300,
+      "test": 300
+    },
+    "hi": {
+      "train": 5400,
+      "val": 300,
+      "test": 300
+    },
+    "te": {
+      "train": 5400,
+      "val": 300,
+      "test": 300
+    },
+    "ta": {
+      "train": 5400,
+      "val": 300,
+      "test": 300
+    }
+  },
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\train.jsonl",
+      "records": 21600,
+      "bytes": 28335766,
+      "sha256": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab"
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl",
+      "records": 1200,
+      "bytes": 1566565,
+      "sha256": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc"
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl",
+      "records": 1200,
+      "bytes": 1600294,
+      "sha256": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+    }
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "audit_date": "2026-12-28",
+  "test_type": "isolated_one_step_optimizer_smoke_test",
+  "source_checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+  "source_checkpoint_step": 22314,
+  "dataset_tested": "C:\\orbit_runs\\sft_v1\\processed_v2\\train.jsonl",
+  "config_used": {
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "context_length": 256,
+    "amp_dtype": "bfloat16",
+    "learning_rate": 3e-05,
+    "min_learning_rate": 3e-06,
+    "warmup_steps": 150,
+    "max_steps": 2025,
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "max_grad_norm": 1.0,
+    "pin_memory": false,
+    "num_workers": 0
+  },
+  "cuda_memory_mb": {
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_vram_mb": 6143.5,
+    "model_only_allocated_mb": 53.37,
+    "before_step_allocated_mb": 53.37,
+    "post_backward_allocated_mb": 155.92,
+    "post_backward_reserved_mb": 1010.0,
+    "post_optimizer_step_allocated_mb": 265.49,
+    "post_optimizer_step_reserved_mb": 1040.0,
+    "steady_allocated_after_zero_grad_mb": 209.5,
+    "live_adamw_state_delta_mb": 156.13,
+    "actual_peak_cuda_allocated_mb": 727.52,
+    "actual_peak_cuda_reserved_mb": 1040.0,
+    "headroom_vs_total_vram_mb": 5415.98
+  },
+  "host_ram_and_timing": {
+    "dataset_load_seconds": 14.598,
+    "rss_start_mb": 517.93,
+    "rss_after_dataset_mb": 872.33,
+    "rss_after_step_mb": 2175.27,
+    "system_ram_available_start_gb": 4.17,
+    "system_ram_available_end_gb": 2.55,
+    "complete_step_wall_ms": 1234.45,
+    "temp_checkpoint_save_ms": 240.48,
+    "temp_checkpoint_bytes": 165942783
+  },
+  "numerical_and_scheduler_verification": {
+    "valid_supervised_tokens_in_step": 2593,
+    "step_loss": 3.346342,
+    "grad_norm": 2.6547,
+    "gradients_all_finite": true,
+    "updated_weights_all_finite": true,
+    "max_abs_parameter_update": 2.4e-07,
+    "lr_before_step": 2.0000000000000002e-07,
+    "lr_after_step": 4.0000000000000003e-07
+  },
+  "safety_and_isolation_checks": {
+    "protected_hash_mismatches": 0,
+    "sft_v1_subdirectories": [
+      "filtered",
+      "processed",
+      "processed_v2",
+      "raw"
+    ],
+    "production_checkpoint_or_log_created": false,
+    "temp_directory_cleaned": true,
+    "sft_training_started": false
+  }
+}

@@ -1,0 +1,3712 @@
+{
+  "audit_date": "2026-12-28",
+  "seed": 42,
+  "strategy": "Option 2: Source-Stratified Unified Cluster Reassignment",
+  "total_records": 24000,
+  "total_reassigned": 408,
+  "reassigned_pct": 1.7,
+  "reassigned_by_transition": {
+    "train->test": 96,
+    "train->val": 104,
+    "val->train": 98,
+    "val->test": 7,
+    "test->train": 102,
+    "test->val": 1
+  },
+  "reassigned_by_reason": {
+    "xquad_cluster_stratification": 96,
+    "singleton_quota_rebalance": 157,
+    "cluster_unification_non_xquad": 155
+  },
+  "reassigned_by_language": {
+    "en": 83,
+    "ta": 227,
+    "te": 38,
+    "hi": 60
+  },
+  "original_processed_unchanged_verified": true,
+  "original_hashes": {
+    "train": "deda7fbfebdd599fafa67d2b1d34914fa452188ae7c4aa54000f189bcea42c01",
+    "val": "6a3699764e87a484de61bb12847932d8d288857418f71f80e005048a177e0e71",
+    "test": "ecbe0f1941ca41707f4cb5b4621ee04d57ce9a8a9808b1aa806d50e7afa24735"
+  },
+  "processed_v2_hashes": {
+    "train": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab",
+    "val": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc",
+    "test": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+  },
+  "reassigned_records": [
+    {
+      "id": "xquad_en_572757bef1498d1400e8f690",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 95,
+      "reason": "xquad_cluster_stratification(cid=95,size=3)"
+    },
+    {
+      "id": "aya_train_tam_94403",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 125,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_83304",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 272,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-7437",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 393,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "thirukkural_ta_2918",
+      "language": "ta",
+      "source_id": "thirukkural_instruct_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 476,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_eng_181662",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 528,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_129437",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 761,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_18288",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 982,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_170784",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1022,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273a465951b619008f8700",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1097,
+      "reason": "xquad_cluster_stratification(cid=1097,size=5)"
+    },
+    {
+      "id": "aya_train_tam_35978",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 1243,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572a13841d0469140077973e",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1319,
+      "reason": "xquad_cluster_stratification(cid=1319,size=1)"
+    },
+    {
+      "id": "aya_train_tam_113130",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 1455,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_149089",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 1711,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_66382",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 1757,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_188520",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1956,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_110575",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 2483,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273e50dd62a815002e9a02",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2498,
+      "reason": "xquad_cluster_stratification(cid=2498,size=2)"
+    },
+    {
+      "id": "aya_train_tam_13165",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 2520,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_173813",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2526,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_56624",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2635,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_12562",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 2683,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_56429",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2761,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "dolly_en_11377",
+      "language": "en",
+      "source_id": "databricks_dolly_15k_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2806,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_100837",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2838,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_122466",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 2885,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_52144",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2960,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_65956",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3089,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_112813",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3185,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_35014",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 3219,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffe6fb2c2fd14005686ef",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "aya_train_tel_148786",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 3431,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_eng_197561",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3435,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_114965",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 3522,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_22804",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3692,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_99743",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3717,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_162389",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3919,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273a465951b619008f86ff",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1097,
+      "reason": "xquad_cluster_stratification(cid=1097,size=5)"
+    },
+    {
+      "id": "aya_train_tam_50967",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 4531,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_136114",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 4544,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_570d2f5bfed7b91900d45cd3",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 4643,
+      "reason": "xquad_cluster_stratification(cid=4643,size=4)"
+    },
+    {
+      "id": "aya_train_tam_8860",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 4742,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_57264d9edd62a815002e8100",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 4943,
+      "reason": "xquad_cluster_stratification(cid=4943,size=2)"
+    },
+    {
+      "id": "aya_train_tam_33065",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 4944,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_141355",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 5062,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-1797",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 5072,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "tydiqa_train_telugu--8070404669068818774-0",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 5073,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_101793",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 5122,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_27038",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 5191,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "thirukkural_ta_1448",
+      "language": "ta",
+      "source_id": "thirukkural_instruct_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 5245,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_oasst1_hi_7421d83dc5df80427767b7f848779b313fdbcfada3a8138184458c6d3233b9eb",
+      "language": "hi",
+      "source_id": "indic_instruct_oasst1_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 5259,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_5098",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 5511,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_178794",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 5628,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_19564",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 5665,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffe6fb2c2fd14005686f0",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "xquad_hi_572ffe6fb2c2fd14005686f1",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "aya_train_tam_193705",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 6026,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "dolly_en_6734",
+      "language": "en",
+      "source_id": "databricks_dolly_15k_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 6123,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_77291",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 6276,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_117289",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 6488,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_16627",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 6722,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_121297",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 6964,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_7203",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 6995,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-9382",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 7001,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_38192",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7079,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_85240",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 7275,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffe6fb2c2fd14005686f2",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "aya_train_tam_38050",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7409,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_197363",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 7507,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_138373",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7563,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273e50dd62a815002e9a04",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 2498,
+      "reason": "xquad_cluster_stratification(cid=2498,size=2)"
+    },
+    {
+      "id": "aya_train_tam_104417",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 7871,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "tydiqa_train_telugu--158320275550059180-2",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7892,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_5733a32bd058e614000b5f32",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7900,
+      "reason": "xquad_cluster_stratification(cid=7900,size=2)"
+    },
+    {
+      "id": "aya_train_tam_27720",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7952,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_119813",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 8440,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_54976",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 8549,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffd75b2c2fd14005686e5",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 8699,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_57273a465951b619008f86ff",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1097,
+      "reason": "xquad_cluster_stratification(cid=1097,size=5)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-4822",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 8781,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_124862",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 8798,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_77646",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 8961,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572920d73f37b31900478057",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "aya_train_tam_111107",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9052,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_32424",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9108,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273dccdd62a815002e99fa",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9278,
+      "reason": "xquad_cluster_stratification(cid=9278,size=2)"
+    },
+    {
+      "id": "aya_train_tam_202031",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9428,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_112223",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9570,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273dccdd62a815002e99fc",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9278,
+      "reason": "xquad_cluster_stratification(cid=9278,size=2)"
+    },
+    {
+      "id": "aya_train_tam_131511",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 9787,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_51893",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 10025,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "oasst1_train_b9884b38-d63d-4c8b-bc10-5008d62984af_d34e18c3-5d56-4806-b52d-3fa44d887d6e",
+      "language": "en",
+      "source_id": "oasst1_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 10134,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_128873",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10141,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572920d73f37b31900478055",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-9642",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10511,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_159090",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10526,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "thirukkural_ta_1583",
+      "language": "ta",
+      "source_id": "thirukkural_instruct_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10669,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_196310",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10708,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "oasst1_train_ad5ef4c4-d125-4a0f-8b41-8d7bb3176001_09ba57cf-7115-4488-b809-9a6df6d5259b",
+      "language": "en",
+      "source_id": "oasst1_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 10753,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572920d73f37b31900478058",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "aya_train_tam_74568",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 10951,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_oasst1_hi_00305b279ee7529369a3bf7b680f976ddd97ce5af5b44d4c836e8dbc811f9235",
+      "language": "hi",
+      "source_id": "indic_instruct_oasst1_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11119,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_114812",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11168,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "thirukkural_ta_3574",
+      "language": "ta",
+      "source_id": "thirukkural_instruct_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 11375,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_182976",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11465,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-6938",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11481,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_192876",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 11603,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_110081",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11663,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_91644",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 11941,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_57410",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 11995,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_180983",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 12113,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572ffe6fb2c2fd14005686ef",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "aya_train_tel_123586",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 12202,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_32666",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 12598,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_5726a5525951b619008f78de",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 12762,
+      "reason": "xquad_cluster_stratification(cid=12762,size=2)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-2200",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 12787,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57273a465951b619008f8702",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1097,
+      "reason": "xquad_cluster_stratification(cid=1097,size=5)"
+    },
+    {
+      "id": "aya_train_tel_51810",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 12998,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_12271",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13132,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_89722",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 13434,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_eng_148459",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13576,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_169327",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 13577,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572920d73f37b31900478057",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "aya_train_tel_137764",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13757,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_195874",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13768,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_82509",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13826,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_200642",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13841,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_80991",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 13863,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_96058",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 13979,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_142720",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 14085,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_56e181d9e3433e1400422fa1",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 14192,
+      "reason": "xquad_cluster_stratification(cid=14192,size=2)"
+    },
+    {
+      "id": "xquad_en_57273a465951b619008f8703",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 1097,
+      "reason": "xquad_cluster_stratification(cid=1097,size=5)"
+    },
+    {
+      "id": "xquad_en_572920d73f37b31900478055",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "xquad_en_5726a5525951b619008f78df",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 12762,
+      "reason": "xquad_cluster_stratification(cid=12762,size=2)"
+    },
+    {
+      "id": "aya_train_tam_196914",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 14652,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_570610b275f01819005e792d",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 14654,
+      "reason": "xquad_cluster_stratification(cid=14654,size=3)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-650",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 14916,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572920d73f37b31900478058",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 9043,
+      "reason": "xquad_cluster_stratification(cid=9043,size=6)"
+    },
+    {
+      "id": "xquad_en_570d2f5bfed7b91900d45ccf",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 4643,
+      "reason": "xquad_cluster_stratification(cid=4643,size=4)"
+    },
+    {
+      "id": "aya_train_tam_135967",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15081,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_127892",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 15324,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_1658",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15430,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_572fadcbb2c2fd140056832b",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 15514,
+      "reason": "xquad_cluster_stratification(cid=15514,size=1)"
+    },
+    {
+      "id": "tydiqa_validation_telugu--6621674146006300543-0",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15553,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_5733a32bd058e614000b5f36",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 7900,
+      "reason": "xquad_cluster_stratification(cid=7900,size=2)"
+    },
+    {
+      "id": "aya_train_tam_13441",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15704,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_66366",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15848,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_57294e6b1d04691400779275",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 15938,
+      "reason": "xquad_cluster_stratification(cid=15938,size=1)"
+    },
+    {
+      "id": "xquad_hi_572ffe6fb2c2fd14005686f2",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-14441",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 16161,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_155034",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 16224,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_57264d9edd62a815002e80ff",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 4943,
+      "reason": "xquad_cluster_stratification(cid=4943,size=2)"
+    },
+    {
+      "id": "aya_train_eng_29307",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 16266,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_146288",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 16445,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_95771",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 16470,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffe6fb2c2fd14005686f1",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "aya_train_tam_89279",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 16820,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-8365",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 16930,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_134300",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 16973,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_122289",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 16992,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_106358",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 17108,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_32968",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 17125,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_19979",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 17368,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_118613",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 17412,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_570d2f5bfed7b91900d45cd1",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 4643,
+      "reason": "xquad_cluster_stratification(cid=4643,size=4)"
+    },
+    {
+      "id": "aya_train_hin_116377",
+      "language": "hi",
+      "source_id": "aya_dataset_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 17423,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_39601",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 17657,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_150280",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 17720,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_570610b275f01819005e792a",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 14654,
+      "reason": "xquad_cluster_stratification(cid=14654,size=3)"
+    },
+    {
+      "id": "aya_train_tam_24798",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 17955,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-10179",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18069,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_oasst1_hi_c5f1b9ec67c44c28fe47ff181b34d932b96b7aa7c680ad06411fd1fcdc38c38b",
+      "language": "hi",
+      "source_id": "indic_instruct_oasst1_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 18146,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-11844",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18219,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_15243",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18317,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572a1a5c6aef051400155286",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 18329,
+      "reason": "xquad_cluster_stratification(cid=18329,size=1)"
+    },
+    {
+      "id": "tydiqa_validation_telugu--5586731183858192498-10",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18481,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572ffe6fb2c2fd14005686f3",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 3339,
+      "reason": "xquad_cluster_stratification(cid=3339,size=8)"
+    },
+    {
+      "id": "tydiqa_train_telugu--4530674638776069454-0",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18795,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_108224",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18832,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_141063",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18885,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tel_6",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 18922,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_147046",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 18959,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "tydiqa_train_telugu--1457027248861384362-0",
+      "language": "te",
+      "source_id": "tydiqa_te",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 19140,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_156825",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 19229,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_147834",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 19364,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_eng_186951",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 19443,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_66998",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 19976,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_166440",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 20136,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_572757bef1498d1400e8f691",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 95,
+      "reason": "xquad_cluster_stratification(cid=95,size=3)"
+    },
+    {
+      "id": "aya_train_tam_164050",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 20511,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_38221",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 20553,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_77583",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 20607,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_hi_570d2f5bfed7b91900d45ccf",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 4643,
+      "reason": "xquad_cluster_stratification(cid=4643,size=4)"
+    },
+    {
+      "id": "aya_train_tam_306",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 21025,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_148593",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 21261,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_176290",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 21268,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "xquad_en_56e7796637bdd419002c3ffd",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 21308,
+      "reason": "xquad_cluster_stratification(cid=21308,size=1)"
+    },
+    {
+      "id": "aya_train_tam_196110",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 21359,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_132002",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "test",
+      "unified_cluster_id": 21485,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_60146",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "train",
+      "new_split": "val",
+      "unified_cluster_id": 21584,
+      "reason": "singleton_quota_rebalance"
+    },
+    {
+      "id": "aya_train_tam_147907",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4419,
+      "reason": "cluster_unification_non_xquad(cid=4419,size=2)"
+    },
+    {
+      "id": "aya_train_tam_19494",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1111,
+      "reason": "cluster_unification_non_xquad(cid=1111,size=2)"
+    },
+    {
+      "id": "aya_train_tam_82453",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 18653,
+      "reason": "cluster_unification_non_xquad(cid=18653,size=2)"
+    },
+    {
+      "id": "xquad_en_570610b275f01819005e792c",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 14654,
+      "reason": "xquad_cluster_stratification(cid=14654,size=3)"
+    },
+    {
+      "id": "xquad_en_5729a26d6aef05140015505a",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5848,
+      "reason": "xquad_cluster_stratification(cid=5848,size=2)"
+    },
+    {
+      "id": "aya_train_tam_111632",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 11974,
+      "reason": "cluster_unification_non_xquad(cid=11974,size=2)"
+    },
+    {
+      "id": "xquad_en_5727c94bff5b5019007d954e",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4466,
+      "reason": "xquad_cluster_stratification(cid=4466,size=5)"
+    },
+    {
+      "id": "aya_train_tam_94939",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 21335,
+      "reason": "cluster_unification_non_xquad(cid=21335,size=2)"
+    },
+    {
+      "id": "aya_train_tam_105582",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 15567,
+      "reason": "cluster_unification_non_xquad(cid=15567,size=2)"
+    },
+    {
+      "id": "aya_train_tam_103866",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5646,
+      "reason": "cluster_unification_non_xquad(cid=5646,size=3)"
+    },
+    {
+      "id": "aya_train_tam_91217",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10099,
+      "reason": "cluster_unification_non_xquad(cid=10099,size=2)"
+    },
+    {
+      "id": "aya_train_tam_123967",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 12554,
+      "reason": "cluster_unification_non_xquad(cid=12554,size=2)"
+    },
+    {
+      "id": "aya_train_tam_113583",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 11812,
+      "reason": "cluster_unification_non_xquad(cid=11812,size=2)"
+    },
+    {
+      "id": "aya_train_tam_120503",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1242,
+      "reason": "cluster_unification_non_xquad(cid=1242,size=3)"
+    },
+    {
+      "id": "aya_train_tam_159953",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2546,
+      "reason": "cluster_unification_non_xquad(cid=2546,size=2)"
+    },
+    {
+      "id": "aya_train_tam_192946",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 8355,
+      "reason": "cluster_unification_non_xquad(cid=8355,size=2)"
+    },
+    {
+      "id": "aya_train_tam_172473",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5263,
+      "reason": "cluster_unification_non_xquad(cid=5263,size=3)"
+    },
+    {
+      "id": "xquad_en_57302700a23a5019007fce8a",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 746,
+      "reason": "xquad_cluster_stratification(cid=746,size=5)"
+    },
+    {
+      "id": "aya_train_tel_146125",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5503,
+      "reason": "cluster_unification_non_xquad(cid=5503,size=3)"
+    },
+    {
+      "id": "dolly_en_713",
+      "language": "en",
+      "source_id": "databricks_dolly_15k_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 18369,
+      "reason": "cluster_unification_non_xquad(cid=18369,size=2)"
+    },
+    {
+      "id": "aya_train_tam_71508",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 13603,
+      "reason": "cluster_unification_non_xquad(cid=13603,size=2)"
+    },
+    {
+      "id": "aya_train_tam_133762",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5870,
+      "reason": "cluster_unification_non_xquad(cid=5870,size=2)"
+    },
+    {
+      "id": "aya_train_tam_119766",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 3702,
+      "reason": "cluster_unification_non_xquad(cid=3702,size=2)"
+    },
+    {
+      "id": "aya_train_tam_121358",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 17883,
+      "reason": "cluster_unification_non_xquad(cid=17883,size=2)"
+    },
+    {
+      "id": "aya_train_tel_26860",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 12745,
+      "reason": "cluster_unification_non_xquad(cid=12745,size=2)"
+    },
+    {
+      "id": "aya_train_tam_63726",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10891,
+      "reason": "cluster_unification_non_xquad(cid=10891,size=2)"
+    },
+    {
+      "id": "xquad_hi_57273f27dd62a815002e9a0b",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2377,
+      "reason": "xquad_cluster_stratification(cid=2377,size=5)"
+    },
+    {
+      "id": "xquad_hi_5706143575f01819005e7954",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1151,
+      "reason": "xquad_cluster_stratification(cid=1151,size=8)"
+    },
+    {
+      "id": "aya_train_tam_147506",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 18603,
+      "reason": "cluster_unification_non_xquad(cid=18603,size=2)"
+    },
+    {
+      "id": "aya_train_tel_171602",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 20951,
+      "reason": "cluster_unification_non_xquad(cid=20951,size=2)"
+    },
+    {
+      "id": "aya_train_tam_113235",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 18976,
+      "reason": "cluster_unification_non_xquad(cid=18976,size=2)"
+    },
+    {
+      "id": "xquad_en_572757bef1498d1400e8f693",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 95,
+      "reason": "xquad_cluster_stratification(cid=95,size=3)"
+    },
+    {
+      "id": "aya_train_tam_32209",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1964,
+      "reason": "cluster_unification_non_xquad(cid=1964,size=2)"
+    },
+    {
+      "id": "xquad_en_572fcc43b2c2fd140056847e",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 13451,
+      "reason": "xquad_cluster_stratification(cid=13451,size=2)"
+    },
+    {
+      "id": "aya_train_tam_130159",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10006,
+      "reason": "cluster_unification_non_xquad(cid=10006,size=2)"
+    },
+    {
+      "id": "aya_train_tam_149112",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2553,
+      "reason": "cluster_unification_non_xquad(cid=2553,size=3)"
+    },
+    {
+      "id": "aya_train_tam_66679",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 16722,
+      "reason": "cluster_unification_non_xquad(cid=16722,size=2)"
+    },
+    {
+      "id": "xquad_hi_57268527708984140094c8c1",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4394,
+      "reason": "xquad_cluster_stratification(cid=4394,size=5)"
+    },
+    {
+      "id": "aya_train_tam_170079",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 19929,
+      "reason": "cluster_unification_non_xquad(cid=19929,size=2)"
+    },
+    {
+      "id": "aya_train_tam_137799",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 18211,
+      "reason": "cluster_unification_non_xquad(cid=18211,size=2)"
+    },
+    {
+      "id": "aya_train_tam_4606",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 865,
+      "reason": "cluster_unification_non_xquad(cid=865,size=2)"
+    },
+    {
+      "id": "xquad_en_57273f27dd62a815002e9a0a",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2377,
+      "reason": "xquad_cluster_stratification(cid=2377,size=5)"
+    },
+    {
+      "id": "aya_train_tam_170944",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2419,
+      "reason": "cluster_unification_non_xquad(cid=2419,size=3)"
+    },
+    {
+      "id": "aya_train_tel_113672",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4569,
+      "reason": "cluster_unification_non_xquad(cid=4569,size=2)"
+    },
+    {
+      "id": "xquad_hi_56e77cee00c9c71400d771a9",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 8413,
+      "reason": "xquad_cluster_stratification(cid=8413,size=3)"
+    },
+    {
+      "id": "aya_train_tam_58949",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 16479,
+      "reason": "cluster_unification_non_xquad(cid=16479,size=2)"
+    },
+    {
+      "id": "aya_train_eng_153744",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 12970,
+      "reason": "cluster_unification_non_xquad(cid=12970,size=2)"
+    },
+    {
+      "id": "xquad_hi_572ff12e04bcaa1900d76f02",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 14199,
+      "reason": "xquad_cluster_stratification(cid=14199,size=5)"
+    },
+    {
+      "id": "xquad_en_5733f1784776f41900661577",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2047,
+      "reason": "xquad_cluster_stratification(cid=2047,size=3)"
+    },
+    {
+      "id": "xquad_en_572650325951b619008f6faa",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4251,
+      "reason": "xquad_cluster_stratification(cid=4251,size=2)"
+    },
+    {
+      "id": "xquad_hi_5726e08e5951b619008f810f",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 22255,
+      "reason": "xquad_cluster_stratification(cid=22255,size=2)"
+    },
+    {
+      "id": "aya_train_tam_161746",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 22264,
+      "reason": "cluster_unification_non_xquad(cid=22264,size=2)"
+    },
+    {
+      "id": "aya_train_tam_194007",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 342,
+      "reason": "cluster_unification_non_xquad(cid=342,size=2)"
+    },
+    {
+      "id": "xquad_en_56e77da237bdd419002c403b",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1793,
+      "reason": "xquad_cluster_stratification(cid=1793,size=6)"
+    },
+    {
+      "id": "aya_train_tam_144022",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 22294,
+      "reason": "cluster_unification_non_xquad(cid=22294,size=2)"
+    },
+    {
+      "id": "aya_train_tel_125683",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 14051,
+      "reason": "cluster_unification_non_xquad(cid=14051,size=2)"
+    },
+    {
+      "id": "aya_train_tam_172391",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 9679,
+      "reason": "cluster_unification_non_xquad(cid=9679,size=2)"
+    },
+    {
+      "id": "aya_train_tam_132858",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 9524,
+      "reason": "cluster_unification_non_xquad(cid=9524,size=2)"
+    },
+    {
+      "id": "aya_train_tam_57509",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 7981,
+      "reason": "cluster_unification_non_xquad(cid=7981,size=2)"
+    },
+    {
+      "id": "aya_train_tam_13964",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 9323,
+      "reason": "cluster_unification_non_xquad(cid=9323,size=2)"
+    },
+    {
+      "id": "aya_train_eng_91562",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 521,
+      "reason": "cluster_unification_non_xquad(cid=521,size=2)"
+    },
+    {
+      "id": "xquad_hi_56bec6ac3aeaaa14008c93fe",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 3084,
+      "reason": "xquad_cluster_stratification(cid=3084,size=16)"
+    },
+    {
+      "id": "xquad_en_56bec6ac3aeaaa14008c93fe",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 3084,
+      "reason": "xquad_cluster_stratification(cid=3084,size=16)"
+    },
+    {
+      "id": "aya_train_tam_141799",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 8498,
+      "reason": "cluster_unification_non_xquad(cid=8498,size=2)"
+    },
+    {
+      "id": "aya_train_tel_124053",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 21235,
+      "reason": "cluster_unification_non_xquad(cid=21235,size=2)"
+    },
+    {
+      "id": "aya_train_tam_67390",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1897,
+      "reason": "cluster_unification_non_xquad(cid=1897,size=2)"
+    },
+    {
+      "id": "xquad_en_5726e08e5951b619008f810f",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 22255,
+      "reason": "xquad_cluster_stratification(cid=22255,size=2)"
+    },
+    {
+      "id": "aya_train_tam_137427",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5967,
+      "reason": "cluster_unification_non_xquad(cid=5967,size=2)"
+    },
+    {
+      "id": "aya_train_tam_151820",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10832,
+      "reason": "cluster_unification_non_xquad(cid=10832,size=2)"
+    },
+    {
+      "id": "aya_train_tam_118739",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 641,
+      "reason": "cluster_unification_non_xquad(cid=641,size=2)"
+    },
+    {
+      "id": "aya_train_tel_8550",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 11260,
+      "reason": "cluster_unification_non_xquad(cid=11260,size=2)"
+    },
+    {
+      "id": "aya_train_tam_62437",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2759,
+      "reason": "cluster_unification_non_xquad(cid=2759,size=2)"
+    },
+    {
+      "id": "xquad_hi_572fc8a904bcaa1900d76d20",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 7146,
+      "reason": "xquad_cluster_stratification(cid=7146,size=4)"
+    },
+    {
+      "id": "xquad_hi_57273f27dd62a815002e9a0a",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2377,
+      "reason": "xquad_cluster_stratification(cid=2377,size=5)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-8794",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10649,
+      "reason": "cluster_unification_non_xquad(cid=10649,size=2)"
+    },
+    {
+      "id": "aya_train_tam_53622",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5843,
+      "reason": "cluster_unification_non_xquad(cid=5843,size=2)"
+    },
+    {
+      "id": "xquad_hi_5725fcbe271a42140099d3af",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 8936,
+      "reason": "xquad_cluster_stratification(cid=8936,size=4)"
+    },
+    {
+      "id": "aya_train_tam_103880",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 14986,
+      "reason": "cluster_unification_non_xquad(cid=14986,size=2)"
+    },
+    {
+      "id": "aya_train_tam_86136",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 13504,
+      "reason": "cluster_unification_non_xquad(cid=13504,size=2)"
+    },
+    {
+      "id": "xquad_en_56e7788200c9c71400d77184",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 3158,
+      "reason": "xquad_cluster_stratification(cid=3158,size=7)"
+    },
+    {
+      "id": "aya_train_tam_101523",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 10300,
+      "reason": "cluster_unification_non_xquad(cid=10300,size=2)"
+    },
+    {
+      "id": "aya_train_tel_163552",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 16178,
+      "reason": "cluster_unification_non_xquad(cid=16178,size=2)"
+    },
+    {
+      "id": "aya_train_hin_26757",
+      "language": "hi",
+      "source_id": "aya_dataset_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5553,
+      "reason": "cluster_unification_non_xquad(cid=5553,size=2)"
+    },
+    {
+      "id": "aya_train_tam_184547",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 21305,
+      "reason": "cluster_unification_non_xquad(cid=21305,size=2)"
+    },
+    {
+      "id": "aya_train_tel_48683",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 15241,
+      "reason": "cluster_unification_non_xquad(cid=15241,size=2)"
+    },
+    {
+      "id": "aya_train_tel_171997",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 12111,
+      "reason": "cluster_unification_non_xquad(cid=12111,size=2)"
+    },
+    {
+      "id": "aya_train_tam_2272",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5071,
+      "reason": "cluster_unification_non_xquad(cid=5071,size=3)"
+    },
+    {
+      "id": "xquad_en_57300a9a04bcaa1900d77066",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 3436,
+      "reason": "xquad_cluster_stratification(cid=3436,size=3)"
+    },
+    {
+      "id": "aya_train_tam_143009",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 2496,
+      "reason": "cluster_unification_non_xquad(cid=2496,size=2)"
+    },
+    {
+      "id": "aya_train_tam_43384",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5026,
+      "reason": "cluster_unification_non_xquad(cid=5026,size=3)"
+    },
+    {
+      "id": "xquad_hi_56e77da237bdd419002c403b",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 1793,
+      "reason": "xquad_cluster_stratification(cid=1793,size=6)"
+    },
+    {
+      "id": "aya_train_tam_122792",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5536,
+      "reason": "cluster_unification_non_xquad(cid=5536,size=2)"
+    },
+    {
+      "id": "aya_train_tam_114244",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 12936,
+      "reason": "cluster_unification_non_xquad(cid=12936,size=2)"
+    },
+    {
+      "id": "aya_train_tam_63028",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5920,
+      "reason": "cluster_unification_non_xquad(cid=5920,size=2)"
+    },
+    {
+      "id": "aya_train_tam_189468",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 6584,
+      "reason": "cluster_unification_non_xquad(cid=6584,size=2)"
+    },
+    {
+      "id": "aya_train_tam_200276",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 20984,
+      "reason": "cluster_unification_non_xquad(cid=20984,size=2)"
+    },
+    {
+      "id": "aya_train_eng_19767",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 380,
+      "reason": "cluster_unification_non_xquad(cid=380,size=3)"
+    },
+    {
+      "id": "aya_train_tam_137374",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 11548,
+      "reason": "cluster_unification_non_xquad(cid=11548,size=2)"
+    },
+    {
+      "id": "aya_train_tam_137313",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 15847,
+      "reason": "cluster_unification_non_xquad(cid=15847,size=2)"
+    },
+    {
+      "id": "aya_train_eng_142699",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 11223,
+      "reason": "cluster_unification_non_xquad(cid=11223,size=2)"
+    },
+    {
+      "id": "aya_train_tam_154313",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "test",
+      "unified_cluster_id": 22749,
+      "reason": "cluster_unification_non_xquad(cid=22749,size=2)"
+    },
+    {
+      "id": "xquad_en_57286951ff5b5019007da20f",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5232,
+      "reason": "xquad_cluster_stratification(cid=5232,size=2)"
+    },
+    {
+      "id": "dolly_en_13869",
+      "language": "en",
+      "source_id": "databricks_dolly_15k_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 388,
+      "reason": "cluster_unification_non_xquad(cid=388,size=2)"
+    },
+    {
+      "id": "xquad_en_56e1ee4de3433e1400423212",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 4626,
+      "reason": "xquad_cluster_stratification(cid=4626,size=5)"
+    },
+    {
+      "id": "aya_train_tam_15534",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "val",
+      "new_split": "train",
+      "unified_cluster_id": 5872,
+      "reason": "cluster_unification_non_xquad(cid=5872,size=4)"
+    },
+    {
+      "id": "aya_train_tam_126274",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 9340,
+      "reason": "cluster_unification_non_xquad(cid=9340,size=2)"
+    },
+    {
+      "id": "aya_train_tel_147526",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1094,
+      "reason": "cluster_unification_non_xquad(cid=1094,size=3)"
+    },
+    {
+      "id": "aya_train_tam_123310",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 10519,
+      "reason": "cluster_unification_non_xquad(cid=10519,size=2)"
+    },
+    {
+      "id": "aya_train_tam_128227",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 2099,
+      "reason": "cluster_unification_non_xquad(cid=2099,size=2)"
+    },
+    {
+      "id": "aya_train_tam_7223",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7448,
+      "reason": "cluster_unification_non_xquad(cid=7448,size=2)"
+    },
+    {
+      "id": "aya_train_tel_166301",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 4126,
+      "reason": "cluster_unification_non_xquad(cid=4126,size=2)"
+    },
+    {
+      "id": "aya_train_tam_49191",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 10480,
+      "reason": "cluster_unification_non_xquad(cid=10480,size=2)"
+    },
+    {
+      "id": "aya_train_tam_55699",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 5468,
+      "reason": "cluster_unification_non_xquad(cid=5468,size=3)"
+    },
+    {
+      "id": "aya_train_eng_14779",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 10554,
+      "reason": "cluster_unification_non_xquad(cid=10554,size=2)"
+    },
+    {
+      "id": "xquad_hi_57293bc91d0469140077919f",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13272,
+      "reason": "xquad_cluster_stratification(cid=13272,size=3)"
+    },
+    {
+      "id": "aya_train_tel_99962",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 8185,
+      "reason": "cluster_unification_non_xquad(cid=8185,size=2)"
+    },
+    {
+      "id": "xquad_hi_56e1254ae3433e1400422c66",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 16606,
+      "reason": "xquad_cluster_stratification(cid=16606,size=5)"
+    },
+    {
+      "id": "aya_train_tam_96740",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 21037,
+      "reason": "cluster_unification_non_xquad(cid=21037,size=2)"
+    },
+    {
+      "id": "xquad_hi_56d20650e7d4791d00902614",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3084,
+      "reason": "xquad_cluster_stratification(cid=3084,size=16)"
+    },
+    {
+      "id": "aya_train_tam_160387",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 8076,
+      "reason": "cluster_unification_non_xquad(cid=8076,size=2)"
+    },
+    {
+      "id": "aya_train_tam_182194",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 6441,
+      "reason": "cluster_unification_non_xquad(cid=6441,size=2)"
+    },
+    {
+      "id": "xquad_hi_56f86e91aef237190062606b",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7703,
+      "reason": "xquad_cluster_stratification(cid=7703,size=7)"
+    },
+    {
+      "id": "aya_train_tam_153262",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 11596,
+      "reason": "cluster_unification_non_xquad(cid=11596,size=2)"
+    },
+    {
+      "id": "aya_train_tam_67493",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13908,
+      "reason": "cluster_unification_non_xquad(cid=13908,size=2)"
+    },
+    {
+      "id": "xquad_hi_56f8094aa6d7ea1400e17393",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3666,
+      "reason": "xquad_cluster_stratification(cid=3666,size=6)"
+    },
+    {
+      "id": "aya_train_tam_170766",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 19390,
+      "reason": "cluster_unification_non_xquad(cid=19390,size=2)"
+    },
+    {
+      "id": "aya_train_tam_35701",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13597,
+      "reason": "cluster_unification_non_xquad(cid=13597,size=2)"
+    },
+    {
+      "id": "aya_train_tam_190285",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 584,
+      "reason": "cluster_unification_non_xquad(cid=584,size=2)"
+    },
+    {
+      "id": "aya_train_eng_147401",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 15525,
+      "reason": "cluster_unification_non_xquad(cid=15525,size=3)"
+    },
+    {
+      "id": "xquad_hi_56e181d9e3433e1400422fa3",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "val",
+      "unified_cluster_id": 14192,
+      "reason": "xquad_cluster_stratification(cid=14192,size=2)"
+    },
+    {
+      "id": "xquad_en_56d20650e7d4791d00902614",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3084,
+      "reason": "xquad_cluster_stratification(cid=3084,size=16)"
+    },
+    {
+      "id": "aya_train_tam_47953",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 18499,
+      "reason": "cluster_unification_non_xquad(cid=18499,size=2)"
+    },
+    {
+      "id": "aya_train_tam_149831",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 630,
+      "reason": "cluster_unification_non_xquad(cid=630,size=2)"
+    },
+    {
+      "id": "aya_train_tam_132374",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12587,
+      "reason": "cluster_unification_non_xquad(cid=12587,size=2)"
+    },
+    {
+      "id": "aya_train_tel_170560",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12582,
+      "reason": "cluster_unification_non_xquad(cid=12582,size=2)"
+    },
+    {
+      "id": "xquad_en_572a0bebaf94a219006aa771",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13287,
+      "reason": "xquad_cluster_stratification(cid=13287,size=3)"
+    },
+    {
+      "id": "aya_train_eng_179696",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12279,
+      "reason": "cluster_unification_non_xquad(cid=12279,size=3)"
+    },
+    {
+      "id": "aya_train_tam_103154",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 11671,
+      "reason": "cluster_unification_non_xquad(cid=11671,size=3)"
+    },
+    {
+      "id": "xquad_hi_5726e37ef1498d1400e8eed8",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 879,
+      "reason": "xquad_cluster_stratification(cid=879,size=5)"
+    },
+    {
+      "id": "aya_train_tel_40087",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3456,
+      "reason": "cluster_unification_non_xquad(cid=3456,size=2)"
+    },
+    {
+      "id": "aya_train_tam_153069",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3825,
+      "reason": "cluster_unification_non_xquad(cid=3825,size=4)"
+    },
+    {
+      "id": "aya_train_tam_160449",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 10230,
+      "reason": "cluster_unification_non_xquad(cid=10230,size=2)"
+    },
+    {
+      "id": "aya_train_tam_27224",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 20164,
+      "reason": "cluster_unification_non_xquad(cid=20164,size=2)"
+    },
+    {
+      "id": "aya_train_tam_88149",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 20591,
+      "reason": "cluster_unification_non_xquad(cid=20591,size=2)"
+    },
+    {
+      "id": "aya_train_tam_94786",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 8266,
+      "reason": "cluster_unification_non_xquad(cid=8266,size=2)"
+    },
+    {
+      "id": "aya_train_tel_428",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 9171,
+      "reason": "cluster_unification_non_xquad(cid=9171,size=2)"
+    },
+    {
+      "id": "aya_train_tam_32712",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12004,
+      "reason": "cluster_unification_non_xquad(cid=12004,size=2)"
+    },
+    {
+      "id": "aya_train_tam_129627",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13043,
+      "reason": "cluster_unification_non_xquad(cid=13043,size=2)"
+    },
+    {
+      "id": "xquad_en_56e1254ae3433e1400422c66",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 16606,
+      "reason": "xquad_cluster_stratification(cid=16606,size=5)"
+    },
+    {
+      "id": "xquad_en_57097c8fed30961900e841f6",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 19230,
+      "reason": "xquad_cluster_stratification(cid=19230,size=3)"
+    },
+    {
+      "id": "aya_test_eng_825",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 9732,
+      "reason": "cluster_unification_non_xquad(cid=9732,size=2)"
+    },
+    {
+      "id": "xquad_en_5725f39638643c19005acef8",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 9421,
+      "reason": "xquad_cluster_stratification(cid=9421,size=3)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-2938",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 17433,
+      "reason": "cluster_unification_non_xquad(cid=17433,size=2)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-12375",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 11215,
+      "reason": "cluster_unification_non_xquad(cid=11215,size=2)"
+    },
+    {
+      "id": "aya_train_tam_39805",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 2068,
+      "reason": "cluster_unification_non_xquad(cid=2068,size=2)"
+    },
+    {
+      "id": "aya_train_eng_121319",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1036,
+      "reason": "cluster_unification_non_xquad(cid=1036,size=3)"
+    },
+    {
+      "id": "aya_train_tam_130291",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 978,
+      "reason": "cluster_unification_non_xquad(cid=978,size=2)"
+    },
+    {
+      "id": "xquad_en_572914f46aef051400154a46",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12118,
+      "reason": "xquad_cluster_stratification(cid=12118,size=5)"
+    },
+    {
+      "id": "aya_train_tam_51161",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 2663,
+      "reason": "cluster_unification_non_xquad(cid=2663,size=2)"
+    },
+    {
+      "id": "xquad_en_56f8ca289b226e1400dd1009",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3428,
+      "reason": "xquad_cluster_stratification(cid=3428,size=5)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-1659",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 9105,
+      "reason": "cluster_unification_non_xquad(cid=9105,size=3)"
+    },
+    {
+      "id": "xquad_hi_56d9c455dc89441400fdb7c4",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3084,
+      "reason": "xquad_cluster_stratification(cid=3084,size=16)"
+    },
+    {
+      "id": "xquad_en_56dde1d966d3e219004dad8d",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 23439,
+      "reason": "xquad_cluster_stratification(cid=23439,size=1)"
+    },
+    {
+      "id": "aya_train_tam_124345",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 11077,
+      "reason": "cluster_unification_non_xquad(cid=11077,size=2)"
+    },
+    {
+      "id": "aya_train_tam_141457",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 344,
+      "reason": "cluster_unification_non_xquad(cid=344,size=2)"
+    },
+    {
+      "id": "aya_train_tam_136750",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 14416,
+      "reason": "cluster_unification_non_xquad(cid=14416,size=2)"
+    },
+    {
+      "id": "xquad_en_5726f48df1498d1400e8f0dd",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1821,
+      "reason": "xquad_cluster_stratification(cid=1821,size=5)"
+    },
+    {
+      "id": "aya_train_tel_15716",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 20734,
+      "reason": "cluster_unification_non_xquad(cid=20734,size=2)"
+    },
+    {
+      "id": "aya_train_tam_63331",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 15094,
+      "reason": "cluster_unification_non_xquad(cid=15094,size=2)"
+    },
+    {
+      "id": "xquad_hi_572ff12e04bcaa1900d76f03",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 14199,
+      "reason": "xquad_cluster_stratification(cid=14199,size=5)"
+    },
+    {
+      "id": "dolly_en_7772",
+      "language": "en",
+      "source_id": "databricks_dolly_15k_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 18297,
+      "reason": "cluster_unification_non_xquad(cid=18297,size=2)"
+    },
+    {
+      "id": "aya_train_tam_185059",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 15059,
+      "reason": "cluster_unification_non_xquad(cid=15059,size=2)"
+    },
+    {
+      "id": "aya_train_tam_48764",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 18210,
+      "reason": "cluster_unification_non_xquad(cid=18210,size=2)"
+    },
+    {
+      "id": "aya_train_tam_37446",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 2118,
+      "reason": "cluster_unification_non_xquad(cid=2118,size=2)"
+    },
+    {
+      "id": "indic_dolly_hi_dolly-14115",
+      "language": "hi",
+      "source_id": "indic_instruct_dolly_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 19062,
+      "reason": "cluster_unification_non_xquad(cid=19062,size=2)"
+    },
+    {
+      "id": "aya_train_tam_14061",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 18798,
+      "reason": "cluster_unification_non_xquad(cid=18798,size=3)"
+    },
+    {
+      "id": "aya_train_tam_135287",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13925,
+      "reason": "cluster_unification_non_xquad(cid=13925,size=2)"
+    },
+    {
+      "id": "aya_train_tam_51317",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 19446,
+      "reason": "cluster_unification_non_xquad(cid=19446,size=2)"
+    },
+    {
+      "id": "aya_train_tam_153909",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 5539,
+      "reason": "cluster_unification_non_xquad(cid=5539,size=2)"
+    },
+    {
+      "id": "aya_train_tam_12117",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 16993,
+      "reason": "cluster_unification_non_xquad(cid=16993,size=2)"
+    },
+    {
+      "id": "xquad_en_5727515f708984140094dc11",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1256,
+      "reason": "xquad_cluster_stratification(cid=1256,size=8)"
+    },
+    {
+      "id": "xquad_en_5726e37ef1498d1400e8eed8",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 879,
+      "reason": "xquad_cluster_stratification(cid=879,size=5)"
+    },
+    {
+      "id": "aya_train_eng_115728",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 16622,
+      "reason": "cluster_unification_non_xquad(cid=16622,size=2)"
+    },
+    {
+      "id": "aya_train_tam_99724",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 11664,
+      "reason": "cluster_unification_non_xquad(cid=11664,size=2)"
+    },
+    {
+      "id": "aya_train_tam_37594",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12669,
+      "reason": "cluster_unification_non_xquad(cid=12669,size=2)"
+    },
+    {
+      "id": "aya_train_tam_104362",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 19674,
+      "reason": "cluster_unification_non_xquad(cid=19674,size=2)"
+    },
+    {
+      "id": "aya_train_tam_99912",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 16154,
+      "reason": "cluster_unification_non_xquad(cid=16154,size=2)"
+    },
+    {
+      "id": "aya_train_tam_171983",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 4447,
+      "reason": "cluster_unification_non_xquad(cid=4447,size=2)"
+    },
+    {
+      "id": "xquad_hi_5727515f708984140094dc11",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1256,
+      "reason": "xquad_cluster_stratification(cid=1256,size=8)"
+    },
+    {
+      "id": "xquad_hi_57097d63ed30961900e84200",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 8137,
+      "reason": "xquad_cluster_stratification(cid=8137,size=5)"
+    },
+    {
+      "id": "aya_train_tam_35731",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 10647,
+      "reason": "cluster_unification_non_xquad(cid=10647,size=2)"
+    },
+    {
+      "id": "aya_train_tam_200780",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 4379,
+      "reason": "cluster_unification_non_xquad(cid=4379,size=3)"
+    },
+    {
+      "id": "aya_train_tel_136629",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3625,
+      "reason": "cluster_unification_non_xquad(cid=3625,size=2)"
+    },
+    {
+      "id": "aya_train_tam_128893",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13380,
+      "reason": "cluster_unification_non_xquad(cid=13380,size=2)"
+    },
+    {
+      "id": "aya_train_tam_105294",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7684,
+      "reason": "cluster_unification_non_xquad(cid=7684,size=2)"
+    },
+    {
+      "id": "xquad_hi_572914f46aef051400154a46",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 12118,
+      "reason": "xquad_cluster_stratification(cid=12118,size=5)"
+    },
+    {
+      "id": "xquad_hi_57290ee2af94a219006aa001",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7624,
+      "reason": "xquad_cluster_stratification(cid=7624,size=5)"
+    },
+    {
+      "id": "xquad_hi_56f8ca289b226e1400dd1009",
+      "language": "hi",
+      "source_id": "xquad_hi",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 3428,
+      "reason": "xquad_cluster_stratification(cid=3428,size=5)"
+    },
+    {
+      "id": "aya_train_tam_201243",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 8292,
+      "reason": "cluster_unification_non_xquad(cid=8292,size=2)"
+    },
+    {
+      "id": "aya_train_tam_138544",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 5692,
+      "reason": "cluster_unification_non_xquad(cid=5692,size=2)"
+    },
+    {
+      "id": "aya_train_tam_74346",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 14163,
+      "reason": "cluster_unification_non_xquad(cid=14163,size=2)"
+    },
+    {
+      "id": "xquad_en_5733f1784776f41900661575",
+      "language": "en",
+      "source_id": "xquad_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 2047,
+      "reason": "xquad_cluster_stratification(cid=2047,size=3)"
+    },
+    {
+      "id": "aya_train_tel_57747",
+      "language": "te",
+      "source_id": "aya_dataset_te",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7593,
+      "reason": "cluster_unification_non_xquad(cid=7593,size=2)"
+    },
+    {
+      "id": "aya_train_tam_164285",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 7433,
+      "reason": "cluster_unification_non_xquad(cid=7433,size=2)"
+    },
+    {
+      "id": "aya_train_eng_110821",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13574,
+      "reason": "cluster_unification_non_xquad(cid=13574,size=2)"
+    },
+    {
+      "id": "aya_train_tam_22352",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 15672,
+      "reason": "cluster_unification_non_xquad(cid=15672,size=2)"
+    },
+    {
+      "id": "aya_train_tam_109377",
+      "language": "ta",
+      "source_id": "aya_dataset_ta",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 1375,
+      "reason": "cluster_unification_non_xquad(cid=1375,size=3)"
+    },
+    {
+      "id": "aya_train_eng_50424",
+      "language": "en",
+      "source_id": "aya_dataset_en",
+      "original_split": "test",
+      "new_split": "train",
+      "unified_cluster_id": 13852,
+      "reason": "cluster_unification_non_xquad(cid=13852,size=2)"
+    }
+  ]
+}

@@ -1,0 +1,3433 @@
+{
+  "audit_date": "2026-12-28",
+  "total_records": 24000,
+  "total_clusters": 22407,
+  "singleton_count": 21187,
+  "multi_item_cluster_count": 1220,
+  "cluster_size_histogram": {
+    "1": 21187,
+    "2": 996,
+    "3": 159,
+    "4": 28,
+    "5": 19,
+    "6": 7,
+    "7": 5,
+    "8": 4,
+    "12": 1,
+    "16": 1
+  },
+  "counts_by_type": {
+    "clusters_with_size_ge_10": 2,
+    "transitive_clusters_diameter_ge_3_multi_edge": 42,
+    "multi_source_clusters_total": 77,
+    "multi_lang_xquad_clusters": 59,
+    "unexpected_non_xquad_multi_lang_clusters": 0,
+    "unexpected_non_xquad_non_telugu_multi_source_clusters": 0,
+    "simhash_primary_clusters_total": 138
+  },
+  "over_merge_safety_check": {
+    "unexpected_multi_language_merges": [],
+    "unexpected_multi_source_merges": [],
+    "lowest_jaccard_simhash_clusters": [
+      {
+        "cluster_size": 3,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_131164",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_9b6ff9d6490df5acd358307e826b02940e8d2caf2bf91bacb584d893b5b3650e_131164",
+            "user_preview": "வினா:\n\n\nதமிழோவியம் கவிதையில் நும்மை மிகவும் ஈர்த்த அடிகள் குறித்து எழுதுக.",
+            "assistant_preview": "விடை:\n\nஉதவிக்குறிப்பு:\n\nமொழிகள் என்பது உலகத்தில் உள்ள பிறப்பு, இறப்பு, அமைப்பு, உறவு போன்ற பல பிரிவுகளில் இருந்து பிரிக்கப்பட்டது தான் இந்த "
+          },
+          {
+            "id": "aya_train_tam_137495",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_ebdc084627fe5bfd94e0b18fb1ace22f01fcdbee2399d31bae565f9c42d67468_137495",
+            "user_preview": "தமிழோவியம் கவிதையில் நும்மை மிகவும் ஈர்த்த அடிகள் குறித்து எழுதுக.",
+            "assistant_preview": "“மானிட மேன்மையைச் சாதித்திடக் குறள்\nமட்டுமே போதுமே ஓதி நட”\nமானிடத்தின் மேன்மையைச் சாதனை செய்ய குறள் மட்டுமே போதும் அதைப் படித்து நடக்க வேண்ட"
+          },
+          {
+            "id": "aya_train_tam_141624",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_40a962c2503c49a6e212a9267eb7f9da49580895751630fe3ea01aa6b3ed60c1_141624",
+            "user_preview": "வினா :\n\nதமிழோவியம் கவிதையில் நும்மை மிகவும் ஈர்த்த அடிகள் குறித்து எழுதுக.",
+            "assistant_preview": "விடை :\n\n“மானிட மேன்மையைச் சாதித்திடக் குறள்\nமட்டுமே போதுமே ஓதி நட”\nமானிடத்தின் மேன்மையைச் சாதனை செய்ய குறள் மட்டுமே போதும் அதைப் படித்து நடக"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.1085
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_155109",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_40a962c2503c49a6e212a9267eb7f9da49580895751630fe3ea01aa6b3ed60c1_155109",
+            "user_preview": "வினா: அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி?",
+            "assistant_preview": "விடை:  அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி தமிழ்மொழி ஆகும்."
+          },
+          {
+            "id": "aya_train_tam_17299",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_91d8bea5f24cef25452aa5bca663c116e59d8265478b9ae70ef1a8edfd929c8f_17299",
+            "user_preview": "அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி?",
+            "assistant_preview": "விடை:  அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி தமிழ்மொழி ஆகும்."
+          },
+          {
+            "id": "aya_train_tam_170944",
+            "split": "val",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_34a700a821544032aed90ed3d259efdb8b689093ea2676c6922bd8816e8b80ba_170944",
+            "user_preview": "கேள்வி :   அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி?",
+            "assistant_preview": "பதில் :   அச்சு எழுத்துக்களில் வெளியான முதல் இந்திய மொழி தமிழ் ஆகும்.\n     “கல் தோன்றி மண்தோன்றா காலத்தில் முன் தோன்றிய மூத்த தமிழ்ˮ என்பது "
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.1137
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_157876",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_a5a0a62aac31a8503514907ebf3c1d4f5c1514ae12c9fed3c9a180779454d68b_157876",
+            "user_preview": "தமிழ்நாட்டின் மாநில பறவை எது?",
+            "assistant_preview": "தமிழ்நாட்டின் மாநில பறவை வெண்மணி. இது தமிழ்நாட்டின் காடுகளில் பொதுவாகக் காணப்படும் பறவை. வெண்மணி பறவை பலவிதமான பூச்சிகளை உண்டு, பயிர்களைக் க"
+          },
+          {
+            "id": "aya_train_tam_131305",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_91ae9af8fcb95ad8b55a153f266006b597af5fc69c274c1debe7a0193787fd5a_131305",
+            "user_preview": "கேள்வி: தமிழ்நாட்டின் மாநில பறவை எது?",
+            "assistant_preview": "பதில்: தமிழ்நாட்டின் மாநில பறவை வெண்மணி. இது தமிழ்நாட்டின் காடுகளில் பொதுவாகக் காணப்படும் பறவை. வெண்மணி பறவை பலவிதமான பூச்சிகளை உண்டு, பயிர்"
+          },
+          {
+            "id": "aya_train_tam_129768",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_5f662796d5d0122168748a5d5dec607ba9256c5d46524197f2e74ba192325009_129768",
+            "user_preview": "வினா : தமிழ்நாட்டின் மாநில பறவை எது?",
+            "assistant_preview": "விடை : மரகதப்புறா"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.1279
+      },
+      {
+        "cluster_size": 4,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_152988",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_5f662796d5d0122168748a5d5dec607ba9256c5d46524197f2e74ba192325009_152988",
+            "user_preview": "வினா: அதிக மக்கள் அடர்த்தியை கொண்ட கண்டம் எது?",
+            "assistant_preview": "விடை: ஐரோப்பா"
+          },
+          {
+            "id": "aya_train_tam_144515",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_75d6d5b0b0fb5b23bd66ef41dc059abbe18ded11f09c1c0dea2422f6b9e9c43f_144515",
+            "user_preview": "அதிக மக்கள் அடர்த்தியை கொண்ட கண்டம் எது?",
+            "assistant_preview": "விடை: ஐரோப்பா"
+          },
+          {
+            "id": "aya_train_tam_157449",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_42ad48c8290be6aedb0c90eaabcabe623e442bed2d940a2ddcafc3cb5e818c77_157449",
+            "user_preview": "வினா:அதிக மக்கள் அடர்த்தியை கொண்ட கண்டம் எது?",
+            "assistant_preview": "விடை: ஐரோப்பா"
+          },
+          {
+            "id": "aya_train_tam_15534",
+            "split": "val",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_8eac00d8ea3883ead9e636740a30612053296a761d19bb336a1d5a45383fe08a_15534",
+            "user_preview": "கேள்வி:  அதிக மக்கள் அடர்த்தியை கொண்ட கண்டம் எது?",
+            "assistant_preview": "விடை:  ஆசியா\n\n மக்கள்தொகை அளவைப் பொறுத்தவரை, மிகப்பெரிய கண்டம் ஆசியா. \nஆசியாவின் மக்கள்தொகை மொத்த உலக மக்கள்தொகையில் 59.76% க்கு சமம்."
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.2687
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "test",
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_108982",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_34a700a821544032aed90ed3d259efdb8b689093ea2676c6922bd8816e8b80ba_108982",
+            "user_preview": "செழித்து வரும் ஆட்டோமொபைல் தொழிலால் “தெற்காசியாவின் டெட்ராய்ட்” என்று அழைக்கப்படும் தமிழ்நாட்டின் எந்த நகரம்?",
+            "assistant_preview": "இந்தியாவின் ஆட்டோமொபைல் துறையில் 30% மற்றும் அதன் வாகன உதிரிபாகங்களில் 35% சென்னை நகரம் அடிப்படையாக உள்ளது. இந்த தொழில்துறை மேலாதிக்கத்தால் "
+          },
+          {
+            "id": "aya_train_tam_132378",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_42ad48c8290be6aedb0c90eaabcabe623e442bed2d940a2ddcafc3cb5e818c77_132378",
+            "user_preview": "வினா: செழித்து வரும் ஆட்டோமொபைல் தொழிலால் “தெற்காசியாவின் டெட்ராய்ட்” என்று அழைக்கப்படும் தமிழ்நாட்டின் எந்த நகரம்?",
+            "assistant_preview": "விடை: சென்னை."
+          },
+          {
+            "id": "aya_train_tam_55699",
+            "split": "test",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_5f662796d5d0122168748a5d5dec607ba9256c5d46524197f2e74ba192325009_55699",
+            "user_preview": "வினா : செழித்து வரும் ஆட்டோமொபைல் தொழிலால் “தெற்காசியாவின் டெட்ராய்ட்” என்று அழைக்கப்படும் தமிழ்நாட்டின் எந்த நகரம்?",
+            "assistant_preview": "விடை : சென்னை."
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.4082
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_18859",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_40a962c2503c49a6e212a9267eb7f9da49580895751630fe3ea01aa6b3ed60c1_18859",
+            "user_preview": "வினா:\n\nதொடர்களைப் பொருள் மயக்கமின்றி எழுத வழிகாட்டும் உரைநடை நெறிகளைப் பின்பற்றி ஐந்து தொடர்களை எழுதுக.",
+            "assistant_preview": "விடை:\n\nபொருள் மயக்கம்: எழுதும்போதோ பேசும்போதோ தேவையான இடங்களில் இடைவெளி விடாததும் தேவையற்ற இடங்களில் இடைவெளி விடுவது படிப்போர்க்கும் கேட்போர"
+          },
+          {
+            "id": "aya_train_tam_41539",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_a40f47bb5b657c3a587a02aad43bd2a9033733b8003123e5e421ddeb7398e3f7_41539",
+            "user_preview": "வினா \nதொடர்களைப் பொருள் மயக்கமின்றி எழுத வழிகாட்டும் உரைநடை நெறிகளைப் பின்பற்றி ஐந்து தொடர்களை எழுதுக.",
+            "assistant_preview": "* பணி முடிந்து நேற்று மாலை வீடு திரும்பினேன்.\n* நேற்று நான் வைகையில் குளித்தேன்.\n* மாநில அளவில் தமிழ்நாடு கல்வியில் மூன்றாம் இடத்தில் உள்ளது"
+          },
+          {
+            "id": "aya_train_tam_95630",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_ebdc084627fe5bfd94e0b18fb1ace22f01fcdbee2399d31bae565f9c42d67468_95630",
+            "user_preview": "தொடர்களைப் பொருள் மயக்கமின்றி எழுத வழிகாட்டும் உரைநடை நெறிகளைப் பின்பற்றி ஐந்து தொடர்களை எழுதுக.",
+            "assistant_preview": "* பணி முடிந்து நேற்று மாலை வீடு திரும்பினேன்.\n* நேற்று நான் வைகையில் குளித்தேன்.\n* மாநில அளவில் தமிழ்நாடு கல்வியில் மூன்றாம் இடத்தில் உள்ளது"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.6355
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_144716",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_144716",
+            "user_preview": "Question: If the car be a transistor, then what would be Petrol?\n\na. Transmitter Electric\nb. Electric\nc. Battery/Cell\nd. Transmission\n\nAnswer:",
+            "assistant_preview": "Answer: (c)\n\n‘Petrol’ is used in a ‘Car’ as fuel.\n\nSimilarly, ‘Battery/Cell’ is used as fuel in ‘transistor’."
+          },
+          {
+            "id": "aya_train_eng_101350",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3dea0ee6ba350dd26106ccac3cfd9f723a402677e22a049282b09fb9fe51f1b0_101350",
+            "user_preview": "If the car be a transistor, then what would be Petrol?\na. Transmitter Electric\nb. Electric\nc. Battery/Cell\nd. Transmission",
+            "assistant_preview": "(c)‘Petrol’ is used in a ‘Car’ as fuel."
+          },
+          {
+            "id": "aya_train_eng_143638",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_b1c483b71b115a8232d0adaf37a2185f165022f2cf5a78b545a3369bb6681bd6_143638",
+            "user_preview": "Question: If the car be a transistor, then what would be Petrol?\n\na. Transmitter Electric\nb. Electric\nc. Battery/Cell\nd. Transmission",
+            "assistant_preview": "‘Petrol’ is used in a ‘Car’ as fuel.\n\nSimilarly, ‘Battery/Cell’ is used as fuel in ‘transistor’."
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.6602
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_197566",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_42ad48c8290be6aedb0c90eaabcabe623e442bed2d940a2ddcafc3cb5e818c77_197566",
+            "user_preview": "வினா:நிதி ஆணையத்தின் பதவிக்காலம்?",
+            "assistant_preview": "விடை: 5 ஆண்டுகள்"
+          },
+          {
+            "id": "aya_train_tam_124036",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_574bfc6ce591c9328439e7745c6bb942ee39e98229ea5fb1b1f88133ce7a2f07_124036",
+            "user_preview": "நிதி ஆணையத்தின் பதவிக்காலம்?",
+            "assistant_preview": "விடை: 5 ஆண்டுகள்"
+          },
+          {
+            "id": "aya_train_tam_200041",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_5f662796d5d0122168748a5d5dec607ba9256c5d46524197f2e74ba192325009_200041",
+            "user_preview": "வினா: நிதி ஆணையத்தின் பதவிக்காலம்?",
+            "assistant_preview": "விடை: 5 ஆண்டுகள்"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.8235
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_126245",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_126245",
+            "user_preview": "Question: When we destroy forest, we destroy –\na. Population of wild life\nb. The trees\nc.  Food and shelter of wild animals\nd. All of the above",
+            "assistant_preview": "Answer: – (d) All of the above\n\nThe answer for this question can be all of these. When we destroy a forest, the trees are destroyed. Due to "
+          },
+          {
+            "id": "aya_train_eng_102487",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3dea0ee6ba350dd26106ccac3cfd9f723a402677e22a049282b09fb9fe51f1b0_102487",
+            "user_preview": "Question: When we destroy forest, we destroy –\na. Population of wild life\nb. The trees\nc.  Food and shelter of wild animals\nd. All of the above.",
+            "assistant_preview": "Answer: (d)\nThe answer for this question can be all of these. \nWhen we destroy a forest, the trees are destroyed. \nDue to this, the wild ani"
+          },
+          {
+            "id": "aya_train_eng_164",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_ca908e583236b208e473e89dae5c7b7d3daf3662e2bbf6606f0702c718bb5c06_164",
+            "user_preview": "Question: When we destroy forest, we destroy –\n\n\na. Population of wild life\nb. The trees\nc.  Food and shelter of wild animals\nd. All of the above\n\nAnswer:",
+            "assistant_preview": "Answer: (d)\n\nThe answer for this question can be all of these. When we destroy a forest, the trees are destroyed. Due to this, the wild anim"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.8413
+      },
+      {
+        "cluster_size": 3,
+        "graph_diameter": 2,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "ta"
+        ],
+        "sources": [
+          "aya_dataset_ta"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tam_107384",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_42ad48c8290be6aedb0c90eaabcabe623e442bed2d940a2ddcafc3cb5e818c77_107384",
+            "user_preview": "வினா: ஹோமோ சேபியன்ஸைத் தவிர, ‘ஹோமோ’ இனத்தின் கீழ் உள்ள மற்ற இரண்டு இனங்கள் யாவை?",
+            "assistant_preview": "விடை: ஹோமோ ஹாபிலிஸ் மற்றும் ஹோமோ எரெக்டஸ்"
+          },
+          {
+            "id": "aya_train_tam_46755",
+            "split": "train",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_a40f47bb5b657c3a587a02aad43bd2a9033733b8003123e5e421ddeb7398e3f7_46755",
+            "user_preview": "வினா : ஹோமோ சேபியன்ஸைத் தவிர, ‘ஹோமோ’ இனத்தின் கீழ் உள்ள மற்ற இரண்டு இனங்கள் யாவை?",
+            "assistant_preview": "விடை: ஹோமோ ஹாபிலிஸ் மற்றும் ஹோமோ எரெக்டஸ்."
+          },
+          {
+            "id": "aya_train_tam_43384",
+            "split": "val",
+            "language": "ta",
+            "source_id": "aya_dataset_ta",
+            "orig_group_id": "aya_48e6f059f9b3f1e4a83b1e1612b148bd3182e37998c7455d75ef4f7a476220c2_43384",
+            "user_preview": "ஹோமோ சேபியன்ஸைத் தவிர, ‘ஹோமோ’ இனத்தின் கீழ் உள்ள மற்ற இரண்டு இனங்கள் யாவை?",
+            "assistant_preview": "ஹோமோ ஹாபிலிஸ் மற்றும் ஹோமோ எரெக்டஸ்"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.8462
+      }
+    ]
+  },
+  "representative_examples": {
+    "largest_clusters_top5": [
+      {
+        "cluster_size": 16,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_hi_56d7253b0d65d214001983d5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d7253b0d65d214001983d5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अकादमी पुरस्कार"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Six"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902615",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902615",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Academy Award"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9401",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9401",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अमेरिकी सांकेतिक भाषा"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c6",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c6",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          },
+          {
+            "id": "xquad_en_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Lady Gaga"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c4",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c4",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          }
+        ]
+      },
+      {
+        "cluster_size": 12,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "39"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9a0eadc89441400fdb63e",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "दो"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Executive Vice President of Football Operations and General Manager"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92be",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92be",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "John Elway"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक"
+          },
+          {
+            "id": "xquad_en_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Peyton Manning"
+          },
+          {
+            "id": "xquad_hi_56d704430d65d214001982e1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d704430d65d214001982e1",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "जॉन एलवे"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bf",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bf",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "39"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "patents"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac423",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac423",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac421",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac421",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "1886"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Robert Lane and Benjamin Vail"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "पेटेंट"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e025",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e025",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "रॉबर्ट लेन और बेंजामिन वेल"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e022",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e022",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Tesla Electric Light & Manufacturing"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "Islamist"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f0",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "shelters, educational assistance, free or low cost medical clinics, housing assistance"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "बेहद महँगी दहेज की माँगों से बचने"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "incompetent, inefficient, or neglectful"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "इस्लामवादी"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "अयोग्य, अक्षम, या उपेक्षित"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "avoid prohibitively costly dowry demands"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f3",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f3",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "rhetoric"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_5706143575f01819005e7950",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनएफएल"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7952",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7952",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एमएलबी"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7953",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "Los Angeles Kings"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7951",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनबीए"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7950",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NFL"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7953",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "लॉस एंजिल्स किंग्स"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7951",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NBA"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7954",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7954",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एलए गैलेक्सी"
+          }
+        ]
+      }
+    ],
+    "transitive_clusters_sample5": [
+      {
+        "cluster_size": 16,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_hi_56d7253b0d65d214001983d5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d7253b0d65d214001983d5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अकादमी पुरस्कार"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Six"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902615",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902615",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Academy Award"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9401",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9401",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अमेरिकी सांकेतिक भाषा"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c6",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c6",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          },
+          {
+            "id": "xquad_en_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Lady Gaga"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c4",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c4",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          }
+        ]
+      },
+      {
+        "cluster_size": 12,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "39"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9a0eadc89441400fdb63e",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "दो"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Executive Vice President of Football Operations and General Manager"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92be",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92be",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "John Elway"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक"
+          },
+          {
+            "id": "xquad_en_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Peyton Manning"
+          },
+          {
+            "id": "xquad_hi_56d704430d65d214001982e1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d704430d65d214001982e1",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "जॉन एलवे"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bf",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bf",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "39"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "patents"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac423",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac423",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac421",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac421",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "1886"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Robert Lane and Benjamin Vail"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "पेटेंट"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e025",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e025",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "रॉबर्ट लेन और बेंजामिन वेल"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e022",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e022",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Tesla Electric Light & Manufacturing"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "Islamist"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f0",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "shelters, educational assistance, free or low cost medical clinics, housing assistance"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "बेहद महँगी दहेज की माँगों से बचने"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "incompetent, inefficient, or neglectful"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "इस्लामवादी"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "अयोग्य, अक्षम, या उपेक्षित"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "avoid prohibitively costly dowry demands"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f3",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f3",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "rhetoric"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_5706143575f01819005e7950",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनएफएल"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7952",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7952",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एमएलबी"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7953",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "Los Angeles Kings"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7951",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनबीए"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7950",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NFL"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7953",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "लॉस एंजिल्स किंग्स"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7951",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NBA"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7954",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7954",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एलए गैलेक्सी"
+          }
+        ]
+      }
+    ],
+    "multi_source_xquad_and_te_sample8": [
+      {
+        "cluster_size": 16,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_hi_56d7253b0d65d214001983d5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d7253b0d65d214001983d5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अकादमी पुरस्कार"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Six"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902615",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902615",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Academy Award"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9401",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9401",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अमेरिकी सांकेतिक भाषा"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c6",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c6",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          },
+          {
+            "id": "xquad_en_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Lady Gaga"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c4",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c4",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          }
+        ]
+      },
+      {
+        "cluster_size": 12,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "39"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9a0eadc89441400fdb63e",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "दो"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Executive Vice President of Football Operations and General Manager"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92be",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92be",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "John Elway"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक"
+          },
+          {
+            "id": "xquad_en_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Peyton Manning"
+          },
+          {
+            "id": "xquad_hi_56d704430d65d214001982e1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d704430d65d214001982e1",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "जॉन एलवे"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bf",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bf",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "39"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "patents"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac423",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac423",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac421",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac421",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "1886"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Robert Lane and Benjamin Vail"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "पेटेंट"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e025",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e025",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "रॉबर्ट लेन और बेंजामिन वेल"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e022",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e022",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Tesla Electric Light & Manufacturing"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "Islamist"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f0",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "shelters, educational assistance, free or low cost medical clinics, housing assistance"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "बेहद महँगी दहेज की माँगों से बचने"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "incompetent, inefficient, or neglectful"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "इस्लामवादी"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "अयोग्य, अक्षम, या उपेक्षित"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "avoid prohibitively costly dowry demands"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f3",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f3",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "rhetoric"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_5706143575f01819005e7950",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनएफएल"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7952",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7952",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एमएलबी"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7953",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "Los Angeles Kings"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7951",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनबीए"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7950",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NFL"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7953",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "लॉस एंजिल्स किंग्स"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7951",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NBA"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7954",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7954",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एलए गैलेक्सी"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_5727515f708984140094dc13",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc13",
+            "user_preview": "संदर्भ: दक्षिण अफ्रीका के कुछ सबसे पुराने स्कूल निजी चर्च स्कूल हैं जो उन्नीसवीं शताब्दी की शुरुआत में मिशनरियों द्वारा स्थापित किए गए थे। निजी क्षेत्र तब से बढ",
+            "assistant_preview": "स्वतंत्र"
+          },
+          {
+            "id": "xquad_en_5727515f708984140094dc14",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc14",
+            "user_preview": "Context: Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century. The privat",
+            "assistant_preview": "traditional private"
+          },
+          {
+            "id": "xquad_hi_5727515f708984140094dc14",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc14",
+            "user_preview": "संदर्भ: दक्षिण अफ्रीका के कुछ सबसे पुराने स्कूल निजी चर्च स्कूल हैं जो उन्नीसवीं शताब्दी की शुरुआत में मिशनरियों द्वारा स्थापित किए गए थे। निजी क्षेत्र तब से बढ",
+            "assistant_preview": "पारंपरिक निजी"
+          },
+          {
+            "id": "xquad_en_5727515f708984140094dc13",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc13",
+            "user_preview": "Context: Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century. The privat",
+            "assistant_preview": "independent"
+          },
+          {
+            "id": "xquad_hi_5727515f708984140094dc12",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc12",
+            "user_preview": "संदर्भ: दक्षिण अफ्रीका के कुछ सबसे पुराने स्कूल निजी चर्च स्कूल हैं जो उन्नीसवीं शताब्दी की शुरुआत में मिशनरियों द्वारा स्थापित किए गए थे। निजी क्षेत्र तब से बढ",
+            "assistant_preview": "1996"
+          },
+          {
+            "id": "xquad_en_5727515f708984140094dc12",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc12",
+            "user_preview": "Context: Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century. The privat",
+            "assistant_preview": "1996"
+          },
+          {
+            "id": "xquad_en_5727515f708984140094dc11",
+            "split": "test",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc11",
+            "user_preview": "Context: Some of the oldest schools in South Africa are private church schools that were established by missionaries in the early nineteenth century. The privat",
+            "assistant_preview": "South African Schools Act"
+          },
+          {
+            "id": "xquad_hi_5727515f708984140094dc11",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5727515f708984140094dc11",
+            "user_preview": "संदर्भ: दक्षिण अफ्रीका के कुछ सबसे पुराने स्कूल निजी चर्च स्कूल हैं जो उन्नीसवीं शताब्दी की शुरुआत में मिशनरियों द्वारा स्थापित किए गए थे। निजी क्षेत्र तब से बढ",
+            "assistant_preview": "दक्षिण अफ्रीकी स्कूल अधिनियम"
+          }
+        ]
+      },
+      {
+        "cluster_size": 7,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56f86e91aef2371900626068",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626068",
+            "user_preview": "Context: Published at a time of rising demand for German-language publications, Luther's version quickly became a popular and influential Bible translation. As ",
+            "assistant_preview": "Bible"
+          },
+          {
+            "id": "xquad_en_56f86e91aef2371900626069",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626069",
+            "user_preview": "Context: Published at a time of rising demand for German-language publications, Luther's version quickly became a popular and influential Bible translation. As ",
+            "assistant_preview": "evolution of the German language and literature"
+          },
+          {
+            "id": "xquad_hi_56f86e91aef2371900626069",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626069",
+            "user_preview": "संदर्भ: जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का बाइबिल संस्करण तेजी से प्रसिद्ध और प्रभावशाली हो गया। जैसेकि, इसने जर्मन भाषा और साहित्य के",
+            "assistant_preview": "जर्मन भाषा और साहित्य के क्रमागत विकास"
+          },
+          {
+            "id": "xquad_hi_56f86e91aef2371900626068",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626068",
+            "user_preview": "संदर्भ: जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का बाइबिल संस्करण तेजी से प्रसिद्ध और प्रभावशाली हो गया। जैसेकि, इसने जर्मन भाषा और साहित्य के",
+            "assistant_preview": "बाइबिल"
+          },
+          {
+            "id": "xquad_hi_56f86e91aef2371900626067",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626067",
+            "user_preview": "संदर्भ: जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का बाइबिल संस्करण तेजी से प्रसिद्ध और प्रभावशाली हो गया। जैसेकि, इसने जर्मन भाषा और साहित्य के",
+            "assistant_preview": "जर्मन भाषा के प्रकाशनों"
+          },
+          {
+            "id": "xquad_en_56f86e91aef2371900626067",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56f86e91aef2371900626067",
+            "user_preview": "Context: Published at a time of rising demand for German-language publications, Luther's version quickly became a popular and influential Bible translation. As ",
+            "assistant_preview": "German-language publications"
+          },
+          {
+            "id": "xquad_hi_56f86e91aef237190062606b",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56f86e91aef237190062606b",
+            "user_preview": "संदर्भ: जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का बाइबिल संस्करण तेजी से प्रसिद्ध और प्रभावशाली हो गया। जैसेकि, इसने जर्मन भाषा और साहित्य के",
+            "assistant_preview": "विलियम टिंडले"
+          }
+        ]
+      },
+      {
+        "cluster_size": 7,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_572fc6f204bcaa1900d76cf6",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf6",
+            "user_preview": "Context: Much of the work of the Scottish Parliament is done in committee. The role of committees is stronger in the Scottish Parliament than in other parliamen",
+            "assistant_preview": "stronger"
+          },
+          {
+            "id": "xquad_en_572fc6f204bcaa1900d76cf9",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf9",
+            "user_preview": "Context: Much of the work of the Scottish Parliament is done in committee. The role of committees is stronger in the Scottish Parliament than in other parliamen",
+            "assistant_preview": "other locations throughout Scotland"
+          },
+          {
+            "id": "xquad_en_572fc6f204bcaa1900d76cf7",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf7",
+            "user_preview": "Context: Much of the work of the Scottish Parliament is done in committee. The role of committees is stronger in the Scottish Parliament than in other parliamen",
+            "assistant_preview": "no revising chamber"
+          },
+          {
+            "id": "xquad_hi_572fc6f204bcaa1900d76cf6",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf6",
+            "user_preview": "संदर्भ: स्कॉटिश संसद का अधिकांश कार्य समिति में किया जाता है। समितियों की भूमिका स्कॉटिश संसद में अन्य संसदीय प्रणालियों की तुलना में मजबूत है, जो आंशिक रूप से ",
+            "assistant_preview": "मजबूत"
+          },
+          {
+            "id": "xquad_en_572fc6f204bcaa1900d76cf5",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf5",
+            "user_preview": "Context: Much of the work of the Scottish Parliament is done in committee. The role of committees is stronger in the Scottish Parliament than in other parliamen",
+            "assistant_preview": "committee"
+          },
+          {
+            "id": "xquad_hi_572fc6f204bcaa1900d76cf8",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf8",
+            "user_preview": "संदर्भ: स्कॉटिश संसद का अधिकांश कार्य समिति में किया जाता है। समितियों की भूमिका स्कॉटिश संसद में अन्य संसदीय प्रणालियों की तुलना में मजबूत है, जो आंशिक रूप से ",
+            "assistant_preview": "मुख्य भूमिका"
+          },
+          {
+            "id": "xquad_hi_572fc6f204bcaa1900d76cf5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572fc6f204bcaa1900d76cf5",
+            "user_preview": "संदर्भ: स्कॉटिश संसद का अधिकांश कार्य समिति में किया जाता है। समितियों की भूमिका स्कॉटिश संसद में अन्य संसदीय प्रणालियों की तुलना में मजबूत है, जो आंशिक रूप से ",
+            "assistant_preview": "समिति"
+          }
+        ]
+      }
+    ],
+    "multi_language_xquad_sample5": [
+      {
+        "cluster_size": 16,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "test",
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "छह"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_hi_56d7253b0d65d214001983d5",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d7253b0d65d214001983d5",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अकादमी पुरस्कार"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fd",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Six"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c9400",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9400",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902615",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902615",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93ff",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93ff",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Academy Award"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c9401",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c9401",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "अमेरिकी सांकेतिक भाषा"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c6",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c6",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "मार्ली मैटलिन"
+          },
+          {
+            "id": "xquad_hi_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "राष्ट्रगान"
+          },
+          {
+            "id": "xquad_en_56bec6ac3aeaaa14008c93fe",
+            "split": "val",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bec6ac3aeaaa14008c93fe",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "the national anthem"
+          },
+          {
+            "id": "xquad_hi_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          },
+          {
+            "id": "xquad_en_56d20650e7d4791d00902614",
+            "split": "test",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56d20650e7d4791d00902614",
+            "user_preview": "Context: Six-time Grammy winner and Academy Award nominee Lady Gaga performed the national anthem, while Academy Award winner Marlee Matlin provided American Si",
+            "assistant_preview": "Lady Gaga"
+          },
+          {
+            "id": "xquad_hi_56d9c455dc89441400fdb7c4",
+            "split": "test",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9c455dc89441400fdb7c4",
+            "user_preview": "संदर्भ: छह बार की ग्रैमी विजेता और अकादमी पुरस्कार के लिए नामांकित लेडी गागा ने राष्ट्रगान प्रस्तुत किया, जबकि अकादमी पुरस्कार विजेता मार्ली मैटलिन ने अमेरिकी स",
+            "assistant_preview": "लेडी गागा"
+          }
+        ]
+      },
+      {
+        "cluster_size": 12,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "39"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d9a0eadc89441400fdb63e",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "पैटन मैनिंग"
+          },
+          {
+            "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "दो"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Executive Vice President of Football Operations and General Manager"
+          },
+          {
+            "id": "xquad_en_56beb86b3aeaaa14008c92be",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92be",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "John Elway"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92c0",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92c0",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "फुटबॉल संचालन के कार्यकारी उपाध्यक्ष और महाप्रबंधक"
+          },
+          {
+            "id": "xquad_en_56bf3fd53aeaaa14008c9594",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+            "user_preview": "Context: Peyton Manning became the first quarterback ever to lead two different teams to multiple Super Bowls. He is also the oldest quarterback ever to play in",
+            "assistant_preview": "Peyton Manning"
+          },
+          {
+            "id": "xquad_hi_56d704430d65d214001982e1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56d704430d65d214001982e1",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "जॉन एलवे"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bf",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bf",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "38"
+          },
+          {
+            "id": "xquad_hi_56beb86b3aeaaa14008c92bd",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56beb86b3aeaaa14008c92bd",
+            "user_preview": "संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्र के क",
+            "assistant_preview": "39"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 4,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "patents"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac423",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac423",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली इनस्टॉल किए"
+          },
+          {
+            "id": "xquad_hi_56e0d6cf231d4119001ac421",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56e0d6cf231d4119001ac421",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "1886"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Robert Lane and Benjamin Vail"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e024",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e024",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "पेटेंट"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e025",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e025",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "इलेक्ट्रिकल आर्क लाइट आधारित रोशनी प्रणाली"
+          },
+          {
+            "id": "xquad_hi_56dfb5777aa994140058e021",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e021",
+            "user_preview": "संदर्भ: एडिसन की कंपनी छोड़ने के बाद टेस्ला ने दो व्यापारियों रॉबर्ट लेन और बेंजामिन वेल के साथ 1886, भागीदारी की, जो टेस्ला के नाम पर एक इलेक्ट्रिक लाइटिंग कंप",
+            "assistant_preview": "रॉबर्ट लेन और बेंजामिन वेल"
+          },
+          {
+            "id": "xquad_en_56dfb5777aa994140058e022",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_56dfb5777aa994140058e022",
+            "user_preview": "Context: After leaving Edison's company Tesla partnered with two businessmen in 1886, Robert Lane and Benjamin Vail, who agreed to finance an electric lighting ",
+            "assistant_preview": "Tesla Electric Light & Manufacturing"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "simhash_jaccard",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "Islamist"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f0",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f0",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "shelters, educational assistance, free or low cost medical clinics, housing assistance"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "बेहद महँगी दहेज की माँगों से बचने"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "incompetent, inefficient, or neglectful"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686ef",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686ef",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "इस्लामवादी"
+          },
+          {
+            "id": "xquad_hi_572ffe6fb2c2fd14005686f2",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f2",
+            "user_preview": "संदर्भ: इस्लामवादी आंदोलन जैसे कि मुस्लिम भाईचारा, \"शहर के बाहरी छात्र, छात्र सलाहकार समूह,  बेहद महँगी दहेज की माँगों से बचने के लिए सस्ते सामूहिक विवाह समारोह",
+            "assistant_preview": "अयोग्य, अक्षम, या उपेक्षित"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f1",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f1",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "avoid prohibitively costly dowry demands"
+          },
+          {
+            "id": "xquad_en_572ffe6fb2c2fd14005686f3",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_572ffe6fb2c2fd14005686f3",
+            "user_preview": "Context: Islamist movements such as the Muslim Brotherhood, \"are well known for providing shelters, educational assistance, free or low cost medical clinics, ho",
+            "assistant_preview": "rhetoric"
+          }
+        ]
+      },
+      {
+        "cluster_size": 8,
+        "graph_diameter": 3,
+        "edge_types": [
+          "context_sha1",
+          "orig_group",
+          "xquad_qid"
+        ],
+        "languages": [
+          "en",
+          "hi"
+        ],
+        "sources": [
+          "xquad_en",
+          "xquad_hi"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "xquad_hi_5706143575f01819005e7950",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनएफएल"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7952",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7952",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एमएलबी"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7953",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "Los Angeles Kings"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7951",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एनबीए"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7950",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7950",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NFL"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7953",
+            "split": "train",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7953",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "लॉस एंजिल्स किंग्स"
+          },
+          {
+            "id": "xquad_en_5706143575f01819005e7951",
+            "split": "train",
+            "language": "en",
+            "source_id": "xquad_en",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7951",
+            "user_preview": "Context: Professional sports teams in Southern California include teams from the NFL (Los Angeles Rams, San Diego Chargers); NBA (Los Angeles Lakers, Los Angele",
+            "assistant_preview": "NBA"
+          },
+          {
+            "id": "xquad_hi_5706143575f01819005e7954",
+            "split": "val",
+            "language": "hi",
+            "source_id": "xquad_hi",
+            "orig_group_id": "xquad_ctx_5706143575f01819005e7954",
+            "user_preview": "संदर्भ: दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एंजिल्स रेम्स, सैन डिएगो चार्जर्स); एनबीए (लॉस एंजिल्स लेकर्स, लॉस एंजिल्स क्लिपर्स); एमएलबी (",
+            "assistant_preview": "एलए गैलेक्सी"
+          }
+        ]
+      }
+    ],
+    "simhash_primary_sample8": [
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard",
+          "te_passage_stem"
+        ],
+        "languages": [
+          "te"
+        ],
+        "sources": [
+          "aya_dataset_te"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_tel_135987",
+            "split": "train",
+            "language": "te",
+            "source_id": "aya_dataset_te",
+            "orig_group_id": "aya_1a3c6e506b8e029d67bb7f2e61f2017dac707de921fe09ac9e765b3988226d73_135987",
+            "user_preview": "ప్రశ్న: తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి.",
+            "assistant_preview": "తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి. ఈ యుద్ధం వలన తుళువ వంశం, విజయనగర సామ్రాజ్య వైభవం పతనమయ్యింది. విజయనగర పతన"
+          },
+          {
+            "id": "aya_train_tel_797",
+            "split": "train",
+            "language": "te",
+            "source_id": "aya_dataset_te",
+            "orig_group_id": "aya_dbc5c037b2ecc422f10c97f2be156debb4eafe9f62b6dd7d6d7c7f1f7c43f28b_797",
+            "user_preview": "ప్రశ్న : తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి.",
+            "assistant_preview": "తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి.\nఈ యుద్ధం వలన తుళువ వంశం, విజయనగర సామ్రాజ్య వైభవం పతనమయ్యింది.\nవిజయనగర పతన"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9826
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_167309",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_29f22cf193a81e1a5c47d76af453a91b3cd19aa348995c7add1df15fe24e8801_167309",
+            "user_preview": "Name the national fruit of India.",
+            "assistant_preview": "The national fruit of India is the mango. Known for its rich flavor and diverse varieties, the mango holds a special place in Indian culture"
+          },
+          {
+            "id": "aya_train_eng_62176",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_cad9219578ffd936fd766f46ef12c224a80a215c76b1e82acb02b90d818b5a37_62176",
+            "user_preview": "What is the national fruit of India.",
+            "assistant_preview": "The national fruit of India is the mango. Known for its rich flavor and diverse varieties, the mango holds a special place in Indian culture"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9834
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_136817",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_136817",
+            "user_preview": "Question: Flying birds have\na. only kinetic energy\nb. only potential energy\nc. both kinetic energy and potential energy\nd. only pressure energy",
+            "assistant_preview": "Answer: (c)\nThe flying bird has kinetic energy because it is moving. It also has potential energy at any point of the time during the flying"
+          },
+          {
+            "id": "aya_train_eng_73172",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_73172",
+            "user_preview": "Question: Flying birds have\n\n\na. only kinetic energy\nb. only potential energy\nc. both kinetic energy and potential energy\nd. only pressure energy\n\nAnswer:",
+            "assistant_preview": "Answer: (c)\n\nThe flying bird has kinetic energy because it is moving. It also has potential energy at any point of the time during the flyin"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.988
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_109010",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_109010",
+            "user_preview": "Question: The products obtained during anaerobic respiration in plants are –\n\n\na. Lactic acid + Energy\nb. Pyruvic acid + Energy\nc. Ethanol + Carbon dioxide + En",
+            "assistant_preview": "Answer: (c)\n\nAnaerobic respiration takes place in the absence or lack of oxygen. Different organisms produce different products during anaer"
+          },
+          {
+            "id": "aya_train_eng_152632",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_152632",
+            "user_preview": "Question: The products obtained during anaerobic respiration in plants are –\n\n\na. Lactic acid + Energy\nb. Pyruvic acid + Energy\nc. Ethanol + Carbon dioxide + En",
+            "assistant_preview": "Answer: (c)\n\nAnaerobic respiration takes place in the absence or lack of oxygen. Different organisms produce different products during anaer"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9888
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_test_eng_1186",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_1186",
+            "user_preview": "Question: The disease that affects our lungs is –\n\n\na. AIDS\nb. Rabies\nc. Polio\nd. Tuberculosis\n\nAnswer:",
+            "assistant_preview": "Answer: (d)\n\nOut of all the diseases given, only tuberculosis affects our lungs. It is a contagious infection caused by the bacteria that sp"
+          },
+          {
+            "id": "aya_train_eng_99595",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_99595",
+            "user_preview": "Question: The disease that affects our lungs is –\n\n\na. AIDS\nb. Rabies\nc. Polio\nd. Tuberculosis",
+            "assistant_preview": "Answer: (d)\n\nOut of all the diseases given, only tuberculosis affects our lungs. It is a contagious infection caused by the bacteria that sp"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9901
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train",
+          "val"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_111208",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_111208",
+            "user_preview": "Question: Mirror’ is related to ‘Reflection’ in the same way as ‘water’ is related to……..?\n\na. Conduction\nb. Dispersion\nc. Immersion\nd. Refraction",
+            "assistant_preview": "Answer: (d)\n\nA mirror reflects light falling on it into the same media the light came in from. When light travels from air to water or vice-"
+          },
+          {
+            "id": "aya_train_eng_153744",
+            "split": "val",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_153744",
+            "user_preview": "Question: Mirror’ is related to ‘Reflection’ in the same way as ‘water’ is related to……..?\n\na. Conduction\nb. Dispersion\nc. Immersion\nd. Refraction\n\nAnswer:",
+            "assistant_preview": "Answer: (d)\n\nA mirror reflects light falling on it into the same media the light came in from. When light travels from air to water or vice-"
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9907
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_82880",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_82880",
+            "user_preview": "Question: Select the odd one from the following:\n\na. Stigma: Style: Ovary\nb. Anther: Filament: Pollen\nc. Cotyledon: Radicle: Plumule\nd. Pollen: Pollen tube : Pe",
+            "assistant_preview": "Answer: (d)\n\nStigma, style and ovary are all female reproductive parts of the flower. Anther, filament and pollen are all male reproductive "
+          },
+          {
+            "id": "aya_train_eng_3490",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_3490",
+            "user_preview": "Question: Select the odd one from the following:\n\na. Stigma: Style: Ovary\nb. Anther: Filament: Pollen\nc. Cotyledon: Radicle: Plumule\nd. Pollen: Pollen tube : Pe",
+            "assistant_preview": "Answer: (d)\n\nStigma, style and ovary are all female reproductive parts of the flower. Anther, filament and pollen are all male reproductive "
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9919
+      },
+      {
+        "cluster_size": 2,
+        "graph_diameter": 1,
+        "edge_types": [
+          "core_prompt",
+          "simhash_jaccard"
+        ],
+        "languages": [
+          "en"
+        ],
+        "sources": [
+          "aya_dataset_en"
+        ],
+        "splits_before": [
+          "train"
+        ],
+        "members": [
+          {
+            "id": "aya_train_eng_78786",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_c103eaebce7e2c71c373699c14e1e0baaf0e9c78a0724a728976446c229c0381_78786",
+            "user_preview": "Question: Pick the right combination of terms which has no fossil fuel –\n\na. Wind, Wood, Sun\nb. Kerosene, Wind, Tide\nc. Petroleum, Wood, Sun\nd. Wind, Ocean, Coa",
+            "assistant_preview": "Answer: (a)\n\nFossil fuels are hydrocarbons formed from the remains of dead plants and animals and are non-renewable resources. Examples are "
+          },
+          {
+            "id": "aya_train_eng_47140",
+            "split": "train",
+            "language": "en",
+            "source_id": "aya_dataset_en",
+            "orig_group_id": "aya_3c68a217e658cf01e2f8ec9330013aa736056e9f1d16ebb562866ce1bf96ad25_47140",
+            "user_preview": "Question: Pick the right combination of terms which has no fossil fuel –\n\n\na. Wind, Wood, Sun\nb. Kerosene, Wind, Tide\nc. Petroleum, Wood, Sun\nd. Wind, Ocean, Co",
+            "assistant_preview": "Answer: (a)\n\nFossil fuels are hydrocarbons formed from the remains of dead plants and animals and are non-renewable resources. Examples are "
+          }
+        ],
+        "min_pairwise_combined_jaccard": 0.9919
+      }
+    ]
+  }
+}

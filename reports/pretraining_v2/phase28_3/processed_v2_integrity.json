@@ -1,0 +1,97 @@
+{
+  "audit_date": "2026-12-28",
+  "total_records_verified": 24000,
+  "exact_24000_match": true,
+  "duplicate_record_ids": 0,
+  "unique_record_ids": 24000,
+  "unique_normalized_conversations": 24000,
+  "record_payloads_identical_to_original": true,
+  "payload_mismatch_count": 0,
+  "cross_split_exact_duplicate_leaks": 0,
+  "cross_split_near_dup_fingerprint_leaks": 1,
+  "cross_split_orig_group_id_leaks": 0,
+  "cross_split_exact_context_leaks": 0,
+  "cross_split_unified_cluster_leaks": 0,
+  "cross_split_simhash_jaccard_085_leaks": 0,
+  "benchmark_prompts_checked": 136,
+  "benchmark_overlap_hits": 0,
+  "total_supervised_tokens": 1601637,
+  "total_eos_targets": 24426,
+  "language_quotas_exact_5400_300_300": true,
+  "language_totals": {
+    "en": {
+      "samples": 6000,
+      "supervised_tokens": 443571,
+      "supervised_token_pct": 27.69,
+      "eos_targets": 6218
+    },
+    "hi": {
+      "samples": 6000,
+      "supervised_tokens": 503833,
+      "supervised_token_pct": 31.46,
+      "eos_targets": 6208
+    },
+    "ta": {
+      "samples": 6000,
+      "supervised_tokens": 317521,
+      "supervised_token_pct": 19.82,
+      "eos_targets": 6000
+    },
+    "te": {
+      "samples": 6000,
+      "supervised_tokens": 336712,
+      "supervised_token_pct": 21.02,
+      "eos_targets": 6000
+    }
+  },
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\train.jsonl",
+      "records": 21600,
+      "bytes": 28335766,
+      "sha256": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab",
+      "by_language": {
+        "te": 5400,
+        "en": 5400,
+        "hi": 5400,
+        "ta": 5400
+      },
+      "supervised_tokens": 1440304,
+      "eos_targets": 21984,
+      "missing_provenance": 0,
+      "unfit_context": 0
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl",
+      "records": 1200,
+      "bytes": 1566565,
+      "sha256": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc",
+      "by_language": {
+        "te": 300,
+        "en": 300,
+        "ta": 300,
+        "hi": 300
+      },
+      "supervised_tokens": 79428,
+      "eos_targets": 1221,
+      "missing_provenance": 0,
+      "unfit_context": 0
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl",
+      "records": 1200,
+      "bytes": 1600294,
+      "sha256": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262",
+      "by_language": {
+        "hi": 300,
+        "te": 300,
+        "ta": 300,
+        "en": 300
+      },
+      "supervised_tokens": 81905,
+      "eos_targets": 1221,
+      "missing_provenance": 0,
+      "unfit_context": 0
+    }
+  }
+}
