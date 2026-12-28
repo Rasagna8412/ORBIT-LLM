@@ -1,0 +1,3360 @@
+{
+  "phase": "phase31_investigation_b_hindi_bias",
+  "phase27_hi_sft_controlled": {
+    "count": 12,
+    "starts_with_delhi_count": 8,
+    "starts_with_d_char_count": 10,
+    "first_word_counts": {
+      "दिल्ली": 8,
+      "सौरमंडल": 1,
+      "रेल": 1,
+      "दुनिया": 1,
+      "द": 1
+    },
+    "first_token_counts": {
+      "453:द": 10,
+      "355:स": 1,
+      "277:र": 1
+    },
+    "items": [
+      {
+        "id": "sft_hi_inst_1",
+        "category": "instruction_following",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक स्वच्छ जल के लिए जाना जाता है। गूगल में गूंग की गूक्स और बाइबोर्निया शामिल हैं, जो जापान के बीच एक प्रोटीन तरीका है।"
+      },
+      {
+        "id": "sft_hi_inst_2",
+        "category": "instruction_following",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डर और टोकरी से अधिकतम चावल का उपयोग कर सकता है।\nवाक्य में सबसे अच्छा होता है। यह ताजा बहुत तेजी से कम समय पर निर्भर करता है।"
+      },
+      {
+        "id": "sft_hi_qa_1",
+        "category": "question_answering",
+        "first_token_id": 355,
+        "first_token_decoded": "स",
+        "first_word": "सौरमंडल",
+        "starts_delhi": false,
+        "output_preview": "सौरमंडल में सूर्य के सबसे निकट आता है, और यह ग्रहों में से एक हैं। सूर्य का सबसे बड़ा पेड़ ग्रह है। सूर्या वंश की ओर अक्सर ग्रह का लगभग 4 मि"
+      },
+      {
+        "id": "sft_hi_qa_2",
+        "category": "question_answering",
+        "first_token_id": 277,
+        "first_token_decoded": "र",
+        "first_word": "रेल",
+        "starts_delhi": false,
+        "output_preview": "रेल बॉक्स डीएनएस (एल. ए.) में एक लैग्नेट के लिए सबसे अच्छा आ सकता है। चिंता संश्लेषण को हरे पौधे फाउंडेशन से प्राप्त करने का एक प्रतीक रूप स"
+      },
+      {
+        "id": "sft_hi_arith_1",
+        "category": "basic_arithmetic",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को उड़ने पर एक तरीका है जो अक्सर और नमक के लिए। एक तारीखंड है जिसमें एक तार्किक रूप से, आप कला फ्री मस्जिद और फाउल पौधों का उपयोग करत"
+      },
+      {
+        "id": "sft_hi_arith_2",
+        "category": "basic_arithmetic",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक कलम के रूप में जाना जाता है, लेकिन यह नहीं है कि कोई लंबी बिंदु या बुद्धिमत्ता में भरा हुआ है, और वह आपकी बात कर रहे हैं जो उसस"
+      },
+      {
+        "id": "sft_hi_reas_1",
+        "category": "simple_reasoning",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डिब्बे के रूप में जाने जाते हैंः\n\nउत्तर: दृश्य, मुरलीय महसूस करते हुए, ताजा, बृहस्पति और मशीनों की तुलना में सेब निकाला।"
+      },
+      {
+        "id": "sft_hi_reas_2",
+        "category": "simple_reasoning",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली कोलंबा और तट पर नाइट्रोजन है। यह मीडिया में कई अन्य कई खोज हैं जो कला, हवा और ताज के लिए बंद कर सकते हैं।"
+      },
+      {
+        "id": "sft_hi_multi_1",
+        "category": "multilingual_response",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दुनिया",
+        "starts_delhi": false,
+        "output_preview": "दुनिया भर में एक स्वतंत्रता के लिए जाना जाता है। यह एक प्रोटोकॉल लाभदायक हैं जो वास्तविक रूप से, उदाहरण के लिए सबसे बड़े-अपने लोगों का प्रति"
+      },
+      {
+        "id": "sft_hi_multi_2",
+        "category": "multilingual_response",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डिज़ाइन बनाना है, जो गूगल में सातवीं शताब्दी के अंत तक बिताने से पहले ही बिताए गए हैं। आप उन्हें अपने जीवन को मशीन पर सपना करने"
+      },
+      {
+        "id": "sft_hi_conv_1",
+        "category": "conversational_continuation",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली में एक भारतीय नदियाँ हैं।"
+      },
+      {
+        "id": "sft_hi_conv_2",
+        "category": "conversational_continuation",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "द",
+        "starts_delhi": false,
+        "output_preview": "द हमें एक सप्ताह के लिए सप्टाह में है। यह सपात दिन होते हैं। यह मृतक है कि आप सभी स्थानों पर भोजन करने के लिए अपने जीवन को अधिक प्रतिबंधित क"
+      }
+    ]
+  },
+  "phase27_hi_sft_unpenalized": {
+    "count": 12,
+    "starts_with_delhi_count": 8,
+    "starts_with_d_char_count": 10,
+    "first_word_counts": {
+      "दिल्ली": 8,
+      "सौरमंडल": 1,
+      "रेल": 1,
+      "दुनिया": 1,
+      "द": 1
+    },
+    "first_token_counts": {
+      "453:द": 10,
+      "355:स": 1,
+      "277:र": 1
+    },
+    "items": [
+      {
+        "id": "sft_hi_inst_1",
+        "category": "instruction_following",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक स्वच्छ जल के लिए जाना जाता है। गूगल में गूगल में एक स्वच्छ जल के रूप में, एक स्वच्छ जल के रूप में जाना जाता है।"
+      },
+      {
+        "id": "sft_hi_inst_2",
+        "category": "instruction_following",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डर और एक पेड़ का एक छोटा चोट में निकालना आसान है। यह एक अच्छा सा भुगतान है। यह एक अच्छा सा मापता है और इसे एक छोटा सा मापता है।"
+      },
+      {
+        "id": "sft_hi_qa_1",
+        "category": "question_answering",
+        "first_token_id": 355,
+        "first_token_decoded": "स",
+        "first_word": "सौरमंडल",
+        "starts_delhi": false,
+        "output_preview": "सौरमंडल में सूर्य के सबसे निकट आता है, और सूर्य की लंबाई में सूर्य के सबसे निकट आता है। सूर्य के सबसे निकट वातावरण में सूर्य का सबसे निकटतम "
+      },
+      {
+        "id": "sft_hi_qa_2",
+        "category": "question_answering",
+        "first_token_id": 277,
+        "first_token_decoded": "र",
+        "first_word": "रेल",
+        "starts_delhi": false,
+        "output_preview": "रेल बॉक्स डीएनएसएक्स"
+      },
+      {
+        "id": "sft_hi_arith_1",
+        "category": "basic_arithmetic",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को उड़ने पर एक तरीका है जोड़ने के लिए खत्म हो सकते हैं। यह सबसे अधिक तरीका है कि वे खत्म हो सकते हैं, और एक तरीका है।"
+      },
+      {
+        "id": "sft_hi_arith_2",
+        "category": "basic_arithmetic",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक कलम के रूप में जाना जाता है, लेकिन यह एक कलम कीमत में पाया जाता है। सबसे अच्छा समय है कि वे अपने सभी के पास बहुत तेजी से कम समय"
+      },
+      {
+        "id": "sft_hi_reas_1",
+        "category": "simple_reasoning",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डिब्बे के रूप में जाने जाते हैंः\n\nउत्तर: दृश्य, मुरली, कनाडा, चेन्नई, बोल्ड, हेगन, कनाडा, टैगोमोम, हेगन, बोल्ड, हेगन, रूस, हेगन"
+      },
+      {
+        "id": "sft_hi_reas_2",
+        "category": "simple_reasoning",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली कोलंबा और तट पर नाइट्रोजन है। यह नाइट्रोजन है।"
+      },
+      {
+        "id": "sft_hi_multi_1",
+        "category": "multilingual_response",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दुनिया",
+        "starts_delhi": false,
+        "output_preview": "दुनिया भर में एक स्वतंत्रता के लिए जाना जाता है। यह है कि यह देश की लाभदायक है। यह सबसे अच्छा समय तक चलता है, यह सबसे अच्छी तरह से एक अलग-अल"
+      },
+      {
+        "id": "sft_hi_multi_2",
+        "category": "multilingual_response",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली को एक डिज़ाइन बनाना है, जो गूगल में एक लाभ मिलते हैं। यह एक फील द्रौपदी के रूप में जाना जाता है और एक फील द्रौपदी के रूप में एक लाभ म"
+      },
+      {
+        "id": "sft_hi_conv_1",
+        "category": "conversational_continuation",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "दिल्ली",
+        "starts_delhi": true,
+        "output_preview": "दिल्ली में एक भारतीय नदियाँ हैं।"
+      },
+      {
+        "id": "sft_hi_conv_2",
+        "category": "conversational_continuation",
+        "first_token_id": 453,
+        "first_token_decoded": "द",
+        "first_word": "द",
+        "starts_delhi": false,
+        "output_preview": "द हमें एक सप्ताह के लिए सप्ताह में है। सप्ताह में सप्ताह में बंद कर सकते हैं। सप्ताह में सप्ताह में सप्ताह का सप्ताह में सप्ताह को भीड़ने के"
+      }
+    ]
+  },
+  "phase27_hi_pretrained_controlled": {
+    "count": 12,
+    "starts_with_delhi_count": 0,
+    "starts_with_d_char_count": 0,
+    "first_word_counts": {
+      "(और)": 4,
+      "(System)": 4,
+      "(Don’t": 2,
+      "(Symbol)": 1,
+      "(Don't": 1
+    },
+    "first_token_counts": {
+      "44:(": 12
+    },
+    "items": [
+      {
+        "id": "sft_hi_inst_1",
+        "category": "instruction_following",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(Don’t",
+        "starts_delhi": false,
+        "output_preview": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बंद है : भाई चिंता, हफ्ते, हत्या, हड़प्पा, सैवरेय आदि।\nआपको देखते हैं कि पाश्चाति सैसलेक्स क"
+      },
+      {
+        "id": "sft_hi_inst_2",
+        "category": "instruction_following",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(और)",
+        "starts_delhi": false,
+        "output_preview": "(और) फूड के ऊपरी बंदरगाह के पास नापता है।\nविश्वा : (बाग़ल के पास से मिलकर) फूलों के लिए मापता होती है, जो घोड़े को भीड़ने के लिए सात किलोमीट"
+      },
+      {
+        "id": "sft_hi_qa_1",
+        "category": "question_answering",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(System)",
+        "starts_delhi": false,
+        "output_preview": "(System) ग्रह के तट पर नाराज़ है। यह ग्रह का शिष्यव था कि सूर्य से सूर्य को आरंभ हुआ था। सूर्य के चारों ओर मौरमंडल में सूर्य की सत्‍यिकता और"
+      },
+      {
+        "id": "sft_hi_qa_2",
+        "category": "question_answering",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(Symbol)",
+        "starts_delhi": false,
+        "output_preview": "(Symbol) (Poistorology)\nकृष्ण के बारे में जानते हैं?\nवहरे पौधे हवा से हमें हटा है!\nबताते हैं : क्या सोशल मीडिया ?\nआपको पौनें बता दें?\nबता दे"
+      },
+      {
+        "id": "sft_hi_arith_1",
+        "category": "basic_arithmetic",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(Don’t",
+        "starts_delhi": false,
+        "output_preview": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाई चेन्नई दिल्ली : उत्तराखंड में एक तस्वीर है। वह पंजाब के साथ काम करती हैं, जो पंजूर"
+      },
+      {
+        "id": "sft_hi_arith_2",
+        "category": "basic_arithmetic",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(Don't",
+        "starts_delhi": false,
+        "output_preview": "(Don't Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाजपा के लिए जुलाई - फिलहाल तनाव कम हो रहे हैं।\nवहीं : क्या आज आप को नहीं मानते हैं?\nउ"
+      },
+      {
+        "id": "sft_hi_reas_1",
+        "category": "simple_reasoning",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(System)",
+        "starts_delhi": false,
+        "output_preview": "(System)\nPlay : (a)\nDate : सेब ताजे के लिए बंद है।\nबता दें कि यह डिब्बे से एक हत्या है, और इसे अकबरने की मांग को भीड़ दिया।\nजो लोग बागरू नजर"
+      },
+      {
+        "id": "sft_hi_reas_2",
+        "category": "simple_reasoning",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(System)",
+        "starts_delhi": false,
+        "output_preview": "(System)\nPlay : (a)\nDate :: \"मैं मई ! ?\"\nGive you to send !\"\nPlease : फरवरी से सुमित रोहन से लंबा है। इस बूंदे पर लगता है, वह सब कुछ हल्की न"
+      },
+      {
+        "id": "sft_hi_multi_1",
+        "category": "multilingual_response",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(और)",
+        "starts_delhi": false,
+        "output_preview": "(और)\nदक्षिण के तेलंगाना - बुद्धिमान की लम्बाई।\nजब बुद्धि - भौगोलिक जापानी - फलतन तेलुगु\nक्या सवध - रूस, निजी\nइंकर चक्रों की लंबाई, मक्का\nब्र"
+      },
+      {
+        "id": "sft_hi_multi_2",
+        "category": "multilingual_response",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(और)",
+        "starts_delhi": false,
+        "output_preview": "(और)\nदिल्ली : यह बॉक्स ऑफिशियल एंड फोन, एक्टिंग बाइबोर्स को ट्विटर में सेक्टर सेक्टर्स का नाम है। हालांकि इसे टेलीविजन (Knight) को सपोर्ट कर"
+      },
+      {
+        "id": "sft_hi_conv_1",
+        "category": "conversational_continuation",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(और)",
+        "starts_delhi": false,
+        "output_preview": "(और)\nU: (गौतम)\nA: \"पायुनीम\" के लिए बंद है ?\nThe Pictures of Honourism, (म) - जो भारत की दो प्रमुख नदियाँ हैं।\nThe Division of the Picture of"
+      },
+      {
+        "id": "sft_hi_conv_2",
+        "category": "conversational_continuation",
+        "first_token_id": 44,
+        "first_token_decoded": "(",
+        "first_word": "(System)",
+        "starts_delhi": false,
+        "output_preview": "(System)\nUpdates :\nआपको चोट में सात दिन या किसी एक माह को बेचा सकते हैं।\nमालिये : फिर एक हानि तनाव है।\nकितने दिन :-\nश्री राम की सतह से चली ज"
+      }
+    ]
+  },
+  "phase26_hi_sft_controlled": {
+    "count": 20,
+    "starts_with_delhi_count": 0,
+    "starts_with_d_char_count": 1,
+    "first_word_counts": {
+      "एक": 3,
+      "करके": 2,
+      "में": 2,
+      "लगभग": 1,
+      "देता": 1,
+      "का": 1,
+      "उन": 1,
+      "जाने": 1,
+      "पिल्सो": 1,
+      "और": 1,
+      "पत्तियों": 1,
+      "ाना,": 1,
+      "संख्या": 1,
+      "पचास्टरपोर्ट": 1,
+      "ोजी": 1,
+      "पिता": 1
+    },
+    "first_token_counts": {
+      "354: प": 4,
+      "780: एक": 3,
+      "5932: करके": 2,
+      "446: में": 2,
+      "4676: लगभग": 1,
+      "1330: दे": 1,
+      "611: का": 1,
+      "1276: उन": 1,
+      "3265: जाने": 1,
+      "576: और": 1,
+      "1723:ाना": 1,
+      "5939: संख्या": 1,
+      "1822:ोज": 1
+    },
+    "items": [
+      {
+        "id": "hi_gk_1",
+        "category": "general_knowledge",
+        "first_token_id": 5932,
+        "first_token_decoded": " करके",
+        "first_word": "करके",
+        "starts_delhi": false,
+        "output_preview": "करके हमें हमें डाल दिया है। सूर्य केंद्र में सूर्य के उत्तर में सूर्यों और काशी के बीच बनी हुई हैं, जबकि वे ग्रह के दक्षिण-पूर्व से लेकर 4 म"
+      },
+      {
+        "id": "hi_gk_2",
+        "category": "general_knowledge",
+        "first_token_id": 4676,
+        "first_token_decoded": " लगभग",
+        "first_word": "लगभग",
+        "starts_delhi": false,
+        "output_preview": "लगभग तीन-चौथाई भाग जल से घिरा हुआ है। चोट में गर्म और पशु के लिए सबसे अधिक औसतन होता है, जहाँ से बर्फ से घबे हुए हैं। कदम को पशुओं का पानी ल"
+      },
+      {
+        "id": "hi_exp_1",
+        "category": "simple_explanation",
+        "first_token_id": 5932,
+        "first_token_decoded": " करके",
+        "first_word": "करके",
+        "starts_delhi": false,
+        "output_preview": "करके हरे पौधे सूर्य के प्रकाश की सहायता से चोट में सक्षम बनाता है। यह एक वसंत होता है।"
+      },
+      {
+        "id": "hi_exp_2",
+        "category": "simple_explanation",
+        "first_token_id": 446,
+        "first_token_decoded": " में",
+        "first_word": "में",
+        "starts_delhi": false,
+        "output_preview": "में स्थित होता है। यह स्थान पर तार में बोलने वाले उदाहरण के लिए जाना जाता है। एक महीनों में, द्रौपदी और भोजन की आवश्यकता होती है।"
+      },
+      {
+        "id": "hi_desc_1",
+        "category": "short_description",
+        "first_token_id": 1330,
+        "first_token_decoded": " दे",
+        "first_word": "देता",
+        "starts_delhi": false,
+        "output_preview": "देता है। यह गाँव के तापमान में बहुत सी बसा और नमक और प्यार के लिए सबसे आसान हैं, लेकिन वे चिंता और हल्की धूप में पहाड़ों से घिरे हुए हैं।"
+      },
+      {
+        "id": "hi_desc_2",
+        "category": "short_description",
+        "first_token_id": 611,
+        "first_token_decoded": " का",
+        "first_word": "का",
+        "starts_delhi": false,
+        "output_preview": "का मौसम में है। यहाँ घंटे के नुकसान में तनाव की लंबाई, मछली और फील हैं।"
+      },
+      {
+        "id": "hi_reas_1",
+        "category": "basic_reasoning",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक टोकरी में डालें। यहाँ कुछ समय चावल और नाटक के लिए, एक टूर्नामेंट हैं जो सभी टोकर के पास स्थित है।"
+      },
+      {
+        "id": "hi_reas_2",
+        "category": "basic_reasoning",
+        "first_token_id": 1276,
+        "first_token_decoded": " उन",
+        "first_word": "उन",
+        "starts_delhi": false,
+        "output_preview": "उन हवा को उचित नहीं हो सकता है।"
+      },
+      {
+        "id": "hi_cont_1",
+        "category": "passage_continuation",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक टॉक है, और उसमें से कुछ नुकसान है। यह खोलने में कई गर्मियों के लिए सबसे ऊपरी अलमारी के रूप में जाना जाता है।\n\nब्रेरी की सबसे ऊंचाई पौधों "
+      },
+      {
+        "id": "hi_cont_2",
+        "category": "passage_continuation",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक हवाई मुकाबला और तमाम नाराज़ है। यह गाड़ी में शांत बैठकर एक हाईवे स्टेशन पर निर्भर करता था, लेकिन आप उन्हें अपने जीवन को पूरा करने के लिए "
+      },
+      {
+        "id": "hi_gk_3",
+        "category": "general_knowledge",
+        "first_token_id": 3265,
+        "first_token_decoded": " जाने",
+        "first_word": "जाने",
+        "starts_delhi": false,
+        "output_preview": "जाने वाले बेटी में लैंड के बीच घिरा हुआ है। चोटों की ऊँची पहाड़ियों का सबसे अच्छा उद्देश्य है, जहाँ से अधिक वातावरण मात्रा तक पहुंचता है।"
+      },
+      {
+        "id": "hi_gk_4",
+        "category": "general_knowledge",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पिल्सो",
+        "starts_delhi": false,
+        "output_preview": "पिल्सो का उपयोग करता है। तांबा और गूगल में सात शारीरिक रसों को एक प्रकार के स्थान पर रखा जाता है, जैसे कि आप कला फ्रीडम, बैंडपट, मॉडवेटिक्ट,"
+      },
+      {
+        "id": "hi_exp_3",
+        "category": "simple_explanation",
+        "first_token_id": 576,
+        "first_token_decoded": " और",
+        "first_word": "और",
+        "starts_delhi": false,
+        "output_preview": "और हमें मेल में लैंड के तापमान पर पहुंचते हैं। यह खतरा और पिघलकर एक बर्फ को कमरे में चिंता है, जो व्हाइट हार्किकल्स का उपयोग करने से पहले, य"
+      },
+      {
+        "id": "hi_exp_4",
+        "category": "simple_explanation",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पत्तियों",
+        "starts_delhi": false,
+        "output_preview": "पत्तियों को भी डालते हैं। मिट्टी से जल में चोटों की लवण का एक तरीका है। इसका पेड़ खनिज लव-पत्तियों के लिए किया जाता है और इसे जल, पौधेरे को "
+      },
+      {
+        "id": "hi_desc_3",
+        "category": "short_description",
+        "first_token_id": 1723,
+        "first_token_decoded": "ाना",
+        "first_word": "ाना,",
+        "starts_delhi": false,
+        "output_preview": "ाना, लकड़ी में लकड़ा की मेज पर रखी गरम चाय का दृश्य बन गया है।"
+      },
+      {
+        "id": "hi_desc_4",
+        "category": "short_description",
+        "first_token_id": 5939,
+        "first_token_decoded": " संख्या",
+        "first_word": "संख्या",
+        "starts_delhi": false,
+        "output_preview": "संख्या में बेचने वालों के लिए जाना जाता है। गलियों का खतरा और पोषक तंग गलियाँ हैं, जैसे कि चूड़ियां, रंगीन चट्टान, तनाव, टेली, घोड़ा सिरा, न"
+      },
+      {
+        "id": "hi_reas_3",
+        "category": "basic_reasoning",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पचास्टरपोर्ट",
+        "starts_delhi": false,
+        "output_preview": "पचास्टरपोर्ट के लिए एक यूनाइटेड किंगडम में शामिल हैं। इसके अलावा, यह वास्तविक जानकारी देते हैं कि वे खरीदने कीमत है और इसमें कुछ महीने का सप"
+      },
+      {
+        "id": "hi_reas_4",
+        "category": "basic_reasoning",
+        "first_token_id": 446,
+        "first_token_decoded": " में",
+        "first_word": "में",
+        "starts_delhi": false,
+        "output_preview": "में हवा को भी डाल दिया जाएँ। यह अधिकतम गतिविधियाँ है।"
+      },
+      {
+        "id": "hi_cont_3",
+        "category": "passage_continuation",
+        "first_token_id": 1822,
+        "first_token_decoded": "ोज",
+        "first_word": "ोजी",
+        "starts_delhi": false,
+        "output_preview": "ोजी बेटी में लकड़ी की मांग को देखते हुए चोट में सफर शुरू करने के लिए सबसे आगे बढ़ा दिए गए।"
+      },
+      {
+        "id": "hi_cont_4",
+        "category": "passage_continuation",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पिता",
+        "starts_delhi": false,
+        "output_preview": "पिता और मिट्टी के साथ तुरंत बनाया। इसके अलावा, चित्रों की लंबाई में एक माहौल है जिसमें पांडे की तुलना में बर्तन की जाती है। तुरन्त मिटेलों क"
+      }
+    ]
+  },
+  "phase26_hi_sft_unpenalized": {
+    "count": 20,
+    "starts_with_delhi_count": 0,
+    "starts_with_d_char_count": 1,
+    "first_word_counts": {
+      "एक": 3,
+      "करके": 2,
+      "में": 2,
+      "लगभग": 1,
+      "देता": 1,
+      "का": 1,
+      "उन": 1,
+      "जाने": 1,
+      "पिल्सो": 1,
+      "और": 1,
+      "पत्तियों": 1,
+      "ाना,": 1,
+      "संख्या": 1,
+      "पचास्टरपोर्ट": 1,
+      "ोजी": 1,
+      "पिता": 1
+    },
+    "first_token_counts": {
+      "354: प": 4,
+      "780: एक": 3,
+      "5932: करके": 2,
+      "446: में": 2,
+      "4676: लगभग": 1,
+      "1330: दे": 1,
+      "611: का": 1,
+      "1276: उन": 1,
+      "3265: जाने": 1,
+      "576: और": 1,
+      "1723:ाना": 1,
+      "5939: संख्या": 1,
+      "1822:ोज": 1
+    },
+    "items": [
+      {
+        "id": "hi_gk_1",
+        "category": "general_knowledge",
+        "first_token_id": 5932,
+        "first_token_decoded": " करके",
+        "first_word": "करके",
+        "starts_delhi": false,
+        "output_preview": "करके हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें "
+      },
+      {
+        "id": "hi_gk_2",
+        "category": "general_knowledge",
+        "first_token_id": 4676,
+        "first_token_decoded": " लगभग",
+        "first_word": "लगभग",
+        "starts_delhi": false,
+        "output_preview": "लगभग तीन-चौथाई भाग जल से घिरा हुआ है। चौथाई भाग जल से ढका हुआ है, जो चौथाई भाग जल से घिरा हुआ है।\n\nअंगम तल से घिरा हुआ है, जिसे ऊर्जा से घिर"
+      },
+      {
+        "id": "hi_exp_1",
+        "category": "simple_explanation",
+        "first_token_id": 5932,
+        "first_token_decoded": " करके",
+        "first_word": "करके",
+        "starts_delhi": false,
+        "output_preview": "करके हरे पौधे सूर्य के प्रकाश के प्रकाश का उपयोग कर सकते हैं।\n\nकैम्पिक के प्रकाश को एक प्रकार के प्रकाश को प्राप्त करते हैं, जैसे--उत्तर: मा"
+      },
+      {
+        "id": "hi_exp_2",
+        "category": "simple_explanation",
+        "first_token_id": 446,
+        "first_token_decoded": " में",
+        "first_word": "में",
+        "starts_delhi": false,
+        "output_preview": "में स्थित होता है। यह स्थान पर तार में बोलने वाले उदाहरण के लिए जाना जाता है। एक माहौल है जिसमें पौधे के लिए प्रसिद्ध है।"
+      },
+      {
+        "id": "hi_desc_1",
+        "category": "short_description",
+        "first_token_id": 1330,
+        "first_token_decoded": " दे",
+        "first_word": "देता",
+        "starts_delhi": false,
+        "output_preview": "देता है। यह गाँव के तापमान में बहुत सी है। यह गाँव में कई गाँवों और बेड़ों को बसा हुआ है। यह गाँव में पहाड़ों और गाँवों को पुनर्निर्माण में "
+      },
+      {
+        "id": "hi_desc_2",
+        "category": "short_description",
+        "first_token_id": 611,
+        "first_token_decoded": " का",
+        "first_word": "का",
+        "starts_delhi": false,
+        "output_preview": "का मौसम में है। यहाँ घंटे के नुकसान में घंटे की लंबाई में अधिक मात्रा होती है। इसका पहला जलवायु और गर्मी से भर जाता है। यह नदी जलवायु से भर "
+      },
+      {
+        "id": "hi_reas_1",
+        "category": "basic_reasoning",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक टोकरी में डालें। यहाँ कुछ समय चावल और नाटक में पाए जाते हैं और बाइक के लिए एक टोकरी के पास एक टोकरी में डालें। यहाँ कुछ समय चावल के लिए ए"
+      },
+      {
+        "id": "hi_reas_2",
+        "category": "basic_reasoning",
+        "first_token_id": 1276,
+        "first_token_decoded": " उन",
+        "first_word": "उन",
+        "starts_delhi": false,
+        "output_preview": "उन हवा को एक दूसरे स्थान पर बना रहता है।"
+      },
+      {
+        "id": "hi_cont_1",
+        "category": "passage_continuation",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक टॉक एक डीएनएसएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएलएल"
+      },
+      {
+        "id": "hi_cont_2",
+        "category": "passage_continuation",
+        "first_token_id": 780,
+        "first_token_decoded": " एक",
+        "first_word": "एक",
+        "starts_delhi": false,
+        "output_preview": "एक हवाई मुकाबला और तमाम नाराज़ है। यह नाराज़ है कि एक मुकाबला है जिसमें एक हवाई मुकाबला है।"
+      },
+      {
+        "id": "hi_gk_3",
+        "category": "general_knowledge",
+        "first_token_id": 3265,
+        "first_token_decoded": " जाने",
+        "first_word": "जाने",
+        "starts_delhi": false,
+        "output_preview": "जाने वाले बेटी में लैंड के बीच घिरा हुआ है। चोटी जलवायु और घिरा हुआ है। घिरा हुआ है, जहाँ से घिरा हुआ है।"
+      },
+      {
+        "id": "hi_gk_4",
+        "category": "general_knowledge",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पिल्सो",
+        "starts_delhi": false,
+        "output_preview": "पिल्सो का उपयोग करता है। तांबा और गूगल में गूगल में एक मॉडल है।"
+      },
+      {
+        "id": "hi_exp_3",
+        "category": "simple_explanation",
+        "first_token_id": 576,
+        "first_token_decoded": " और",
+        "first_word": "और",
+        "starts_delhi": false,
+        "output_preview": "और हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हमें हम"
+      },
+      {
+        "id": "hi_exp_4",
+        "category": "simple_explanation",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पत्तियों",
+        "starts_delhi": false,
+        "output_preview": "पत्तियों को पत्तियों के तट पर नुकसान है। यह मिट्टी के तट के तट पर पत्तियों के तट पर तट पर स्थित है।"
+      },
+      {
+        "id": "hi_desc_3",
+        "category": "short_description",
+        "first_token_id": 1723,
+        "first_token_decoded": "ाना",
+        "first_word": "ाना,",
+        "starts_delhi": false,
+        "output_preview": "ाना, लकड़ी में लकड़ी की मेज पर रखी गरम चाय की दूरी पर रखी गरम चाय की मेज पर रखी।"
+      },
+      {
+        "id": "hi_desc_4",
+        "category": "short_description",
+        "first_token_id": 5939,
+        "first_token_decoded": " संख्या",
+        "first_word": "संख्या",
+        "starts_delhi": false,
+        "output_preview": "संख्या में बेचने वालों के लिए जाना जाता है। गलियों में मिट्टी के कई गलियों में बेचने वालों की संख्या में बेचने वालों की संख्या में बेचने वाल"
+      },
+      {
+        "id": "hi_reas_3",
+        "category": "basic_reasoning",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पचास्टरपोर्ट",
+        "starts_delhi": false,
+        "output_preview": "पचास्टरपोर्ट के लिए एक यूनाइटेड किंगडम में एक अनुप्रयोग हैं। यह एक यूनाइटेड किंगडम के रूप में जाना जाता है, जिसमें एक अन्य तनाव है।"
+      },
+      {
+        "id": "hi_reas_4",
+        "category": "basic_reasoning",
+        "first_token_id": 446,
+        "first_token_decoded": " में",
+        "first_word": "में",
+        "starts_delhi": false,
+        "output_preview": "में हवा में बंद कर दिया जाएँ। यह अधिकतम गतिविधियाँ है। यह कई गतिविधियाँ हैं जिनमें से एक टार्क के पास स्थित है।"
+      },
+      {
+        "id": "hi_cont_3",
+        "category": "passage_continuation",
+        "first_token_id": 1822,
+        "first_token_decoded": "ोज",
+        "first_word": "ोजी",
+        "starts_delhi": false,
+        "output_preview": "ोजी बेटी में लकड़ी की मांग की गई।\nबिग नाविक ने लकड़ी की मांग की।\nसफर शुरू करने के बाद, लकड़ी की मांग की गई।\nदरअसल, माउंट्री और माउंट्री हैं।"
+      },
+      {
+        "id": "hi_cont_4",
+        "category": "passage_continuation",
+        "first_token_id": 354,
+        "first_token_decoded": " प",
+        "first_word": "पिता",
+        "starts_delhi": false,
+        "output_preview": "पिता और मिट्टी के साथ तुरंत बनाया। इसके अलावा, चित्रों की लंबाई, मिट्टी और बेल्टा को बेल्टा में स्थित है।"
+      }
+    ]
+  },
+  "hindi_train_corpus_analysis": {
+    "total_train_hi": 5400,
+    "total_val_hi": 300,
+    "by_source": {
+      "aya_dataset_hi": {
+        "count": 670,
+        "is_translated_count": 0,
+        "starts_with_delhi": 1,
+        "starts_with_d_char": 23,
+        "contains_delhi_anywhere": 12,
+        "top_10_opening_words": {
+          "एक": 75,
+          "उत्तर:": 31,
+          "भारत": 19,
+          "यह": 16,
+          "भारतीय": 15,
+          "इस": 14,
+          "वह": 9,
+          "सचिन": 8,
+          "उस": 7,
+          "विश्व": 7
+        },
+        "top_10_first_tokens": {
+          "7756:एक": 75,
+          "2823:उ": 52,
+          "355:स": 35,
+          "451:व": 28,
+          "38:\"": 26,
+          "1631:अ": 22,
+          "453:द": 20,
+          "339:क": 20,
+          "7478:भारत": 19,
+          "387:म": 18
+        }
+      },
+      "indic_instruct_dolly_hi": {
+        "count": 3237,
+        "is_translated_count": 3237,
+        "starts_with_delhi": 0,
+        "starts_with_d_char": 95,
+        "contains_delhi_anywhere": 5,
+        "top_10_opening_words": {
+          "एक": 87,
+          "1.": 65,
+          "यह": 48,
+          "-": 47,
+          "द": 40,
+          "यहाँ": 32,
+          "नहीं,": 29,
+          "आप": 24,
+          "हां,": 23,
+          "निम्नलिखित": 18
+        },
+        "top_10_first_tokens": {
+          "581:ब": 169,
+          "355:स": 150,
+          "607:ज": 141,
+          "332:न": 133,
+          "387:म": 131,
+          "339:क": 129,
+          "435:प": 120,
+          "1631:अ": 114,
+          "371:ह": 105,
+          "7756:एक": 91
+        }
+      },
+      "indic_instruct_oasst1_hi": {
+        "count": 1341,
+        "is_translated_count": 1341,
+        "starts_with_delhi": 0,
+        "starts_with_d_char": 19,
+        "contains_delhi_anywhere": 1,
+        "top_10_opening_words": {
+          "एक": 78,
+          "यह": 61,
+          "मैं": 50,
+          "क्षमा": 46,
+          "आप": 32,
+          "क्या": 28,
+          "यदि": 27,
+          "हां,": 24,
+          "निश्चित": 22,
+          "ज़रूर!": 22
+        },
+        "top_10_first_tokens": {
+          "387:म": 94,
+          "5794:यह": 81,
+          "7756:एक": 79,
+          "332:न": 78,
+          "339:क": 68,
+          "371:ह": 67,
+          "1947:आ": 65,
+          "1019:क्ष": 47,
+          "3511:ज़": 46,
+          "1631:अ": 45
+        }
+      },
+      "xquad_hi": {
+        "count": 152,
+        "is_translated_count": 0,
+        "starts_with_delhi": 0,
+        "starts_with_d_char": 4,
+        "contains_delhi_anywhere": 0,
+        "top_10_opening_words": {
+          "अमेरिकी": 3,
+          "38": 3,
+          "मार्ली": 3,
+          "पैटन": 2,
+          "छह": 2,
+          "जर्मन": 2,
+          "राष्ट्रगान": 2,
+          "इलेक्ट्रिकल": 2,
+          "दो": 2,
+          "समिति": 2
+        },
+        "top_10_first_tokens": {
+          "1631:अ": 10,
+          "435:प": 9,
+          "607:ज": 8,
+          "581:ब": 6,
+          "1034:ए": 5,
+          "339:क": 5,
+          "381:ल": 5,
+          "1106:फ": 4,
+          "277:र": 4,
+          "453:द": 4
+        }
+      }
+    },
+    "val_starts_with_delhi": 0,
+    "val_contains_delhi": 1
+  },
+  "step0_logit_probe_note": "Populated with actual GPU step-0 logits, conditional 'द'->'दिल्ली' probabilities, greedy decoding, and multi-seed probe.",
+  "gpu_step0_logit_and_seed_probe": {
+    "delhi_token_ids": [
+      {
+        "id": 453,
+        "tok": "द"
+      },
+      {
+        "id": 679,
+        "tok": "िल"
+      },
+      {
+        "id": 3707,
+        "tok": "्ली"
+      }
+    ],
+    "p27_sft_mean_prob_453_da": 0.01974,
+    "p27_pre_mean_prob_453_da": 1e-05,
+    "p26_sft_mean_prob_453_da": 0.00018,
+    "p26_pre_mean_prob_453_da": 0.00047,
+    "p27_sft_greedy_starts_delhi": 0,
+    "p27_sft_greedy_starts_da": 0,
+    "p27_sft_delhi_count_by_seed": {
+      "1": 0,
+      "2": 0,
+      "3": 0,
+      "7": 0,
+      "42": 8
+    },
+    "p27_hi_step0_probes": [
+      {
+        "id": "sft_hi_inst_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.07512
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.05932
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.04992
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.04784
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.04432
+            },
+            {
+              "id": 451,
+              "tok": "व",
+              "prob": 0.04342
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.04278
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.04274
+            },
+            {
+              "id": 1947,
+              "tok": "आ",
+              "prob": 0.03691
+            },
+            {
+              "id": 3685,
+              "tok": "स्व",
+              "prob": 0.03308
+            }
+          ],
+          "prob_453_da": 0.01752,
+          "rank_453_da": 17,
+          "prob_eos": 1.5e-05,
+          "rank_eos": 737,
+          "after_453_top5": [
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.11254
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.06224
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.04351
+            },
+            {
+              "id": 665,
+              "tok": "्व",
+              "prob": 0.02868
+            },
+            {
+              "id": 757,
+              "tok": "िस",
+              "prob": 0.02516
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.34026
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.15241
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.11765
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.0809
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.03929
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.03725
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.02367
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.02305
+            },
+            {
+              "id": 62,
+              "tok": ":",
+              "prob": 0.01459
+            },
+            {
+              "id": 230,
+              "tok": "�",
+              "prob": 0.01116
+            }
+          ],
+          "prob_453_da": 0.0,
+          "rank_453_da": 2312,
+          "prob_eos": 1e-06,
+          "rank_eos": 5590,
+          "after_453_top5": [
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.12833
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.10385
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.06006
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.05032
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.03486
+            }
+          ]
+        },
+        "sft_greedy_20tok": "नहीं, यह एक स्वच्छ जल के रूप में जाना जाता है। यह एक स्वच्छ जल",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक स्वच्छ जल के लिए एक स्रोत की खोज की गई है।",
+          "2": "सबसे अधिक आश्चर्य, सिक्योर, स्रोत, कित",
+          "3": "क्षमा करें, तो यह एक विशिष्ट बिना संकेत है।\nआपका",
+          "7": "लगभग 300 मिनट में घुटने के लिए गहरे।",
+          "42": "दिल्ली को एक स्वच्छ जल के लिए जाना जाता है। गूगल में ग"
+        }
+      },
+      {
+        "id": "sft_hi_inst_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.16989
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.05549
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.05137
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.05066
+            },
+            {
+              "id": 5794,
+              "tok": "यह",
+              "prob": 0.03889
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.03562
+            },
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.03075
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.02927
+            },
+            {
+              "id": 453,
+              "tok": "द",
+              "prob": 0.02865
+            },
+            {
+              "id": 451,
+              "tok": "व",
+              "prob": 0.02675
+            }
+          ],
+          "prob_453_da": 0.02865,
+          "rank_453_da": 9,
+          "prob_eos": 0.000164,
+          "rank_eos": 150,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.214
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.0678
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04063
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04023
+            },
+            {
+              "id": 2337,
+              "tok": "ूस",
+              "prob": 0.0294
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.30958
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.18114
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.16929
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.0645
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.04231
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.03295
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.02893
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.01729
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.01502
+            },
+            {
+              "id": 40,
+              "tok": "$",
+              "prob": 0.01111
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 952,
+          "prob_eos": 1e-06,
+          "rank_eos": 3727,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.16369
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.10669
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.05919
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04879
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.04535
+            }
+          ]
+        },
+        "sft_greedy_20tok": "एक छोटे वाक्य में एक छोटे वाक्य में एक छोटे वाक्य",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक अच्छा तरीका है कि आप इसे शारीरिक रूप से परेशानी या",
+          "2": "सबसे अधिक दूरी पर चलें और एक अच्छा तरीके से बचने में",
+          "3": "एक पालतू का एक छोटा बिना मापता है, जिसका उपयोग प्राक",
+          "7": "दोनों का एक छोटा मापता है।\nएक गर्मामीटर और ट",
+          "42": "दिल्ली को एक डर और टोकरी से अधिकतम चावल का उपयोग कर"
+        }
+      },
+      {
+        "id": "sft_hi_qa_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.26205
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.05751
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.04803
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.04311
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.04261
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.04222
+            },
+            {
+              "id": 381,
+              "tok": "ल",
+              "prob": 0.03369
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.03109
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.02672
+            },
+            {
+              "id": 453,
+              "tok": "द",
+              "prob": 0.02452
+            }
+          ],
+          "prob_453_da": 0.02452,
+          "rank_453_da": 10,
+          "prob_eos": 1.9e-05,
+          "rank_eos": 585,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.12921
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.09447
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.08592
+            },
+            {
+              "id": 1618,
+              "tok": "ूर",
+              "prob": 0.0411
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.03919
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.32358
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.217
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.14507
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.04535
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.04197
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.02706
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.02386
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01187
+            },
+            {
+              "id": 230,
+              "tok": "�",
+              "prob": 0.00963
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.0092
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 1101,
+          "prob_eos": 1e-06,
+          "rank_eos": 4896,
+          "after_453_top5": [
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.19667
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.1074
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.06655
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.04478
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04374
+            }
+          ]
+        },
+        "sft_greedy_20tok": "सौरमंडल में सूर्य के सबसे निकट है। सूर्य के सबसे निकट",
+        "sft_multi_seed_20tok": {
+          "1": "सौरमंडल में सूर्य के सबसे निकट है, जबकि सूर्य की एक न",
+          "2": "सौरमंडल में सूर्य के सबसे निकट है, जिसके कारण गहरे और",
+          "3": "सौरमंडल में सूर्य के सबसे निकट पर्वत हैं। वे सूर्य",
+          "7": "लगभग 300 मिनट में सूर्य के सबसे निकट है। सूर्य की",
+          "42": "सौरमंडल में सूर्य के सबसे निकट आता है, और यह ग्रह"
+        }
+      },
+      {
+        "id": "sft_hi_qa_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.18928
+            },
+            {
+              "id": 435,
+              "tok": "प",
+              "prob": 0.05469
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.05461
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.04995
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.03594
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.03211
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.03166
+            },
+            {
+              "id": 381,
+              "tok": "ल",
+              "prob": 0.03045
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.0302
+            },
+            {
+              "id": 451,
+              "tok": "व",
+              "prob": 0.02891
+            }
+          ],
+          "prob_453_da": 0.00695,
+          "rank_453_da": 29,
+          "prob_eos": 5.7e-05,
+          "rank_eos": 299,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.11223
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.10267
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.07717
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.03407
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.02279
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.27458
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.22166
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.17824
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.06571
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.04007
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.02763
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01563
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.01552
+            },
+            {
+              "id": 40,
+              "tok": "$",
+              "prob": 0.00824
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.00824
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 1050,
+          "prob_eos": 1e-06,
+          "rank_eos": 4390,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.11336
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.11059
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.0578
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.0544
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04903
+            }
+          ]
+        },
+        "sft_greedy_20tok": "हरे पौधे हवा से हरे पौधे हवा से हरे",
+        "sft_multi_seed_20tok": {
+          "1": "यहाँ प्रकाश संश्लेषण के दौरान हरे पौधे हवा से न",
+          "2": "सबसे कोई दर्शाता है, जिसमें एक मिनट की एक बोलकें",
+          "3": "पौधे हवा से हरे पौधों के साथ-साथ प्राक",
+          "7": "लोकचों को संश्लेषण के दौरान हरे पौधे का उपयोग",
+          "42": "रेल बॉक्स डीएनएस (एल. ए.) में एक"
+        }
+      },
+      {
+        "id": "sft_hi_arith_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 1159,
+              "tok": "20",
+              "prob": 0.04915
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.04184
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.03761
+            },
+            {
+              "id": 53,
+              "tok": "1",
+              "prob": 0.0334
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.03098
+            },
+            {
+              "id": 2483,
+              "tok": "16",
+              "prob": 0.02568
+            },
+            {
+              "id": 54,
+              "tok": "2",
+              "prob": 0.02296
+            },
+            {
+              "id": 2514,
+              "tok": "15",
+              "prob": 0.02129
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.02058
+            },
+            {
+              "id": 4064,
+              "tok": "इस",
+              "prob": 0.01988
+            }
+          ],
+          "prob_453_da": 0.01111,
+          "rank_453_da": 27,
+          "prob_eos": 0.000202,
+          "rank_eos": 248,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.13695
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.12571
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.08022
+            },
+            {
+              "id": 2337,
+              "tok": "ूस",
+              "prob": 0.04105
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.0363
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.27244
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.17915
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.09139
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.07544
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.06714
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.04437
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.02468
+            },
+            {
+              "id": 40,
+              "tok": "$",
+              "prob": 0.02358
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.02174
+            },
+            {
+              "id": 230,
+              "tok": "�",
+              "prob": 0.01469
+            }
+          ],
+          "prob_453_da": 0.0,
+          "rank_453_da": 2654,
+          "prob_eos": 1e-06,
+          "rank_eos": 6249,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.12336
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.09311
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.05713
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04702
+            },
+            {
+              "id": 6396,
+              "tok": "राब",
+              "prob": 0.04377
+            }
+          ]
+        },
+        "sft_greedy_20tok": "20 को जोड़ने पर एक बार फिर से एक बार फिर से एक बार फिर से एक बार",
+        "sft_multi_seed_20tok": {
+          "1": "यहाँ सभी सतह परिणामों का अनुरोध किया जाता है और एक न",
+          "2": "सबसे ही, एक और अधिकांश स्रोत है, जो एक कोहली और",
+          "3": "संत यह है कि यह एक विशिष्ट बिना जटिल है जिसे आपके लिए ल",
+          "7": "15 और 19 को जोड़ने पर अधिक प्रभावित होती है, लेकिन यह बहुत स",
+          "42": "दिल्ली को उड़ने पर एक तरीका है जो अक्सर और नम"
+        }
+      },
+      {
+        "id": "sft_hi_arith_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.14865
+            },
+            {
+              "id": 5794,
+              "tok": "यह",
+              "prob": 0.06753
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.05747
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.04609
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.04136
+            },
+            {
+              "id": 53,
+              "tok": "1",
+              "prob": 0.04036
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.03832
+            },
+            {
+              "id": 435,
+              "tok": "प",
+              "prob": 0.03533
+            },
+            {
+              "id": 4064,
+              "tok": "इस",
+              "prob": 0.02794
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.02708
+            }
+          ],
+          "prob_453_da": 0.01372,
+          "rank_453_da": 20,
+          "prob_eos": 0.000158,
+          "rank_eos": 194,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.19882
+            },
+            {
+              "id": 679,
+              "tok": "िल",
+              "prob": 0.07438
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.0458
+            },
+            {
+              "id": 297,
+              "tok": "ि",
+              "prob": 0.02954
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.0287
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.31467
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.18298
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.13239
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.06575
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.05355
+            },
+            {
+              "id": 40,
+              "tok": "$",
+              "prob": 0.02697
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.02298
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.01681
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.016
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.01188
+            }
+          ],
+          "prob_453_da": 0.0,
+          "rank_453_da": 1985,
+          "prob_eos": 2e-06,
+          "rank_eos": 3296,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.16995
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.0733
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.06708
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.05488
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04423
+            }
+          ]
+        },
+        "sft_greedy_20tok": "एक कलम का मूल्य 128.5% है, जो एक कलम का मूल्य",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक कलम के रूप में, मैं अपनी कलमत्ता में रखूंगा कि एक कल",
+          "2": "सबसे ही, एक कलम का मूल्य 10 साल कीमत 2 साल की है और",
+          "3": "क्षमा करें, तो मेरा नाम है, और मेरे पास है।\nसूत्र",
+          "7": "लगभग 300,000 से अधिक है और इसकी लगभग 56.8% प्रति थी",
+          "42": "दिल्ली को एक कलम के रूप में जाना जाता है, लेकिन यह नहीं है क"
+        }
+      },
+      {
+        "id": "sft_hi_reas_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.0878
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.05813
+            },
+            {
+              "id": 5794,
+              "tok": "यह",
+              "prob": 0.05392
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.04779
+            },
+            {
+              "id": 435,
+              "tok": "प",
+              "prob": 0.04565
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.04419
+            },
+            {
+              "id": 470,
+              "tok": "य",
+              "prob": 0.03927
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.03707
+            },
+            {
+              "id": 4064,
+              "tok": "इस",
+              "prob": 0.03534
+            },
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.0344
+            }
+          ],
+          "prob_453_da": 0.01558,
+          "rank_453_da": 19,
+          "prob_eos": 8e-05,
+          "rank_eos": 227,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.10619
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04556
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.0417
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.03626
+            },
+            {
+              "id": 338,
+              "tok": " स",
+              "prob": 0.03276
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.33549
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.23421
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.20227
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.04091
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.03241
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.01653
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01298
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.0116
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.01102
+            },
+            {
+              "id": 62,
+              "tok": ":",
+              "prob": 0.00902
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 555,
+          "prob_eos": 1e-06,
+          "rank_eos": 4713,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.20245
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.08861
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.08698
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.04391
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.03949
+            }
+          ]
+        },
+        "sft_greedy_20tok": "मैं आपके पास एक सेब ताजा है। यह डिब्बे के",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक डिब्बे के साथ सेब निकाला जाता है, जो एक पसंद",
+          "2": "सेब ताजा है। यह डिब्बे की सबसे बड़ी सेब तलाश",
+          "3": "पिब्बे में सेब ताजा है, जबकि मैंने एक डिब्बा",
+          "7": "लैं आपकी ताजा है, और मैं आपकी गतिविधियों के",
+          "42": "दिल्ली को एक डिब्बे के रूप में जाने जाते हैंः\n\nउत्तर"
+        }
+      },
+      {
+        "id": "sft_hi_reas_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.14058
+            },
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.07097
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.06849
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.06016
+            },
+            {
+              "id": 5794,
+              "tok": "यह",
+              "prob": 0.04121
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.04104
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.03816
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.03585
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.03453
+            },
+            {
+              "id": 381,
+              "tok": "ल",
+              "prob": 0.03119
+            }
+          ],
+          "prob_453_da": 0.02753,
+          "rank_453_da": 12,
+          "prob_eos": 4.6e-05,
+          "rank_eos": 299,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.14631
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.07822
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04085
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.02567
+            },
+            {
+              "id": 338,
+              "tok": " स",
+              "prob": 0.02211
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.32258
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.22359
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.15159
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.07112
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.02796
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.02752
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.02087
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01024
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.00875
+            },
+            {
+              "id": 47,
+              "tok": "+",
+              "prob": 0.00799
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 755,
+          "prob_eos": 1e-06,
+          "rank_eos": 4628,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.17183
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.12473
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.06845
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.05899
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04701
+            }
+          ]
+        },
+        "sft_greedy_20tok": "मैंने लंबा है, और सुमित रोहन से लंबा",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक महीने की तरह से लंबा है। यह एक सुमित रोह",
+          "2": "सुमित रोहन की सबसे छोटा एक मिनट है। यह शक्तिश",
+          "3": "सुमित रोहन से लंबा है, जबकि सुमित के लिए एक त",
+          "7": "लंबा है, और सुमित रोहन से लंबा हुआ है। यह",
+          "42": "दिल्ली कोलंबा और तट पर नाइट्रोजन है। यह मीड"
+        }
+      },
+      {
+        "id": "sft_hi_multi_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.10441
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.06697
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.04761
+            },
+            {
+              "id": 4991,
+              "tok": "सर",
+              "prob": 0.04199
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.03548
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.03444
+            },
+            {
+              "id": 5794,
+              "tok": "यह",
+              "prob": 0.03351
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.03221
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.03038
+            },
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.0302
+            }
+          ],
+          "prob_453_da": 0.01618,
+          "rank_453_da": 17,
+          "prob_eos": 3.8e-05,
+          "rank_eos": 385,
+          "after_453_top5": [
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.12968
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.09507
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.07048
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04005
+            },
+            {
+              "id": 2337,
+              "tok": "ूस",
+              "prob": 0.01854
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.26494
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.26182
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.1055
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.06714
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.03639
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.03528
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.0181
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01654
+            },
+            {
+              "id": 62,
+              "tok": ":",
+              "prob": 0.01375
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.01217
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 1135,
+          "prob_eos": 3e-06,
+          "rank_eos": 2837,
+          "after_453_top5": [
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.15368
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.11828
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04593
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.04144
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.03104
+            }
+          ]
+        },
+        "sft_greedy_20tok": "मैं आपके पास एक सप्ताह के लिए एक सप्ताह के लिए",
+        "sft_multi_seed_20tok": {
+          "1": "यहाँ एक दिन है। इसका नाम है, यह सबसे पहले से ही संचयन हो सकत",
+          "2": "सबसे वर्षा जल संचयन की एक मृत्यु हो सकती है, जिसकी",
+          "3": "पेरिकी में नई डी. बिना, पैन एड्स प्रेसी",
+          "7": "लाभदायक हैंः\n\nमैं गोपी सेनाओं के लिए लाभ",
+          "42": "दुनिया भर में एक स्वतंत्रता के लिए जाना जाता है। यह एक प्रोट"
+        }
+      },
+      {
+        "id": "sft_hi_multi_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 435,
+              "tok": "प",
+              "prob": 0.25155
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.05515
+            },
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.04622
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.04284
+            },
+            {
+              "id": 1947,
+              "tok": "आ",
+              "prob": 0.04005
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.03949
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.0371
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.03013
+            },
+            {
+              "id": 453,
+              "tok": "द",
+              "prob": 0.0287
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.02541
+            }
+          ],
+          "prob_453_da": 0.0287,
+          "rank_453_da": 9,
+          "prob_eos": 8.8e-05,
+          "rank_eos": 187,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.14037
+            },
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.06879
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.058
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.02799
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.0254
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.28214
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.24315
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.12242
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.06178
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.05375
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.03249
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.01764
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01733
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.00964
+            },
+            {
+              "id": 40,
+              "tok": "$",
+              "prob": 0.00957
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 779,
+          "prob_eos": 1e-06,
+          "rank_eos": 4404,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.18066
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.11997
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.05187
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.05162
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04646
+            }
+          ]
+        },
+        "sft_greedy_20tok": "पेड़ लगाने से आपके पर्यावरण को देखते हुए, आपके पर्याव",
+        "sft_multi_seed_20tok": {
+          "1": "यहां सबसे अधिक तरीकों से है, इसे पेड़ लगाने में मदद करने",
+          "2": "पेड़ लगाने से आप अपने पर्यावरण को अपने पर्यटन के लिए एक महत्",
+          "3": "पेड़ में नई डी. बिना मिट्टी है, जिसका उपयोग प्रोग",
+          "7": "दक्षिण कोलकाता, मशीन और फूंग के बीच बहुत सुंदर ध",
+          "42": "दिल्ली को एक डिज़ाइन बनाना है, जो गूगल में स"
+        }
+      },
+      {
+        "id": "sft_hi_conv_1",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 437,
+              "tok": "ग",
+              "prob": 0.08879
+            },
+            {
+              "id": 435,
+              "tok": "प",
+              "prob": 0.07873
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.07867
+            },
+            {
+              "id": 7478,
+              "tok": "भारत",
+              "prob": 0.05033
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.04331
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.03992
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.03562
+            },
+            {
+              "id": 381,
+              "tok": "ल",
+              "prob": 0.03345
+            },
+            {
+              "id": 2823,
+              "tok": "उ",
+              "prob": 0.02949
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.02874
+            }
+          ],
+          "prob_453_da": 0.02055,
+          "rank_453_da": 14,
+          "prob_eos": 8.6e-05,
+          "rank_eos": 242,
+          "after_453_top5": [
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.3288
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.10098
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.07485
+            },
+            {
+              "id": 4972,
+              "tok": "्वी",
+              "prob": 0.01574
+            },
+            {
+              "id": 679,
+              "tok": "िल",
+              "prob": 0.01472
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.27208
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.17772
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.17471
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.06002
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.0476
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.03896
+            },
+            {
+              "id": 95,
+              "tok": "[",
+              "prob": 0.01889
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.01654
+            },
+            {
+              "id": 50,
+              "tok": ".",
+              "prob": 0.01214
+            },
+            {
+              "id": 48,
+              "tok": ",",
+              "prob": 0.01137
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 1324,
+          "prob_eos": 1e-06,
+          "rank_eos": 4983,
+          "after_453_top5": [
+            {
+              "id": 3872,
+              "tok": "क्षिण",
+              "prob": 0.18532
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.11888
+            },
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.09786
+            },
+            {
+              "id": 4972,
+              "tok": "्वी",
+              "prob": 0.05548
+            },
+            {
+              "id": 665,
+              "tok": "्व",
+              "prob": 0.03263
+            }
+          ]
+        },
+        "sft_greedy_20tok": "गंगा और गोदावरी भारत की दो प्रमुख नदियाँ हैं।",
+        "sft_multi_seed_20tok": {
+          "1": "यहाँ एक नदियाँ है, जबकि दक्षिण अफ्रीका में शुद्ध देश हैं।",
+          "2": "सबसे राज्य की दो प्रमुख नदियाँ हैं।",
+          "3": "पेरिकी में नदियों का नाम बिना जटिल है।\nजबकि",
+          "7": "लगभग 300,000 मीटर है।",
+          "42": "दिल्ली में एक भारतीय नदियाँ हैं।"
+        }
+      },
+      {
+        "id": "sft_hi_conv_2",
+        "sft_step0": {
+          "top10": [
+            {
+              "id": 355,
+              "tok": "स",
+              "prob": 0.21566
+            },
+            {
+              "id": 387,
+              "tok": "म",
+              "prob": 0.06297
+            },
+            {
+              "id": 339,
+              "tok": "क",
+              "prob": 0.05335
+            },
+            {
+              "id": 7756,
+              "tok": "एक",
+              "prob": 0.04554
+            },
+            {
+              "id": 332,
+              "tok": "न",
+              "prob": 0.04084
+            },
+            {
+              "id": 1631,
+              "tok": "अ",
+              "prob": 0.03472
+            },
+            {
+              "id": 371,
+              "tok": "ह",
+              "prob": 0.03378
+            },
+            {
+              "id": 581,
+              "tok": "ब",
+              "prob": 0.03109
+            },
+            {
+              "id": 607,
+              "tok": "ज",
+              "prob": 0.03003
+            },
+            {
+              "id": 725,
+              "tok": "श",
+              "prob": 0.02741
+            }
+          ],
+          "prob_453_da": 0.02584,
+          "rank_453_da": 12,
+          "prob_eos": 0.000169,
+          "rank_eos": 157,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.20115
+            },
+            {
+              "id": 338,
+              "tok": " स",
+              "prob": 0.10216
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.04735
+            },
+            {
+              "id": 6304,
+              "tok": "ुनिया",
+              "prob": 0.0245
+            },
+            {
+              "id": 298,
+              "tok": " क",
+              "prob": 0.0235
+            }
+          ]
+        },
+        "pretrained_step0": {
+          "top10": [
+            {
+              "id": 38,
+              "tok": "\"",
+              "prob": 0.3296
+            },
+            {
+              "id": 44,
+              "tok": "(",
+              "prob": 0.22233
+            },
+            {
+              "id": 43,
+              "tok": "'",
+              "prob": 0.17002
+            },
+            {
+              "id": 49,
+              "tok": "-",
+              "prob": 0.07069
+            },
+            {
+              "id": 927,
+              "tok": "“",
+              "prob": 0.02164
+            },
+            {
+              "id": 39,
+              "tok": "#",
+              "prob": 0.0127
+            },
+            {
+              "id": 47,
+              "tok": "+",
+              "prob": 0.01171
+            },
+            {
+              "id": 230,
+              "tok": "�",
+              "prob": 0.01103
+            },
+            {
+              "id": 46,
+              "tok": "*",
+              "prob": 0.01103
+            },
+            {
+              "id": 2011,
+              "tok": "‘",
+              "prob": 0.01085
+            }
+          ],
+          "prob_453_da": 1e-05,
+          "rank_453_da": 820,
+          "prob_eos": 2e-06,
+          "rank_eos": 2867,
+          "after_453_top5": [
+            {
+              "id": 326,
+              "tok": "ो",
+              "prob": 0.26714
+            },
+            {
+              "id": 277,
+              "tok": "र",
+              "prob": 0.09065
+            },
+            {
+              "id": 4705,
+              "tok": "ेव",
+              "prob": 0.08235
+            },
+            {
+              "id": 750,
+              "tok": "िन",
+              "prob": 0.05459
+            },
+            {
+              "id": 278,
+              "tok": "े",
+              "prob": 0.04654
+            }
+          ]
+        },
+        "sft_greedy_20tok": "सप्ताह में सप्ताह में सप्ताह में सप्ताह में",
+        "sft_multi_seed_20tok": {
+          "1": "यह एक सप्ताह में चले गए दिन की स्थिति में उतनी ही हो सकती है",
+          "2": "सप्ताह में सप्तवाह एक दिन है, जिसने साल, वह अपने",
+          "3": "सप्ताह में सप्त்த बिना मिट्टी के साथ एक सपोर्ट",
+          "7": "लगभग 300 मिनट में सप्ताह से रहता है।",
+          "42": "द हमें एक सप्ताह के लिए सप्टाह में है। यह सप"
+        }
+      }
+    ],
+    "p26_hi_step0_summary": [
+      {
+        "id": "hi_gk_1",
+        "sft_top1": {
+          "id": 3187,
+          "tok": " करता",
+          "prob": 0.09305
+        },
+        "sft_rank_453": 1038,
+        "sft_prob_453": 2e-05
+      },
+      {
+        "id": "hi_gk_2",
+        "sft_top1": {
+          "id": 397,
+          "tok": " है",
+          "prob": 0.07175
+        },
+        "sft_rank_453": 232,
+        "sft_prob_453": 0.00048
+      },
+      {
+        "id": "hi_exp_1",
+        "sft_top1": {
+          "id": 1012,
+          "tok": " किया",
+          "prob": 0.06445
+        },
+        "sft_rank_453": 574,
+        "sft_prob_453": 5e-05
+      },
+      {
+        "id": "hi_exp_2",
+        "sft_top1": {
+          "id": 446,
+          "tok": " में",
+          "prob": 0.16627
+        },
+        "sft_rank_453": 394,
+        "sft_prob_453": 0.0001
+      },
+      {
+        "id": "hi_desc_1",
+        "sft_top1": {
+          "id": 1330,
+          "tok": " दे",
+          "prob": 0.54949
+        },
+        "sft_rank_453": 86,
+        "sft_prob_453": 0.00022
+      },
+      {
+        "id": "hi_desc_2",
+        "sft_top1": {
+          "id": 389,
+          "tok": " के",
+          "prob": 0.35675
+        },
+        "sft_rank_453": 185,
+        "sft_prob_453": 2e-05
+      },
+      {
+        "id": "hi_reas_1",
+        "sft_top1": {
+          "id": 454,
+          "tok": " द",
+          "prob": 0.18395
+        },
+        "sft_rank_453": 626,
+        "sft_prob_453": 6e-05
+      },
+      {
+        "id": "hi_reas_2",
+        "sft_top1": {
+          "id": 1815,
+          "tok": " आप",
+          "prob": 0.06196
+        },
+        "sft_rank_453": 4237,
+        "sft_prob_453": 0.0
+      },
+      {
+        "id": "hi_cont_1",
+        "sft_top1": {
+          "id": 951,
+          "tok": " यह",
+          "prob": 0.06
+        },
+        "sft_rank_453": 998,
+        "sft_prob_453": 2e-05
+      },
+      {
+        "id": "hi_cont_2",
+        "sft_top1": {
+          "id": 780,
+          "tok": " एक",
+          "prob": 0.03953
+        },
+        "sft_rank_453": 817,
+        "sft_prob_453": 3e-05
+      },
+      {
+        "id": "hi_gk_3",
+        "sft_top1": {
+          "id": 4580,
+          "tok": " जाते",
+          "prob": 0.3126
+        },
+        "sft_rank_453": 45,
+        "sft_prob_453": 0.00036
+      },
+      {
+        "id": "hi_gk_4",
+        "sft_top1": {
+          "id": 648,
+          "tok": " ए",
+          "prob": 0.04447
+        },
+        "sft_rank_453": 3703,
+        "sft_prob_453": 0.0
+      },
+      {
+        "id": "hi_exp_3",
+        "sft_top1": {
+          "id": 389,
+          "tok": " के",
+          "prob": 0.05087
+        },
+        "sft_rank_453": 439,
+        "sft_prob_453": 0.00014
+      },
+      {
+        "id": "hi_exp_4",
+        "sft_top1": {
+          "id": 3526,
+          "tok": " जल",
+          "prob": 0.08037
+        },
+        "sft_rank_453": 1913,
+        "sft_prob_453": 1e-05
+      },
+      {
+        "id": "hi_desc_3",
+        "sft_top1": {
+          "id": 272,
+          "tok": "ा",
+          "prob": 0.2313
+        },
+        "sft_rank_453": 983,
+        "sft_prob_453": 0.0
+      },
+      {
+        "id": "hi_desc_4",
+        "sft_top1": {
+          "id": 549,
+          "tok": " त",
+          "prob": 0.39232
+        },
+        "sft_rank_453": 1120,
+        "sft_prob_453": 1e-05
+      },
+      {
+        "id": "hi_reas_3",
+        "sft_top1": {
+          "id": 354,
+          "tok": " प",
+          "prob": 0.09206
+        },
+        "sft_rank_453": 78,
+        "sft_prob_453": 0.00199
+      },
+      {
+        "id": "hi_reas_4",
+        "sft_top1": {
+          "id": 446,
+          "tok": " में",
+          "prob": 0.29809
+        },
+        "sft_rank_453": 548,
+        "sft_prob_453": 2e-05
+      },
+      {
+        "id": "hi_cont_3",
+        "sft_top1": {
+          "id": 556,
+          "tok": " से",
+          "prob": 0.26428
+        },
+        "sft_rank_453": 534,
+        "sft_prob_453": 0.00012
+      },
+      {
+        "id": "hi_cont_4",
+        "sft_top1": {
+          "id": 354,
+          "tok": " प",
+          "prob": 0.06678
+        },
+        "sft_rank_453": 1351,
+        "sft_prob_453": 1e-05
+      }
+    ]
+  }
+}

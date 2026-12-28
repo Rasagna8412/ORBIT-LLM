@@ -1,0 +1,2095 @@
+{
+  "total_training_examples": 21600,
+  "by_language": {
+    "en": 5400,
+    "hi": 5400,
+    "ta": 5400,
+    "te": 5400
+  },
+  "by_source": {
+    "aya_dataset_en": 2452,
+    "aya_dataset_hi": 670,
+    "aya_dataset_ta": 4871,
+    "aya_dataset_te": 3850,
+    "databricks_dolly_15k_en": 964,
+    "indic_instruct_dolly_hi": 3237,
+    "indic_instruct_oasst1_hi": 1341,
+    "oasst1_en": 1252,
+    "thirukkural_instruct_ta": 529,
+    "tydiqa_en": 440,
+    "tydiqa_te": 1550,
+    "xquad_en": 292,
+    "xquad_hi": 152
+  },
+  "by_language_and_source": {
+    "en": {
+      "aya_dataset_en": 2452,
+      "oasst1_en": 1252,
+      "databricks_dolly_15k_en": 964,
+      "tydiqa_en": 440,
+      "xquad_en": 292
+    },
+    "hi": {
+      "indic_instruct_dolly_hi": 3237,
+      "indic_instruct_oasst1_hi": 1341,
+      "aya_dataset_hi": 670,
+      "xquad_hi": 152
+    },
+    "ta": {
+      "aya_dataset_ta": 4871,
+      "thirukkural_instruct_ta": 529
+    },
+    "te": {
+      "aya_dataset_te": 3850,
+      "tydiqa_te": 1550
+    }
+  },
+  "native_vs_translated": {
+    "en": {
+      "native": 5400
+    },
+    "hi": {
+      "native": 822,
+      "translated": 4578
+    },
+    "ta": {
+      "native": 5400
+    },
+    "te": {
+      "native": 5400
+    }
+  },
+  "single_vs_multi_turn": {
+    "en": {
+      "single_turn": 5201,
+      "multi_turn": 199
+    },
+    "hi": {
+      "single_turn": 5217,
+      "multi_turn": 183
+    },
+    "ta": {
+      "single_turn": 5400
+    },
+    "te": {
+      "single_turn": 5400
+    }
+  },
+  "instruction_vs_extractive_source": {
+    "en": {
+      "instruction_response_source": 4668,
+      "extractive_qa_source": 732
+    },
+    "hi": {
+      "instruction_response_source": 5248,
+      "extractive_qa_source": 152
+    },
+    "ta": {
+      "instruction_response_source": 5400
+    },
+    "te": {
+      "instruction_response_source": 3850,
+      "extractive_qa_source": 1550
+    }
+  },
+  "category_metadata_counts": {
+    "en": {
+      "None": 4436,
+      "summarization": 123,
+      "closed_qa": 123,
+      "information_extraction": 123,
+      "creative_writing": 122,
+      "brainstorming": 120,
+      "general_qa": 119,
+      "classification": 119,
+      "open_qa": 115
+    },
+    "hi": {
+      "None": 2163,
+      "classification": 603,
+      "brainstorming": 603,
+      "open_qa": 590,
+      "general_qa": 574,
+      "closed_qa": 321,
+      "creative_writing": 264,
+      "information_extraction": 194,
+      "summarization": 88
+    },
+    "ta": {
+      "None": 5400
+    },
+    "te": {
+      "None": 5400
+    }
+  },
+  "template_id_counts": {
+    "en": {
+      "None": 5400
+    },
+    "hi": {
+      "None": 5400
+    },
+    "ta": {
+      "None": 4871,
+      "3": 279,
+      "2": 250
+    },
+    "te": {
+      "None": 5400
+    }
+  },
+  "heuristic_task_signals": {
+    "en": {
+      "question_prompt": 4036,
+      "reading_comprehension_or_context_qa": 1109,
+      "reasoning_or_why_prompt": 279,
+      "arithmetic_like_prompt": 117
+    },
+    "hi": {
+      "question_prompt": 3720,
+      "reasoning_or_why_prompt": 394,
+      "reading_comprehension_or_context_qa": 759,
+      "arithmetic_like_prompt": 134
+    },
+    "ta": {
+      "question_prompt": 3872,
+      "reasoning_or_why_prompt": 1675,
+      "reading_comprehension_or_context_qa": 151,
+      "arithmetic_like_prompt": 35
+    },
+    "te": {
+      "question_prompt": 3332,
+      "reading_comprehension_or_context_qa": 1578,
+      "arithmetic_like_prompt": 172,
+      "reasoning_or_why_prompt": 497
+    }
+  },
+  "prompt_token_lengths": {
+    "en": {
+      "count": 5400,
+      "min": 8.0,
+      "p10": 16.0,
+      "p25": 20.0,
+      "median": 30.0,
+      "mean": 60.1,
+      "p75": 70.0,
+      "p90": 175.0,
+      "p95": 206.0,
+      "max": 253.0
+    },
+    "hi": {
+      "count": 5400,
+      "min": 8.0,
+      "p10": 18.0,
+      "p25": 24.0,
+      "median": 35.0,
+      "mean": 57.66,
+      "p75": 68.0,
+      "p90": 143.0,
+      "p95": 192.0,
+      "max": 252.0
+    },
+    "ta": {
+      "count": 5400,
+      "min": 9.0,
+      "p10": 20.0,
+      "p25": 24.0,
+      "median": 30.0,
+      "mean": 42.58,
+      "p75": 56.0,
+      "p90": 76.0,
+      "p95": 95.0,
+      "max": 243.0
+    },
+    "te": {
+      "count": 5400,
+      "min": 9.0,
+      "p10": 22.0,
+      "p25": 31.0,
+      "median": 55.0,
+      "mean": 84.79,
+      "p75": 134.0,
+      "p90": 197.0,
+      "p95": 212.0,
+      "max": 253.0
+    }
+  },
+  "supervised_assistant_token_lengths": {
+    "en": {
+      "count": 5400,
+      "min": 2.0,
+      "p10": 6.0,
+      "p25": 19.0,
+      "median": 54.0,
+      "mean": 74.19,
+      "p75": 120.0,
+      "p90": 173.0,
+      "p95": 197.0,
+      "max": 244.0
+    },
+    "hi": {
+      "count": 5400,
+      "min": 2.0,
+      "p10": 15.0,
+      "p25": 33.0,
+      "median": 70.0,
+      "mean": 83.63,
+      "p75": 127.0,
+      "p90": 176.0,
+      "p95": 198.0,
+      "max": 238.0
+    },
+    "ta": {
+      "count": 5400,
+      "min": 2.0,
+      "p10": 8.0,
+      "p25": 11.0,
+      "median": 23.0,
+      "mean": 52.76,
+      "p75": 93.0,
+      "p90": 129.0,
+      "p95": 167.0,
+      "max": 239.0
+    },
+    "te": {
+      "count": 5400,
+      "min": 2.0,
+      "p10": 5.0,
+      "p25": 7.0,
+      "median": 20.0,
+      "mean": 56.14,
+      "p75": 101.0,
+      "p90": 152.0,
+      "p95": 180.0,
+      "max": 235.0
+    }
+  },
+  "assistant_char_lengths": {
+    "en": {
+      "count": 5400,
+      "min": 1.0,
+      "p10": 12.0,
+      "p25": 51.0,
+      "median": 183.0,
+      "mean": 249.22,
+      "p75": 398.0,
+      "p90": 595.0,
+      "p95": 695.0,
+      "max": 1003.0
+    },
+    "hi": {
+      "count": 5400,
+      "min": 2.0,
+      "p10": 30.0,
+      "p25": 73.0,
+      "median": 163.0,
+      "mean": 209.15,
+      "p75": 323.0,
+      "p90": 463.0,
+      "p95": 527.0,
+      "max": 746.0
+    },
+    "ta": {
+      "count": 5400,
+      "min": 1.0,
+      "p10": 12.0,
+      "p25": 17.0,
+      "median": 50.0,
+      "mean": 136.71,
+      "p75": 264.0,
+      "p90": 348.0,
+      "p95": 462.0,
+      "max": 767.0
+    },
+    "te": {
+      "count": 5400,
+      "min": 1.0,
+      "p10": 6.0,
+      "p25": 13.0,
+      "median": 40.0,
+      "mean": 124.05,
+      "p75": 220.0,
+      "p90": 353.0,
+      "p95": 428.0,
+      "max": 608.0
+    }
+  },
+  "eos_targets_per_example": {
+    "en": {
+      "1": 5201,
+      "2": 198,
+      "3": 1
+    },
+    "hi": {
+      "1": 5217,
+      "2": 182,
+      "3": 1
+    },
+    "ta": {
+      "1": 5400
+    },
+    "te": {
+      "1": 5400
+    }
+  },
+  "short_response_rates": {
+    "en": {
+      "pct_le_12_tokens": 20.09,
+      "pct_le_20_tokens": 25.91,
+      "pct_le_30_tokens": 32.22,
+      "pct_ge_100_tokens": 31.8
+    },
+    "hi": {
+      "pct_le_12_tokens": 8.83,
+      "pct_le_20_tokens": 14.93,
+      "pct_le_30_tokens": 23.2,
+      "pct_ge_100_tokens": 35.78
+    },
+    "ta": {
+      "pct_le_12_tokens": 32.57,
+      "pct_le_20_tokens": 48.11,
+      "pct_le_30_tokens": 54.22,
+      "pct_ge_100_tokens": 18.98
+    },
+    "te": {
+      "pct_le_12_tokens": 41.43,
+      "pct_le_20_tokens": 50.65,
+      "pct_le_30_tokens": 54.96,
+      "pct_ge_100_tokens": 25.61
+    }
+  },
+  "supervised_tokens_by_source": {
+    "aya_dataset_en": {
+      "count": 2452,
+      "min": 2.0,
+      "p10": 9.0,
+      "p25": 29.0,
+      "median": 53.0,
+      "mean": 73.1,
+      "p75": 111.0,
+      "p90": 164.0,
+      "p95": 188.0,
+      "max": 244.0
+    },
+    "aya_dataset_hi": {
+      "count": 670,
+      "min": 2.0,
+      "p10": 16.0,
+      "p25": 34.0,
+      "median": 59.0,
+      "mean": 71.08,
+      "p75": 101.0,
+      "p90": 146.0,
+      "p95": 171.0,
+      "max": 230.0
+    },
+    "aya_dataset_ta": {
+      "count": 4871,
+      "min": 2.0,
+      "p10": 8.0,
+      "p25": 10.0,
+      "median": 17.0,
+      "mean": 47.86,
+      "p75": 73.0,
+      "p90": 137.0,
+      "p95": 173.0,
+      "max": 239.0
+    },
+    "aya_dataset_te": {
+      "count": 3850,
+      "min": 2.0,
+      "p10": 7.0,
+      "p25": 15.0,
+      "median": 70.0,
+      "mean": 76.01,
+      "p75": 122.0,
+      "p90": 168.0,
+      "p95": 190.0,
+      "max": 235.0
+    },
+    "databricks_dolly_15k_en": {
+      "count": 964,
+      "min": 3.0,
+      "p10": 14.0,
+      "p25": 25.0,
+      "median": 51.0,
+      "mean": 68.31,
+      "p75": 99.0,
+      "p90": 151.0,
+      "p95": 187.0,
+      "max": 238.0
+    },
+    "indic_instruct_dolly_hi": {
+      "count": 3237,
+      "min": 2.0,
+      "p10": 15.0,
+      "p25": 30.0,
+      "median": 61.0,
+      "mean": 77.62,
+      "p75": 116.0,
+      "p90": 170.0,
+      "p95": 195.0,
+      "max": 238.0
+    },
+    "indic_instruct_oasst1_hi": {
+      "count": 1341,
+      "min": 3.0,
+      "p10": 35.0,
+      "p25": 67.0,
+      "median": 111.0,
+      "mean": 113.0,
+      "p75": 158.0,
+      "p90": 192.0,
+      "p95": 210.0,
+      "max": 238.0
+    },
+    "oasst1_en": {
+      "count": 1252,
+      "min": 2.0,
+      "p10": 39.0,
+      "p25": 71.0,
+      "median": 120.0,
+      "mean": 119.39,
+      "p75": 164.0,
+      "p90": 203.0,
+      "p95": 215.0,
+      "max": 236.0
+    },
+    "thirukkural_instruct_ta": {
+      "count": 529,
+      "min": 85.0,
+      "p10": 91.0,
+      "p25": 93.0,
+      "median": 97.0,
+      "mean": 97.84,
+      "p75": 102.0,
+      "p90": 105.0,
+      "p95": 109.0,
+      "max": 127.0
+    },
+    "tydiqa_en": {
+      "count": 440,
+      "min": 2.0,
+      "p10": 3.0,
+      "p25": 4.0,
+      "median": 6.0,
+      "mean": 8.9,
+      "p75": 10.0,
+      "p90": 17.0,
+      "p95": 30.0,
+      "max": 51.0
+    },
+    "tydiqa_te": {
+      "count": 1550,
+      "min": 2.0,
+      "p10": 3.0,
+      "p25": 4.0,
+      "median": 6.0,
+      "mean": 6.8,
+      "p75": 7.0,
+      "p90": 11.0,
+      "p95": 14.0,
+      "max": 94.0
+    },
+    "xquad_en": {
+      "count": 292,
+      "min": 2.0,
+      "p10": 3.0,
+      "p25": 4.0,
+      "median": 6.0,
+      "mean": 7.31,
+      "p75": 9.0,
+      "p90": 12.0,
+      "p95": 17.0,
+      "max": 34.0
+    },
+    "xquad_hi": {
+      "count": 152,
+      "min": 2.0,
+      "p10": 3.0,
+      "p25": 4.0,
+      "median": 7.0,
+      "mean": 7.91,
+      "p75": 9.0,
+      "p90": 13.0,
+      "p95": 20.0,
+      "max": 33.0
+    }
+  },
+  "top_15_opening_words": {
+    "en": [
+      {
+        "word": "The",
+        "count": 861,
+        "pct": 15.94
+      },
+      {
+        "word": "A",
+        "count": 156,
+        "pct": 2.89
+      },
+      {
+        "word": "Sri",
+        "count": 103,
+        "pct": 1.91
+      },
+      {
+        "word": "There",
+        "count": 87,
+        "pct": 1.61
+      },
+      {
+        "word": "I",
+        "count": 86,
+        "pct": 1.59
+      },
+      {
+        "word": "In",
+        "count": 75,
+        "pct": 1.39
+      },
+      {
+        "word": "Yes,",
+        "count": 72,
+        "pct": 1.33
+      },
+      {
+        "word": "Answer:",
+        "count": 69,
+        "pct": 1.28
+      },
+      {
+        "word": "It",
+        "count": 67,
+        "pct": 1.24
+      },
+      {
+        "word": "Here",
+        "count": 64,
+        "pct": 1.19
+      },
+      {
+        "word": "As",
+        "count": 63,
+        "pct": 1.17
+      },
+      {
+        "word": "Sure,",
+        "count": 52,
+        "pct": 0.96
+      },
+      {
+        "word": "To",
+        "count": 52,
+        "pct": 0.96
+      },
+      {
+        "word": "I'm",
+        "count": 43,
+        "pct": 0.8
+      },
+      {
+        "word": "1.",
+        "count": 38,
+        "pct": 0.7
+      }
+    ],
+    "hi": [
+      {
+        "word": "एक",
+        "count": 241,
+        "pct": 4.46
+      },
+      {
+        "word": "यह",
+        "count": 125,
+        "pct": 2.31
+      },
+      {
+        "word": "1.",
+        "count": 76,
+        "pct": 1.41
+      },
+      {
+        "word": "मैं",
+        "count": 62,
+        "pct": 1.15
+      },
+      {
+        "word": "आप",
+        "count": 56,
+        "pct": 1.04
+      },
+      {
+        "word": "यहाँ",
+        "count": 52,
+        "pct": 0.96
+      },
+      {
+        "word": "नहीं,",
+        "count": 49,
+        "pct": 0.91
+      },
+      {
+        "word": "-",
+        "count": 49,
+        "pct": 0.91
+      },
+      {
+        "word": "हां,",
+        "count": 47,
+        "pct": 0.87
+      },
+      {
+        "word": "क्षमा",
+        "count": 46,
+        "pct": 0.85
+      },
+      {
+        "word": "इस",
+        "count": 42,
+        "pct": 0.78
+      },
+      {
+        "word": "द",
+        "count": 41,
+        "pct": 0.76
+      },
+      {
+        "word": "यदि",
+        "count": 39,
+        "pct": 0.72
+      },
+      {
+        "word": "उत्तर:",
+        "count": 31,
+        "pct": 0.57
+      },
+      {
+        "word": "मुझे",
+        "count": 30,
+        "pct": 0.56
+      }
+    ],
+    "ta": [
+      {
+        "word": "விடை:",
+        "count": 1362,
+        "pct": 25.22
+      },
+      {
+        "word": "விடை",
+        "count": 762,
+        "pct": 14.11
+      },
+      {
+        "word": "பதில்",
+        "count": 342,
+        "pct": 6.33
+      },
+      {
+        "word": "பதில்:",
+        "count": 287,
+        "pct": 5.31
+      },
+      {
+        "word": "அ)",
+        "count": 45,
+        "pct": 0.83
+      },
+      {
+        "word": "•",
+        "count": 38,
+        "pct": 0.7
+      },
+      {
+        "word": "சரியான",
+        "count": 36,
+        "pct": 0.67
+      },
+      {
+        "word": "ஆ)",
+        "count": 36,
+        "pct": 0.67
+      },
+      {
+        "word": "இ)",
+        "count": 33,
+        "pct": 0.61
+      },
+      {
+        "word": "ஈ)",
+        "count": 29,
+        "pct": 0.54
+      },
+      {
+        "word": "1.",
+        "count": 26,
+        "pct": 0.48
+      },
+      {
+        "word": "தமிழ்நாட்டின்",
+        "count": 21,
+        "pct": 0.39
+      },
+      {
+        "word": "ஒரு",
+        "count": 21,
+        "pct": 0.39
+      },
+      {
+        "word": "4.",
+        "count": 17,
+        "pct": 0.31
+      },
+      {
+        "word": "இந்திய",
+        "count": 15,
+        "pct": 0.28
+      }
+    ],
+    "te": [
+      {
+        "word": "1.",
+        "count": 100,
+        "pct": 1.85
+      },
+      {
+        "word": "A)",
+        "count": 81,
+        "pct": 1.5
+      },
+      {
+        "word": "C)",
+        "count": 81,
+        "pct": 1.5
+      },
+      {
+        "word": "D)",
+        "count": 77,
+        "pct": 1.43
+      },
+      {
+        "word": "B)",
+        "count": 68,
+        "pct": 1.26
+      },
+      {
+        "word": "ఒక",
+        "count": 64,
+        "pct": 1.19
+      },
+      {
+        "word": "అ)",
+        "count": 39,
+        "pct": 0.72
+      },
+      {
+        "word": "ఈ",
+        "count": 34,
+        "pct": 0.63
+      },
+      {
+        "word": "భావం",
+        "count": 31,
+        "pct": 0.57
+      },
+      {
+        "word": "వరి,",
+        "count": 29,
+        "pct": 0.54
+      },
+      {
+        "word": "ఓ",
+        "count": 24,
+        "pct": 0.44
+      },
+      {
+        "word": "(D)",
+        "count": 17,
+        "pct": 0.31
+      },
+      {
+        "word": "భారత",
+        "count": 16,
+        "pct": 0.3
+      },
+      {
+        "word": "రెండు",
+        "count": 15,
+        "pct": 0.28
+      },
+      {
+        "word": "భూమి",
+        "count": 14,
+        "pct": 0.26
+      }
+    ]
+  },
+  "top_15_opening_bigrams": {
+    "en": [
+      {
+        "bigram": "There are",
+        "count": 65
+      },
+      {
+        "bigram": "The capital",
+        "count": 61
+      },
+      {
+        "bigram": "Sri Lanka's",
+        "count": 59
+      },
+      {
+        "bigram": "Here are",
+        "count": 45
+      },
+      {
+        "bigram": "It is",
+        "count": 31
+      },
+      {
+        "bigram": "Sri Lanka",
+        "count": 29
+      },
+      {
+        "bigram": "The first",
+        "count": 27
+      },
+      {
+        "bigram": "I'm sorry,",
+        "count": 26
+      },
+      {
+        "bigram": "Answer: (c)",
+        "count": 25
+      },
+      {
+        "bigram": "As an",
+        "count": 22
+      },
+      {
+        "bigram": "I am",
+        "count": 21
+      },
+      {
+        "bigram": "As of",
+        "count": 21
+      },
+      {
+        "bigram": "Here is",
+        "count": 19
+      },
+      {
+        "bigram": "Sure, here",
+        "count": 19
+      },
+      {
+        "bigram": "Answer: (d)",
+        "count": 15
+      }
+    ],
+    "hi": [
+      {
+        "bigram": "क्षमा करें,",
+        "count": 45
+      },
+      {
+        "bigram": "निश्चित रूप",
+        "count": 24
+      },
+      {
+        "bigram": "यदि आप",
+        "count": 22
+      },
+      {
+        "bigram": "संयुक्त राज्य",
+        "count": 18
+      },
+      {
+        "bigram": "क्या आप",
+        "count": 18
+      },
+      {
+        "bigram": "यह एक",
+        "count": 16
+      },
+      {
+        "bigram": "यहाँ कुछ",
+        "count": 13
+      },
+      {
+        "bigram": "यह इस",
+        "count": 10
+      },
+      {
+        "bigram": "मैं एक",
+        "count": 10
+      },
+      {
+        "bigram": "ठीक है,",
+        "count": 10
+      },
+      {
+        "bigram": "मुझे लगता",
+        "count": 9
+      },
+      {
+        "bigram": "नहीं, यह",
+        "count": 9
+      },
+      {
+        "bigram": "ज़रूर! यहाँ",
+        "count": 8
+      },
+      {
+        "bigram": "एक ए.",
+        "count": 8
+      },
+      {
+        "bigram": "मेरा मानना",
+        "count": 8
+      }
+    ],
+    "ta": [
+      {
+        "bigram": "விடை :",
+        "count": 660
+      },
+      {
+        "bigram": "பதில் :",
+        "count": 323
+      },
+      {
+        "bigram": "விடை -",
+        "count": 35
+      },
+      {
+        "bigram": "விடை: 1.",
+        "count": 30
+      },
+      {
+        "bigram": "சரியான பதில்:",
+        "count": 26
+      },
+      {
+        "bigram": "விடை: 3.",
+        "count": 22
+      },
+      {
+        "bigram": "விடை: இ)",
+        "count": 18
+      },
+      {
+        "bigram": "விடை: அ)",
+        "count": 14
+      },
+      {
+        "bigram": "விடை: 2.",
+        "count": 14
+      },
+      {
+        "bigram": "விடை: ஆ)",
+        "count": 12
+      },
+      {
+        "bigram": "விடை: 4.",
+        "count": 12
+      },
+      {
+        "bigram": "பதில்: இ)",
+        "count": 12
+      },
+      {
+        "bigram": "பதில்: அ)",
+        "count": 10
+      },
+      {
+        "bigram": "வினா :",
+        "count": 10
+      },
+      {
+        "bigram": "விடை: ஈ)",
+        "count": 10
+      }
+    ],
+    "te": [
+      {
+        "bigram": "భావం :",
+        "count": 30
+      },
+      {
+        "bigram": "D) పైవన్నీ",
+        "count": 17
+      },
+      {
+        "bigram": "ప్రతిపదార్థం :",
+        "count": 14
+      },
+      {
+        "bigram": "కవి పేరు",
+        "count": 12
+      },
+      {
+        "bigram": "ఒక వస్తువు",
+        "count": 7
+      },
+      {
+        "bigram": "ఆంధ్ర ప్రదేశ్",
+        "count": 7
+      },
+      {
+        "bigram": "అలంకారము :",
+        "count": 7
+      },
+      {
+        "bigram": "(D) పైవన్నీ",
+        "count": 7
+      },
+      {
+        "bigram": "ఆధునిక భాష",
+        "count": 7
+      },
+      {
+        "bigram": "p(x) =",
+        "count": 6
+      },
+      {
+        "bigram": "వరి, వేరుశనగ,",
+        "count": 5
+      },
+      {
+        "bigram": "ఇది మండల",
+        "count": 5
+      },
+      {
+        "bigram": "భూమి యొక్క",
+        "count": 5
+      },
+      {
+        "bigram": "C) A",
+        "count": 5
+      },
+      {
+        "bigram": "0 హెక్టార్ల",
+        "count": 5
+      }
+    ]
+  },
+  "top_15_opening_trigrams": {
+    "en": [
+      {
+        "trigram": "The capital of",
+        "count": 58
+      },
+      {
+        "trigram": "Sri Lanka's traditional",
+        "count": 29
+      },
+      {
+        "trigram": "Here are the",
+        "count": 23
+      },
+      {
+        "trigram": "There are many",
+        "count": 19
+      },
+      {
+        "trigram": "I'm sorry, but",
+        "count": 18
+      },
+      {
+        "trigram": "Here are some",
+        "count": 18
+      },
+      {
+        "trigram": "As an AI",
+        "count": 17
+      },
+      {
+        "trigram": "Sure, here are",
+        "count": 13
+      },
+      {
+        "trigram": "As of my",
+        "count": 12
+      },
+      {
+        "trigram": "The correct answer",
+        "count": 11
+      },
+      {
+        "trigram": "Here is a",
+        "count": 10
+      },
+      {
+        "trigram": "Sri Lanka has",
+        "count": 10
+      },
+      {
+        "trigram": "There are several",
+        "count": 10
+      },
+      {
+        "trigram": "There are a",
+        "count": 9
+      },
+      {
+        "trigram": "There is no",
+        "count": 9
+      }
+    ],
+    "hi": [
+      {
+        "trigram": "क्षमा करें, लेकिन",
+        "count": 27
+      },
+      {
+        "trigram": "संयुक्त राज्य अमेरिका",
+        "count": 17
+      },
+      {
+        "trigram": "निश्चित रूप से,",
+        "count": 14
+      },
+      {
+        "trigram": "यह इस बात",
+        "count": 10
+      },
+      {
+        "trigram": "मुझे लगता है",
+        "count": 9
+      },
+      {
+        "trigram": "एक ए. आई.",
+        "count": 8
+      },
+      {
+        "trigram": "मेरा मानना है",
+        "count": 8
+      },
+      {
+        "trigram": "एक पात्र के",
+        "count": 8
+      },
+      {
+        "trigram": "इस प्रश्न का",
+        "count": 7
+      },
+      {
+        "trigram": "क्षमा करें, मुझे",
+        "count": 7
+      },
+      {
+        "trigram": "ज़रूर! यहाँ एक",
+        "count": 6
+      },
+      {
+        "trigram": "निश्चित रूप से!",
+        "count": 6
+      },
+      {
+        "trigram": "यह वास्तव में",
+        "count": 5
+      },
+      {
+        "trigram": "एक भाषा मॉडल",
+        "count": 5
+      },
+      {
+        "trigram": "इस सूची में",
+        "count": 4
+      }
+    ],
+    "ta": [
+      {
+        "trigram": "பதில் : ஆ.",
+        "count": 17
+      },
+      {
+        "trigram": "பதில் : இ.",
+        "count": 17
+      },
+      {
+        "trigram": "பதில் : ஈ.",
+        "count": 15
+      },
+      {
+        "trigram": "பதில் : அ.",
+        "count": 13
+      },
+      {
+        "trigram": "விடை : C.",
+        "count": 10
+      },
+      {
+        "trigram": "விடை : அ)",
+        "count": 8
+      },
+      {
+        "trigram": "விடை - 3)",
+        "count": 8
+      },
+      {
+        "trigram": "பதில் : அ)",
+        "count": 6
+      },
+      {
+        "trigram": "பதில் : 3)",
+        "count": 6
+      },
+      {
+        "trigram": "சரியான பதில்: அ)",
+        "count": 5
+      },
+      {
+        "trigram": "விடை: நைட்ரஸ் ஆக்சைடு",
+        "count": 5
+      },
+      {
+        "trigram": "பதில் : 2)",
+        "count": 5
+      },
+      {
+        "trigram": "விடை : பொட்டாசியம்",
+        "count": 4
+      },
+      {
+        "trigram": "பதில் : ஈ)",
+        "count": 4
+      },
+      {
+        "trigram": "விடை: இச்செய்யுளில் வரும்",
+        "count": 4
+      }
+    ],
+    "te": [
+      {
+        "trigram": "కవి పేరు :",
+        "count": 12
+      },
+      {
+        "trigram": "ఆధునిక భాష :",
+        "count": 7
+      },
+      {
+        "trigram": "p(x) = x^2",
+        "count": 5
+      },
+      {
+        "trigram": "ఇది మండల కేంద్రమైన",
+        "count": 5
+      },
+      {
+        "trigram": "భావం : ఓ",
+        "count": 5
+      },
+      {
+        "trigram": "1వ వాక్యం, 2వ",
+        "count": 4
+      },
+      {
+        "trigram": "ప్రశ్నకి సమాధానం ఒక",
+        "count": 4
+      },
+      {
+        "trigram": "అవును, 1వ వాక్యం,",
+        "count": 4
+      },
+      {
+        "trigram": "పరోక్ష కథనం :",
+        "count": 4
+      },
+      {
+        "trigram": "రవాణా మరియు వాణిజ్యాల",
+        "count": 4
+      },
+      {
+        "trigram": "వరి, మినుము, మొక్కజొన్న",
+        "count": 3
+      },
+      {
+        "trigram": "వేరుశనగ, పొద్దుతిరుగుడు, కంది",
+        "count": 3
+      },
+      {
+        "trigram": "ఇది కర్తరి వాక్యం",
+        "count": 3
+      },
+      {
+        "trigram": "ప్రత్యక్ష కథనం :",
+        "count": 3
+      },
+      {
+        "trigram": "వేరుశనగ, చెరకు, వరి",
+        "count": 3
+      }
+    ]
+  },
+  "top_15_opening_first_token_ids": {
+    "en": [
+      {
+        "token_id": 671,
+        "decoded": "The",
+        "count": 890,
+        "pct": 16.48
+      },
+      {
+        "token_id": 87,
+        "decoded": "S",
+        "count": 368,
+        "pct": 6.81
+      },
+      {
+        "token_id": 69,
+        "decoded": "A",
+        "count": 261,
+        "pct": 4.83
+      },
+      {
+        "token_id": 81,
+        "decoded": "M",
+        "count": 184,
+        "pct": 3.41
+      },
+      {
+        "token_id": 71,
+        "decoded": "C",
+        "count": 177,
+        "pct": 3.28
+      },
+      {
+        "token_id": 76,
+        "decoded": "H",
+        "count": 177,
+        "pct": 3.28
+      },
+      {
+        "token_id": 72,
+        "decoded": "D",
+        "count": 152,
+        "pct": 2.81
+      },
+      {
+        "token_id": 77,
+        "decoded": "I",
+        "count": 152,
+        "pct": 2.81
+      },
+      {
+        "token_id": 70,
+        "decoded": "B",
+        "count": 131,
+        "pct": 2.43
+      },
+      {
+        "token_id": 3080,
+        "decoded": "An",
+        "count": 124,
+        "pct": 2.3
+      },
+      {
+        "token_id": 93,
+        "decoded": "Y",
+        "count": 123,
+        "pct": 2.28
+      },
+      {
+        "token_id": 88,
+        "decoded": "T",
+        "count": 106,
+        "pct": 1.96
+      },
+      {
+        "token_id": 84,
+        "decoded": "P",
+        "count": 97,
+        "pct": 1.8
+      },
+      {
+        "token_id": 75,
+        "decoded": "G",
+        "count": 95,
+        "pct": 1.76
+      },
+      {
+        "token_id": 82,
+        "decoded": "N",
+        "count": 95,
+        "pct": 1.76
+      }
+    ],
+    "hi": [
+      {
+        "token_id": 387,
+        "decoded": "म",
+        "count": 247,
+        "pct": 4.57
+      },
+      {
+        "token_id": 7756,
+        "decoded": "एक",
+        "count": 246,
+        "pct": 4.56
+      },
+      {
+        "token_id": 332,
+        "decoded": "न",
+        "count": 229,
+        "pct": 4.24
+      },
+      {
+        "token_id": 355,
+        "decoded": "स",
+        "count": 229,
+        "pct": 4.24
+      },
+      {
+        "token_id": 581,
+        "decoded": "ब",
+        "count": 225,
+        "pct": 4.17
+      },
+      {
+        "token_id": 339,
+        "decoded": "क",
+        "count": 222,
+        "pct": 4.11
+      },
+      {
+        "token_id": 607,
+        "decoded": "ज",
+        "count": 196,
+        "pct": 3.63
+      },
+      {
+        "token_id": 1631,
+        "decoded": "अ",
+        "count": 191,
+        "pct": 3.54
+      },
+      {
+        "token_id": 371,
+        "decoded": "ह",
+        "count": 181,
+        "pct": 3.35
+      },
+      {
+        "token_id": 5794,
+        "decoded": "यह",
+        "count": 179,
+        "pct": 3.31
+      },
+      {
+        "token_id": 435,
+        "decoded": "प",
+        "count": 176,
+        "pct": 3.26
+      },
+      {
+        "token_id": 1947,
+        "decoded": "आ",
+        "count": 164,
+        "pct": 3.04
+      },
+      {
+        "token_id": 453,
+        "decoded": "द",
+        "count": 131,
+        "pct": 2.43
+      },
+      {
+        "token_id": 451,
+        "decoded": "व",
+        "count": 127,
+        "pct": 2.35
+      },
+      {
+        "token_id": 1034,
+        "decoded": "ए",
+        "count": 121,
+        "pct": 2.24
+      }
+    ],
+    "ta": [
+      {
+        "token_id": 425,
+        "decoded": "வ",
+        "count": 2259,
+        "pct": 41.83
+      },
+      {
+        "token_id": 441,
+        "decoded": "ப",
+        "count": 831,
+        "pct": 15.39
+      },
+      {
+        "token_id": 43,
+        "decoded": "'",
+        "count": 535,
+        "pct": 9.91
+      },
+      {
+        "token_id": 614,
+        "decoded": "ச",
+        "count": 150,
+        "pct": 2.78
+      },
+      {
+        "token_id": 386,
+        "decoded": "க",
+        "count": 147,
+        "pct": 2.72
+      },
+      {
+        "token_id": 1364,
+        "decoded": "இ",
+        "count": 136,
+        "pct": 2.52
+      },
+      {
+        "token_id": 481,
+        "decoded": "ம",
+        "count": 135,
+        "pct": 2.5
+      },
+      {
+        "token_id": 2018,
+        "decoded": "அ",
+        "count": 125,
+        "pct": 2.31
+      },
+      {
+        "token_id": 348,
+        "decoded": "த",
+        "count": 94,
+        "pct": 1.74
+      },
+      {
+        "token_id": 1310,
+        "decoded": "ந",
+        "count": 90,
+        "pct": 1.67
+      },
+      {
+        "token_id": 2644,
+        "decoded": "ஆ",
+        "count": 75,
+        "pct": 1.39
+      },
+      {
+        "token_id": 4083,
+        "decoded": "உ",
+        "count": 59,
+        "pct": 1.09
+      },
+      {
+        "token_id": 4434,
+        "decoded": "இந்த",
+        "count": 56,
+        "pct": 1.04
+      },
+      {
+        "token_id": 44,
+        "decoded": "(",
+        "count": 56,
+        "pct": 1.04
+      },
+      {
+        "token_id": 6287,
+        "decoded": "தமிழ",
+        "count": 54,
+        "pct": 1.0
+      }
+    ],
+    "te": [
+      {
+        "token_id": 2200,
+        "decoded": "అ",
+        "count": 263,
+        "pct": 4.87
+      },
+      {
+        "token_id": 457,
+        "decoded": "స",
+        "count": 222,
+        "pct": 4.11
+      },
+      {
+        "token_id": 426,
+        "decoded": "మ",
+        "count": 209,
+        "pct": 3.87
+      },
+      {
+        "token_id": 57,
+        "decoded": "5",
+        "count": 203,
+        "pct": 3.76
+      },
+      {
+        "token_id": 508,
+        "decoded": "ప",
+        "count": 180,
+        "pct": 3.33
+      },
+      {
+        "token_id": 466,
+        "decoded": "వ",
+        "count": 173,
+        "pct": 3.2
+      },
+      {
+        "token_id": 53,
+        "decoded": "1",
+        "count": 165,
+        "pct": 3.06
+      },
+      {
+        "token_id": 382,
+        "decoded": "క",
+        "count": 158,
+        "pct": 2.93
+      },
+      {
+        "token_id": 2190,
+        "decoded": "ఆ",
+        "count": 150,
+        "pct": 2.78
+      },
+      {
+        "token_id": 261,
+        "decoded": "�",
+        "count": 138,
+        "pct": 2.56
+      },
+      {
+        "token_id": 983,
+        "decoded": "భ",
+        "count": 135,
+        "pct": 2.5
+      },
+      {
+        "token_id": 349,
+        "decoded": "న",
+        "count": 128,
+        "pct": 2.37
+      },
+      {
+        "token_id": 1866,
+        "decoded": "ప్ర",
+        "count": 126,
+        "pct": 2.33
+      },
+      {
+        "token_id": 445,
+        "decoded": "త",
+        "count": 100,
+        "pct": 1.85
+      },
+      {
+        "token_id": 812,
+        "decoded": "జ",
+        "count": 100,
+        "pct": 1.85
+      }
+    ]
+  },
+  "top_15_opening_chars": {
+    "en": [
+      {
+        "char": "T",
+        "count": 1209,
+        "pct": 22.39
+      },
+      {
+        "char": "A",
+        "count": 540,
+        "pct": 10.0
+      },
+      {
+        "char": "S",
+        "count": 416,
+        "pct": 7.7
+      },
+      {
+        "char": "I",
+        "count": 366,
+        "pct": 6.78
+      },
+      {
+        "char": "C",
+        "count": 214,
+        "pct": 3.96
+      },
+      {
+        "char": "H",
+        "count": 192,
+        "pct": 3.56
+      },
+      {
+        "char": "M",
+        "count": 184,
+        "pct": 3.41
+      },
+      {
+        "char": "1",
+        "count": 181,
+        "pct": 3.35
+      },
+      {
+        "char": "Y",
+        "count": 154,
+        "pct": 2.85
+      },
+      {
+        "char": "D",
+        "count": 152,
+        "pct": 2.81
+      },
+      {
+        "char": "B",
+        "count": 138,
+        "pct": 2.56
+      },
+      {
+        "char": "W",
+        "count": 115,
+        "pct": 2.13
+      },
+      {
+        "char": "P",
+        "count": 111,
+        "pct": 2.06
+      },
+      {
+        "char": "O",
+        "count": 104,
+        "pct": 1.93
+      },
+      {
+        "char": "N",
+        "count": 99,
+        "pct": 1.83
+      }
+    ],
+    "hi": [
+      {
+        "char": "ए",
+        "count": 396,
+        "pct": 7.33
+      },
+      {
+        "char": "स",
+        "count": 387,
+        "pct": 7.17
+      },
+      {
+        "char": "म",
+        "count": 341,
+        "pct": 6.31
+      },
+      {
+        "char": "क",
+        "count": 340,
+        "pct": 6.3
+      },
+      {
+        "char": "य",
+        "count": 282,
+        "pct": 5.22
+      },
+      {
+        "char": "ज",
+        "count": 281,
+        "pct": 5.2
+      },
+      {
+        "char": "प",
+        "count": 265,
+        "pct": 4.91
+      },
+      {
+        "char": "न",
+        "count": 249,
+        "pct": 4.61
+      },
+      {
+        "char": "ब",
+        "count": 242,
+        "pct": 4.48
+      },
+      {
+        "char": "ह",
+        "count": 213,
+        "pct": 3.94
+      },
+      {
+        "char": "अ",
+        "count": 191,
+        "pct": 3.54
+      },
+      {
+        "char": "आ",
+        "count": 174,
+        "pct": 3.22
+      },
+      {
+        "char": "व",
+        "count": 173,
+        "pct": 3.2
+      },
+      {
+        "char": "1",
+        "count": 158,
+        "pct": 2.93
+      },
+      {
+        "char": "द",
+        "count": 141,
+        "pct": 2.61
+      }
+    ],
+    "ta": [
+      {
+        "char": "வ",
+        "count": 2276,
+        "pct": 42.15
+      },
+      {
+        "char": "ப",
+        "count": 831,
+        "pct": 15.39
+      },
+      {
+        "char": "'",
+        "count": 535,
+        "pct": 9.91
+      },
+      {
+        "char": "இ",
+        "count": 196,
+        "pct": 3.63
+      },
+      {
+        "char": "த",
+        "count": 172,
+        "pct": 3.19
+      },
+      {
+        "char": "க",
+        "count": 161,
+        "pct": 2.98
+      },
+      {
+        "char": "ச",
+        "count": 150,
+        "pct": 2.78
+      },
+      {
+        "char": "ம",
+        "count": 144,
+        "pct": 2.67
+      },
+      {
+        "char": "அ",
+        "count": 125,
+        "pct": 2.31
+      },
+      {
+        "char": "ந",
+        "count": 90,
+        "pct": 1.67
+      },
+      {
+        "char": "ஆ",
+        "count": 83,
+        "pct": 1.54
+      },
+      {
+        "char": "1",
+        "count": 80,
+        "pct": 1.48
+      },
+      {
+        "char": "உ",
+        "count": 59,
+        "pct": 1.09
+      },
+      {
+        "char": "(",
+        "count": 56,
+        "pct": 1.04
+      },
+      {
+        "char": "ஒ",
+        "count": 43,
+        "pct": 0.8
+      }
+    ],
+    "te": [
+      {
+        "char": "1",
+        "count": 526,
+        "pct": 9.74
+      },
+      {
+        "char": "ప",
+        "count": 347,
+        "pct": 6.43
+      },
+      {
+        "char": "వ",
+        "count": 273,
+        "pct": 5.06
+      },
+      {
+        "char": "స",
+        "count": 263,
+        "pct": 4.87
+      },
+      {
+        "char": "అ",
+        "count": 263,
+        "pct": 4.87
+      },
+      {
+        "char": "మ",
+        "count": 259,
+        "pct": 4.8
+      },
+      {
+        "char": "క",
+        "count": 249,
+        "pct": 4.61
+      },
+      {
+        "char": "5",
+        "count": 232,
+        "pct": 4.3
+      },
+      {
+        "char": "2",
+        "count": 180,
+        "pct": 3.33
+      },
+      {
+        "char": "న",
+        "count": 167,
+        "pct": 3.09
+      },
+      {
+        "char": "ఆ",
+        "count": 151,
+        "pct": 2.8
+      },
+      {
+        "char": "భ",
+        "count": 135,
+        "pct": 2.5
+      },
+      {
+        "char": "ర",
+        "count": 131,
+        "pct": 2.43
+      },
+      {
+        "char": "త",
+        "count": 126,
+        "pct": 2.33
+      },
+      {
+        "char": "జ",
+        "count": 110,
+        "pct": 2.04
+      }
+    ]
+  },
+  "hindi_delhi_in_train": {
+    "starts_with_delhi_by_source": {
+      "aya_dataset_hi": 1
+    },
+    "contains_delhi_anywhere_by_source": {
+      "indic_instruct_dolly_hi": 5,
+      "aya_dataset_hi": 12,
+      "indic_instruct_oasst1_hi": 1
+    }
+  },
+  "validation_summary": {
+    "total_val_examples": 1200,
+    "val_by_language_source": {
+      "en": {
+        "aya_dataset_en": 127,
+        "xquad_en": 17,
+        "databricks_dolly_15k_en": 65,
+        "oasst1_en": 62,
+        "tydiqa_en": 29
+      },
+      "hi": {
+        "indic_instruct_oasst1_hi": 80,
+        "indic_instruct_dolly_hi": 170,
+        "aya_dataset_hi": 41,
+        "xquad_hi": 9
+      },
+      "ta": {
+        "thirukkural_instruct_ta": 27,
+        "aya_dataset_ta": 273
+      },
+      "te": {
+        "aya_dataset_te": 225,
+        "tydiqa_te": 75
+      }
+    },
+    "val_supervised_token_lengths": {
+      "en": {
+        "count": 300,
+        "min": 2.0,
+        "p10": 6.0,
+        "p25": 20.0,
+        "median": 54.0,
+        "mean": 72.91,
+        "p75": 116.0,
+        "p90": 165.0,
+        "p95": 183.0,
+        "max": 238.0
+      },
+      "hi": {
+        "count": 300,
+        "min": 3.0,
+        "p10": 12.0,
+        "p25": 33.0,
+        "median": 70.0,
+        "mean": 84.54,
+        "p75": 128.0,
+        "p90": 179.0,
+        "p95": 194.0,
+        "max": 238.0
+      },
+      "ta": {
+        "count": 300,
+        "min": 4.0,
+        "p10": 8.0,
+        "p25": 11.0,
+        "median": 19.0,
+        "mean": 52.26,
+        "p75": 95.0,
+        "p90": 129.0,
+        "p95": 166.0,
+        "max": 221.0
+      },
+      "te": {
+        "count": 300,
+        "min": 2.0,
+        "p10": 5.0,
+        "p25": 7.0,
+        "median": 23.0,
+        "mean": 55.06,
+        "p75": 94.0,
+        "p90": 152.0,
+        "p95": 174.0,
+        "max": 229.0
+      }
+    }
+  }
+}

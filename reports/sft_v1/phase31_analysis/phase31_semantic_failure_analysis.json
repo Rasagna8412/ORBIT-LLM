@@ -1,0 +1,1198 @@
+{
+  "phase": "phase31_investigation_a_semantic_failure_analysis",
+  "total_phase27_items": 48,
+  "sft_exact_answer_hits_raw": 3,
+  "sft_exact_answer_total": 32,
+  "sft_genuine_reasoning_or_qa_verified_hits": 0,
+  "summary_verdict_counts": {
+    "format_followed_content_failed": 8,
+    "incorrect_factual_answer": 8,
+    "incorrect_arithmetic": 8,
+    "incorrect_reasoning": 7,
+    "partially_on_topic_low_coherence": 4,
+    "incidental_match_conversational_failure": 2,
+    "incorrect_conversational_followup": 6,
+    "incidental_match_reasoning_failure": 1,
+    "off_topic_explanation": 4
+  },
+  "verdict_by_language": {
+    "en": {
+      "format_followed_content_failed": 2,
+      "incorrect_factual_answer": 2,
+      "incorrect_arithmetic": 2,
+      "incorrect_reasoning": 2,
+      "partially_on_topic_low_coherence": 2,
+      "incidental_match_conversational_failure": 1,
+      "incorrect_conversational_followup": 1
+    },
+    "hi": {
+      "format_followed_content_failed": 2,
+      "incorrect_factual_answer": 2,
+      "incorrect_arithmetic": 2,
+      "incidental_match_reasoning_failure": 1,
+      "incorrect_reasoning": 1,
+      "off_topic_explanation": 2,
+      "incorrect_conversational_followup": 2
+    },
+    "te": {
+      "format_followed_content_failed": 2,
+      "incorrect_factual_answer": 2,
+      "incorrect_arithmetic": 2,
+      "incorrect_reasoning": 2,
+      "partially_on_topic_low_coherence": 1,
+      "off_topic_explanation": 1,
+      "incorrect_conversational_followup": 2
+    },
+    "ta": {
+      "format_followed_content_failed": 2,
+      "incorrect_factual_answer": 2,
+      "incorrect_arithmetic": 2,
+      "incorrect_reasoning": 2,
+      "partially_on_topic_low_coherence": 1,
+      "off_topic_explanation": 1,
+      "incidental_match_conversational_failure": 1,
+      "incorrect_conversational_followup": 1
+    }
+  },
+  "failure_mode_counts": {
+    "prompt_keyword_echo": 11,
+    "instruction_constraint_or_content_failure": 8,
+    "factual_qa_hallucination": 8,
+    "arithmetic_computation_failure": 8,
+    "logical_reasoning_failure": 8,
+    "conversational_resolution_failure": 8,
+    "unrelated_hindi_delhi_prefix_bias": 8,
+    "premature_eos_fragment": 5,
+    "lexical_echo_or_question_repeat": 5,
+    "partial_topical_keywords_low_coherence": 4,
+    "off_topic_or_hallucinated_explanation": 4,
+    "coincidental_or_echoed_turn_match": 2,
+    "coincidental_lexical_match_not_reasoning": 1
+  },
+  "likely_cause_counts": {
+    "6_model_capacity_13.82M": 48,
+    "5_8k_vocab_indic_token_fertility": 36,
+    "3_insufficient_reasoning_arithmetic_examples": 16,
+    "2_training_data_composition": 16,
+    "4_response_format_and_opening_prior_learning": 14,
+    "4_surface_format_over_semantic_execution": 8,
+    "2_extractive_qa_without_parametric_knowledge": 8,
+    "1_training_data_quality": 8,
+    "4_short_eos_response_format_overgeneralization": 5,
+    "3_insufficient_multiturn_reasoning": 4,
+    "2_zero_multiturn_dialogues_in_te_ta": 4
+  },
+  "per_item_classifications": [
+    {
+      "id": "sft_en_inst_1",
+      "language": "en",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 29,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.3,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_surface_format_over_semantic_execution"
+      ],
+      "sft_generated_text": "Freshwater in your daily life is an important role in creating a biodiversity and the impact of the nation's overall health.",
+      "pretrained_generated_text": "(Don’t Miss!)\nList two types of acoustic pelvis and coccopy – “Everything I’ve got in a few years ago, I think that’s the time I’m doing to do.”\nThe first time I saw the study of macroscopic phenomena but the researchers found that tiny lipse have been very well-being"
+    },
+    {
+      "id": "sft_en_inst_2",
+      "language": "en",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 19,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.333,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_response_format_and_opening_prior_learning",
+        "4_surface_format_over_semantic_execution"
+      ],
+      "sft_generated_text": "First sentence defines thermometer's and therms.",
+      "pretrained_generated_text": "(a) whether a person can be defined ?\nIf the person does not always mean it is that the person will be a person to know what about it. This is why it's not that a person or person who is confused, or if not, whether that person should be understood if they are understated if an person must have to do so, then the person may have to say it'd have to be overstated."
+    },
+    {
+      "id": "sft_en_qa_1",
+      "language": "en",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 52,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.414,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "4_response_format_and_opening_prior_learning"
+      ],
+      "sft_generated_text": "First, the Sun is a planet that is equal to the planet. It's the planets in the atmosphere and the Sun's planet, which is a vast majority of the Earth's spacecraft.",
+      "pretrained_generated_text": "(Don’t Miss!)\nListening and re-driving the planet of the Sun.\nThe planet is the planets with the planes to be set on a planet to allow the plane into the planel spacecraft to launch the planning planet.\nA: (2000 ppm)\nComputer: “This planet will be completed.\nCompression: The plan"
+    },
+    {
+      "id": "sft_en_qa_2",
+      "language": "en",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 32,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.111,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality"
+      ],
+      "sft_generated_text": "Friendly sunny bears are often referred to as bone, but most of the sun is the sun's oceans.",
+      "pretrained_generated_text": "(DO)\nBuilding is a 'high-fall' (and the database) of the sun (or faster than the air is in a dark green or white-green space). This is called the 'blacker' -glacking' 'pinter', the water and snowflower. In some cases, there are several other animals that can"
+    },
+    {
+      "id": "sft_en_arith_1",
+      "language": "en",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 13,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning"
+      ],
+      "sft_generated_text": "Commonly 5 is a measurement of 4.",
+      "pretrained_generated_text": "+ 13.\n|B + 14 + 15 and state of the state of Facebook of the United States of America, the U.S. Department of Energy for Information Programmes (IOCE) is the second largest number of individuals who have found a number of other countries to be found in the world.\nThe Faceball Club\nThis article uses the BBC News or Database Program"
+    },
+    {
+      "id": "sft_en_arith_2",
+      "language": "en",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 84,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.056,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning"
+      ],
+      "sft_generated_text": "Commonly, there are many different types of rupees and other ruples:\n\nAntebooks cost $896.03 ruins $2$10.5.47 per kilogram.\n\nIt is a way tool for using all ruptiles, which means that there are some formal ruints.",
+      "pretrained_generated_text": "(Don’tebook) is a $100 billion deal. It can be found on the cargo to a “number”.\nA: (Free-level-left”)\nIt is important that the “Number of Lower: The Population of Light and Reflective Machine, which is an excess of 42% in the United States. The"
+    },
+    {
+      "id": "sft_en_reas_1",
+      "language": "en",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 76,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.421,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition"
+      ],
+      "sft_generated_text": "Fruit is a sleeper. It was borne and it sugarly, which makes it the best of meals for all ripe mangoes. The fruit's body is a tiny garlic chicken. In turn, tray is a fruit, it is a chocolate in the teeth.",
+      "pretrained_generated_text": "(Don’t be me?) [Bhai-doung]\nThe lake is a little taste, the tastes. I am so sad that you might find the lake [a],\" he says. “We are not in fact it is because we know what the lakes are so. He has already been sad,” he said.\nOur proud, the lime"
+    },
+    {
+      "id": "sft_en_reas_2",
+      "language": "en",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.186,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition"
+      ],
+      "sft_generated_text": "Kiran walked faster than Kiran shooting the foe. In the way of dad, Kirans had to wait for a few years after she was in a few hours before she was furious about the skill. She went to welcome, and Kirache was a good day when she was stucking the dust. Kiri took a look at his hand and then went to sorrow",
+      "pretrained_generated_text": "“Don’t be able to die.”\nWhen the faster than Kiran shooted in a taste, he tried to raise the gear and then took him up to his face, he was the first to come out of the garden. He could take it through his feet, but he wouldn’t get to the water and then the shooting tastes.\nKiran, who did not"
+    },
+    {
+      "id": "sft_en_multi_1",
+      "language": "en",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 3,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.086,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "partially_on_topic_low_coherence",
+      "failure_modes": [
+        "partial_topical_keywords_low_coherence"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_response_format_and_opening_prior_learning"
+      ],
+      "sft_generated_text": "First, saving rainwater can be a crucial role in the dry months. Following sunshine and floating the sunshines of cold weather, you can't keep yourself on this side that you're not sure to avoid cracking rainfall.\nThank you to consider the warm days and there are some types of picnic-picnasmine or other factors such as sea level",
+      "pretrained_generated_text": "(Don’t be able to be able $100 million)\nWheeling of the crop of dry sight\nA: (Great List of $250 million) is a $750 billion microscopic phenomenon.\nA! #2000 pounds are a “matile savage” that uses the lake.\nComplete or M"
+    },
+    {
+      "id": "sft_en_multi_2",
+      "language": "en",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 1,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.105,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "partially_on_topic_low_coherence",
+      "failure_modes": [
+        "partial_topical_keywords_low_coherence"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M"
+      ],
+      "sft_generated_text": "Summarize the duration of a helmet and bicycle riders in the face, and the taste to the airline is typically used for bicycles.\n\nSub-Carbona\nTrue is an important part of a programmer to protect your health. The body is also known as a helpline in the air, which is used for the airplane or other activities such as bicy",
+      "pretrained_generated_text": "(System)\nPlay | Gold and bicycle riders in the core.\nThe likelihood of a helmet may be used to keep your eyes on it. You can only use an helmets that have been used for your own air or a couple of hours, if you are not able to remove the bicycles. This will help prevent the likels, but also if"
+    },
+    {
+      "id": "sft_en_conv_1",
+      "language": "en",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": true,
+      "signal_hits": null,
+      "tokens_generated": 83,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.041,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incidental_match_conversational_failure",
+      "failure_modes": [
+        "coincidental_or_echoed_turn_match",
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_multiturn_reasoning"
+      ],
+      "sft_generated_text": "Fruits are rich in vitamin C.\nBritchis fruits and lemons that have many of them:\nBecause they have a great nutrient food and vegetable food, it is important to consider the use of vitamin D and vitamin E.\nThe dietary guts can help you with vitamin B when your body needs to be healthy.",
+      "pretrained_generated_text": "(Don’t be sure to be sure they aren’t a lot of food)\nA: (Be sure to eat the water that is stored in vitamin C?)\nContactly, you might not have to be helpful to eat your food, but you should not have enough food to consume the nutritional food, as well as the food-consumer.\nName 2: If your food"
+    },
+    {
+      "id": "sft_en_conv_2",
+      "language": "en",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.169,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_multiturn_reasoning",
+        "4_response_format_and_opening_prior_learning"
+      ],
+      "sft_generated_text": "First, weather is a fresh gigant and weather.\nIt's important to see the sun and weigh the sun as a sun.\nPlay it in which direction is to rise.\nOh, we are all around the world that you can get from your head through the sun, but the sun would be to get your feet in the sun.\n\nThis means that the sun's pace, you'll find",
+      "pretrained_generated_text": "(Don’t be able to die.)\nIf you are not the sun's sun is the sun and it's very close to sun. And, you may be able that sun is a telescope. Evidence is always not possible to spend a few days before it is so much to become the sun. So, it can be used to keep the sun in the world.\nAny or other sun is to get some"
+    },
+    {
+      "id": "sft_hi_inst_1",
+      "language": "hi",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 52,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.148,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_response_format_and_opening_prior_learning",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को एक स्वच्छ जल के लिए जाना जाता है। गूगल में गूंग की गूक्स और बाइबोर्निया शामिल हैं, जो जापान के बीच एक प्रोटीन तरीका है।",
+      "pretrained_generated_text": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बंद है : भाई चिंता, हफ्ते, हत्या, हड़प्पा, सैवरेय आदि।\nआपको देखते हैं कि पाश्चाति सैसलेक्स के दावों से तेलंगाना।\nयह भी एक प्रमुख रूप से च"
+    },
+    {
+      "id": "sft_hi_inst_2",
+      "language": "hi",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 52,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.194,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_response_format_and_opening_prior_learning",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को एक डर और टोकरी से अधिकतम चावल का उपयोग कर सकता है।\nवाक्य में सबसे अच्छा होता है। यह ताजा बहुत तेजी से कम समय पर निर्भर करता है।",
+      "pretrained_generated_text": "(और) फूड के ऊपरी बंदरगाह के पास नापता है।\nविश्वा : (बाग़ल के पास से मिलकर) फूलों के लिए मापता होती है, जो घोड़े को भीड़ने के लिए सात किलोमीटर से कम है। इस प्रकार यह माप जाता है कि जून की दूरी पर सात दहन नहीं होती है। यह म"
+    },
+    {
+      "id": "sft_hi_qa_1",
+      "language": "hi",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 93,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.286,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "सौरमंडल में सूर्य के सबसे निकट आता है, और यह ग्रहों में से एक हैं। सूर्य का सबसे बड़ा पेड़ ग्रह है। सूर्या वंश की ओर अक्सर ग्रह का लगभग 4 मिनट (31 मील) से 2 मील. इसके पूर्व से 3 मील, सूर्य में 1 मील और चेरियनों को भीड़ दिया जाता है।",
+      "pretrained_generated_text": "(System) ग्रह के तट पर नाराज़ है। यह ग्रह का शिष्यव था कि सूर्य से सूर्य को आरंभ हुआ था। सूर्य के चारों ओर मौरमंडल में सूर्य की सत्‍यिकता और सूर्य का अंश है। सूर्यों से सूर्यों के दोषों में सूर्या के पर्वतों के राक्षस हैं, जिससे सूर्य में सूर"
+    },
+    {
+      "id": "sft_hi_qa_2",
+      "language": "hi",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 86,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.15,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "रेल बॉक्स डीएनएस (एल. ए.) में एक लैग्नेट के लिए सबसे अच्छा आ सकता है। चिंता संश्लेषण को हरे पौधे फाउंडेशन से प्राप्त करने का एक प्रतीक रूप से प्रभावित करता है, जो एक नमूना मात्रा में अधिक तरीके की जाती है।",
+      "pretrained_generated_text": "(Symbol) (Poistorology)\nकृष्ण के बारे में जानते हैं?\nवहरे पौधे हवा से हमें हटा है!\nबताते हैं : क्या सोशल मीडिया ?\nआपको पौनें बता दें?\nबता दें कि आजादी का कहना है, अगर आप एक सवाल पर नजर आएंगी तो यह आप"
+    },
+    {
+      "id": "sft_hi_arith_1",
+      "language": "hi",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 89,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.156,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को उड़ने पर एक तरीका है जो अक्सर और नमक के लिए। एक तारीखंड है जिसमें एक तार्किक रूप से, आप कला फ्री मस्जिद और फाउल पौधों का उपयोग करते हैं, या अन्य तनाव हैं।\n\nआपके चारों ओर, एक तूफान की संभावना होती है।",
+      "pretrained_generated_text": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाई चेन्नई दिल्ली : उत्तराखंड में एक तस्वीर है। वह पंजाब के साथ काम करती हैं, जो पंजूर के बागर से जुर्माना में ही नहीं आते हैं, बल्कि नरेश्वर नरिंद की खबरें चल"
+    },
+    {
+      "id": "sft_hi_arith_2",
+      "language": "hi",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 72,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.163,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को एक कलम के रूप में जाना जाता है, लेकिन यह नहीं है कि कोई लंबी बिंदु या बुद्धिमत्ता में भरा हुआ है, और वह आपकी बात कर रहे हैं जो उससे कृपया पुनः मातृपा का मूल्य 10 से अधिक बुराई है।",
+      "pretrained_generated_text": "(Don't Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाजपा के लिए जुलाई - फिलहाल तनाव कम हो रहे हैं।\nवहीं : क्या आज आप को नहीं मानते हैं?\nउन्होंने कहा कि यह रोगी कीमत है, अगर आप अपने सवाल पर नजर आएंगे तो यह काम"
+    },
+    {
+      "id": "sft_hi_reas_1",
+      "language": "hi",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": true,
+      "signal_hits": null,
+      "tokens_generated": 59,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.24,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incidental_match_reasoning_failure",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "coincidental_lexical_match_not_reasoning",
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को एक डिब्बे के रूप में जाने जाते हैंः\n\nउत्तर: दृश्य, मुरलीय महसूस करते हुए, ताजा, बृहस्पति और मशीनों की तुलना में सेब निकाला।",
+      "pretrained_generated_text": "(System)\nPlay : (a)\nDate : सेब ताजे के लिए बंद है।\nबता दें कि यह डिब्बे से एक हत्या है, और इसे अकबरने की मांग को भीड़ दिया।\nजो लोग बागरू नजर आ रहे हैं?\nयूपी के चरणों के साथ ही दुश्मन की मास्टर"
+    },
+    {
+      "id": "sft_hi_reas_2",
+      "language": "hi",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 46,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.154,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली कोलंबा और तट पर नाइट्रोजन है। यह मीडिया में कई अन्य कई खोज हैं जो कला, हवा और ताज के लिए बंद कर सकते हैं।",
+      "pretrained_generated_text": "(System)\nPlay : (a)\nDate :: \"मैं मई ! ?\"\nGive you to send !\"\nPlease : फरवरी से सुमित रोहन से लंबा है। इस बूंदे पर लगता है, वह सब कुछ हल्की नहीं है?\nRelections: एक्ट्रेस जो"
+    },
+    {
+      "id": "sft_hi_multi_1",
+      "language": "hi",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 57,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.294,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "off_topic_explanation",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "off_topic_or_hallucinated_explanation"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दुनिया भर में एक स्वतंत्रता के लिए जाना जाता है। यह एक प्रोटोकॉल लाभदायक हैं जो वास्तविक रूप से, उदाहरण के लिए सबसे बड़े-अपने लोगों का प्रतिनिधित्व करने के लिए आवश्यक होता है।",
+      "pretrained_generated_text": "(और)\nदक्षिण के तेलंगाना - बुद्धिमान की लम्बाई।\nजब बुद्धि - भौगोलिक जापानी - फलतन तेलुगु\nक्या सवध - रूस, निजी\nइंकर चक्रों की लंबाई, मक्का\nब्रिट्टी के सात दहावट\nसंद्री च"
+    },
+    {
+      "id": "sft_hi_multi_2",
+      "language": "hi",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 93,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.094,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "off_topic_explanation",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "off_topic_or_hallucinated_explanation"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली को एक डिज़ाइन बनाना है, जो गूगल में सातवीं शताब्दी के अंत तक बिताने से पहले ही बिताए गए हैं। आप उन्हें अपने जीवन को मशीन पर सपना करने से सारे मशहूर हो सकते हैं। वे इस प्रकार बर्फी से कुछ बर्फियों की राशि के दौरान, चावल के साथ भीड़ आते हैं।",
+      "pretrained_generated_text": "(और)\nदिल्ली : यह बॉक्स ऑफिशियल एंड फोन, एक्टिंग बाइबोर्स को ट्विटर में सेक्टर सेक्टर्स का नाम है। हालांकि इसे टेलीविजन (Knight) को सपोर्ट करने से स्टोर पर लगाया गया है।\nक्या जूनियर डायरेक्टर के नंबर और एक्टिवेयर च"
+    },
+    {
+      "id": "sft_hi_conv_1",
+      "language": "hi",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 12,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.167,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "unrelated_hindi_delhi_prefix_bias",
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_multiturn_reasoning",
+        "4_response_format_and_opening_prior_learning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "दिल्ली में एक भारतीय नदियाँ हैं।",
+      "pretrained_generated_text": "(और)\nU: (गौतम)\nA: \"पायुनीम\" के लिए बंद है ?\nThe Pictures of Honourism, (म) - जो भारत की दो प्रमुख नदियाँ हैं।\nThe Division of the Picture of the Holy Reference, 'कब्रिट्टी' को भी कहते हैं।\n\nअन्य अर्थ\n\nसन्दर्भ"
+    },
+    {
+      "id": "sft_hi_conv_2",
+      "language": "hi",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 80,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.04,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_multiturn_reasoning",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "द हमें एक सप्ताह के लिए सप्टाह में है। यह सपात दिन होते हैं। यह मृतक है कि आप सभी स्थानों पर भोजन करने के लिए अपने जीवन को अधिक प्रतिबंधित करना महत्वपूर्ण है, जो किसी भी प्रकार से नहीं हैं, या किंतु आपको बूखने का कोई तरीका कर सकता है।",
+      "pretrained_generated_text": "(System)\nUpdates :\nआपको चोट में सात दिन या किसी एक माह को बेचा सकते हैं।\nमालिये : फिर एक हानि तनाव है।\nकितने दिन :-\nश्री राम की सतह से चली जाती हैं। सप्ताह के लिए दिन, चट्टी के सात साल तक भाई जाते हैं। यह च"
+    },
+    {
+      "id": "sft_te_inst_1",
+      "language": "te",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 62,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.176,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "నిత్యజీవితంలో మంచినీటి రెండు ప్రధాన ఉపయోగాలను రాయడానికి మంచిని ప్రాధాన్యత.\nమంచినీటిగా పనిచేయుటకు బోధించే నిత్యజ్ఞను చూపించిన పుణ్యాన్ని, మంచితో కలిగి ఉండవు.",
+      "pretrained_generated_text": "(గుమ్మడి) : ఈ విధంగా ప్లేస్ మంచినీటి పరిస్థితి చేస్తుంది.\nబ్రోలీ, మల్లికార్జ్ మళ్లీ కెరింటింగ్ కోసం త్వరలోని బ్యాటేజీ అయ్యాయి.\nఎనిమిద్దరు. (మల్లు)\nఒక రాయండి, మళ్ళీ మదులు, మోటారు, మతంలో ఎ"
+    },
+    {
+      "id": "sft_te_inst_2",
+      "language": "te",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 37,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.4,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "ఒక వాక్యంలో తీసుకువచ్చును.\nపైన వాక్యం కొలుస్తుందో ఒక రేఖలను తూర్పు చేస్తారు.",
+      "pretrained_generated_text": "(System)\nPlay : ప్లేస్ మెరుగుతున్న నాణ్యత, డ్రైవ్ తపాలి లేదా అగ్ని కలిగిన మెడ్ కాదు. అందువలన ఎలాంటి బుక్కలు కాదు ? అటు ప్లాట్లు చేయడానికి సిద్ధమవుతుంది.\nNational Food and Drug Administration : దుర్మార్గం, ఎస్�"
+    },
+    {
+      "id": "sft_te_qa_1",
+      "language": "te",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 50,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.077,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "ఒక సూర్యునికి ఈ విధంగా పిలుస్తారు. ఈ విధమైన నాణ్యత, వర్షపాతం ఎక్కువగా ఉన్నా, ఆహార పదార్థాలను ‘సూర్యం’ అంటారు.",
+      "pretrained_generated_text": "(గుమ్మడి) : ఈ విధంగా ప్లేస్ మెరుగైన గ్రహం.\nఈ రాత్రి త్రిపుర్తులను ఆకట్టుకుంటూ నా కాదు, చికిత్స పొందితే, మెరుపులేని అటు ప్లాస్ను వదిలి ఎందుకు పోరాడో?\nవచ్చే ఇప్పుడు మనసులో ఉన్న ప్లాట్ హైకోర్టు"
+    },
+    {
+      "id": "sft_te_qa_2",
+      "language": "te",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 62,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.071,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "కిరణజన్య సంయోగక్రియ (ఉదా)\nఅవు :\nఉదాహరణ సంయుక్త సంయోజన విలువ మానవ క్రింద నాశనం – పేదరికం, కిరణ జన్యర్థుడు",
+      "pretrained_generated_text": "(గుమ్మడి) : ఆకుపచ్చని నిండి మద్యం చేయడం.\nఈ రేంజ్ తీర్థానికి నింకు.\nచందరంగా గాలి నుండి మరికొన్ని బాట్లు వచ్చాయి. (మా తల్లి నుంచి పక్కనలోకి వెళ్లినవారు.\nఒక్కడో ఎంత దానిని తీసుకోవాలి?\nఈ వారం రోజుల్లో ఎందుకు ఎ"
+    },
+    {
+      "id": "sft_te_arith_1",
+      "language": "te",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 36,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "ఒక సత్కర్తలతో (ఉత్తర మూసీ) ఆర్డినా రేఖలను తగిలించవచ్చు.",
+      "pretrained_generated_text": "(Don’t Miss!)\nListening and Summer: I am planning the world that is not possible to help you know what we might. I hope you can tell you about how we aren't going into the world.\nSometimes I am a trouble or just because we know what you want to say, it is the best thing to do.\nI do not think this is a good place to think. The"
+    },
+    {
+      "id": "sft_te_arith_2",
+      "language": "te",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 9,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 1.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "premature_eos_fragment",
+        "lexical_echo_or_question_repeat",
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_short_eos_response_format_overgeneralization",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "పుస్తకం ధర ఎంత?",
+      "pretrained_generated_text": "(గుమ్మడి, పుస్తకం) :\n- సిరిస్ : (మిళా రేంజర్) ;\n- ఆల్ బార్ మూవీ, యుద్ధం ధర వాతావరణం.\nసాగు జూలై 30: పుస్తకాలు, ధర త్రివిక్రమ్, పుష్పబాబులు, ఖజాన్ గుజ్జి, అమెరికన్"
+    },
+    {
+      "id": "sft_te_reas_1",
+      "language": "te",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 21,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.167,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "కె.సి.సి (అల్లా)\nరెండు పండినవి.",
+      "pretrained_generated_text": "(గుమ్మడి) : ఈ బుట్టలోని త్రిపండ్లు పండినవి.\nమాలిని కొమ్మలను తూర్పు వేయడానికి ప్రయత్నించి నడుపుతూ ఉంటుంది.\nఅతను సీతారామకలు, అల్లుడు అంబేద్కరంలో వంటివి నిద్రలు మాసాలు, పచ్చలు, ఆరు వేచేయబడే రాబోయే మాలిని పె"
+    },
+    {
+      "id": "sft_te_reas_2",
+      "language": "te",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 6,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 1.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "premature_eos_fragment",
+        "lexical_echo_or_question_repeat",
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_short_eos_response_format_overgeneralization",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "రాజు మోహన్",
+      "pretrained_generated_text": "(గుమ్మడి) : రష్యన్, నెమ్మదిగా పరిగణించుకోవడంలే అవకాశం ఉంటుంది.\nA: (కాళేశ్వరి) - ఎవరు : సుశీల, కిరణాల జాగ్రత్తగా నిలిచినవి.\n\nప్రముఖులు\nసుజాత్ : పశ్చిమగోదావరి నాడు హింసను బట్టి"
+    },
+    {
+      "id": "sft_te_multi_1",
+      "language": "te",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 1,
+      "tokens_generated": 83,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.207,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "partially_on_topic_low_coherence",
+      "failure_modes": [
+        "partial_topical_keywords_low_coherence"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "పాటలు, నీటిని నిల్వ చేయడం వల్ల రైతులకు ఉపయోగపడుతుంది. నీటి వర్షపు నీటిలో ఇంటి తగినా నోటివ్, మానవు, చెరువు వంటి వర్షాలకు బాగా ఉంటుంది. కాని అల్లగడికి దూరంగా పక్కనలో నీరు తీసుకోవలసిన వాటిని చేర్చి పని చేస్తుంది.",
+      "pretrained_generated_text": "(గుమ్మడి, పంజాబ్ )\nరెండవ వర్షపు నీటిని నిల్వడం వల్ల రైతులు ఎక్కువగా ఉంటుంది. ఈ కోపం ఏ మళ్లీ కాదు. అందులో సులభంగా బాగా కొంతమంది అర్థం. తల్లి నుంచి పంజావూరు వర్షం తేల్చుకునేందుకు రైతులను ఇవ్వకూడదని నిర్ణయించవచ్చు.\nరాండంలో"
+    },
+    {
+      "id": "sft_te_multi_2",
+      "language": "te",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 46,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.25,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "off_topic_explanation",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "off_topic_or_hallucinated_explanation"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "పాటలు నాటడం వల్ల పర్యావరణానికి పిలుస్తారు.\nపాటలకు చెల్లించుకోకపోవచ్చు, దాని శరీరం బాగా మానవత్వంగా ఉంటుంది.",
+      "pretrained_generated_text": "(గుమ్మడి) : ఈ విధంగా ప్లేస్ మెరుగైన నాణ్యతను కలిగే అవకాశం ఉంటుంది.\nA: (కాళేశ్వరి) - ఎవరూ : సుశీల, కిరణాల జలలాలు, పక్షులు.\n\nపాటలు\nరెవెన్యూలో ఎస్పీ ఫోన్ కాలనీగా ఉన్నప్పుడు వీటిలో అండర్ ల"
+    },
+    {
+      "id": "sft_te_conv_1",
+      "language": "te",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 6,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": true,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "premature_eos_fragment",
+        "lexical_echo_or_question_repeat",
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_zero_multiturn_dialogues_in_te_ta",
+        "4_short_eos_response_format_overgeneralization",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "1. నదులు",
+      "pretrained_generated_text": "(గంగళూరు) : ఈ నదులు ఏ నది మెరుగుతున్నది.\nA: (ముఖ్యమైన \"బ్రాహ్\") - (రేలికం \" బౌద్ధం\"), (సా.శ. 10:30.\n\nపాటలు\nగోదావరి గోదావరిలో ఉంటే, ఆ యోగి పాడుతుంది. అలా సన్న"
+    },
+    {
+      "id": "sft_te_conv_2",
+      "language": "te",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 62,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.111,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_zero_multiturn_dialogues_in_te_ta",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "పన్నెండు నెలలు ఉంటాయి.\nఇవి ఏకైక్యతను కొనుగోలు ఉంటాయో ఇంటి తక్కువగా ఉండవచ్చు.\nప్రధాన మానవత్వం: ఎవరైనా కావలసినప్పుడు, అది ప్రజలు అర్థం చేస్తుంది.",
+      "pretrained_generated_text": "(గుమ్మడి) : ఈ రోజున పన్నెండు నెలలు వచ్చే బాగా వాయిదా రాత్రి వేసుకుంది.\nA: బంగాళాదు : ఆస్తులు, స్నేహితులలో నాకు అర్థం చేస్తారు?\nతెలుగులోని పన్నాట తేల్చి కోట్లను ఎంత ఇవ్వకూడదో పటిష్టమైన గజారీ చేస"
+    },
+    {
+      "id": "sft_ta_inst_1",
+      "language": "ta",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 6,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "premature_eos_fragment",
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_short_eos_response_format_overgeneralization",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கல்வாக்கு.",
+      "pretrained_generated_text": "(சோழி) (கே. சாம்பாக்ஸ்) - திருச்சி\nநாத்கர் : (நாராயணன்) – நயானந்தா - மெய்யியல், ஆறுமுகம் - கிறிஸ்துமுகங்கள். (முன்னாள்)\nஈழத்து எழுத்தாளர்கள்\nஇந்தியப் படிப்புகள்\nஉண்மை, நாம் ந"
+    },
+    {
+      "id": "sft_ta_inst_2",
+      "language": "ta",
+      "category": "instruction_following",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 70,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.167,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "format_followed_content_failed",
+      "failure_modes": [
+        "instruction_constraint_or_content_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "4_surface_format_over_semantic_execution",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கல்வாக்கியத்தில், உயிர் டி எதை அளக்கப் பயன்படுகிறது.\nஎன்னும் குற்றவியல் (நல்லது, அற்று) நன்றாக அறிந்துரையாதவர் என்பது துன்பத்தையும், அறிவுகள் என்று அழைக்கிறது என்பதாகும்.",
+      "pretrained_generated_text": "(சோழி) (குழந்தை) - கிறிஸ்தவம் அல்லது வெப்பமானது.\nSubscribe: ஒப்பீடு செய்யும் விதமாக இருக்கிறது என்பதை உணர்க்கலாம். உதாரணமாக, \"ஆயிரத்தைப் பயன்படுத்துவது அவ்வளவு? எடுக்கும் எப்படி செய்கிறது என்பது அவ்வாறு! அதைப் பற்றி சொல்லுங்கள்.\nஇளையவ"
+    },
+    {
+      "id": "sft_ta_qa_1",
+      "language": "ta",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 37,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.417,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கிழக்கில் சூரியனுக்கு மிக அருகிலுள்ள அருகில் உள்ள கோள் எட்டு.மீ.மத்திய கம்பெனி ஆற்றல்.",
+      "pretrained_generated_text": "(சூரிய குடும்பத்தில் சூரியன் குடும்பத்துக்கு அருகில் வந்து தங்குவான்).\nமுன்னாள் : காஞ்சிபுரம் : சென்னையில் உள்ள கோள்கள் தங்கு, ஆறுமன் : கடையல் மணிக்கு சூரியனும் அதே தங்குவதற்கு சூரி குடும்பமாக இருந்தனர்.\nதங்க வைக்குடியில் உள்ள ராஜ்யா ம"
+    },
+    {
+      "id": "sft_ta_qa_2",
+      "language": "ta",
+      "category": "question_answering",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.097,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_factual_answer",
+      "failure_modes": [
+        "factual_qa_hallucination"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_extractive_qa_without_parametric_knowledge",
+        "1_training_data_quality",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "காற்றில் உள்ள பசுமைத் தாவரங்களாகக் காற்றில் ஓர் வகைகளிலிருந்து எடுக்கப்படும். மேலும், காற்றை மட்டுமே ஒரு பசருமைக் கொண்டிருக்கும் ஒளிச்சேர்க்கையின் போது (இண்மையில் ஆற்று) + காற்று நீரின் மீது.\n\nஒளிச்சோர்க்கையின் சுவர்களால் ஆற்றல் ஒரு புற்று உரை அளவுக்குக் காரணம், அல்லது ஒரு ம",
+      "pretrained_generated_text": "(சோழி) (குழந்தை) - காற்றை (சொய்யின் மூலம் தாவரங்கள் (நல்லறை), பசுமைத் தாவரி (பெரும்பூதம்) : (மிகா) – காற்றில் ஒளிச்சேர்க்கையின் போது அற்புதி பசுப்புக் கீழும்.\nமிகாவரி\nஇடப்பாட"
+    },
+    {
+      "id": "sft_ta_arith_1",
+      "language": "ta",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 20,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.667,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "lexical_echo_or_question_repeat",
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "விடை: 57 உடன் 15 ஐக் கூட்டால் என்ன விடை கிடைக்கும்?",
+      "pretrained_generated_text": "(System)\nPlayers : 03-2 மணி நேரத்தில் என்ன விடை கிடைக்கும்?\nTopic : 1.03-8-7 (surface)\nThe BREGS program is an alloyant of your own program.\nA: (a)\nBRECN TOX, 2.1-8 (p)\nA Digital S"
+    },
+    {
+      "id": "sft_ta_arith_2",
+      "language": "ta",
+      "category": "basic_arithmetic",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 8,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_arithmetic",
+      "failure_modes": [
+        "premature_eos_fragment",
+        "arithmetic_computation_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "4_short_eos_response_format_overgeneralization",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கொட்டுப் புத்தகம்",
+      "pretrained_generated_text": "(ஏழு 1 ) ஒரு மில்லியன் பெண் புத்தகத்தின் விலை 7 ரூபாய் வரை குறைந்தது.\nசர்மாவின் நுண்ணுயிர் - கல்லூரி, மோடியாக்கள் போன்ற ஆற்றல் - கடையல் எப்போதும் உற்பத்தியை ஏற்படுத்துகிறது.\nநிலையில் அனைவரும், விலை எப்போது கொள்வது எனக் கூறப்பட்டுள்ளது.\n"
+    },
+    {
+      "id": "sft_ta_reas_1",
+      "language": "ta",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 79,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.235,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கதிர் கதிர் (தொல்காப்பியம்)\nகதிர்பா (மற்றம் அல்லது இடைநிலை – கதிர்கள், அம்பு - ஒருகோல்)\nபயணியான் போயும் – மண்டிகாலையில் உள்ள அனைத்துப் பழங்கள் \nசெவ்வொருவர்.",
+      "pretrained_generated_text": "(சோழி) (கதிர் சாம்பாக்கள். )\nசமயத்துக்கு அழகு, கதிர், கதறை, இளம் (நல்லது), மெய்யு, புத்தம், (ஆண்டிகா! ) போன்ற பல இடங்களில் உள்ள அனைத்துப் பழங்கள் பல இடங்களைச் செல்வது. அதனால் நன்கு குறைந்த கதிர்ச்சைகளைத் த"
+    },
+    {
+      "id": "sft_ta_reas_2",
+      "language": "ta",
+      "category": "simple_reasoning",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 96,
+      "stopped_on_eos": false,
+      "prompt_word_overlap_ratio": 0.3,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_reasoning",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "logical_reasoning_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "3_insufficient_reasoning_arithmetic_examples",
+        "2_training_data_composition",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கமலை விட வேகமாக ஓடுவான் என்பதாகும்.\nகாம்புக் பாலனை விட வேகம் ஓடி புள்ளி :\nதிறை அருண் பாலன் கமலை கூட வென்றவர்.\nசென்னையில் இருந்து :\n\nஇரண்டாம் சிங்கப்பூர், ராஜீவா மற்றும் ராமநாதன் கதை ஆகியவை இந்நூல் ஆலோசனைகளைக் கொண்ட ஒரு ம",
+      "pretrained_generated_text": "(சோழி) (இது 'குல்பெயர்ஸ்') - யார்?\nமுன்னு (நல்லம்) . (பயங்கை'). . குல்பெண்ணான் (அதிகாலத்தை ஒழுங்காகக் கொண்டிருக்கிறார்கள்.)\nநிலையில் எண் புத்தகமாக ஓடுவேன்.\nஉண்மை, தாம் ம"
+    },
+    {
+      "id": "sft_ta_multi_1",
+      "language": "ta",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 1,
+      "tokens_generated": 49,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.133,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "partially_on_topic_low_coherence",
+      "failure_modes": [
+        "partial_topical_keywords_low_coherence"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கழைநீர் சேகரிப்பு விவசாயிகள் மற்றும் எவ்வாறு இருத்தல் ஆகியவற்றைப் பயன்படுத்த வேண்டும். மேலும், புள்ளி (நீர்நிலையைக் குதிரை) நீளம் ஆகும்.",
+      "pretrained_generated_text": "(ஏழு) (இது = 0.02 மைநீர் சேகரிப்பு, ஒரு கிளாசல் மற்றும் [செருமானிய வறண்ட காலத்தில் ஒரே கிளக்ஸ் மற்றும் திண்டியூட்டம் போன்றவற்றில் உங்கள் வாழ்வைத்துக் கொண்டிருக்கிறது.\n\nமுன்னாள்\nநிலையில் எவ்வாறு எளிமையாகும். அது சீட்ரிக், அல்லது ஒரு ந"
+    },
+    {
+      "id": "sft_ta_multi_2",
+      "language": "ta",
+      "category": "multilingual_response",
+      "exact_answer_hit_raw": null,
+      "signal_hits": 0,
+      "tokens_generated": 53,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "off_topic_explanation",
+      "failure_modes": [
+        "off_topic_or_hallucinated_explanation"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கிழக்குக் கோளின் சுழல் (சுழல்க் தாமிரம்)\nதென்னும் உடல் காட்சிகளை உணர்த்து இழப்பு நன்மைகளைப் போலவே சென்று கொண்டிருக்கிறது.",
+      "pretrained_generated_text": "(சோழாமலை ) என்பது முக்கிய நன்மைகள் எவ்வித முப்பைக் குறிக்கும்.\nஎன்ன தமது சுருக்கி கதறை அற்று ?\nநிலைவாசம் : காய்ச்சிக் காதல் - ஆறு, காய்ப் - இலக்கியமீச்சர் மற்றும் சுத்தகர் ஆகியவற்றில் உள்ள ஓய்வு பற்றி ஆய்வுகள் வெளிப்படுத்தப்பட்டன."
+    },
+    {
+      "id": "sft_ta_conv_1",
+      "language": "ta",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": true,
+      "signal_hits": null,
+      "tokens_generated": 24,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.0,
+      "echoes_previous_assistant_turn": true,
+      "primary_verdict": "incidental_match_conversational_failure",
+      "failure_modes": [
+        "lexical_echo_or_question_repeat",
+        "coincidental_or_echoed_turn_match",
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_zero_multiturn_dialogues_in_te_ta",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "காவிரி மற்றும் வைகை ஆகியவை தமிழ்நாட்டில் பாயும் தாமதம் ஆகும்.",
+      "pretrained_generated_text": "(சோழி) (கே. சி. க. மு. கி. மா. கமீ.) : ஆறு மதுரை, இளம்பரம், கன்னியாகுமரி போன்றவற்றில் மிகுந்த ஆறுகளாகப் பழைய நிலைகளிலும் பாய்கிறது.\n\nஈழத்து\nநிலங்குப் பகுதியினைக் காணப்படும் ஆறுகள்\nநீளக் கடல் பகுதியில்"
+    },
+    {
+      "id": "sft_ta_conv_2",
+      "language": "ta",
+      "category": "conversational_continuation",
+      "exact_answer_hit_raw": false,
+      "signal_hits": null,
+      "tokens_generated": 42,
+      "stopped_on_eos": true,
+      "prompt_word_overlap_ratio": 0.267,
+      "echoes_previous_assistant_turn": false,
+      "primary_verdict": "incorrect_conversational_followup",
+      "failure_modes": [
+        "prompt_keyword_echo",
+        "conversational_resolution_failure"
+      ],
+      "likely_causes": [
+        "6_model_capacity_13.82M",
+        "2_zero_multiturn_dialogues_in_te_ta",
+        "5_8k_vocab_indic_token_fertility"
+      ],
+      "sft_generated_text": "கல்வி நிமிடங்கள் உள்ளன. இன்றைய தன் வாழ்கின்றன. ஒரு மணி நேரத்தில் எத்தனை நிமிடம் கொண்டு கலைநிலையை நீக்கவும் உதவுகின்றன.",
+      "pretrained_generated_text": "(சோழி) (குழந்தை) - கிறிஸ்தவம் அல்லது மத்தனை நிமிடங்கள் உள்ளன.\nநாங்கள், அப்படியானால் அரைக்கும் உண்டாகக் கொண்டிருக்கின்றன.\nஒரு மணியில் நேரத்தில் கிறித்திருக்கலாம் என்றால் அரை மணி நேரத்தில் பக்கமும், சிதைவு, ஒரு மணிக்கு வந்தாலும் வைக்கப்படும் எனவும், அடுத்த ஒரு மண"
+    }
+  ]
+}
