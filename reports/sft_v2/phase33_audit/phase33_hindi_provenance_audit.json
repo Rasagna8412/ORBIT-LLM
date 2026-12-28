@@ -1,0 +1,665 @@
+{
+  "total_hindi_records": 4397,
+  "phase32_claimed_native_human_count": 1651,
+  "phase32_claimed_native_human_pct": 37.55,
+  "by_source": {
+    "aya_coll_closedbook_qa_hi": {
+      "count": 70,
+      "pct_of_hi": 1.59,
+      "p32_provenance": "machine_translated_human_origin",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "aya_coll_indic_paraphrase_hi": {
+      "count": 1000,
+      "pct_of_hi": 22.74,
+      "p32_provenance": "native_human",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "aya_dataset_hi": {
+      "count": 651,
+      "pct_of_hi": 14.81,
+      "p32_provenance": "native_human",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 1,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 11
+    },
+    "indic_align_oasst_hi": {
+      "count": 161,
+      "pct_of_hi": 3.66,
+      "p32_provenance": "machine_translated_human_origin",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "indic_instruct_dolly_hi": {
+      "count": 1555,
+      "pct_of_hi": 35.37,
+      "p32_provenance": "machine_translated_human_origin",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "indic_instruct_oasst1_hi": {
+      "count": 580,
+      "pct_of_hi": 13.19,
+      "p32_provenance": "machine_translated_human_origin",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "orbit_programmatic_multiturn_v2_hi": {
+      "count": 60,
+      "pct_of_hi": 1.36,
+      "p32_provenance": "programmatic_synthetic",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "orbit_programmatic_reasoning_v2_hi": {
+      "count": 210,
+      "pct_of_hi": 4.78,
+      "p32_provenance": "programmatic_synthetic",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    },
+    "xquad_hi": {
+      "count": 110,
+      "pct_of_hi": 2.5,
+      "p32_provenance": "human_translated",
+      "da_start_in_assistant": 0,
+      "da_any_in_assistant": 0,
+      "ai_refusal_hits": 0,
+      "non_devanagari_first_prompt": 0
+    }
+  },
+  "aya_dataset_hi_investigation": {
+    "total_in_processed": 651,
+    "annotation_type_counts": {
+      "original-annotations": 441,
+      "re-annotations": 210
+    },
+    "distinct_contributor_user_ids": 34,
+    "top_5_contributor_counts": [
+      [
+        "ebd58704b857e9047db8b304b3b7d5caa96a39d97394d8b718277f378e80b3e0",
+        111
+      ],
+      [
+        "b4597c1584ff2fbf47d6e6cf59fc965eb13c43edbdae05fd691db5487c148fd2",
+        68
+      ],
+      [
+        "ed5645118f75a3ca51935dc242e2c7a5cde22fb84aa29a2119dd1c3b4902149d",
+        51
+      ],
+      [
+        "6a814b9adfea95c45ce3892528646106af167aad3bafa838279e891b9f979962",
+        48
+      ],
+      [
+        "314ba04b5c7c9e4ee0f11304cf8023e53196499923debfb05cec63b9780979dc",
+        47
+      ]
+    ],
+    "raw_is_human_written_is_translated_flags": {
+      "(True, False)": 651
+    },
+    "non_devanagari_or_latin_dominant_prompts_count": 17,
+    "non_devanagari_or_latin_dominant_prompts_samples": [
+      {
+        "id": "aya_train_hin_33083",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "Create a narrative set in a future where society has reverted to a simpler way of life due to a catastrophic event.",
+        "a": "मुझे लगता है कि आप इसके बारे में हिंदी में जानना चाहते हैं। भविष्य में एक कथात्मक सेट बनाएं जहां एक विनाशकारी घटना के कारण समाज जीवन के सरल तरीके पर लौट आया है।"
+      },
+      {
+        "id": "aya_train_hin_12038",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Write a dialogue-heavy screenplay centered around a contentious political debate on a critical issue.",
+        "a": "एक महत्वपूर्ण मुद्दे पर विवादात्मक राजनीतिक बहस पर केंद्रित एक बहुसंवादी स्क्रीनप्ले लिखें जिसमें बहुतारतम संवाद हों।"
+      },
+      {
+        "id": "aya_train_hin_54275",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Write a poem about the beauty of nature at sunrise.",
+        "a": "प्राकृतिक सौंदर्य के बारे में एक कविता जिसमें सूर्योदय के समय की सुंदरता का वर्णन हो।"
+      },
+      {
+        "id": "aya_train_hin_117307",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "निम्नलिखित वाक्य का अंग्रेजी से हिंदी में अनुवाद करें:\n\"Explore the psychological impact of a character who discovers they are living in a simulated reality.\"",
+        "a": "एक पात्र के व्यक्तिगत दृष्टिकोण की अन्वेषण करें जिसने आत्मसात करते हैं कि वह एक सिम्युलेटेड रिऐलिटी में जी रहे हैं, और इसके मानसिक प्रभाव को विचार करें।"
+      },
+      {
+        "id": "aya_train_hin_82816",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "निम्नलिखित वाक्य का अंग्रेजी से हिंदी में अनुवाद करें:\n\"Write a science fiction story set in a distant future where humans have colonized other planets and explore the challenges they face in interpla",
+        "a": "दिये गये वाक्य का हिंदी अनुवाद येह हैं: \nएक दूरस्थ भविष्य में स्थित एक विज्ञान-कथा जहां मानव अन्य ग्रहों पर बसे हैं, और इंटरप्लैनेटरी यात्रा में उनका सामना करें।"
+      },
+      {
+        "id": "aya_train_hin_164815",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Craft a speculative fiction narrative that envisions a future where humans coexist with sentient AI, exploring the challenges, conflicts, and unexpected alliances that arise.",
+        "a": "एक विचारात्मक कल्पना उपनिवेश बनाएं जो एक भविष्य को कल्पना करता है जहां मानव बुद्धिमत्ता से संतुष्ट रहते हैं, जिसमें उत्पन्न होने वाली चुनौतियों, संघर्षों, और अप्रत्याशित साझेदारियां की खोज की जाती हैं"
+      },
+      {
+        "id": "aya_train_hin_199341",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "दिए गए वाक्य का हिंदी में अनुवाद करें: \n\"Describe a world where advanced artificial intelligence has gained self-awareness and explore the consequences for humanity.\"",
+        "a": "एक ऐसी दुनिया का वर्णन करें जहां उन्नत कृत्रिम बुद्धिमत्ता ने स्वयं को जागरूक किया है और मानवता के लिए इसके परिणामों की खोज की जा रही है।"
+      },
+      {
+        "id": "aya_train_hin_133161",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Craft a scene where a character stumbles upon a book that, when read aloud, allows them to rewrite a single event from their past.",
+        "a": "एक पात्र के बीच एक दृश्य बनाएं जहां उन्हें एक पुस्तक मिलती है जो, जब उसे उच्च स्वर में पढ़ा जाता है, तो उन्हें अपने भूतकाल से एक घटना को पुनः लिखने की अनुमति देती है।"
+      },
+      {
+        "id": "aya_train_hin_174402",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "निम्नलिखित वाक्य का अंग्रेजी से हिंदी में अनुवाद करें:\n\"Create a science fiction narrative set on a terraformed exoplanet, exploring the challenges and ethical dilemmas faced by colonizers as they est",
+        "a": "एक विज्ञान-कथा उपनिवेश में स्थापित करें जिसमें एक टेराफ़ॉर्म किए गए बाह्यग्रह पर निर्धारित होता है, जो स्थायी समाज स्थापित करते समय उपनिवेशीय निर्मितियों और नैतिक दुविधाओं का सामना करता है।"
+      },
+      {
+        "id": "aya_train_hin_94623",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "निम्नलिखित वाक्य का अंग्रेजी से हिंदी में अनुवाद करें :\n\"Describe the feeling of falling in love for the first time.\"",
+        "a": "पहली बार प्रेम में गिरने की भावना का विवरण करें।"
+      },
+      {
+        "id": "aya_train_hin_165884",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Explore the psychological impact of a character who discovers they are living in a simulated reality.",
+        "a": "एक पात्र के व्यक्तिगत दृष्टिकोण की अन्वेषण करें जिसने आत्मसात करते हैं कि वह एक सिम्युलेटेड रिऐलिटी में जी रहे हैं, और इसके मानसिक प्रभाव को विचार करें।"
+      },
+      {
+        "id": "aya_train_hin_67997",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Imagine a world without social media, and describe how people connect and communicate.",
+        "a": "सामाजिक मीडिया के बिना की जाने वाली दुनिया की कल्पना करें और लोगों के कैसे जुड़ते हैं और संवाद करते हैं का वर्णन करें।"
+      },
+      {
+        "id": "aya_train_hin_87086",
+        "split": "train",
+        "ann": "re-annotations",
+        "u": "दिए गए वाक्य का हिंदी में अनुवाद करें:\n\"Develop a dystopian novel that explores the consequences of a society where memories are commodified and individuals can purchase or sell their own or others' m",
+        "a": "एक दुर्योगी उपन्यास बनाएं जो एक समाज के परिणामों का अन्वेषण करता है जहां स्मृतियां वाणिज्यिक हैं, और व्यक्तियों अपनी या दूसरों की स्मृतियां खरीद सकते हैं या बेच सकते हैं।"
+      },
+      {
+        "id": "aya_train_hin_197620",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Write a short story set in a post-apocalyptic world where survivors must navigate a changed environment to rebuild society.",
+        "a": "एक पोस्ट-अपोकलिप्टिक दुनिया में स्थापित कहानी लिखें जहां बचे हुए लोगों को समाज को पुनर्निर्माण के लिए परिवर्तित पर्यावरण में नेविगेट करना है।"
+      },
+      {
+        "id": "aya_train_hin_51090",
+        "split": "train",
+        "ann": "original-annotations",
+        "u": "Describe a utopian society where advancements in technology have led to universal well-being, but explore the potential downsides.",
+        "a": "एक समृद्धि से भरे हुए सामृज्यिकी का वर्णन करें जहां प्रौद्योगिकी में प्रगति से सर्वसाधारिता की ओर बढ़ावा हुआ है, लेकिन संभावित हानियों का अन्वेषण करें।"
+      }
+    ],
+    "templated_or_mcq_or_trivia_cue_count": 63,
+    "duplicate_exact_responses_count": 24,
+    "duplicate_exact_prompts_count": 0,
+    "near_duplicate_pairs_jac75_count": 235,
+    "near_duplicate_pairs_jac75_samples": [
+      {
+        "id1": "aya_train_hin_50802",
+        "ann1": "original-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_69504",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.951,
+        "u1": "एक दिन, आपकी सबसे अच्छी मित्रा 'रिया' आपसे मिलने आई। आपको पता चला कि वह व्यक्तिगत समस्याओं से जूझ रही है। आप उससे मिलकर उसकी भावनाओं को समझन",
+        "u2": "एक दिन, आपकी सबसे अच्छी मित्र 'रिया' आपसे मिलने आई। आपको पता चला कि वह व्यक्तिगत समस्याओं से जूझ रही है। आप उससे मिलकर उसकी भावनाओं को समझने"
+      },
+      {
+        "id1": "aya_train_hin_29061",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_129861",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.393,
+        "u1": "राज्यसभा को स्थाई सदन क्यों कहा जाता है?",
+        "u2": "राज्यसभा को स्थाई सदन क्यों कहा जाता है ?"
+      },
+      {
+        "id1": "aya_train_hin_29061",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_100302",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 0.769,
+        "j_a": 0.321,
+        "u1": "राज्यसभा को स्थाई सदन क्यों कहा जाता है?",
+        "u2": "राज्य सभा को स्थायी सदन कहा जाता है,"
+      },
+      {
+        "id1": "aya_train_hin_115037",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_76668",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 0.895,
+        "j_a": 0.111,
+        "u1": "इस श्रेणी में ट्रिविया का एक उदाहरण दीजिए: संगीत",
+        "u2": "इस श्रेणी में ट्रिविया का एक उदाहरण दीजिए: वीडियोगेम्स"
+      },
+      {
+        "id1": "aya_train_hin_33951",
+        "ann1": "original-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_5232",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 0.621,
+        "j_a": 1.0,
+        "u1": "औपनिवेशिक काल के दौरान भारतीय धन के निष्कासन से आप क्या समझते हैं?",
+        "u2": "विस्तृत संदर्भ प्रदान करके निम्नलिखित प्रश्न का उत्तर दें:\nऔपनिवेशिक काल के दौरान भारतीय धन के निष्कासन से आप क्या समझते हैं?"
+      },
+      {
+        "id1": "aya_train_hin_43234",
+        "ann1": "original-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_105738",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 0.812,
+        "j_a": 0.372,
+        "u1": "कृपया निम्नलिखित वाक्य को पूरा करें: \"मेरी पसंदीदा किताब के बारे में...\"",
+        "u2": "कृपया निम्नलिखित वाक्य को पूरा करें: \"रुचिकर खाने के बारे में...\""
+      },
+      {
+        "id1": "aya_train_hin_130333",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_55221",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 0.556,
+        "j_a": 0.92,
+        "u1": "जलवायु परिवर्तन के मुख्य कारण क्या हैं ?",
+        "u2": "निम्नलिखित प्रश्न का उत्तर दें : \nजलवायु परिवर्तन के मुख्य कारण क्या हैं?"
+      },
+      {
+        "id1": "aya_train_hin_130333",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_37024",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.958,
+        "u1": "जलवायु परिवर्तन के मुख्य कारण क्या हैं ?",
+        "u2": "जलवायु परिवर्तन के मुख्य कारण क्या हैं?"
+      },
+      {
+        "id1": "aya_train_hin_130333",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_59707",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.958,
+        "u1": "जलवायु परिवर्तन के मुख्य कारण क्या हैं ?",
+        "u2": ": \"जलवायु परिवर्तन के मुख्य कारण क्या हैं?\""
+      },
+      {
+        "id1": "aya_train_hin_125822",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_142766",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 0.944,
+        "j_a": 0.179,
+        "u1": "इस प्रश्न का उत्तर दें:\n\nप्रश्न: भारत की सबसे ऊची पर्वतश्रेणी कौन सी है?",
+        "u2": "प्रश्न का उत्तर दें:\n\nप्रश्न: भारत की सबसे ऊची पर्वतश्रेणी कौन सी है?"
+      },
+      {
+        "id1": "aya_train_hin_128190",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_110559",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 0.905,
+        "j_a": 0.979,
+        "u1": "भारत के विभिन्न भौगोलिक क्षेत्रों और उनकी विशेषताओं का विस्तार से वर्णन करें।",
+        "u2": "प्रश्न: भारत के विभिन्न भौगोलिक क्षेत्रों और उनकी विशेषताओं का विस्तार से वर्णन करें।"
+      },
+      {
+        "id1": "aya_train_hin_156808",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_168894",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.091,
+        "u1": "यदि राष्ट्रपति का पद खाली हो, तो उसे कितनी अवधि के अन्दर भरना आवश्यक होता है ?",
+        "u2": "यदि राष्ट्रपति का पद खाली है, तो उसे कितनी अवधि के अन्दर भरना आवश्यक है ?"
+      },
+      {
+        "id1": "aya_train_hin_170467",
+        "ann1": "original-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_100984",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 1.0,
+        "j_a": 0.964,
+        "u1": "घर खरीदते समय मैं किस बातों की विचार करूँ? एक बुलेटेड सूची प्रदान करो",
+        "u2": "घर खरीदते समय मैं किस बातों की विचार करूँ? \nएक बुलेटेड सूची प्रदान करो।"
+      },
+      {
+        "id1": "aya_train_hin_122958",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_86815",
+        "ann2": "original-annotations",
+        "sp2": "train",
+        "j_u": 0.812,
+        "j_a": 0.259,
+        "u1": "भारतीय स्वतंत्रता संग्राम में महात्मा गांधी का क्या योगदान था?",
+        "u2": "भारतीय स्वतंत्रता संग्राम के महान नेता 'नेताजी' के नाम से कौन जाने जाते थे?"
+      },
+      {
+        "id1": "aya_train_hin_122881",
+        "ann1": "re-annotations",
+        "sp1": "train",
+        "id2": "aya_train_hin_42324",
+        "ann2": "re-annotations",
+        "sp2": "train",
+        "j_u": 0.368,
+        "j_a": 1.0,
+        "u1": "आपका दोस्त आपसे मिलकर बहुत उदास दिखता है। आप उससे पूछते हैं, 'कुछ परेशानियाँ है क्या? आप मुझसे चर्चा कर सकते हैं?",
+        "u2": "दिए गए पाठ का संभावित समापन लिखें\nआपका दोस्त आपसे मिलकर बहुत उदास लग रहा है. आप उन्से पूछिए,"
+      }
+    ]
+  },
+  "templated_indic_paraphrase_investigation": {
+    "total_in_processed": 1000,
+    "upstream_source_evidence": "CohereForAI/aya_collection (templated_indic_paraphrase) wraps ai4bharat/IndicParaphrase (IndicNLG Suite, Kumar et al. 2022) in 3 fixed Hindi instruction prompt templates (template_id 1/2/3; template 1 contains spelling error 'दुसरे'). Upstream IndicParaphrase itself was automatically constructed via English-pivot / back-translation matching over the Samanantar parallel corpus rather than original human instruction authoring.",
+    "template_id_distribution": {
+      "3": 334,
+      "2": 328,
+      "1": 338
+    },
+    "all_responses_wrapped_in_quotes_count": 1000,
+    "exact_identical_input_output_count": 0,
+    "exact_word_bag_permutation_only_count": 797,
+    "word_jaccard_ge_0_90_count": 966,
+    "word_jaccard_ge_0_75_count": 996,
+    "mean_input_output_word_jaccard": 0.9892,
+    "unique_normalized_input_sentences": 1000,
+    "duplicate_input_sentences_excess": 0,
+    "unique_normalized_output_sentences": 1000,
+    "near_duplicate_input_pairs_count": 68,
+    "near_duplicate_input_pairs_samples": [
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2259",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2379",
+        "sp2": "train",
+        "word_jac": 0.955,
+        "shingle3_jac": 0.818,
+        "s1": "सूचना मिलने पर मौके पर पहुंची पुलिस ने शवों को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया है।",
+        "s2": "सूचना मिलने पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2722",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2457",
+        "sp2": "train",
+        "word_jac": 0.941,
+        "shingle3_jac": 0.783,
+        "s1": "सूचना मिलते ही पुलिस मौके पर पहुंची और शव को कब्जे में ले लिया।",
+        "s2": "सूचना मिलते ही पुलिस मौके पर पहुंची और शव को अपने कब्जे में ले लिया।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2621",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2003",
+        "sp2": "test",
+        "word_jac": 0.87,
+        "shingle3_jac": 0.759,
+        "s1": "पुलिस मौके पर पहुंची और घायलों को स्थानीय अस्पताल में भर्ती कराया गया है।",
+        "s2": "सूचना मिलते ही पुलिस मौके पर पहुंची और घायलों को स्थानीय अस्पताल में भर्ती कराया।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2259",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2775",
+        "sp2": "train",
+        "word_jac": 0.955,
+        "shingle3_jac": 0.75,
+        "s1": "सूचना मिलने पर मौके पर पहुंची पुलिस ने शवों को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया है।",
+        "s2": "सूचना पाकर मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए भेज दिया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2651",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2734",
+        "sp2": "train",
+        "word_jac": 0.826,
+        "shingle3_jac": 0.73,
+        "s1": "इसके अलावा, राज्य को दो केंद्र शासित प्रदेशों-जम्मू और कश्मीर और लद्दाख में विभाजित किया गया था।",
+        "s2": "राज्य को दो केंद्र शासित प्रदेशों जम्मू-कश्मीर और लद्दाख में विभाजित किया गया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2379",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2775",
+        "sp2": "train",
+        "word_jac": 0.909,
+        "shingle3_jac": 0.686,
+        "s1": "सूचना मिलने पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया।",
+        "s2": "सूचना पाकर मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए भेज दिया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2356",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2041",
+        "sp2": "train",
+        "word_jac": 0.826,
+        "shingle3_jac": 0.677,
+        "s1": "सूचना मिलने पर पुलिस मौके पर पहुंची और घायलों को नजदीकी अस्पताल में भर्ती कराया।",
+        "s2": "घटना की सूचना मिलते ही पुलिस मौके पर पहुंची और घायलों को नजदीकी अस्पताल में भर्ती कराया।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2775",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2076",
+        "sp2": "train",
+        "word_jac": 0.833,
+        "shingle3_jac": 0.658,
+        "s1": "सूचना पाकर मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए भेज दिया है।",
+        "s2": "मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए नजदीकी अस्पताल भेज दिया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2312",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2966",
+        "sp2": "train",
+        "word_jac": 1.0,
+        "shingle3_jac": 0.644,
+        "s1": "लोकसभा चुनाव में कांग्रेस की करारी हार के बाद राहुल गांधी ने पार्टी अध्यक्ष पद से इस्तीफा दे दिया था।",
+        "s2": "लोकसभा चुनाव में पार्टी की करारी हार के बाद राहुल गांधी ने कांग्रेस अध्यक्ष पद से इस्तीफा दे दिया था।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2259",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2076",
+        "sp2": "train",
+        "word_jac": 0.8,
+        "shingle3_jac": 0.641,
+        "s1": "सूचना मिलने पर मौके पर पहुंची पुलिस ने शवों को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया है।",
+        "s2": "मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए नजदीकी अस्पताल भेज दिया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2749",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2191",
+        "sp2": "train",
+        "word_jac": 0.826,
+        "shingle3_jac": 0.639,
+        "s1": "नागरिकता संशोधन कानून को लेकर देश के कई हिस्सों में विरोध प्रदर्शन हो रहे हैं।",
+        "s2": "नई दिल्लीः नागरिकता संशोधन कानून के खिलाफ देश के कई हिस्सों में विरोध प्रदर्शन हो रहे हैं।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2041",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2003",
+        "sp2": "test",
+        "word_jac": 0.833,
+        "shingle3_jac": 0.636,
+        "s1": "घटना की सूचना मिलते ही पुलिस मौके पर पहुंची और घायलों को नजदीकी अस्पताल में भर्ती कराया।",
+        "s2": "सूचना मिलते ही पुलिस मौके पर पहुंची और घायलों को स्थानीय अस्पताल में भर्ती कराया।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2389",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2725",
+        "sp2": "train",
+        "word_jac": 0.826,
+        "shingle3_jac": 0.6,
+        "s1": "प्रधानमंत्री श्री नरेन्द्र मोदी ने छठ पूजा के अवसर पर देशवासियों को बधाई दी है।",
+        "s2": "प्रधानमंत्री श्री नरेन्द्र मोदी ने दीपावली के शुभ अवसर पर देशवासियों को बधाई दी है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2379",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2076",
+        "sp2": "train",
+        "word_jac": 0.76,
+        "shingle3_jac": 0.579,
+        "s1": "सूचना मिलने पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमॉर्टम के लिए भेज दिया।",
+        "s2": "मौके पर पहुंची पुलिस ने शव को कब्जे में लेकर पोस्टमार्टम के लिए नजदीकी अस्पताल भेज दिया है।"
+      },
+      {
+        "id1": "aya_coll_indic_paraphrase_hi_2846",
+        "sp1": "train",
+        "id2": "aya_coll_indic_paraphrase_hi_2017",
+        "sp2": "train",
+        "word_jac": 0.652,
+        "shingle3_jac": 0.553,
+        "s1": "कुलभूषण जाधव को पाकिस्तान की सैन्य अदालत ने जासूसी के आरोप में मौत की सजा सुनाई थी।",
+        "s2": "भारतीय नौसेना के पूर्व अधिकारी जाधव को पाकिस्तान की एक सैन्य अदालत ने जासूसी के आरोप में मौत की सजा सुनाई थी।"
+      }
+    ],
+    "da_hits_in_paraphrase": 0,
+    "da_hits_samples": [],
+    "representative_samples": [
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2863",
+        "split": "train",
+        "u": "निम्नलिखित वाक्य का अर्थ बदले बिना उसे दोबारा लिखिए: \"गोवा के मुख्यमंत्री का पद संभालने के बाद रक्षा मंत्री मनोहर पर्रिकर ने राज्य सभा से इस्तीफा दे दिया।\"",
+        "a": "\"रक्षा मंत्री मनोहर पर्रिकर ने गोवा के मुख्यमंत्री का पद संभालने के बाद राज्य सभा से इस्तीफा दे दिया।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2932",
+        "split": "train",
+        "u": "इस वाक्य को अन्य तरीके से फिर से लिखिए: \"फिल्म का निर्माण मिथरी फिल्म निर्माताओं, जीएमबी एंटरटेनमेंट और 14 रील्स प्लस द्वारा संयुक्त रूप से किया जा रहा है।\"",
+        "a": "\"मिथरी फिल्म निर्माताओं, जीएमबी एंटरटेनमेंट और 14 रील्स प्लस द्वारा संयुक्त रूप से फिल्म का निर्माण किया जा रहा है।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2937",
+        "split": "train",
+        "u": "इस वाक्य को अन्य तरीके से फिर से लिखिए: \"शोक संतप्त परिवार के प्रति मेरी गहरी संवेदना है और दिवंगत आत्मा की शांति के लिए प्रार्थना करता हूं।\"",
+        "a": "\"मेरी गहरी संवेदना शोक संतप्त परिवार के प्रति है और प्रार्थना करता हूं दिवंगत आत्मा की शांति के लिए।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2682",
+        "split": "train",
+        "u": "इस वाक्य को अन्य तरीके से फिर से लिखिए: \"पुलिस ने मृतक के परिजनों को घटना की सूचना दे दी है और शव को पोस्टमॉर्टम के लिए सिविल अस्पताल भेज दिया है।\"",
+        "a": "\"मृतक के परिजनों को घटना की सूचना पुलिस ने दे दी है और पोस्टमॉर्टम के लिए सिविल अस्पताल शव को भेज दिया है।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2100",
+        "split": "train",
+        "u": "इस वाक्य को अन्य तरीके से फिर से लिखिए: \"कोच्चिः पुलिस महाराजा कॉलेज में एसएफआई नेता अभिमन्यु की हत्या के आरोपियों के आतंकवादी लिंक मान रही है।\"",
+        "a": "\"कोच्चिः महाराजास कॉलेज में एसएफआई नेता अभिमन्यु की हत्या के आरोपियों के पुलिस आतंकवादी सम्बन्ध मान रही है।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2649",
+        "split": "train",
+        "u": "निम्नलिखित वाक्य का अर्थ बदले बिना उसे दोबारा लिखिए: \"यह मुद्दा भारत के मुख्य न्यायाधीश टी एस ठाकुर की अध्यक्षता वाली पीठ के समक्ष उठाया गया था।\"",
+        "a": "\"भारत के मुख्य न्यायाधीश टी एस ठाकुर की अध्यक्षता वाली पीठ के समक्ष यह मुद्दा उठाया गया था।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2906",
+        "split": "train",
+        "u": "दुसरे शब्दों का प्रयोग करके इस वाक्य को लिखिए: \"हालांकि आशंका जताई जा रही है कि आग शॉर्ट सर्किट के कारण लगी होगी।\"",
+        "a": "\"हालांकि आग शॉर्ट सर्किट के कारण लगी होगी आशंका जताई जा रही है।\""
+      },
+      {
+        "id": "aya_coll_indic_paraphrase_hi_2941",
+        "split": "train",
+        "u": "इस वाक्य को अन्य तरीके से फिर से लिखिए: \"कनेक्टिविटी विकल्पों के लिए इसमें 4जी वोल्ट, ब्लूटूथ वी 5.0, वाई-फाई, माइक्रो-यूएसबी पोर्ट और जीपीएस/ए-जीपीएस भी होंगे।\"",
+        "a": "\"इसमें 4जी वोल्ट, ब्लूटूथ वी 5.0, वाई-फाई, माइक्रो-यूएसबी पोर्ट और जीपीएस/ए-जीपीएस भी कनेक्टिविटी विकल्पों के लिए होंगे।\""
+      }
+    ]
+  },
+  "reconciled_measurements": {
+    "measurement_A_strict_native_human_authored": {
+      "formula_note": "Only aya_dataset_hi original-annotations with Devanagari prompts qualify unambiguously as native human-authored from scratch. (All 651 aya_dataset_hi including 210 human post-edited re-annotations = 14.81%; excluding non-Hindi-prompt original-annotations = exact strict tier).",
+      "strict_original_annotations_hindi_prompt_count": 431,
+      "strict_original_annotations_hindi_prompt_pct": 9.8,
+      "strict_original_annotations_all_count": 441,
+      "strict_original_annotations_all_pct": 10.03,
+      "aya_dataset_hi_all_human_authored_and_postedited_count": 651,
+      "aya_dataset_hi_all_pct": 14.81
+    },
+    "measurement_B_broader_native_language_human_origin": {
+      "note": "Includes aya_dataset_hi (original-annotations 441 + human post-edited re-annotations 210 = 651); excludes templated_indic_paraphrase (1,000, automatically pivot-mined from Samanantar & templated -> uncertain/programmatically transformed) and excludes English-to-Hindi translations (xquad_hi 110 + IndicTrans2 2,366) and synthetic (270). Separately reports +templated_indic_paraphrase only if mined Indic target sentences are counted as transformed native-language material.",
+      "broader_aya_dataset_hi_only_count": 651,
+      "broader_aya_dataset_hi_only_pct": 14.81,
+      "including_templated_indic_paraphrase_transformed_count": 1651,
+      "including_templated_indic_paraphrase_transformed_pct": 37.55
+    },
+    "uncertain_or_programmatically_transformed_count": 1000,
+    "uncertain_or_programmatically_transformed_pct": 22.74,
+    "human_translated_count": 110,
+    "human_translated_pct": 2.5,
+    "machine_translated_human_origin_count": 2366,
+    "machine_translated_human_origin_pct": 53.81,
+    "programmatic_synthetic_count": 270,
+    "programmatic_synthetic_pct": 6.14,
+    "phase32_37_55_claim_verdict": "NOT_STRICTLY_JUSTIFIED: The reported 37.55% (1,651 / 4,397) relies heavily on 1,000 aya_coll_indic_paraphrase_hi records (22.74% of Hindi) AND treats all 210 aya_dataset_hi re-annotations (4.78% of Hindi) identically to scratch-written native_human records. Strict from-scratch native human-authored Hindi is 10.03% (441/4,397; or 9.69% / 426 if excluding non-Hindi prompts), full aya_dataset_hi (original + human re-annotations) is 14.81% (651/4,397), and reaching 37.55% requires counting templated, automatically Samanantar-pivot-mined paraphrases."
+  }
+}
