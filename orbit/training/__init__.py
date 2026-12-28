@@ -19,6 +19,17 @@ from orbit.training.loss import (
 from orbit.training.metrics import TrainingMetricsTracker
 from orbit.training.optimizer import configure_adamw
 from orbit.training.scheduler import build_lr_scheduler
+from orbit.training.sft_dataset import (
+    COMPACT_ROLE_FORMAT,
+    SFTChatFormat,
+    SFTDataset,
+    collate_sft_batch,
+    create_sft_dataloader,
+    encode_sft_turns,
+    evaluate_sft_by_language,
+    group_aware_sft_split,
+    normalize_sft_turns,
+)
 from orbit.training.trainer import ORBITTrainer, TrainingConfig, TrainingSummary
 
 __all__ = [
@@ -41,6 +52,15 @@ __all__ = [
     "load_checkpoint",
     "save_checkpoint",
     "shift_tokens_for_causal_lm",
+    "COMPACT_ROLE_FORMAT",
+    "SFTChatFormat",
+    "SFTDataset",
+    "collate_sft_batch",
+    "create_sft_dataloader",
+    "encode_sft_turns",
+    "evaluate_sft_by_language",
+    "group_aware_sft_split",
+    "normalize_sft_turns",
     "train_val_split_tokens",
     "verify_checkpoint_integrity",
 ]

@@ -1,0 +1,126 @@
+{
+  "phase": "phase28_processed_sft_corpus",
+  "seed": 42,
+  "format": "B_compact_role (<|bos|>U: {user}\\nA: {assistant}<|eos|>)",
+  "max_input_length": 256,
+  "total_records": 24000,
+  "total_assistant_supervised_tokens": 1601637,
+  "elapsed_seconds": 32.0,
+  "split_counts_by_language": {
+    "en": {
+      "train": 5400,
+      "val": 300,
+      "test": 300,
+      "total": 6000
+    },
+    "hi": {
+      "train": 5400,
+      "val": 300,
+      "test": 300,
+      "total": 6000
+    },
+    "te": {
+      "train": 5400,
+      "val": 300,
+      "test": 300,
+      "total": 6000
+    },
+    "ta": {
+      "train": 5400,
+      "val": 300,
+      "test": 300,
+      "total": 6000
+    }
+  },
+  "splits": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\train.jsonl",
+      "records": 21600,
+      "bytes": 28328983,
+      "sha256": "deda7fbfebdd599fafa67d2b1d34914fa452188ae7c4aa54000f189bcea42c01"
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\val.jsonl",
+      "records": 1200,
+      "bytes": 1571281,
+      "sha256": "6a3699764e87a484de61bb12847932d8d288857418f71f80e005048a177e0e71"
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v1\\processed\\test.jsonl",
+      "records": 1200,
+      "bytes": 1602361,
+      "sha256": "ecbe0f1941ca41707f4cb5b4621ee04d57ce9a8a9808b1aa806d50e7afa24735"
+    }
+  },
+  "language_balance": {
+    "en": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "multi_turn_samples": 217,
+      "assistant_supervised_tokens": 443571,
+      "assistant_token_pct": 27.69,
+      "mean_assistant_tokens": 73.93,
+      "mean_input_tokens": 134.34,
+      "sources": {
+        "oasst1_en": 1383,
+        "aya_dataset_en": 2694,
+        "databricks_dolly_15k_en": 1096,
+        "tydiqa_en": 500,
+        "xquad_en": 327
+      }
+    },
+    "hi": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "multi_turn_samples": 207,
+      "assistant_supervised_tokens": 503833,
+      "assistant_token_pct": 31.46,
+      "mean_assistant_tokens": 83.97,
+      "mean_input_tokens": 141.5,
+      "sources": {
+        "aya_dataset_hi": 754,
+        "indic_instruct_dolly_hi": 3591,
+        "indic_instruct_oasst1_hi": 1487,
+        "xquad_hi": 168
+      }
+    },
+    "te": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "multi_turn_samples": 0,
+      "assistant_supervised_tokens": 336712,
+      "assistant_token_pct": 21.02,
+      "mean_assistant_tokens": 56.12,
+      "mean_input_tokens": 140.96,
+      "sources": {
+        "tydiqa_te": 1716,
+        "aya_dataset_te": 4284
+      }
+    },
+    "ta": {
+      "samples": 6000,
+      "sample_pct": 25.0,
+      "multi_turn_samples": 0,
+      "assistant_supervised_tokens": 317521,
+      "assistant_token_pct": 19.82,
+      "mean_assistant_tokens": 52.92,
+      "mean_input_tokens": 95.57,
+      "sources": {
+        "aya_dataset_ta": 5400,
+        "thirukkural_instruct_ta": 600
+      }
+    }
+  },
+  "leakage_audit": {
+    "train_val_exact_overlap": 0,
+    "train_test_exact_overlap": 0,
+    "val_test_exact_overlap": 0,
+    "train_val_group_overlap": 0,
+    "train_test_group_overlap": 0,
+    "val_test_group_overlap": 0,
+    "train_val_near_dup_fingerprint_overlap": 0,
+    "eval_benchmark_24_27_hits": 0,
+    "pretraining_corpus_docs_scanned": 68385,
+    "pretraining_exact_full_doc_matches": 0
+  }
+}
