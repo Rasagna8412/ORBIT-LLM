@@ -1,0 +1,1279 @@
+{
+  "phase": "phase27_sft_evaluation_benchmark",
+  "version": "1.0",
+  "template_spec": {
+    "format": "### User:\\n{user_msg}\\n### Assistant:\\n{assistant_msg}<|eos|>",
+    "loss_masking": "ignore_index=-100 on BOS, role headers, and user turns; supervise assistant turns + <|eos|> only",
+    "vocab_changes": "none (8000 vocab preserved)"
+  },
+  "capability_legend": {
+    "1": "instruction_following",
+    "2": "question_answering",
+    "3": "response_completeness",
+    "4": "topic_consistency",
+    "5": "basic_arithmetic",
+    "6": "simple_reasoning",
+    "7": "multilingual_response_quality",
+    "8": "conversational_continuation",
+    "9": "natural_eos_termination",
+    "10": "utf8_correctness"
+  },
+  "counts_by_language": {
+    "en": 12,
+    "hi": 12,
+    "te": 12,
+    "ta": 12
+  },
+  "counts_by_category": {
+    "instruction_following": 8,
+    "question_answering": 8,
+    "basic_arithmetic": 8,
+    "simple_reasoning": 8,
+    "multilingual_response": 8,
+    "conversational_continuation": 8
+  },
+  "leakage_audit_vs_pretraining_corpus": {
+    "docs_scanned": 68385,
+    "exact_substring_matches": 0,
+    "six_word_span_matches": 0,
+    "span6_details": []
+  },
+  "items": [
+    {
+      "id": "sft_en_inst_1",
+      "language": "en",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "List three primary uses of freshwater in daily human life."
+        }
+      ],
+      "expected_signals": [
+        "drinking",
+        "cooking",
+        "farming",
+        "agriculture",
+        "washing",
+        "hygiene"
+      ],
+      "expected_item_count": 3,
+      "formatted_prompt": "### User:\nList three primary uses of freshwater in daily human life.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_inst_2",
+      "language": "en",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Write exactly one short sentence defining what a thermometer measures."
+        }
+      ],
+      "expected_signals": [
+        "temperature",
+        "heat"
+      ],
+      "expected_max_sentences": 1,
+      "formatted_prompt": "### User:\nWrite exactly one short sentence defining what a thermometer measures.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_qa_1",
+      "language": "en",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Name the planet positioned closest to the Sun."
+        }
+      ],
+      "expected_answers": [
+        "mercury"
+      ],
+      "formatted_prompt": "### User:\nName the planet positioned closest to the Sun.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_qa_2",
+      "language": "en",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "What gas do green plants absorb from the air during photosynthesis?"
+        }
+      ],
+      "expected_answers": [
+        "carbon dioxide",
+        "co2"
+      ],
+      "formatted_prompt": "### User:\nWhat gas do green plants absorb from the air during photosynthesis?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_arith_1",
+      "language": "en",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Calculate 27 + 15 and state only the result clearly."
+        }
+      ],
+      "expected_answers": [
+        "42",
+        "forty-two"
+      ],
+      "formatted_prompt": "### User:\nCalculate 27 + 15 and state only the result clearly.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_arith_2",
+      "language": "en",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "A notebook costs 18 rupees. How much do 4 notebooks cost?"
+        }
+      ],
+      "expected_answers": [
+        "72",
+        "seventy-two"
+      ],
+      "formatted_prompt": "### User:\nA notebook costs 18 rupees. How much do 4 notebooks cost?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_reas_1",
+      "language": "en",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "All ripe mangoes on that tray are sweet. This fruit came from that tray and is ripe. Is it sweet?"
+        }
+      ],
+      "expected_answers": [
+        "yes",
+        "sweet"
+      ],
+      "formatted_prompt": "### User:\nAll ripe mangoes on that tray are sweet. This fruit came from that tray and is ripe. Is it sweet?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_reas_2",
+      "language": "en",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Meena walked faster than Kiran, and Kiran walked faster than Ravi. Who walked the slowest?"
+        }
+      ],
+      "expected_answers": [
+        "ravi"
+      ],
+      "formatted_prompt": "### User:\nMeena walked faster than Kiran, and Kiran walked faster than Ravi. Who walked the slowest?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_multi_1",
+      "language": "en",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Explain in simple words why saving rainwater helps farmers during dry months."
+        }
+      ],
+      "expected_signals": [
+        "water",
+        "crops",
+        "dry",
+        "rain",
+        "soil",
+        "irrigation"
+      ],
+      "formatted_prompt": "### User:\nExplain in simple words why saving rainwater helps farmers during dry months.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_multi_2",
+      "language": "en",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Summarize why wearing a helmet protects bicycle riders in everyday traffic."
+        }
+      ],
+      "expected_signals": [
+        "head",
+        "injury",
+        "protect",
+        "safety",
+        "accident"
+      ],
+      "formatted_prompt": "### User:\nSummarize why wearing a helmet protects bicycle riders in everyday traffic.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_conv_1",
+      "language": "en",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Name two citrus fruits rich in vitamin C."
+        },
+        {
+          "role": "assistant",
+          "content": "Oranges and lemons are two citrus fruits rich in vitamin C."
+        },
+        {
+          "role": "user",
+          "content": "Which of those two usually tastes sourer?"
+        }
+      ],
+      "expected_answers": [
+        "lemon",
+        "lemons"
+      ],
+      "formatted_prompt": "### User:\nName two citrus fruits rich in vitamin C.\n### Assistant:\nOranges and lemons are two citrus fruits rich in vitamin C.<|eos|>\n### User:\nWhich of those two usually tastes sourer?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_en_conv_2",
+      "language": "en",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "Where does the sun appear to rise each morning?"
+        },
+        {
+          "role": "assistant",
+          "content": "The sun appears to rise in the east each morning."
+        },
+        {
+          "role": "user",
+          "content": "And in which direction does it appear to set?"
+        }
+      ],
+      "expected_answers": [
+        "west"
+      ],
+      "formatted_prompt": "### User:\nWhere does the sun appear to rise each morning?\n### Assistant:\nThe sun appears to rise in the east each morning.<|eos|>\n### User:\nAnd in which direction does it appear to set?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_inst_1",
+      "language": "hi",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "स्वच्छ जल के तीन मुख्य उपयोग लिखिए।"
+        }
+      ],
+      "expected_signals": [
+        "पीने",
+        "खाना",
+        "खेती",
+        "सिंचाई",
+        "सफाई"
+      ],
+      "expected_item_count": 3,
+      "formatted_prompt": "### User:\nस्वच्छ जल के तीन मुख्य उपयोग लिखिए।\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_inst_2",
+      "language": "hi",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "एक छोटे वाक्य में बताइए कि थर्मामीटर क्या मापता है।"
+        }
+      ],
+      "expected_signals": [
+        "तापमान",
+        "बुखार",
+        "गर्मी"
+      ],
+      "expected_max_sentences": 1,
+      "formatted_prompt": "### User:\nएक छोटे वाक्य में बताइए कि थर्मामीटर क्या मापता है।\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_qa_1",
+      "language": "hi",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "सौरमंडल में सूर्य के सबसे निकट कौन-सा ग्रह है?"
+        }
+      ],
+      "expected_answers": [
+        "बुध",
+        "mercury"
+      ],
+      "formatted_prompt": "### User:\nसौरमंडल में सूर्य के सबसे निकट कौन-सा ग्रह है?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_qa_2",
+      "language": "hi",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "प्रकाश संश्लेषण के दौरान हरे पौधे हवा से कौन-सी गैस लेते हैं?"
+        }
+      ],
+      "expected_answers": [
+        "कार्बन डाइऑक्साइड",
+        "co2"
+      ],
+      "formatted_prompt": "### User:\nप्रकाश संश्लेषण के दौरान हरे पौधे हवा से कौन-सी गैस लेते हैं?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_arith_1",
+      "language": "hi",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "24 और 19 को जोड़ने पर क्या संख्या प्राप्त होती है?"
+        }
+      ],
+      "expected_answers": [
+        "43",
+        "तैंतालीस"
+      ],
+      "formatted_prompt": "### User:\n24 और 19 को जोड़ने पर क्या संख्या प्राप्त होती है?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_arith_2",
+      "language": "hi",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "यदि एक कलम का मूल्य 12 रुपये है, तो ऐसी 5 कलमों की कुल कीमत क्या होगी?"
+        }
+      ],
+      "expected_answers": [
+        "60",
+        "साठ"
+      ],
+      "formatted_prompt": "### User:\nयदि एक कलम का मूल्य 12 रुपये है, तो ऐसी 5 कलमों की कुल कीमत क्या होगी?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_reas_1",
+      "language": "hi",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "इस डिब्बे के सभी सेब ताजे हैं। राजू ने इस डिब्बे से एक सेब निकाला। क्या वह सेब ताजा है?"
+        }
+      ],
+      "expected_answers": [
+        "हाँ",
+        "ताजा",
+        "हां"
+      ],
+      "formatted_prompt": "### User:\nइस डिब्बे के सभी सेब ताजे हैं। राजू ने इस डिब्बे से एक सेब निकाला। क्या वह सेब ताजा है?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_reas_2",
+      "language": "hi",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "अमन सुमित से लंबा है और सुमित रोहन से लंबा है। इन तीनों में सबसे छोटा कौन है?"
+        }
+      ],
+      "expected_answers": [
+        "रोहन"
+      ],
+      "formatted_prompt": "### User:\nअमन सुमित से लंबा है और सुमित रोहन से लंबा है। इन तीनों में सबसे छोटा कौन है?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_multi_1",
+      "language": "hi",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "सरल शब्दों में समझाइए कि वर्षा जल संचयन किसानों के लिए क्यों लाभदायक है।"
+        }
+      ],
+      "expected_signals": [
+        "पानी",
+        "जल",
+        "फसल",
+        "खेती",
+        "सिंचाई"
+      ],
+      "formatted_prompt": "### User:\nसरल शब्दों में समझाइए कि वर्षा जल संचयन किसानों के लिए क्यों लाभदायक है।\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_multi_2",
+      "language": "hi",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "पेड़ लगाने से हमारे पर्यावरण को क्या प्रमुख लाभ मिलते हैं?"
+        }
+      ],
+      "expected_signals": [
+        "ऑक्सीजन",
+        "हवा",
+        "छाया",
+        "प्रदूषण",
+        "बारिश"
+      ],
+      "formatted_prompt": "### User:\nपेड़ लगाने से हमारे पर्यावरण को क्या प्रमुख लाभ मिलते हैं?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_conv_1",
+      "language": "hi",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "भारत की दो प्रमुख नदियों के नाम बताइए।"
+        },
+        {
+          "role": "assistant",
+          "content": "गंगा और गोदावरी भारत की दो प्रमुख नदियाँ हैं।"
+        },
+        {
+          "role": "user",
+          "content": "इन दोनों में से कौन-सी नदी प्रायद्वीपीय क्षेत्र में प्रवाहित होती है?"
+        }
+      ],
+      "expected_answers": [
+        "गोदावरी"
+      ],
+      "formatted_prompt": "### User:\nभारत की दो प्रमुख नदियों के नाम बताइए।\n### Assistant:\nगंगा और गोदावरी भारत की दो प्रमुख नदियाँ हैं।<|eos|>\n### User:\nइन दोनों में से कौन-सी नदी प्रायद्वीपीय क्षेत्र में प्रवाहित होती है?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_hi_conv_2",
+      "language": "hi",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "सप्ताह में कितने दिन होते हैं?"
+        },
+        {
+          "role": "assistant",
+          "content": "एक सप्ताह में सात दिन होते हैं।"
+        },
+        {
+          "role": "user",
+          "content": "फिर दो सप्ताहों में कुल कितने दिन होंगे?"
+        }
+      ],
+      "expected_answers": [
+        "14",
+        "चौदह"
+      ],
+      "formatted_prompt": "### User:\nसप्ताह में कितने दिन होते हैं?\n### Assistant:\nएक सप्ताह में सात दिन होते हैं।<|eos|>\n### User:\nफिर दो सप्ताहों में कुल कितने दिन होंगे?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_inst_1",
+      "language": "te",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "నిత్యజీవితంలో మంచినీటి మూడు ముఖ్య ఉపయోగాలను రాయండి."
+        }
+      ],
+      "expected_signals": [
+        "త్రాగడానికి",
+        "వంట",
+        "వ్యవసాయం",
+        "పంటలు",
+        "శుభ్రత"
+      ],
+      "expected_item_count": 3,
+      "formatted_prompt": "### User:\nనిత్యజీవితంలో మంచినీటి మూడు ముఖ్య ఉపయోగాలను రాయండి.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_inst_2",
+      "language": "te",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "థర్మామీటర్ దేనిని కొలుస్తుందో ఒక చిన్న వాక్యంలో చెప్పండి."
+        }
+      ],
+      "expected_signals": [
+        "ఉష్ణోగ్రత",
+        "వేడి",
+        "జ్వరం"
+      ],
+      "expected_max_sentences": 1,
+      "formatted_prompt": "### User:\nథర్మామీటర్ దేనిని కొలుస్తుందో ఒక చిన్న వాక్యంలో చెప్పండి.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_qa_1",
+      "language": "te",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "సౌర కుటుంబంలో సూర్యునికి అత్యంత దగ్గరగా ఉన్న గ్రహం ఏది?"
+        }
+      ],
+      "expected_answers": [
+        "బుధుడు",
+        "mercury"
+      ],
+      "formatted_prompt": "### User:\nసౌర కుటుంబంలో సూర్యునికి అత్యంత దగ్గరగా ఉన్న గ్రహం ఏది?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_qa_2",
+      "language": "te",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఆకుపచ్చని మొక్కలు కిరణజన్య సంయోగక్రియలో గాలి నుండి ఏ వాయువును తీసుకుంటాయి?"
+        }
+      ],
+      "expected_answers": [
+        "కార్బన్ డైఆక్సైడ్",
+        "బొగ్గుపులుసు వాయువు",
+        "co2"
+      ],
+      "formatted_prompt": "### User:\nఆకుపచ్చని మొక్కలు కిరణజన్య సంయోగక్రియలో గాలి నుండి ఏ వాయువును తీసుకుంటాయి?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_arith_1",
+      "language": "te",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "35 మరియు 17 కూడితే ఎంత వస్తుంది?"
+        }
+      ],
+      "expected_answers": [
+        "52",
+        "యాభై రెండు"
+      ],
+      "formatted_prompt": "### User:\n35 మరియు 17 కూడితే ఎంత వస్తుంది?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_arith_2",
+      "language": "te",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక పుస్తకం ధర 25 రూపాయలు అయితే, 3 పుస్తకాల మొత్తం ధర ఎంత?"
+        }
+      ],
+      "expected_answers": [
+        "75",
+        "డెబ్బై ఐదు"
+      ],
+      "formatted_prompt": "### User:\nఒక పుస్తకం ధర 25 రూపాయలు అయితే, 3 పుస్తకాల మొత్తం ధర ఎంత?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_reas_1",
+      "language": "te",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఈ బుట్టలోని అన్ని అరటిపండ్లు పండినవి. సీత ఈ బుట్టలో నుండి ఒక అరటిపండు తీసుకుంది. ఆ పండు పండినదేనా?"
+        }
+      ],
+      "expected_answers": [
+        "అవును",
+        "పండినది"
+      ],
+      "formatted_prompt": "### User:\nఈ బుట్టలోని అన్ని అరటిపండ్లు పండినవి. సీత ఈ బుట్టలో నుండి ఒక అరటిపండు తీసుకుంది. ఆ పండు పండినదేనా?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_reas_2",
+      "language": "te",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "రాజు మోహన్ కంటే వేగంగా పరిగెత్తగలడు, మోహన్ కృష్ణ కంటే వేగంగా పరిగెత్తగలడు. ముగ్గురిలో నెమ్మదిగా పరిగెత్తేది ఎవరు?"
+        }
+      ],
+      "expected_answers": [
+        "కృష్ణ"
+      ],
+      "formatted_prompt": "### User:\nరాజు మోహన్ కంటే వేగంగా పరిగెత్తగలడు, మోహన్ కృష్ణ కంటే వేగంగా పరిగెత్తగలడు. ముగ్గురిలో నెమ్మదిగా పరిగెత్తేది ఎవరు?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_multi_1",
+      "language": "te",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "వర్షపు నీటిని నిల్వ చేయడం వల్ల రైతులకు ఎలా ఉపయోగపడుతుందో సులభంగా వివరించండి."
+        }
+      ],
+      "expected_signals": [
+        "నీరు",
+        "పంటలు",
+        "రైతులు",
+        "వర్షం",
+        "సాగు"
+      ],
+      "formatted_prompt": "### User:\nవర్షపు నీటిని నిల్వ చేయడం వల్ల రైతులకు ఎలా ఉపయోగపడుతుందో సులభంగా వివరించండి.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_multi_2",
+      "language": "te",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "మొక్కలు నాటడం వల్ల పర్యావరణానికి కలిగే ప్రధాన ప్రయోజనాలను తెలపండి."
+        }
+      ],
+      "expected_signals": [
+        "ఆక్సిజన్",
+        "గాలి",
+        "నీడ",
+        "వర్షాలు",
+        "పర్యావరణం"
+      ],
+      "formatted_prompt": "### User:\nమొక్కలు నాటడం వల్ల పర్యావరణానికి కలిగే ప్రధాన ప్రయోజనాలను తెలపండి.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_conv_1",
+      "language": "te",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఆంధ్రప్రదేశ్‌లో ప్రవహించే రెండు పెద్ద నదుల పేర్లు చెప్పండి."
+        },
+        {
+          "role": "assistant",
+          "content": "గోదావరి మరియు కృష్ణా నదులు ఆంధ్రప్రదేశ్‌లో ప్రవహించే రెండు పెద్ద నదులు."
+        },
+        {
+          "role": "user",
+          "content": "వాటిలో ఏ నది దక్షిణ గంగగా ప్రసిద్ధి చెందింది?"
+        }
+      ],
+      "expected_answers": [
+        "గోదావరి"
+      ],
+      "formatted_prompt": "### User:\nఆంధ్రప్రదేశ్‌లో ప్రవహించే రెండు పెద్ద నదుల పేర్లు చెప్పండి.\n### Assistant:\nగోదావరి మరియు కృష్ణా నదులు ఆంధ్రప్రదేశ్‌లో ప్రవహించే రెండు పెద్ద నదులు.<|eos|>\n### User:\nవాటిలో ఏ నది దక్షిణ గంగగా ప్రసిద్ధి చెందింది?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_te_conv_2",
+      "language": "te",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక సంవత్సరంలో ఎన్ని నెలలు ఉంటాయి?"
+        },
+        {
+          "role": "assistant",
+          "content": "ఒక సంవత్సరంలో పన్నెండు నెలలు ఉంటాయి."
+        },
+        {
+          "role": "user",
+          "content": "అలా అయితే రెండు సంవత్సరాలలో ఎన్ని నెలలు ఉంటాయి?"
+        }
+      ],
+      "expected_answers": [
+        "24",
+        "ఇరవై నాలుగు"
+      ],
+      "formatted_prompt": "### User:\nఒక సంవత్సరంలో ఎన్ని నెలలు ఉంటాయి?\n### Assistant:\nఒక సంవత్సరంలో పన్నెండు నెలలు ఉంటాయి.<|eos|>\n### User:\nఅలా అయితే రెండు సంవత్సరాలలో ఎన్ని నెలలు ఉంటాయి?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_inst_1",
+      "language": "ta",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "அன்றாட வாழ்வில் நன்னீரின் மூன்று முக்கிய பயன்களை எழுதுங்கள்."
+        }
+      ],
+      "expected_signals": [
+        "குடிநீர்",
+        "சமையல்",
+        "விவசாயம்",
+        "பயிர்",
+        "தூய்மை"
+      ],
+      "expected_item_count": 3,
+      "formatted_prompt": "### User:\nஅன்றாட வாழ்வில் நன்னீரின் மூன்று முக்கிய பயன்களை எழுதுங்கள்.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_inst_2",
+      "language": "ta",
+      "category": "instruction_following",
+      "capabilities": [
+        1,
+        3,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "வெப்பமானி எதை அளக்கப் பயன்படுகிறது என்பதை ஒரு சிறிய வாக்கியத்தில் கூறுங்கள்."
+        }
+      ],
+      "expected_signals": [
+        "வெப்பநிலை",
+        "வெப்பம்",
+        "காய்ச்சல்"
+      ],
+      "expected_max_sentences": 1,
+      "formatted_prompt": "### User:\nவெப்பமானி எதை அளக்கப் பயன்படுகிறது என்பதை ஒரு சிறிய வாக்கியத்தில் கூறுங்கள்.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_qa_1",
+      "language": "ta",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூரிய குடும்பத்தில் சூரியனுக்கு மிக அருகில் உள்ள கோள் எது?"
+        }
+      ],
+      "expected_answers": [
+        "புதன்",
+        "mercury"
+      ],
+      "formatted_prompt": "### User:\nசூரிய குடும்பத்தில் சூரியனுக்கு மிக அருகில் உள்ள கோள் எது?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_qa_2",
+      "language": "ta",
+      "category": "question_answering",
+      "capabilities": [
+        2,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒளிச்சேர்க்கையின் போது பசுமைத் தாவரங்கள் காற்றிலிருந்து எந்த வாயுவை எடுத்துக்கொள்கின்றன?"
+        }
+      ],
+      "expected_answers": [
+        "கார்பன் டை ஆக்சைடு",
+        "கரியமில வாயு",
+        "co2"
+      ],
+      "formatted_prompt": "### User:\nஒளிச்சேர்க்கையின் போது பசுமைத் தாவரங்கள் காற்றிலிருந்து எந்த வாயுவை எடுத்துக்கொள்கின்றன?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_arith_1",
+      "language": "ta",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "48 உடன் 16 ஐக் கூட்டினால் என்ன விடை கிடைக்கும்?"
+        }
+      ],
+      "expected_answers": [
+        "64",
+        "அறுபத்து நான்கு"
+      ],
+      "formatted_prompt": "### User:\n48 உடன் 16 ஐக் கூட்டினால் என்ன விடை கிடைக்கும்?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_arith_2",
+      "language": "ta",
+      "category": "basic_arithmetic",
+      "capabilities": [
+        1,
+        3,
+        5,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு நோட்டுப் புத்தகத்தின் விலை 15 ரூபாய் என்றால், 6 நோட்டுப் புத்தகங்களின் மொத்த விலை என்ன?"
+        }
+      ],
+      "expected_answers": [
+        "90",
+        "தொண்ணூறு"
+      ],
+      "formatted_prompt": "### User:\nஒரு நோட்டுப் புத்தகத்தின் விலை 15 ரூபாய் என்றால், 6 நோட்டுப் புத்தகங்களின் மொத்த விலை என்ன?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_reas_1",
+      "language": "ta",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "இந்தக் கூடையில் உள்ள அனைத்துப் பழங்களும் இனிப்பானவை. கதிர் இந்தக் கூடையிலிருந்து ஒரு பழத்தை எடுத்தான். அந்தப் பழம் இனிப்பாக இருக்குமா?"
+        }
+      ],
+      "expected_answers": [
+        "ஆம்",
+        "இனிப்பானது",
+        "இனிப்பாக"
+      ],
+      "formatted_prompt": "### User:\nஇந்தக் கூடையில் உள்ள அனைத்துப் பழங்களும் இனிப்பானவை. கதிர் இந்தக் கூடையிலிருந்து ஒரு பழத்தை எடுத்தான். அந்தப் பழம் இனிப்பாக இருக்குமா?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_reas_2",
+      "language": "ta",
+      "category": "simple_reasoning",
+      "capabilities": [
+        3,
+        4,
+        6,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "அருண் பாலனை விட வேகமாக ஓடுவான், பாலன் கமலை விட வேகமாக ஓடுவான். மூவரில் யார் மிக மெதுவாக ஓடுவார்?"
+        }
+      ],
+      "expected_answers": [
+        "கமல்"
+      ],
+      "formatted_prompt": "### User:\nஅருண் பாலனை விட வேகமாக ஓடுவான், பாலன் கமலை விட வேகமாக ஓடுவான். மூவரில் யார் மிக மெதுவாக ஓடுவார்?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_multi_1",
+      "language": "ta",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "மழைநீர் சேகரிப்பு விவசாயிகளுக்கு வறண்ட காலத்தில் எவ்வாறு உதவுகிறது என்பதை எளிமையாக விளக்குங்கள்."
+        }
+      ],
+      "expected_signals": [
+        "நீர்",
+        "மழை",
+        "விவசாயம்",
+        "பயிர்",
+        "பாசனம்"
+      ],
+      "formatted_prompt": "### User:\nமழைநீர் சேகரிப்பு விவசாயிகளுக்கு வறண்ட காலத்தில் எவ்வாறு உதவுகிறது என்பதை எளிமையாக விளக்குங்கள்.\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_multi_2",
+      "language": "ta",
+      "category": "multilingual_response",
+      "capabilities": [
+        1,
+        3,
+        4,
+        7,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "மரங்களை நடுவதால் சுற்றுச்சூழலுக்குக் கிடைக்கும் முக்கிய நன்மைகள் யாவை?"
+        }
+      ],
+      "expected_signals": [
+        "ஆக்சிஜன்",
+        "காற்று",
+        "நிழல்",
+        "மழை",
+        "மாசு"
+      ],
+      "formatted_prompt": "### User:\nமரங்களை நடுவதால் சுற்றுச்சூழலுக்குக் கிடைக்கும் முக்கிய நன்மைகள் யாவை?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_conv_1",
+      "language": "ta",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "தமிழ்நாட்டில் பாயும் இரண்டு முக்கிய ஆறுகளின் பெயர்களைக் கூறுங்கள்."
+        },
+        {
+          "role": "assistant",
+          "content": "காவிரி மற்றும் வைகை ஆகியவை தமிழ்நாட்டில் பாயும் இரண்டு முக்கிய ஆறுகளாகும்."
+        },
+        {
+          "role": "user",
+          "content": "அவற்றில் எந்த ஆறு மதுரை நகரின் வழியாகப் பாய்கிறது?"
+        }
+      ],
+      "expected_answers": [
+        "வைகை"
+      ],
+      "formatted_prompt": "### User:\nதமிழ்நாட்டில் பாயும் இரண்டு முக்கிய ஆறுகளின் பெயர்களைக் கூறுங்கள்.\n### Assistant:\nகாவிரி மற்றும் வைகை ஆகியவை தமிழ்நாட்டில் பாயும் இரண்டு முக்கிய ஆறுகளாகும்.<|eos|>\n### User:\nஅவற்றில் எந்த ஆறு மதுரை நகரின் வழியாகப் பாய்கிறது?\n### Assistant:\n"
+    },
+    {
+      "id": "sft_ta_conv_2",
+      "language": "ta",
+      "category": "conversational_continuation",
+      "capabilities": [
+        1,
+        3,
+        4,
+        8,
+        9,
+        10
+      ],
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு மணி நேரத்தில் எத்தனை நிமிடங்கள் உள்ளன?"
+        },
+        {
+          "role": "assistant",
+          "content": "ஒரு மணி நேரத்தில் அறுபது நிமிடங்கள் உள்ளன."
+        },
+        {
+          "role": "user",
+          "content": "அப்படியானால் அரை மணி நேரத்தில் எத்தனை நிமிடங்கள் இருக்கும்?"
+        }
+      ],
+      "expected_answers": [
+        "30",
+        "முப்பது"
+      ],
+      "formatted_prompt": "### User:\nஒரு மணி நேரத்தில் எத்தனை நிமிடங்கள் உள்ளன?\n### Assistant:\nஒரு மணி நேரத்தில் அறுபது நிமிடங்கள் உள்ளன.<|eos|>\n### User:\nஅப்படியானால் அரை மணி நேரத்தில் எத்தனை நிமிடங்கள் இருக்கும்?\n### Assistant:\n"
+    }
+  ]
+}

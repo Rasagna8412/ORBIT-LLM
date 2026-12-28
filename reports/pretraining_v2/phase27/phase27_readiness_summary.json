@@ -1,0 +1,81 @@
+{
+  "phase": "phase27_sft_readiness_audit_and_training_design",
+  "audit_verdict": {
+    "model_architecture_ready": true,
+    "architecture_changes_required": false,
+    "tokenizer_changes_required": false,
+    "existing_datasets_suitable_for_sft": false,
+    "sft_code_components_required": [
+      "SFTDataset with ignore_index=-100 prompt/header loss masking",
+      "Unpacked length-validated (<=256 input tokens) batch collation",
+      "Dedicated scripts/sft.py launcher with --init-from-weights and --training-stage instruction_tuning",
+      "Optional UTF-8 byte-boundary safety in generation/decoding"
+    ],
+    "hardware_feasible_on_rtx3050_6gb": true
+  },
+  "model_verified": {
+    "parameter_count": 13817856,
+    "vocab_size": 8000,
+    "context_length": 256,
+    "special_tokens": {
+      "pad_token_id": 0,
+      "bos_token_id": 1,
+      "eos_token_id": 2,
+      "unk_token_id": 3
+    },
+    "valid_utf8_tokens": 7799,
+    "partial_utf8_tokens": 197,
+    "starting_checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "starting_checkpoint_step": 22314,
+    "starting_checkpoint_val_loss": 3.4516955450511677
+  },
+  "sft_format_spec": {
+    "single_turn_template": "<|bos|>### User:\\n{user_message}\\n### Assistant:\\n{assistant_response}<|eos|>",
+    "multi_turn_template": "<|bos|>### User:\\n{u1}\\n### Assistant:\\n{a1}<|eos|>\\n### User:\\n{u2}\\n### Assistant:\\n{a2}<|eos|>",
+    "header_overhead_tokens_single_turn": 18,
+    "max_payload_tokens_single_turn": 238,
+    "loss_mask_rule": "ignore_index=-100 on BOS, ### User:\\n, user turns, \\n### Assistant:\\n, and <|pad|>; compute loss strictly on assistant response tokens + <|eos|>",
+    "recommended_language_mix_target": {
+      "en": 0.25,
+      "hi": 0.25,
+      "te": 0.25,
+      "ta": 0.25
+    }
+  },
+  "hardware_recommendation": {
+    "device": "cuda",
+    "amp_dtype": "bfloat16",
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "max_seq_len": 256,
+    "measured_vram_peak_mb_at_bs8_t256": 862.97,
+    "checkpoint_size_bytes": 165948549,
+    "recommended_lr": 3e-05,
+    "recommended_min_lr": 3e-06,
+    "scheduler": "cosine",
+    "warmup_fraction": 0.08,
+    "epochs": 3,
+    "early_stopping_patience": 2,
+    "output_dir": "C:\\orbit_runs\\sft_v1"
+  },
+  "benchmark_and_v0_2_baseline": {
+    "benchmark_path": "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\sft_eval_benchmark.json",
+    "benchmark_sha256": "9fc5638925163b31e743db3db929b1c87baa5be82caa63bd95dacb013f3de262",
+    "benchmark_prompts": 48,
+    "corpus_docs_scanned_for_leakage": 68385,
+    "exact_leakage_hits": 0,
+    "six_word_span_hits": 0,
+    "baseline_path": "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\phase27_v0_2_baseline_eval.json",
+    "baseline_eos_termination_pct": 8.33,
+    "baseline_exact_answer_accuracy_pct": 6.25,
+    "baseline_target_script_pct": {
+      "overall": 41.82,
+      "en": 100.0,
+      "hi": 13.42,
+      "te": 16.07,
+      "ta": 37.79
+    },
+    "baseline_utf8_replacement_chars": 0
+  }
+}
