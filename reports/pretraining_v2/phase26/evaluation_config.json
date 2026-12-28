@@ -1,0 +1,598 @@
+{
+  "phase": "phase26_multilingual_evaluation",
+  "checkpoints": {
+    "v0_1": {
+      "path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+      "expected_step": 11157
+    },
+    "v0_2": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "expected_step": 22314
+    }
+  },
+  "tokenizer_dir": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+  "model_config_path": "c:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+  "device": "cuda",
+  "prompt_sources": [
+    "40 Phase 24/25 balanced prompts (*_1, *_2)",
+    "40 newly authored Phase 26 unseen prompts (*_3, *_4)"
+  ],
+  "prompt_counts_by_language": {
+    "en": 20,
+    "hi": 20,
+    "te": 20,
+    "ta": 20
+  },
+  "prompt_counts_by_category": {
+    "general_knowledge": 16,
+    "simple_explanation": 16,
+    "short_description": 16,
+    "basic_reasoning": 16,
+    "passage_continuation": 16
+  },
+  "leakage_audit": {
+    "corpus_files_scanned": [
+      "data\\training\\train_00000.jsonl",
+      "data\\training\\train_00001.jsonl",
+      "data\\training\\train_00002.jsonl",
+      "data\\training\\train_00003.jsonl",
+      "data\\validation\\val_00000.jsonl"
+    ],
+    "total_documents_scanned": 68385,
+    "exact_substring_matches": 0,
+    "six_word_span_matches": 0,
+    "matches_detail": {
+      "exact": [],
+      "span6": []
+    }
+  },
+  "configs": [
+    {
+      "config_id": "A_balanced_baseline",
+      "label": "Balanced (rep_pen=1.0, ngram=0)",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "B_rep_pen_1.15",
+      "label": "Balanced + rep_pen=1.15",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "C_rep_pen_1.20",
+      "label": "Balanced + rep_pen=1.20",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.2,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "D_no_repeat_ngram_3",
+      "label": "Balanced + ngram=3",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 3,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    },
+    {
+      "config_id": "E_rep_1.15_ngram_3",
+      "label": "Balanced + rep_pen=1.15 + ngram=3",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 3,
+      "penalize_prompt_tokens": false,
+      "seed": 42,
+      "max_tokens": 96
+    }
+  ],
+  "prompts": [
+    {
+      "id": "en_gk_1",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "The solar system consists of the Sun and the planets that orbit around"
+    },
+    {
+      "id": "en_gk_2",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "Water freezes at zero degrees Celsius and boils at one hundred degrees under"
+    },
+    {
+      "id": "en_exp_1",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "Photosynthesis is the biological process by which green plants convert sunlight into"
+    },
+    {
+      "id": "en_exp_2",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "Electricity flows smoothly through a closed circuit when a voltage source pushes"
+    },
+    {
+      "id": "en_desc_1",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "Early morning mist drifted slowly across the quiet mountain valley while tall pine trees"
+    },
+    {
+      "id": "en_desc_2",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "A coastal harbor at sunset is filled with fishing boats returning safely toward"
+    },
+    {
+      "id": "en_reas_1",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "If a train departs at nine in the morning and travels for three hours without stopping, it arrives"
+    },
+    {
+      "id": "en_reas_2",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "When dark storm clouds gather rapidly and cool winds begin blowing from the west, people usually expect"
+    },
+    {
+      "id": "en_cont_1",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "Engineers spent several months inspecting the old stone bridge before deciding that the central arch"
+    },
+    {
+      "id": "en_cont_2",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "After discovering an unfamiliar brass key hidden inside the wooden drawer, Meera carefully"
+    },
+    {
+      "id": "hi_gk_1",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "सौरमंडल में सूर्य केंद्र में स्थित है और सभी ग्रह उसकी परिक्रमा"
+    },
+    {
+      "id": "hi_gk_2",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "पृथ्वी का लगभग तीन-चौथाई भाग जल से ढका हुआ है और महासागरों का पानी"
+    },
+    {
+      "id": "hi_exp_1",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "प्रकाश संश्लेषण वह प्रक्रिया है जिसके द्वारा हरे पौधे सूर्य के प्रकाश की सहायता से अपना भोजन"
+    },
+    {
+      "id": "hi_exp_2",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "जब किसी तार में विद्युत धारा प्रवाहित होती है, तो उसके चारों ओर एक चुंबकीय क्षेत्र"
+    },
+    {
+      "id": "hi_desc_1",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "सुबह की हल्की धूप में पहाड़ों के बीच बसा छोटा सा गाँव बहुत शांत और सुंदर दिखाई"
+    },
+    {
+      "id": "hi_desc_2",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "बरसात के मौसम में नदी का किनारा हरियाली से भर जाता है और ठंडी हवा चलने"
+    },
+    {
+      "id": "hi_reas_1",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "यदि किसी टोकरी में दस सेब हैं और उनमें से चार सेब निकाल लिए जाएँ, तो टोकरी में"
+    },
+    {
+      "id": "hi_reas_2",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "जब आसमान में घने काले बादल छा जाते हैं और तेज हवा चलने लगती है, तब किसान समझ जाते हैं कि"
+    },
+    {
+      "id": "hi_cont_1",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "पुरानी लाइब्रेरी की सबसे ऊपरी अलमारी में रखी धूल भरी किताब को खोलते ही आरव ने देखा कि"
+    },
+    {
+      "id": "hi_cont_2",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "रेलवे स्टेशन पर शाम की गाड़ी आने में अभी समय था, इसलिए सभी यात्री शांत बैठकर"
+    },
+    {
+      "id": "te_gk_1",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "సౌర కుటుంబంలో సూర్యుడు మధ్యలో ఉంటాడు మరియు గ్రహాలన్నీ సూర్యుని చుట్టూ క్రమంగా"
+    },
+    {
+      "id": "te_gk_2",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "మానవ శరీరం ఆరోగ్యంగా ఉండాలంటే శుభ్రమైన నీరు, సమతుల్య ఆహారం మరియు తగినంత"
+    },
+    {
+      "id": "te_exp_1",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "కిరణజన్య సంయోగక్రియ ద్వారా ఆకుపచ్చని మొక్కలు సూర్యరశ్మిని ఉపయోగించుకుని తమకు కావలసిన ఆహారాన్ని"
+    },
+    {
+      "id": "te_exp_2",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "నీటిని వేడి చేసినప్పుడు అది క్రమంగా ఆవిరిగా మారి పైకి లేస్తుంది మరియు చల్లబడినప్పుడు తిరిగి"
+    },
+    {
+      "id": "te_desc_1",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "ఉదయాన్నే పచ్చని కొండల మధ్య నుండి వచ్చే చల్లని గాలి, పక్షుల కిలకిలరావాలు గ్రామానికి ఎంతో"
+    },
+    {
+      "id": "te_desc_2",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "సాయంత్రం వేళ సముద్ర తీరంలో అస్తమిస్తున్న సూర్యుని ఎర్రటి కిరణాలు నీటిపై పడి"
+    },
+    {
+      "id": "te_reas_1",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "ఒక బుట్టలో ఎనిమిది మామిడి పండ్లు ఉండి, వాటిలో మూడు పండ్లను స్నేహితులకు ఇస్తే మిగిలిన"
+    },
+    {
+      "id": "te_reas_2",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "వేసవి కాలంలో ఎండ తీవ్రంగా ఉండి ఉష్ణోగ్రత బాగా పెరిగినప్పుడు ప్రజలు నీడ ఉన్న ప్రదేశాలను మరియు"
+    },
+    {
+      "id": "te_cont_1",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "పురాతన దేవాలయ ప్రాంగణంలో ఉన్న రాతి శాసనాన్ని పరిశోధకులు జాగ్రత్తగా పరిశీలించిన తరువాత"
+    },
+    {
+      "id": "te_cont_2",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "వర్షం తగ్గుముఖం పట్టడంతో బడి నుండి ఇంటికి బయలుదేరిన పిల్లలు ఆనందంగా"
+    },
+    {
+      "id": "ta_gk_1",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "சூரிய குடும்பத்தின் மையத்தில் சூரியன் உள்ளது மற்றும் கோள்கள் அனைத்தும் அதனைச் சுற்றி"
+    },
+    {
+      "id": "ta_gk_2",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "மனித உடல் ஆரோக்கியமாக செயல்படுவதற்கு சுத்தமான குடிநீர், சத்தான உணவு மற்றும் போதிய"
+    },
+    {
+      "id": "ta_exp_1",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "ஒளிச்சேர்க்கை என்பது பசுமைத் தாவரங்கள் சூரிய ஒளியின் உதவியால் தங்களுக்குத் தேவையான உணவைத்"
+    },
+    {
+      "id": "ta_exp_2",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "நீரை அதிக வெப்பத்தில் கொதிக்க வைக்கும்போது அது நீராவியாக மாறி மேலே சென்று குளிர்ந்த பிறகு"
+    },
+    {
+      "id": "ta_desc_1",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "அதிகாலை நேரத்தில் பசுமையான மலைத்தொடர்களின் மீது தவழும் வெண்மையான பனிமூட்டம் பார்ப்பதற்கு"
+    },
+    {
+      "id": "ta_desc_2",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "மாலை நேரக் கடற்கரையில் வீசும் குளிர்ந்த காற்றும் அலைகளின் சத்தமும் மனதிற்கு"
+    },
+    {
+      "id": "ta_reas_1",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "ஒரு கூடையில் பன்னிரண்டு பழங்கள் இருந்து, அவற்றில் ஐந்து பழங்களை எடுத்துக் கொண்டால் மீதமுள்ள"
+    },
+    {
+      "id": "ta_reas_2",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "வானத்தில் கருமேகங்கள் சூழ்ந்து குளிர்ந்த காற்று வேகமாக வீசத் தொடங்கும்போது விரைவில் மழை"
+    },
+    {
+      "id": "ta_cont_1",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "பழமையான நூலகத்தின் மூலையில் இருந்த மரப்பெட்டியைத் திறந்து பார்த்தபோது உள்ளே"
+    },
+    {
+      "id": "ta_cont_2",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "நீண்ட பயணத்திற்குப் பிறகு மலை உச்சியை அடைந்த நண்பர்கள் அங்கிருந்த இயற்கை காட்சியை"
+    },
+    {
+      "id": "en_gk_3",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "Nitrogen makes up roughly seventy-eight percent of Earth's atmosphere, while oxygen accounts for"
+    },
+    {
+      "id": "en_gk_4",
+      "language": "en",
+      "category": "general_knowledge",
+      "prompt": "The Amazon River winds eastward through vast tropical rainforests before flowing into"
+    },
+    {
+      "id": "en_exp_3",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "Sound waves travel much faster through dense solids and liquids than through thin"
+    },
+    {
+      "id": "en_exp_4",
+      "language": "en",
+      "category": "simple_explanation",
+      "prompt": "A magnetic compass points roughly toward geographic north because the rotating outer core generates"
+    },
+    {
+      "id": "en_desc_3",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "Bright lanterns hung along the narrow stone alleyway as shopkeepers opened their wooden"
+    },
+    {
+      "id": "en_desc_4",
+      "language": "en",
+      "category": "short_description",
+      "prompt": "Fresh rain settled on the terracotta roof tiles while distant thunder rolled slowly"
+    },
+    {
+      "id": "en_reas_3",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "If a rectangular garden measures six meters in length and four meters in width, its total area equals"
+    },
+    {
+      "id": "en_reas_4",
+      "language": "en",
+      "category": "basic_reasoning",
+      "prompt": "Since glass bottles shatter easily when dropped on concrete floors, workers always pack them inside"
+    },
+    {
+      "id": "en_cont_3",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "Before launching the weather balloon at dawn, the young technicians checked every valve and noticed that"
+    },
+    {
+      "id": "en_cont_4",
+      "language": "en",
+      "category": "passage_continuation",
+      "prompt": "During the autumn harvest festival, musicians gathered beneath the banyan tree and tuned their"
+    },
+    {
+      "id": "hi_gk_3",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "नीलगिरी की ऊँची पहाड़ियों में सुहावनी ठंडी जलवायु और घने सदाबहार जंगल पाए"
+    },
+    {
+      "id": "hi_gk_4",
+      "language": "hi",
+      "category": "general_knowledge",
+      "prompt": "लोहा, तांबा और एल्युमिनियम प्रमुख धातुएँ हैं जिनका उपयोग इमारतों, पुलों और"
+    },
+    {
+      "id": "hi_exp_3",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "जब बर्फ को कमरे के तापमान पर रखा जाता है, तो वह धीरे-धीरे पिघलकर"
+    },
+    {
+      "id": "hi_exp_4",
+      "language": "hi",
+      "category": "simple_explanation",
+      "prompt": "पेड़ों की जड़ें मिट्टी से जल और खनिज लवण सोखती हैं तथा पत्तियों तक"
+    },
+    {
+      "id": "hi_desc_3",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "सर्दियों की शाम को लकड़ी की मेज पर रखी गरम चाय की प्याली से भाप ऊपर उठ"
+    },
+    {
+      "id": "hi_desc_4",
+      "language": "hi",
+      "category": "short_description",
+      "prompt": "पुराने बाजार की तंग गलियों में मिट्टी के दीये और रंगीन चूड़ियाँ बेचने वालों की"
+    },
+    {
+      "id": "hi_reas_3",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "यदि एक किताब की कीमत पचास रुपये है, तो ऐसी चार किताबें खरीदने के लिए कुल"
+    },
+    {
+      "id": "hi_reas_4",
+      "language": "hi",
+      "category": "basic_reasoning",
+      "prompt": "यदि किसी कमरे की सभी खिड़कियाँ पूरी तरह बंद कर दी जाएँ, तो बाहर की ताजी हवा"
+    },
+    {
+      "id": "hi_cont_3",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "सफर शुरू करने से पहले नाविक ने लकड़ी की नाव के सभी रस्से कसे और फिर"
+    },
+    {
+      "id": "hi_cont_4",
+      "language": "hi",
+      "category": "passage_continuation",
+      "prompt": "संग्रहालय के शांत हॉल में प्राचीन मिट्टी के बर्तनों को देखते हुए छात्राओं ने अपने"
+    },
+    {
+      "id": "te_gk_3",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "భూమి తన అక్షం మీద తిరగడం వల్ల పగలు మరియు రాత్రి క్రమంగా ఏర్పడతాయి, అలాగే సూర్యుని చుట్టూ"
+    },
+    {
+      "id": "te_gk_4",
+      "language": "te",
+      "category": "general_knowledge",
+      "prompt": "ఇనుము, రాగి మరియు బంగారం వంటి లోహాలను పూర్వకాలం నుండి ఆభరణాలు మరియు వివిధ"
+    },
+    {
+      "id": "te_exp_3",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "గాలిలోని తేమ చల్లబడినప్పుడు చిన్న నీటి బిందువులుగా మారి మేఘాల రూపంలో ఆకాశంలో"
+    },
+    {
+      "id": "te_exp_4",
+      "language": "te",
+      "category": "simple_explanation",
+      "prompt": "అయస్కాంతానికి ఉత్తర మరియు దక్షిణ ధ్రువాలు ఉంటాయి, అందువలన వ్యతిరేక ధ్రువాలు ఒకదానికొకటి"
+    },
+    {
+      "id": "te_desc_3",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "పండుగ రోజున ఇంటి ముందు రంగురంగుల ముగ్గులు వేసి మామిడి ఆకుల తోరణాలతో ద్వారాన్ని"
+    },
+    {
+      "id": "te_desc_4",
+      "language": "te",
+      "category": "short_description",
+      "prompt": "నిశ్శబ్దంగా ప్రవహించే గోదావరి నది ఒడ్డున ఉన్న పచ్చని పొలాలు సూర్యోదయ వేళ ఎంతో"
+    },
+    {
+      "id": "te_reas_3",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "ఒక పెట్టెలో పన్నెండు పెన్సిళ్లు ఉండి, వాటిని ముగ్గురు విద్యార్థులకు సమానంగా పంచితే ఒక్కొక్కరికి"
+    },
+    {
+      "id": "te_reas_4",
+      "language": "te",
+      "category": "basic_reasoning",
+      "prompt": "రాత్రి వేళ విద్యుత్ దీపాలు ఆరిపోయినప్పుడు చీకటిని తొలగించడానికి ఇంట్లో ఉన్న దీపాన్ని"
+    },
+    {
+      "id": "te_cont_3",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "కొండపై ఉన్న పాత కోట గోడల వద్దకు చేరుకున్న చరిత్ర పరిశోధకులు తమ నోటుపుస్తకాలను"
+    },
+    {
+      "id": "te_cont_4",
+      "language": "te",
+      "category": "passage_continuation",
+      "prompt": "చలికాలపు ఉదయాన వేడి కాఫీ తాగుతూ బాల్కనీలో నిలబడిన రమేష్ దూరంగా ఎగురుతున్న"
+    },
+    {
+      "id": "ta_gk_3",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "பூமி தன்னைத்தானே சுற்றிக்கொள்வதால் இரவும் பகலும் மாறி மாறி ஏற்படுகின்றன, மேலும் சூரியனை"
+    },
+    {
+      "id": "ta_gk_4",
+      "language": "ta",
+      "category": "general_knowledge",
+      "prompt": "இரும்பு, செம்பு மற்றும் வெள்ளி ஆகிய உலோகங்கள் பழங்காலம் முதலே கருவிகள் மற்றும் அணிகலன்கள்"
+    },
+    {
+      "id": "ta_exp_3",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "காந்தத்தின் ஒரே மாதிரியான துருவங்கள் அருகில் வரும்போது அவை ஒன்றையொன்று விலக்கி"
+    },
+    {
+      "id": "ta_exp_4",
+      "language": "ta",
+      "category": "simple_explanation",
+      "prompt": "தாவரங்களின் வேர்கள் மண்ணிலிருந்து நீரையும் கனிம உப்புகளையும் உறிஞ்சி தண்டின் வழியாக"
+    },
+    {
+      "id": "ta_desc_3",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "பொங்கல் திருநாளில் வீட்டு வாசலில் வண்ணக் கோலமிட்டு கரும்பு மற்றும் மஞ்சள் கொத்துகளால்"
+    },
+    {
+      "id": "ta_desc_4",
+      "language": "ta",
+      "category": "short_description",
+      "prompt": "காவிரி ஆற்றின் கரையோரம் வளர்ந்திருந்த தென்னை மரங்களின் இலைகள் மாலை நேரக் காற்றில்"
+    },
+    {
+      "id": "ta_reas_3",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "ஒரு பெட்டியில் இருபது புத்தகங்கள் இருந்து, அவற்றில் எட்டு புத்தகங்களை நூலகத்திற்குக் கொடுத்தால் மீதமுள்ள"
+    },
+    {
+      "id": "ta_reas_4",
+      "language": "ta",
+      "category": "basic_reasoning",
+      "prompt": "மழைக்காலத்தில் சாலைகள் ஈரமாக இருப்பதால் வாகன ஓட்டிகள் கவனமாகவும் மெதுவாகவும்"
+    },
+    {
+      "id": "ta_cont_3",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "மலை அடிவாரத்தில் உள்ள பழைய மரப்பாலத்தைக் கடப்பதற்கு முன்பாகப் பயணிகள் அனைவரும்"
+    },
+    {
+      "id": "ta_cont_4",
+      "language": "ta",
+      "category": "passage_continuation",
+      "prompt": "நூலகத்தின் அமைதியான வாசிப்பு அறையில் அமர்ந்திருந்த மாணவி பழைய கையெழுத்துப் பிரதியை"
+    }
+  ]
+}
