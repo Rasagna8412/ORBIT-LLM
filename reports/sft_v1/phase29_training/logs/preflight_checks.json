@@ -1,0 +1,141 @@
+{
+  "check_1_lr_schedule": {
+    "passed": true,
+    "lr_at_steps": {
+      "1": 2e-07,
+      "2": 4e-07,
+      "75": 1.5e-05,
+      "149": 2.98e-05,
+      "150": 3e-05,
+      "151": 3e-05,
+      "225": 2.98964e-05,
+      "675": 2.51226e-05,
+      "1087": 1.65339e-05,
+      "1350": 1.07725e-05,
+      "1800": 3.9564e-06,
+      "2024": 3.0001e-06,
+      "2025": 3e-06
+    }
+  },
+  "check_2_step_math": {
+    "passed": true,
+    "train_examples": 21600,
+    "effective_batch_size": 32,
+    "remainder_examples": 0,
+    "steps_per_epoch": 675,
+    "epochs": 3,
+    "expected_max_steps": 2025,
+    "configured_max_steps": 2025
+  },
+  "check_3_incomplete_accum_window": {
+    "passed": true,
+    "test_windows": [
+      [
+        1,
+        2,
+        3,
+        4
+      ],
+      [
+        5,
+        6
+      ]
+    ]
+  },
+  "checks_4_5_6_loss_and_padding_masking": {
+    "passed": true,
+    "samples_verified": [
+      {
+        "split": "train",
+        "idx": 0,
+        "seq_len": 153,
+        "supervised_tokens": 130,
+        "masked_tokens": 23,
+        "batch_pad_tokens_masked": 60,
+        "first_supervised_pos": 23,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 1,
+        "seq_len": 50,
+        "supervised_tokens": 23,
+        "masked_tokens": 27,
+        "batch_pad_tokens_masked": 163,
+        "first_supervised_pos": 27,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 2,
+        "seq_len": 213,
+        "supervised_tokens": 185,
+        "masked_tokens": 28,
+        "batch_pad_tokens_masked": 0,
+        "first_supervised_pos": 28,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 3,
+        "seq_len": 211,
+        "supervised_tokens": 155,
+        "masked_tokens": 56,
+        "batch_pad_tokens_masked": 2,
+        "first_supervised_pos": 56,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 0,
+        "seq_len": 199,
+        "supervised_tokens": 166,
+        "masked_tokens": 33,
+        "batch_pad_tokens_masked": 3,
+        "first_supervised_pos": 33,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 1,
+        "seq_len": 99,
+        "supervised_tokens": 28,
+        "masked_tokens": 71,
+        "batch_pad_tokens_masked": 103,
+        "first_supervised_pos": 71,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 2,
+        "seq_len": 143,
+        "supervised_tokens": 114,
+        "masked_tokens": 29,
+        "batch_pad_tokens_masked": 59,
+        "first_supervised_pos": 29,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 3,
+        "seq_len": 202,
+        "supervised_tokens": 145,
+        "masked_tokens": 57,
+        "batch_pad_tokens_masked": 0,
+        "first_supervised_pos": 26,
+        "eos_supervised_count": 2
+      }
+    ]
+  },
+  "check_7_checkpoint_state": {
+    "passed": true,
+    "fields": [
+      "model_state_dict",
+      "optimizer_state_dict",
+      "scheduler_state_dict",
+      "step",
+      "epoch",
+      "experiment_metadata"
+    ]
+  }
+}

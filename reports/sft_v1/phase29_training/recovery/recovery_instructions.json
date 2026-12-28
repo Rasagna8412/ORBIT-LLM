@@ -1,0 +1,7 @@
+{
+  "resume_command": "C:\\Users\\LOQ\\orbit_venv_gpu\\Scripts\\python.exe \"C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\scripts\\sft.py\" --config \"C:\\orbit_runs\\sft_v1\\phase29_training\\phase29_sft_config.json\" --resume",
+  "initial_checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_initial_step_0.pt",
+  "latest_checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+  "best_checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+  "protected_hashes_before": "C:\\orbit_runs\\sft_v1\\phase29_training\\reports\\protected_hashes_before.json"
+}

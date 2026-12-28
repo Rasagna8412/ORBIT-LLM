@@ -1,0 +1,302 @@
+{
+  "phase": "phase29_controlled_sft",
+  "config": {
+    "phase": "phase29_controlled_sft",
+    "seed": 42,
+    "device": "auto",
+    "model_config_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+    "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+    "train_jsonl": "C:\\orbit_runs\\sft_v1\\processed_v2\\train.jsonl",
+    "val_jsonl": "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl",
+    "test_jsonl_untouched_audit_only": "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl",
+    "init_from_weights": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "checkpoint_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints",
+    "log_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\logs",
+    "evaluations_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\evaluations",
+    "reports_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\reports",
+    "recovery_dir": "C:\\orbit_runs\\sft_v1\\phase29_training\\recovery",
+    "training_stage": "instruction_tuning",
+    "chat_format": {
+      "name": "compact_role",
+      "user_prefix": "U: ",
+      "assistant_prefix": "\nA: ",
+      "turn_separator": "\n"
+    },
+    "truncation_policy": "drop_trailing_turns",
+    "epochs": 3,
+    "max_steps": 2025,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "context_length": 256,
+    "shuffle": true,
+    "learning_rate": 3e-05,
+    "min_learning_rate": 3e-06,
+    "warmup_steps": 150,
+    "scheduler": "cosine",
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "max_grad_norm": 1.0,
+    "use_amp": true,
+    "amp_dtype": "bfloat16",
+    "num_workers": 0,
+    "pin_memory": false,
+    "ignore_index": -100,
+    "eval_interval": 225,
+    "max_eval_batches": null,
+    "final_full_eval": true,
+    "early_stopping_patience": 3,
+    "early_stopping_min_delta": 0.0,
+    "save_interval": 675,
+    "log_interval": 10
+  },
+  "resolved_device": "cuda",
+  "hardware": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "python_version": "3.14.3",
+    "pytorch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "torch_cuda_version": "12.6",
+    "cudnn_version": 91002,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mb": 6143.5,
+    "gpu_free_memory_mb": 5153.0,
+    "gpu_compute_capability": "8.6",
+    "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_physical_cores": 4,
+    "cpu_logical_cores": 8,
+    "ram_total_gb": 23.69,
+    "ram_available_gb": 5.29,
+    "recommended_device": "cuda",
+    "amp_bf16_supported": true,
+    "amp_fp16_supported": true,
+    "nvidia_smi_detected_gpu": null,
+    "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+  },
+  "model_config": {
+    "model_name": "ORBIT-LLM",
+    "version": "0.1",
+    "vocab_size": 8000,
+    "n_layers": 6,
+    "n_heads": 6,
+    "d_model": 384,
+    "context_length": 256,
+    "d_ff": 1536,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "norm_eps": 1e-05,
+    "positional_encoding": "learned",
+    "bias": true,
+    "tie_word_embeddings": true,
+    "init_std": 0.02,
+    "pad_token_id": 0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "unk_token_id": 3
+  },
+  "tokenizer_metadata": {
+    "tokenizer_type": "ORBITByteLevelBPE",
+    "version": "0.1",
+    "vocab_size": 8000,
+    "target_vocab_size": 8000,
+    "reached_target_vocab": true,
+    "num_merges": 7740,
+    "special_tokens": {
+      "pad_token": "<|pad|>",
+      "bos_token": "<|bos|>",
+      "eos_token": "<|eos|>",
+      "unk_token": "<|unk|>"
+    }
+  },
+  "source_checkpoint_metadata": {
+    "mode": "phase29_sft_init_from_v0_2_best",
+    "source_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "source_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "source_step": 22314,
+    "source_epoch": 2,
+    "source_training_stage": "pretraining",
+    "strict_load_missing_keys": [],
+    "strict_load_unexpected_keys": [],
+    "total_parameters": 13817856,
+    "dataset_hashes": {
+      "train.jsonl": "bc95134eca90345759d2aa2410338fbd467f71aac0ec92f3d622890f7c4098ab",
+      "val.jsonl": "097b06ee62bb36243c4638f96cc2e448cf69e53c7c7c964b210a018b65bab4fc",
+      "test.jsonl": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262"
+    },
+    "seed": 42
+  },
+  "dataset_stats": {
+    "train": {
+      "examples": 21600,
+      "skipped": 0,
+      "supervised_tokens": 1440304,
+      "eos_targets": 21984,
+      "by_language": {
+        "en": 5400,
+        "hi": 5400,
+        "ta": 5400,
+        "te": 5400
+      }
+    },
+    "val": {
+      "examples": 1200,
+      "skipped": 0,
+      "supervised_tokens": 79428,
+      "eos_targets": 1221,
+      "by_language": {
+        "en": 300,
+        "hi": 300,
+        "ta": 300,
+        "te": 300
+      }
+    }
+  },
+  "checks": {
+    "check_1_lr_schedule": {
+      "passed": true,
+      "lr_at_steps": {
+        "1": 2e-07,
+        "2": 4e-07,
+        "75": 1.5e-05,
+        "149": 2.98e-05,
+        "150": 3e-05,
+        "151": 3e-05,
+        "225": 2.98964e-05,
+        "675": 2.51226e-05,
+        "1087": 1.65339e-05,
+        "1350": 1.07725e-05,
+        "1800": 3.9564e-06,
+        "2024": 3.0001e-06,
+        "2025": 3e-06
+      }
+    },
+    "check_2_step_math": {
+      "passed": true,
+      "train_examples": 21600,
+      "effective_batch_size": 32,
+      "remainder_examples": 0,
+      "steps_per_epoch": 675,
+      "epochs": 3,
+      "expected_max_steps": 2025,
+      "configured_max_steps": 2025
+    },
+    "check_3_incomplete_accum_window": {
+      "passed": true,
+      "test_windows": [
+        [
+          1,
+          2,
+          3,
+          4
+        ],
+        [
+          5,
+          6
+        ]
+      ]
+    },
+    "checks_4_5_6_loss_and_padding_masking": {
+      "passed": true,
+      "samples_verified": [
+        {
+          "split": "train",
+          "idx": 0,
+          "seq_len": 153,
+          "supervised_tokens": 130,
+          "masked_tokens": 23,
+          "batch_pad_tokens_masked": 60,
+          "first_supervised_pos": 23,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "train",
+          "idx": 1,
+          "seq_len": 50,
+          "supervised_tokens": 23,
+          "masked_tokens": 27,
+          "batch_pad_tokens_masked": 163,
+          "first_supervised_pos": 27,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "train",
+          "idx": 2,
+          "seq_len": 213,
+          "supervised_tokens": 185,
+          "masked_tokens": 28,
+          "batch_pad_tokens_masked": 0,
+          "first_supervised_pos": 28,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "train",
+          "idx": 3,
+          "seq_len": 211,
+          "supervised_tokens": 155,
+          "masked_tokens": 56,
+          "batch_pad_tokens_masked": 2,
+          "first_supervised_pos": 56,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "val",
+          "idx": 0,
+          "seq_len": 199,
+          "supervised_tokens": 166,
+          "masked_tokens": 33,
+          "batch_pad_tokens_masked": 3,
+          "first_supervised_pos": 33,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "val",
+          "idx": 1,
+          "seq_len": 99,
+          "supervised_tokens": 28,
+          "masked_tokens": 71,
+          "batch_pad_tokens_masked": 103,
+          "first_supervised_pos": 71,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "val",
+          "idx": 2,
+          "seq_len": 143,
+          "supervised_tokens": 114,
+          "masked_tokens": 29,
+          "batch_pad_tokens_masked": 59,
+          "first_supervised_pos": 29,
+          "eos_supervised_count": 1
+        },
+        {
+          "split": "val",
+          "idx": 3,
+          "seq_len": 202,
+          "supervised_tokens": 145,
+          "masked_tokens": 57,
+          "batch_pad_tokens_masked": 0,
+          "first_supervised_pos": 26,
+          "eos_supervised_count": 2
+        }
+      ]
+    },
+    "check_7_checkpoint_state": {
+      "passed": true,
+      "fields": [
+        "model_state_dict",
+        "optimizer_state_dict",
+        "scheduler_state_dict",
+        "step",
+        "epoch",
+        "experiment_metadata"
+      ]
+    }
+  }
+}
