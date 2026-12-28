@@ -1,0 +1,42 @@
+{
+  "phase29_latest_integrity": {
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+    "sha256": "a46674739255735c16fffb83a263f2929f5da02f949d173f9b22eb29d5b24737",
+    "step": 2025,
+    "epoch": 2,
+    "training_stage": "instruction_tuning",
+    "integrity_verified": true
+  },
+  "pretrained_v0_2": {
+    "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "sha256_matches_expected": true,
+    "step": 22314,
+    "epoch": 2,
+    "training_stage": "pretraining",
+    "parameter_count": 13817856,
+    "vocab_size": 8000,
+    "context_length": 256,
+    "strict_load_missing_keys": [],
+    "strict_load_unexpected_keys": [],
+    "nan_count": 0,
+    "inf_count": 0,
+    "size_mb": 158.26
+  },
+  "sft_v0_2": {
+    "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+    "sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+    "sha256_matches_expected": true,
+    "step": 2025,
+    "epoch": 2,
+    "training_stage": "instruction_tuning",
+    "parameter_count": 13817856,
+    "vocab_size": 8000,
+    "context_length": 256,
+    "strict_load_missing_keys": [],
+    "strict_load_unexpected_keys": [],
+    "nan_count": 0,
+    "inf_count": 0,
+    "size_mb": 158.26
+  }
+}

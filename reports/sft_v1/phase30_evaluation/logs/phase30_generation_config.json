@@ -1,0 +1,72 @@
+{
+  "phase": "phase30_independent_sft_evaluation",
+  "locked_before_evaluation": true,
+  "model_config_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+  "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+  "models": {
+    "pretrained_v0_2": {
+      "label": "Pretrained v0.2 (best)",
+      "checkpoint_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "expected_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "expected_step": 22314
+    },
+    "sft_v0_2": {
+      "label": "SFT v0.2 (Phase 29 best)",
+      "checkpoint_path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "expected_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "expected_step": 2025
+    }
+  },
+  "datasets_evaluated": {
+    "held_out_test_jsonl": "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl",
+    "phase27_locked_benchmark": "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\sft_eval_benchmark.json",
+    "phase27_prompt_format_applied": {
+      "name": "compact_role",
+      "user_prefix": "U: ",
+      "assistant_prefix": "\nA: ",
+      "turn_separator": "\n",
+      "rationale": "Exact Phase 28/29 SFT training chat format (COMPACT_ROLE_FORMAT), applied identically to both Pretrained v0.2 and SFT v0.2 from each locked benchmark item's raw turns without modifying sft_eval_benchmark.json."
+    },
+    "phase26_multilingual_benchmark": "C:\\orbit_runs\\pretraining_v2\\reports\\phase26\\evaluation_config.json"
+  },
+  "generation_configs": [
+    {
+      "config_id": "controlled_preferred",
+      "role": "primary",
+      "description": "Phase 26/27 preferred controlled decoding configuration (matching Phase 26 Config E and Phase 27 baseline eval)",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.15,
+      "no_repeat_ngram_size": 3,
+      "penalize_prompt_tokens": false,
+      "max_new_tokens": 96,
+      "seed": 42,
+      "stop_on_eos": true,
+      "truncate_prompt": true
+    },
+    {
+      "config_id": "balanced_unpenalized",
+      "role": "secondary_diagnostic",
+      "description": "Phase 24/25/26 unconstrained balanced decoding baseline (matching Phase 26 Config A and configs/generation_config.json defaults with max_new_tokens=96)",
+      "strategy": "top_p",
+      "temperature": 0.8,
+      "top_k": 40,
+      "top_p": 0.9,
+      "repetition_penalty": 1.0,
+      "no_repeat_ngram_size": 0,
+      "penalize_prompt_tokens": false,
+      "max_new_tokens": 96,
+      "seed": 42,
+      "stop_on_eos": true,
+      "truncate_prompt": true
+    }
+  ],
+  "device": "cuda",
+  "notes": [
+    "No training or optimizer updates occur in Phase 30.",
+    "Both checkpoints are loaded strictly into ORBITModel from identical model_config.json and use identical tokenizer and decoding loop (ORBITInference -> AutoregressiveGenerator).",
+    "Configurations were locked prior to inspecting any Phase 30 outputs."
+  ]
+}

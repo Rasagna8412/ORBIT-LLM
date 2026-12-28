@@ -1,0 +1,200 @@
+{
+  "phase": "phase30_held_out_test_evaluation",
+  "test_jsonl": "C:\\orbit_runs\\sft_v1\\processed_v2\\test.jsonl",
+  "test_jsonl_sha256": "8cf5b31f7203b552d2a0323ae7847389dc170c21f0196630ed57ba1dd959b262",
+  "examples": 1200,
+  "skipped": 0,
+  "by_language_counts": {
+    "en": 300,
+    "hi": 300,
+    "ta": 300,
+    "te": 300
+  },
+  "supervised_tokens_total": 81905,
+  "eos_targets_total": 1221,
+  "note_on_token_count": "processed/test.jsonl (pre-Phase-28.3) had 82,582 supervised tokens; remediated processed_v2/test.jsonl has 81905 supervised tokens across exact 1,200 examples (300/language).",
+  "models": {
+    "pretrained_v0_2": {
+      "label": "Pretrained v0.2 (best)",
+      "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "checkpoint_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "eval_duration_seconds": 8.03,
+      "fp32_eval": {
+        "overall": {
+          "examples": 1200,
+          "supervised_tokens": 81905,
+          "loss": 3.360135,
+          "perplexity": 28.7931
+        },
+        "by_language": {
+          "en": {
+            "examples": 300,
+            "supervised_tokens": 21085,
+            "loss": 3.446681,
+            "perplexity": 31.396
+          },
+          "hi": {
+            "examples": 300,
+            "supervised_tokens": 26857,
+            "loss": 3.21393,
+            "perplexity": 24.8767
+          },
+          "ta": {
+            "examples": 300,
+            "supervised_tokens": 16942,
+            "loss": 3.495745,
+            "perplexity": 32.9749
+          },
+          "te": {
+            "examples": 300,
+            "supervised_tokens": 17021,
+            "loss": 3.348638,
+            "perplexity": 28.4639
+          }
+        }
+      },
+      "bf16_eval": {
+        "overall": {
+          "examples": 1200,
+          "supervised_tokens": 81905,
+          "loss": 3.360194,
+          "perplexity": 28.7948
+        },
+        "by_language": {
+          "en": {
+            "examples": 300,
+            "supervised_tokens": 21085,
+            "loss": 3.446702,
+            "perplexity": 31.3967
+          },
+          "hi": {
+            "examples": 300,
+            "supervised_tokens": 26857,
+            "loss": 3.214066,
+            "perplexity": 24.88
+          },
+          "ta": {
+            "examples": 300,
+            "supervised_tokens": 16942,
+            "loss": 3.495672,
+            "perplexity": 32.9724
+          },
+          "te": {
+            "examples": 300,
+            "supervised_tokens": 17021,
+            "loss": 3.348756,
+            "perplexity": 28.4673
+          }
+        }
+      }
+    },
+    "sft_v0_2": {
+      "label": "SFT v0.2 (Phase 29 best)",
+      "checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "checkpoint_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "eval_duration_seconds": 7.18,
+      "fp32_eval": {
+        "overall": {
+          "examples": 1200,
+          "supervised_tokens": 81905,
+          "loss": 2.847591,
+          "perplexity": 17.2462
+        },
+        "by_language": {
+          "en": {
+            "examples": 300,
+            "supervised_tokens": 21085,
+            "loss": 3.091404,
+            "perplexity": 22.0079
+          },
+          "hi": {
+            "examples": 300,
+            "supervised_tokens": 26857,
+            "loss": 2.837096,
+            "perplexity": 17.0661
+          },
+          "ta": {
+            "examples": 300,
+            "supervised_tokens": 16942,
+            "loss": 2.567863,
+            "perplexity": 13.0379
+          },
+          "te": {
+            "examples": 300,
+            "supervised_tokens": 17021,
+            "loss": 2.840554,
+            "perplexity": 17.1253
+          }
+        }
+      },
+      "bf16_eval": {
+        "overall": {
+          "examples": 1200,
+          "supervised_tokens": 81905,
+          "loss": 2.847594,
+          "perplexity": 17.2462
+        },
+        "by_language": {
+          "en": {
+            "examples": 300,
+            "supervised_tokens": 21085,
+            "loss": 3.09144,
+            "perplexity": 22.0088
+          },
+          "hi": {
+            "examples": 300,
+            "supervised_tokens": 26857,
+            "loss": 2.836974,
+            "perplexity": 17.0641
+          },
+          "ta": {
+            "examples": 300,
+            "supervised_tokens": 16942,
+            "loss": 2.567855,
+            "perplexity": 13.0378
+          },
+          "te": {
+            "examples": 300,
+            "supervised_tokens": 17021,
+            "loss": 2.840723,
+            "perplexity": 17.1281
+          }
+        }
+      }
+    }
+  },
+  "deltas_sft_minus_pretrained": {
+    "fp32_overall": {
+      "delta_loss": -0.512544,
+      "delta_perplexity": -11.5469,
+      "ppl_change_pct": -40.1
+    },
+    "bf16_overall": {
+      "delta_loss": -0.5126,
+      "delta_perplexity": -11.5486,
+      "ppl_change_pct": -40.11
+    },
+    "fp32_by_language": {
+      "en": {
+        "delta_loss": -0.355277,
+        "delta_perplexity": -9.3881,
+        "ppl_change_pct": -29.9
+      },
+      "hi": {
+        "delta_loss": -0.376834,
+        "delta_perplexity": -7.8106,
+        "ppl_change_pct": -31.4
+      },
+      "ta": {
+        "delta_loss": -0.927882,
+        "delta_perplexity": -19.937,
+        "ppl_change_pct": -60.46
+      },
+      "te": {
+        "delta_loss": -0.508084,
+        "delta_perplexity": -11.3386,
+        "ppl_change_pct": -39.84
+      }
+    }
+  }
+}
