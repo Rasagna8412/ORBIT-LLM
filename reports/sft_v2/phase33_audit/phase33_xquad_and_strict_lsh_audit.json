@@ -1,0 +1,868 @@
+{
+  "xquad_leaked_passages_count": 11,
+  "xquad_leaked_passages": [
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल र",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb628",
+          "group": "xquad_ctx_56d99f99dc89441400fdb628",
+          "cluster": "uc_11577"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ab",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ab",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ae",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ae",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb629",
+          "group": "xquad_ctx_56d99f99dc89441400fdb629",
+          "cluster": "uc_11603"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d99f99dc89441400fdb62c",
+          "group": "xquad_ctx_56d99f99dc89441400fdb62c",
+          "cluster": "uc_11570"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d7018a0d65d214001982c5",
+          "group": "xquad_ctx_56d7018a0d65d214001982c5",
+          "cluster": "uc_11655"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ac",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ac",
+          "cluster": "uc_11626"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56beb7953aeaaa14008c92ad",
+          "group": "xquad_ctx_56beb7953aeaaa14008c92ad",
+          "cluster": "uc_11653"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9594",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9594",
+          "cluster": "uc_11621"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb640",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb640",
+          "cluster": "uc_11609"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb63f",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb63f",
+          "cluster": "uc_11579"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9591",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9591",
+          "cluster": "uc_11613"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d704430d65d214001982de",
+          "group": "xquad_ctx_56d704430d65d214001982de",
+          "cluster": "uc_11624"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb86b3aeaaa14008c92be",
+          "group": "xquad_ctx_56beb86b3aeaaa14008c92be",
+          "cluster": "uc_11598"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56beb86b3aeaaa14008c92c1",
+          "group": "xquad_ctx_56beb86b3aeaaa14008c92c1",
+          "cluster": "uc_11594"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d9a0eadc89441400fdb63e",
+          "group": "xquad_ctx_56d9a0eadc89441400fdb63e",
+          "cluster": "uc_11602"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_56d704430d65d214001982e2",
+          "group": "xquad_ctx_56d704430d65d214001982e2",
+          "cluster": "uc_11631"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9595",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9595",
+          "cluster": "uc_11630"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56d704430d65d214001982e0",
+          "group": "xquad_ctx_56d704430d65d214001982e0",
+          "cluster": "uc_11596"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56bf3fd53aeaaa14008c9593",
+          "group": "xquad_ctx_56bf3fd53aeaaa14008c9593",
+          "cluster": "uc_11554"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "यूरोप में, सात वर्षीय युद्ध के उत्तर अमेरिकी युद्ध क्षेत्र क",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5733d4c8d058e614000b6354",
+          "group": "xquad_ctx_5733d4c8d058e614000b6354",
+          "cluster": "uc_11562"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_5733d4c8d058e614000b6356",
+          "group": "xquad_ctx_5733d4c8d058e614000b6356",
+          "cluster": "uc_11623"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_5733d4c8d058e614000b6355",
+          "group": "xquad_ctx_5733d4c8d058e614000b6355",
+          "cluster": "uc_11625"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_en",
+      "passage_prefix": "Many known complexity classes are suspected to be unequal, b",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_en_56e1ee4de3433e1400423211",
+          "group": "xquad_ctx_56e1ee4de3433e1400423211",
+          "cluster": "uc_18774"
+        },
+        {
+          "split": "test",
+          "id": "xquad_en_56e1ee4de3433e1400423212",
+          "group": "xquad_ctx_56e1ee4de3433e1400423212",
+          "cluster": "uc_18745"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "दक्षिणी कैलिफ़ोर्निया की पेशेवर खेल टीमों में एनएफएल (लॉस एं",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5706143575f01819005e7954",
+          "group": "xquad_ctx_5706143575f01819005e7954",
+          "cluster": "uc_11637"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_5706143575f01819005e7950",
+          "group": "xquad_ctx_5706143575f01819005e7950",
+          "cluster": "uc_11592"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में स",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_572920d73f37b31900478057",
+          "group": "xquad_ctx_572920d73f37b31900478057",
+          "cluster": "uc_11629"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_572920d73f37b31900478055",
+          "group": "xquad_ctx_572920d73f37b31900478055",
+          "cluster": "uc_11611"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_572920d73f37b31900478056",
+          "group": "xquad_ctx_572920d73f37b31900478056",
+          "cluster": "uc_11578"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "जर्मन भाषा के प्रकाशनों की बढ़ती मांग के समय प्रकाशित लूथर का",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56f86e91aef2371900626067",
+          "group": "xquad_ctx_56f86e91aef2371900626067",
+          "cluster": "uc_11587"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_56f86e91aef2371900626068",
+          "group": "xquad_ctx_56f86e91aef2371900626068",
+          "cluster": "uc_11622"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "कई सालों तक, सूडान में हसन अल-तुरबी के नेतृत्व में इस्लामवाद",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_57302700a23a5019007fce8a",
+          "group": "xquad_ctx_57302700a23a5019007fce8a",
+          "cluster": "uc_11639"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_57302700a23a5019007fce8d",
+          "group": "xquad_ctx_57302700a23a5019007fce8d",
+          "cluster": "uc_11649"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_57302700a23a5019007fce8b",
+          "group": "xquad_ctx_57302700a23a5019007fce8b",
+          "cluster": "uc_11593"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "लूथर के लेख फ्रांस, इंग्लैंड और इटली पहुंच कर, शीघ्रतम 1519 ",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_56f8094aa6d7ea1400e17394",
+          "group": "xquad_ctx_56f8094aa6d7ea1400e17394",
+          "cluster": "uc_11581"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_56f8094aa6d7ea1400e17391",
+          "group": "xquad_ctx_56f8094aa6d7ea1400e17391",
+          "cluster": "uc_11597"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "कोरियाई अर्थशास्त्री होइसिंग ली नए आईपीसीसी ब्यूरो के चुनाव ",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_57293bc91d0469140077919e",
+          "group": "xquad_ctx_57293bc91d0469140077919e",
+          "cluster": "uc_11586"
+        },
+        {
+          "split": "train",
+          "id": "xquad_hi_57293bc91d0469140077919b",
+          "group": "xquad_ctx_57293bc91d0469140077919b",
+          "cluster": "uc_11584"
+        },
+        {
+          "split": "val",
+          "id": "xquad_hi_57293bc91d0469140077919d",
+          "group": "xquad_ctx_57293bc91d0469140077919d",
+          "cluster": "uc_11646"
+        }
+      ]
+    },
+    {
+      "source_id": "xquad_hi",
+      "passage_prefix": "उस आयतन के लिए प्रासंगिक क्रॉस-सेक्शनल क्षेत्र कहां है जिसके",
+      "entries": [
+        {
+          "split": "train",
+          "id": "xquad_hi_5737a25ac3c5551400e51f53",
+          "group": "xquad_ctx_5737a25ac3c5551400e51f53",
+          "cluster": "uc_11619"
+        },
+        {
+          "split": "test",
+          "id": "xquad_hi_5737a25ac3c5551400e51f51",
+          "group": "xquad_ctx_5737a25ac3c5551400e51f51",
+          "cluster": "uc_11549"
+        }
+      ]
+    }
+  ],
+  "strict_lsh_ham4_jac65_count": 28,
+  "strict_lsh_by_source": {
+    "aya_dataset_te": 5,
+    "aya_dataset_en": 7,
+    "aya_dataset_hi": 1,
+    "aya_dataset_ta": 5,
+    "xquad_hi": 2,
+    "orbit_programmatic_reasoning_v2_ta": 6,
+    "orbit_programmatic_reasoning_v2_te": 2
+  },
+  "strict_lsh_pairs": [
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_797",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_135987",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_58743",
+      "source_2": "aya_dataset_te",
+      "split_2": "val",
+      "id_2": "aya_train_tel_99294",
+      "hamming": 3,
+      "jaccard": 0.8713
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_182634",
+      "source_2": "aya_dataset_en",
+      "split_2": "test",
+      "id_2": "aya_train_eng_156270",
+      "hamming": 4,
+      "jaccard": 0.9388
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_52918",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_56847",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_26645",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_93449",
+      "hamming": 4,
+      "jaccard": 0.9479
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_36033",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_3451",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_179041",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_175120",
+      "hamming": 2,
+      "jaccard": 0.9714
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_163268",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_175120",
+      "hamming": 2,
+      "jaccard": 0.9714
+    },
+    {
+      "source_1": "aya_dataset_en",
+      "split_1": "train",
+      "id_1": "aya_train_eng_50176",
+      "source_2": "aya_dataset_en",
+      "split_2": "val",
+      "id_2": "aya_train_eng_167726",
+      "hamming": 4,
+      "jaccard": 0.8582
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_test_tel_739",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_166015",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "aya_dataset_hi",
+      "split_1": "train",
+      "id_1": "aya_train_hin_112038",
+      "source_2": "aya_dataset_hi",
+      "split_2": "val",
+      "id_2": "aya_train_hin_151491",
+      "hamming": 4,
+      "jaccard": 0.9154
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_160201",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_156871",
+      "hamming": 4,
+      "jaccard": 0.9318
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_572920d73f37b31900478057",
+      "source_2": "xquad_hi",
+      "split_2": "test",
+      "id_2": "xquad_hi_572920d73f37b31900478056",
+      "hamming": 3,
+      "jaccard": 0.8889
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_80969",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_85148",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_13",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 3,
+      "jaccard": 0.7255
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_4",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 1,
+      "jaccard": 0.7255
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_36",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 2,
+      "jaccard": 0.76
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_58",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_39",
+      "hamming": 4,
+      "jaccard": 0.7255
+    },
+    {
+      "source_1": "xquad_hi",
+      "split_1": "train",
+      "id_1": "xquad_hi_57293bc91d0469140077919b",
+      "source_2": "xquad_hi",
+      "split_2": "val",
+      "id_2": "xquad_hi_57293bc91d0469140077919d",
+      "hamming": 4,
+      "jaccard": 0.9676
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_49206",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_54278",
+      "hamming": 3,
+      "jaccard": 0.9225
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_78185",
+      "source_2": "aya_dataset_ta",
+      "split_2": "val",
+      "id_2": "aya_train_tam_174563",
+      "hamming": 3,
+      "jaccard": 0.9271
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_4",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_1",
+      "hamming": 4,
+      "jaccard": 0.7255
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_ta",
+      "split_1": "train",
+      "id_1": "pr_log_ta_13",
+      "source_2": "orbit_programmatic_reasoning_v2_ta",
+      "split_2": "test",
+      "id_2": "pr_log_ta_1",
+      "hamming": 4,
+      "jaccard": 0.7255
+    },
+    {
+      "source_1": "aya_dataset_ta",
+      "split_1": "train",
+      "id_1": "aya_train_tam_42609",
+      "source_2": "aya_dataset_ta",
+      "split_2": "test",
+      "id_2": "aya_train_tam_189780",
+      "hamming": 2,
+      "jaccard": 0.9189
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_te",
+      "split_1": "train",
+      "id_1": "pr_log_te_25",
+      "source_2": "orbit_programmatic_reasoning_v2_te",
+      "split_2": "test",
+      "id_2": "pr_log_te_54",
+      "hamming": 3,
+      "jaccard": 0.7037
+    },
+    {
+      "source_1": "orbit_programmatic_reasoning_v2_te",
+      "split_1": "train",
+      "id_1": "pr_log_te_34",
+      "source_2": "orbit_programmatic_reasoning_v2_te",
+      "split_2": "val",
+      "id_2": "pr_log_te_46",
+      "hamming": 4,
+      "jaccard": 0.7037
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_125683",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_85188",
+      "hamming": 0,
+      "jaccard": 1.0
+    },
+    {
+      "source_1": "aya_dataset_te",
+      "split_1": "train",
+      "id_1": "aya_train_tel_19346",
+      "source_2": "aya_dataset_te",
+      "split_2": "test",
+      "id_2": "aya_train_tel_36925",
+      "hamming": 4,
+      "jaccard": 0.8971
+    }
+  ],
+  "placeholder_none_turns_count": 24,
+  "placeholder_none_unique_records": 22,
+  "placeholder_none_by_split_lang_source": {
+    "('train', 'ta', 'indic_align_oasst_ta')": 9,
+    "('train', 'hi', 'indic_align_oasst_hi')": 4,
+    "('train', 'te', 'indic_align_oasst_te')": 7,
+    "('train', 'te', 'aya_dataset_te')": 1,
+    "('val', 'hi', 'indic_align_oasst_hi')": 1,
+    "('test', 'ta', 'indic_align_oasst_ta')": 1,
+    "('test', 'te', 'aya_dataset_te')": 1
+  },
+  "placeholder_none_turns": [
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_662",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "ஒரு அடைவில் உள்ள அனைத்து ஆடியோ கோப்புகளையும் விநாடிகளில் பட்டியலிடும் ஒரு பைதான் குறியீட்டை எழுதுங்க"
+    },
+    {
+      "split": "train",
+      "lang": "hi",
+      "source_id": "indic_align_oasst_hi",
+      "id": "indic_align_oasst_hi_16183",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "एक जावा फ़ंक्शन लिखें जो ग्रे कोड को लागू करता है और दिए गए कोड के बाद अगले अनुक्रम कोड को रोटेशन की"
+    },
+    {
+      "split": "train",
+      "lang": "hi",
+      "source_id": "indic_align_oasst_hi",
+      "id": "indic_align_oasst_hi_4328",
+      "turn_idx": 2,
+      "role": "user",
+      "value": "None",
+      "u0": "मैं चाहता हूँ कि आप मेरे द्वारा प्रदान किए गए जे. एस. एन. दस्तावेजों का अनुवाद एक योजना में यमल प्रा"
+    },
+    {
+      "split": "train",
+      "lang": "hi",
+      "source_id": "indic_align_oasst_hi",
+      "id": "indic_align_oasst_hi_4328",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "मैं चाहता हूँ कि आप मेरे द्वारा प्रदान किए गए जे. एस. एन. दस्तावेजों का अनुवाद एक योजना में यमल प्रा"
+    },
+    {
+      "split": "train",
+      "lang": "hi",
+      "source_id": "indic_align_oasst_hi",
+      "id": "indic_align_oasst_hi_17611",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "मैं चाहता हूँ कि आप एक लिनक्स टर्मिनल के रूप में कार्य करें। मैं कमांड टाइप करूँगा और आप टर्मिनल को "
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_8338",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "ஏ. டபிள்யூ. எஸ் இல் ஈ. சி. 2 நிகழ்வுகளை உருவாக்கும் ஒரு டெராஃபார்ம் ரெசிபியை எனக்குக் கொடுக்க முடியு"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_8779",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "உங்கள் சைக்கிளை கம்பத்தில் மோதியது பற்றி ஒரு ஹைக்கூ எழுதவும்"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_14270",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "நீங்கள் ஒரு லினக்ஸ் முனையமாக செயல்பட வேண்டும் என்று நான் விரும்புகிறேன். நான் கட்டளைகளைத் தட்டச்சு ச"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_16803",
+      "turn_idx": 2,
+      "role": "user",
+      "value": "None",
+      "u0": "நான் உங்களுக்கு எதிராக ஒரு சதுரங்க விளையாட்டை விளையாட விரும்புகிறேன். நான் வெள்ளையாக விளையாடுவேன். எ"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_16803",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "நான் உங்களுக்கு எதிராக ஒரு சதுரங்க விளையாட்டை விளையாட விரும்புகிறேன். நான் வெள்ளையாக விளையாடுவேன். எ"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_13986",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "விரைவான வரிசைப்படுத்தலை செயல்படுத்த ஒரு பைதான் குறியீட்டை எழுதுங்கள்"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_19778",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "ஏபிசி குறியீட்டில் ஒரு எளிய ஆனால் கவர்ச்சிகரமான மெல்லிசையை எழுதுங்கள்"
+    },
+    {
+      "split": "train",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_16496",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "200 முதல் 300 வரையிலான தூரத்தை 0 முதல் 1 வரம்பிற்கு வரைபடமாக்க c #ஐப் பயன்படுத்தி ஒற்றுமையில் ஒரு செ"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_11725",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "రిడక్స్ మరియు రియాక్ట్-రౌటర్ ఇంటిగ్రేటెడ్ తో రియాక్ట్ నేటివ్ యాప్ కోసం ప్రాథమిక బాయిలర్ ప్లేట్ కోడ్న"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_2268",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "ఒక చదరపు చుట్టుకొలతను లెక్కించే సి + + ప్రోగ్రామ్ను వ్రాయండి"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_14753",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "ఎక్సెల్ షీట్ల నుండి పైథాన్ కోడ్కు అనువదించడానికి మీరు నాకు సహాయం చేస్తారు.\na1: \"నెలవారీ జీతం\"\na2:300"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_15285",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "రియాక్ట్జెస్తో లాగిన్ ఫారాన్ని సృష్టించండి"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_5231",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "అణు రియాక్టర్ను అనుకరించడానికి మీరు నాకు పైథాన్లో ఒక ప్రోగ్రామ్ వ్రాయగలరా?"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_18573",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "మీరు పిల్లి యొక్క అస్కి కళను సృష్టించగలరా?"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "indic_align_oasst_te",
+      "id": "indic_align_oasst_te_6020",
+      "turn_idx": 2,
+      "role": "user",
+      "value": "None",
+      "u0": "నా కోడ్లో ఏమి తప్పు ఉంది??????"
+    },
+    {
+      "split": "train",
+      "lang": "te",
+      "source_id": "aya_dataset_te",
+      "id": "aya_train_tel_11900",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "Question: వద్దిపర్రు గ్రామంలో బంజరు భూమి ఎంత ఉంది?\nTopic: వద్దిపర్రు\nArticle: వద్దిపర్రు పేరుతో చాలా"
+    },
+    {
+      "split": "val",
+      "lang": "hi",
+      "source_id": "indic_align_oasst_hi",
+      "id": "indic_align_oasst_hi_6036",
+      "turn_idx": 3,
+      "role": "assistant",
+      "value": "None",
+      "u0": "मेरे कोड में क्या गड़बड़ है??????"
+    },
+    {
+      "split": "test",
+      "lang": "ta",
+      "source_id": "indic_align_oasst_ta",
+      "id": "indic_align_oasst_ta_2318",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "லினக்ஸ் அமைப்பில், சில அடைவுகளில் உள்ள கோப்புகளை நான் எவ்வாறு கண்டுபிடிப்பது, இது 3 நிமிடங்களுக்கு ம"
+    },
+    {
+      "split": "test",
+      "lang": "te",
+      "source_id": "aya_dataset_te",
+      "id": "aya_train_tel_30987",
+      "turn_idx": 1,
+      "role": "assistant",
+      "value": "None",
+      "u0": "I wonder బోయ జంగయ్య కష్టసుఖాలు పుస్తకాన్ని ఎప్పుడు రచించాడు?.\nDLI లోని తెలుగు పుస్తకాల జాబితా - క\nAr"
+    }
+  ]
+}
