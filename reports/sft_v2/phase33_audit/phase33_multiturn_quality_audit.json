@@ -1,0 +1,456 @@
+{
+  "other_languages_counts": {
+    "en": 403,
+    "hi": 381
+  },
+  "te": {
+    "total_multiturn_ge2_exchanges": 420,
+    "categories": {
+      "native_human": {
+        "count": 0
+      },
+      "translated_oasst": {
+        "count": 330,
+        "by_split": {
+          "train": 292,
+          "val": 23,
+          "test": 15
+        },
+        "exchange_count_distribution": {
+          "2": 327,
+          "3": 3
+        },
+        "raw_turns_trimmed_diff_dist": {
+          "0": 324,
+          "2": 6
+        },
+        "speaker_alternation_valid": 330,
+        "speaker_alternation_errors": 0,
+        "dropped_below_2_exchanges_at_ctx256": 0,
+        "kept_exchanges_mismatch_ctx256": 0,
+        "repeated_identical_turns_within_conv": 3,
+        "short_or_placeholder_asst_turns_le3tok": 16,
+        "short_asst_examples": [
+          [
+            "indic_align_oasst_te_1225",
+            "train",
+            1,
+            3,
+            "జో రోగన్ ప్రపంచాన్ని స్వాధీనం చేసుకోగలడా?",
+            "లేదు."
+          ],
+          [
+            "indic_align_oasst_te_15957",
+            "train",
+            3,
+            3,
+            "మీకు ఏమనిపిస్తోంది?",
+            "ఏమీ లేదు"
+          ],
+          [
+            "indic_align_oasst_te_11725",
+            "train",
+            1,
+            2,
+            "రిడక్స్ మరియు రియాక్ట్-రౌటర్ ఇంటిగ్రేటెడ్ తో రియాక్ట్ నేటివ్ యాప్ కోసం ప్రాథమిక ",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_2268",
+            "train",
+            1,
+            2,
+            "ఒక చదరపు చుట్టుకొలతను లెక్కించే సి + + ప్రోగ్రామ్ను వ్రాయండి",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_10304",
+            "train",
+            3,
+            3,
+            "రంగు లేదా శబ్దం స్థాయిలు వంటి నిర్దిష్ట పర్యావరణ లక్షణాలు ప్రజల భావోద్వేగ స్థితి",
+            "కొన్ని ఉన్నాయి"
+          ],
+          [
+            "indic_align_oasst_te_2944",
+            "train",
+            1,
+            1,
+            "మీరు ఇప్పుడు వాస్తవాన్ని తనిఖీ చేసే యంత్రం. ఈ మూడు ప్రకటనలలో ఏది నిజం కాదు?\n1. భ",
+            "2"
+          ],
+          [
+            "indic_align_oasst_te_14753",
+            "train",
+            1,
+            2,
+            "ఎక్సెల్ షీట్ల నుండి పైథాన్ కోడ్కు అనువదించడానికి మీరు నాకు సహాయం చేస్తారు.\na1: \"",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_15285",
+            "train",
+            3,
+            2,
+            "ఫారమ్ను రూపొందించడానికి నేను వ్రాయాల్సిన నిర్దిష్ట కోడ్ను చూడాలనుకుంటున్నాను. ఏమ",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_19692",
+            "train",
+            3,
+            3,
+            "విధానపరమైన తరం వోక్సెల్ గేమ్ అంటే ఏమిటో మీరు వివరించగలరా?",
+            "హలో."
+          ],
+          [
+            "indic_align_oasst_te_5231",
+            "train",
+            3,
+            2,
+            "అణు రియాక్టర్ వంటి సంక్లిష్టమైనదాన్ని అనుకరించగల ప్రోగ్రామ్ను మీరు సృష్టించగలరని",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_18573",
+            "train",
+            3,
+            2,
+            "ఇది పిల్లిలా కనిపించదు. మీరు మళ్ళీ ప్రయత్నించగలరా?",
+            "None"
+          ],
+          [
+            "indic_align_oasst_te_19037",
+            "val",
+            3,
+            3,
+            "నేను ఆడుతూనే ఉంటాను కానీ అన్ని సమయాల్లో ఓడిపోతాను. నేను ఎలా మెరుగుపరచగలను?",
+            "అవును"
+          ]
+        ],
+        "turns_low_target_script_lt45pct": 1,
+        "low_target_script_examples": [
+          [
+            "indic_align_oasst_te_9369",
+            "train",
+            3,
+            0.3966,
+            "\"నిన్న పాఠశాలలో నా బిడ్డకు ఏమి జరిగిందో మీరు నమ్మరు! ఇప్పుడు చూడండి.\"అని.\n    \"అని.discover the secret that made me rich overnight! తెలుసుకోవడానికి ఇక్కడ క్లిక్"
+          ]
+        ],
+        "turns_with_foreign_indic_or_other_script": 0,
+        "ai_refusal_phrase_hits": 25,
+        "visarga_colon_hits": 16,
+        "ta_quiz_prefix_hits": 0,
+        "unicode_replacement_hits": 0,
+        "whitespace_inflation_turns": 16,
+        "unique_turn1_prompts": 283,
+        "duplicate_turn1_prompts_excess": 47,
+        "top_5_turn1_prompts": [
+          [
+            "మీరు కోడ్ను రూపొందించగలరా? అలా అయితే, మీరు ఏ భాషలలో అలా చేయగలరు?",
+            5
+          ],
+          [
+            "నేను ఒక నిర్దిష్ట ఆంగ్ల సామెత యొక్క అర్థం గురించి ఆలోచిస్తున్నాను. \"మీరు తినే చోట చెత్త చే",
+            4
+          ],
+          [
+            "ఆ కోడి ఎందుకు రోడ్డు దాటారు?",
+            3
+          ],
+          [
+            "ప్రస్తుతానికి సమయం ఎంత?",
+            3
+          ],
+          [
+            "హాయ్",
+            3
+          ]
+        ],
+        "duplicate_turn1_assts_excess": 17,
+        "avg_total_tokens": 186.54,
+        "max_total_tokens": 256,
+        "avg_asst_turn_tokens": 59.46,
+        "avg_user_turn_tokens": 26.28
+      },
+      "programmatic_synthetic": {
+        "count": 90,
+        "by_split": {
+          "train": 75,
+          "val": 6,
+          "test": 9
+        },
+        "exchange_count_distribution": {
+          "2": 90
+        },
+        "raw_turns_trimmed_diff_dist": null,
+        "speaker_alternation_valid": 90,
+        "speaker_alternation_errors": 0,
+        "dropped_below_2_exchanges_at_ctx256": 0,
+        "kept_exchanges_mismatch_ctx256": 0,
+        "repeated_identical_turns_within_conv": 0,
+        "short_or_placeholder_asst_turns_le3tok": 0,
+        "short_asst_examples": [],
+        "turns_low_target_script_lt45pct": 0,
+        "low_target_script_examples": [],
+        "turns_with_foreign_indic_or_other_script": 0,
+        "ai_refusal_phrase_hits": 0,
+        "visarga_colon_hits": 0,
+        "ta_quiz_prefix_hits": 0,
+        "unicode_replacement_hits": 0,
+        "whitespace_inflation_turns": 0,
+        "unique_turn1_prompts": 88,
+        "duplicate_turn1_prompts_excess": 2,
+        "top_5_turn1_prompts": [
+          [
+            "నేను 50 రూపాయల పుస్తకం మరియు 28 రూపాయల పెన్ను కొన్నాను. మొత్తం ఎంత ఖర్చయింది?",
+            2
+          ],
+          [
+            "నేను 65 రూపాయల పుస్తకం మరియు 23 రూపాయల పెన్ను కొన్నాను. మొత్తం ఎంత ఖర్చయింది?",
+            2
+          ],
+          [
+            "ఒక బస్సులో 69 మంది ప్రయాణికులు ఉన్నారు. తర్వాతి స్టాప్‌లో మరో 28 మంది ఎక్కారు. ఇప్పుడు బస్",
+            1
+          ],
+          [
+            "నేను 43 రూపాయల పుస్తకం మరియు 18 రూపాయల పెన్ను కొన్నాను. మొత్తం ఎంత ఖర్చయింది?",
+            1
+          ],
+          [
+            "ఒక బస్సులో 35 మంది ప్రయాణికులు ఉన్నారు. తర్వాతి స్టాప్‌లో మరో 23 మంది ఎక్కారు. ఇప్పుడు బస్",
+            1
+          ]
+        ],
+        "duplicate_turn1_assts_excess": 2,
+        "avg_total_tokens": 109.16,
+        "max_total_tokens": 127,
+        "avg_asst_turn_tokens": 20.64,
+        "avg_user_turn_tokens": 26.94
+      }
+    }
+  },
+  "ta": {
+    "total_multiturn_ge2_exchanges": 420,
+    "categories": {
+      "native_human": {
+        "count": 0
+      },
+      "translated_oasst": {
+        "count": 330,
+        "by_split": {
+          "train": 292,
+          "val": 21,
+          "test": 17
+        },
+        "exchange_count_distribution": {
+          "2": 329,
+          "3": 1
+        },
+        "raw_turns_trimmed_diff_dist": {
+          "0": 326,
+          "2": 4
+        },
+        "speaker_alternation_valid": 330,
+        "speaker_alternation_errors": 0,
+        "dropped_below_2_exchanges_at_ctx256": 0,
+        "kept_exchanges_mismatch_ctx256": 0,
+        "repeated_identical_turns_within_conv": 2,
+        "short_or_placeholder_asst_turns_le3tok": 17,
+        "short_asst_examples": [
+          [
+            "indic_align_oasst_ta_662",
+            "train",
+            3,
+            2,
+            "கோப்புகள் நீட்டிப்புகள் இல்லாத யுனிக்ஸ் அமைப்புகளுக்கான பொதுவான குறியீட்டை உங்கள",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_17282",
+            "train",
+            1,
+            3,
+            "பெருக்கல் 1000 ஆகவும், கூட்டுத்தொகை 70 ஆகவும் இருக்கும் இரண்டு எண்களை எனக்குக் க",
+            "20 மற்றும் 50"
+          ],
+          [
+            "indic_align_oasst_ta_5528",
+            "train",
+            1,
+            3,
+            "கே-பாப் பிறழ்ந்த மெச்சா போர்வீரர்கள் மற்றும் புல்கசாரி (ஆனால் கதிரியக்க) பற்றி ஒ",
+            "சரி."
+          ],
+          [
+            "indic_align_oasst_ta_8338",
+            "train",
+            1,
+            2,
+            "ஏ. டபிள்யூ. எஸ் இல் ஈ. சி. 2 நிகழ்வுகளை உருவாக்கும் ஒரு டெராஃபார்ம் ரெசிபியை எனக",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_8779",
+            "train",
+            3,
+            2,
+            "இப்போது கம்பத்தின் பார்வையில் ஹைக்கூவை எழுதுங்கள்!",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_2927",
+            "train",
+            1,
+            1,
+            "நீங்கள் இப்போது ஒரு உண்மைச் சரிபார்ப்பு இயந்திரமாக இருக்கிறீர்கள். இந்த மூன்று க",
+            "2"
+          ],
+          [
+            "indic_align_oasst_ta_14270",
+            "train",
+            3,
+            2,
+            "சூடோ-ஐ",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_16093",
+            "train",
+            3,
+            2,
+            "புரிந்தது, ஆனால் கற்பனையான பொக்கிஷம் உண்மையானது என்று சொன்னால், அதை யார் கண்டுபி",
+            "நீ"
+          ],
+          [
+            "indic_align_oasst_ta_16803",
+            "train",
+            3,
+            2,
+            "None",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_13986",
+            "train",
+            1,
+            2,
+            "விரைவான வரிசைப்படுத்தலை செயல்படுத்த ஒரு பைதான் குறியீட்டை எழுதுங்கள்",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_19778",
+            "train",
+            3,
+            2,
+            "அது அழகு!\nஇதை இன்னும் சிறிது காலம் நீட்டிக்க முடியுமா?",
+            "None"
+          ],
+          [
+            "indic_align_oasst_ta_16754",
+            "train",
+            1,
+            3,
+            "எனக்கு ஒரு பாஷ் ஸ்கிரிப்ட் தேவை, அது ஒரு கடவுச்சொல்லை உள்ளிட ஒரு பாப்-அப் சாளரத்",
+            "இல்லை"
+          ]
+        ],
+        "turns_low_target_script_lt45pct": 0,
+        "low_target_script_examples": [],
+        "turns_with_foreign_indic_or_other_script": 0,
+        "ai_refusal_phrase_hits": 32,
+        "visarga_colon_hits": 70,
+        "ta_quiz_prefix_hits": 0,
+        "unicode_replacement_hits": 0,
+        "whitespace_inflation_turns": 20,
+        "unique_turn1_prompts": 286,
+        "duplicate_turn1_prompts_excess": 44,
+        "top_5_turn1_prompts": [
+          [
+            "வணக்கம்.",
+            9
+          ],
+          [
+            "பின்வரும் கேள்விகளுக்கு \"கடற்கொள்ளையர் போன்ற பேச்சு\" மூலம் பதிலளிக்கவும்!",
+            6
+          ],
+          [
+            "whz என்பது y க்கு பதிலாக mz கெஸ்போர்டு tzpe z மற்றும் நேர்மாறாகவும் செய்கிறது",
+            4
+          ],
+          [
+            "யார் நீங்கள்?",
+            4
+          ],
+          [
+            "நீங்கள் ஏன் இருக்கிறீர்கள்?",
+            2
+          ]
+        ],
+        "duplicate_turn1_assts_excess": 16,
+        "avg_total_tokens": 181.87,
+        "max_total_tokens": 256,
+        "avg_asst_turn_tokens": 56.91,
+        "avg_user_turn_tokens": 26.98
+      },
+      "programmatic_synthetic": {
+        "count": 90,
+        "by_split": {
+          "train": 76,
+          "val": 7,
+          "test": 7
+        },
+        "exchange_count_distribution": {
+          "2": 90
+        },
+        "raw_turns_trimmed_diff_dist": null,
+        "speaker_alternation_valid": 90,
+        "speaker_alternation_errors": 0,
+        "dropped_below_2_exchanges_at_ctx256": 0,
+        "kept_exchanges_mismatch_ctx256": 0,
+        "repeated_identical_turns_within_conv": 0,
+        "short_or_placeholder_asst_turns_le3tok": 0,
+        "short_asst_examples": [],
+        "turns_low_target_script_lt45pct": 0,
+        "low_target_script_examples": [],
+        "turns_with_foreign_indic_or_other_script": 0,
+        "ai_refusal_phrase_hits": 0,
+        "visarga_colon_hits": 0,
+        "ta_quiz_prefix_hits": 0,
+        "unicode_replacement_hits": 0,
+        "whitespace_inflation_turns": 0,
+        "unique_turn1_prompts": 89,
+        "duplicate_turn1_prompts_excess": 1,
+        "top_5_turn1_prompts": [
+          [
+            "நான் 26 ரூபாய்க்குப் புத்தகமும் 12 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு",
+            2
+          ],
+          [
+            "நான் 27 ரூபாய்க்குப் புத்தகமும் 21 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு",
+            1
+          ],
+          [
+            "நான் 66 ரூபாய்க்குப் புத்தகமும் 28 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு",
+            1
+          ],
+          [
+            "ஒரு பேருந்தில் 24 பயணிகள் உள்ளனர். அடுத்த நிறுத்தத்தில் 16 பேர் ஏறினால் மொத்தம் எத்தனை பேர",
+            1
+          ],
+          [
+            "ஒரு பேருந்தில் 29 பயணிகள் உள்ளனர். அடுத்த நிறுத்தத்தில் 25 பேர் ஏறினால் மொத்தம் எத்தனை பேர",
+            1
+          ]
+        ],
+        "duplicate_turn1_assts_excess": 1,
+        "avg_total_tokens": 113.82,
+        "max_total_tokens": 118,
+        "avg_asst_turn_tokens": 20.88,
+        "avg_user_turn_tokens": 29.77
+      }
+    }
+  }
+}
