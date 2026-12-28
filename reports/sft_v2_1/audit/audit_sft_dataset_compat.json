@@ -1,0 +1,41 @@
+{
+  "train": {
+    "count": 15564,
+    "skipped": 0,
+    "supervised_tokens": 1327953,
+    "eos_targets": 17220,
+    "dataloader_eos_sum": 17220,
+    "vocab_range": [
+      0,
+      7999
+    ],
+    "vocab_valid_8k": true,
+    "batch_checks_passed": true
+  },
+  "val": {
+    "count": 864,
+    "skipped": 0,
+    "supervised_tokens": 74594,
+    "eos_targets": 938,
+    "dataloader_eos_sum": 938,
+    "vocab_range": [
+      0,
+      7999
+    ],
+    "vocab_valid_8k": true,
+    "batch_checks_passed": true
+  },
+  "test": {
+    "count": 864,
+    "skipped": 0,
+    "supervised_tokens": 73449,
+    "eos_targets": 932,
+    "dataloader_eos_sum": 932,
+    "vocab_range": [
+      0,
+      7999
+    ],
+    "vocab_valid_8k": true,
+    "batch_checks_passed": true
+  }
+}
