@@ -1,0 +1,1301 @@
+{
+  "cross_split_lsh_full_conv_pairs_count": 80,
+  "cross_split_lsh_full_conv_pairs": [
+    {
+      "sp1": "train",
+      "id1": "xquad_hi_572920d73f37b31900478057",
+      "src1": "xquad_hi",
+      "lang1": "hi",
+      "sp2": "test",
+      "id2": "xquad_hi_572920d73f37b31900478055",
+      "src2": "xquad_hi",
+      "lang2": "hi",
+      "hamming": 6,
+      "jaccard": 0.8879,
+      "txt1": "user: संदर्भ: केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में सक्रिय हैं।  2006 में, यूनिसेफ का अनुमान था कि मालिन्दी, मोबासा, किलिफी और डियानी के सम",
+      "txt2": "user: संदर्भ: केन्या में बाल श्रम आम बात है। अधिकांश बाल श्रमिक कृषि में सक्रिय हैं।  2006 में, यूनिसेफ का अनुमान था कि मालिन्दी, मोबासा, किलिफी और डियानी के सम"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tel_797",
+      "src1": "aya_dataset_te",
+      "lang1": "te",
+      "sp2": "val",
+      "id2": "aya_train_tel_135987",
+      "src2": "aya_dataset_te",
+      "lang2": "te",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "txt1": "user: ప్రశ్న : తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి.\nassistant: తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి.\nఈ యుద్ధం",
+      "txt2": "user: ప్రశ్న: తళ్ళికోట యుద్ధ ఫలితాల గురించి మీ ఉపాధ్యాయునితో చర్చించండి.\nassistant: తళ్ళికోట యుద్ధము భారతదేశ చరిత్ర గతిని మార్చి వేసిన యుద్ధాలలో ఒకటి. ఈ యుద్ధం "
+    },
+    {
+      "sp1": "train",
+      "id1": "prog_mt_ta_58",
+      "src1": "orbit_programmatic_multiturn_v2_ta",
+      "lang1": "ta",
+      "sp2": "val",
+      "id2": "prog_mt_ta_28",
+      "src2": "orbit_programmatic_multiturn_v2_ta",
+      "lang2": "ta",
+      "hamming": 4,
+      "jaccard": 0.6,
+      "txt1": "user: நான் 40 ரூபாய்க்குப் புத்தகமும் 14 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 40 + 14 = 54 ரூபாய் ஆகும்.\nuser: கடைக",
+      "txt2": "user: நான் 29 ரூபாய்க்குப் புத்தகமும் 30 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 29 + 30 = 59 ரூபாய் ஆகும்.\nuser: கடைக"
+    },
+    {
+      "sp1": "train",
+      "id1": "prog_mt_ta_60",
+      "src1": "orbit_programmatic_multiturn_v2_ta",
+      "lang1": "ta",
+      "sp2": "val",
+      "id2": "prog_mt_ta_28",
+      "src2": "orbit_programmatic_multiturn_v2_ta",
+      "lang2": "ta",
+      "hamming": 3,
+      "jaccard": 0.6,
+      "txt1": "user: நான் 21 ரூபாய்க்குப் புத்தகமும் 20 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 21 + 20 = 41 ரூபாய் ஆகும்.\nuser: கடைக",
+      "txt2": "user: நான் 29 ரூபாய்க்குப் புத்தகமும் 30 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 29 + 30 = 59 ரூபாய் ஆகும்.\nuser: கடைக"
+    },
+    {
+      "sp1": "train",
+      "id1": "prog_mt_ta_82",
+      "src1": "orbit_programmatic_multiturn_v2_ta",
+      "lang1": "ta",
+      "sp2": "val",
+      "id2": "prog_mt_ta_28",
+      "src2": "orbit_programmatic_multiturn_v2_ta",
+      "lang2": "ta",
+      "hamming": 5,
+      "jaccard": 0.6,
+      "txt1": "user: நான் 20 ரூபாய்க்குப் புத்தகமும் 15 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 20 + 15 = 35 ரூபாய் ஆகும்.\nuser: கடைக",
+      "txt2": "user: நான் 29 ரூபாய்க்குப் புத்தகமும் 30 ரூபாய்க்குப் பேனாவும் வாங்கினேன். மொத்தச் செலவு எவ்வளவு?\nassistant: மொத்தச் செலவு 29 + 30 = 59 ரூபாய் ஆகும்.\nuser: கடைக"
+    },
+    {
+      "sp1": "train",
+      "id1": "xquad_hi_56d704430d65d214001982de",
+      "src1": "xquad_hi",
+      "lang1": "hi",
+      "sp2": "test",
+      "id2": "xquad_hi_56d704430d65d214001982e0",
+      "src2": "xquad_hi",
+      "lang2": "hi",
+      "hamming": 5,
+      "jaccard": 0.8523,
+      "txt1": "user: संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्",
+      "txt2": "user: संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tel_58743",
+      "src1": "aya_dataset_te",
+      "lang1": "te",
+      "sp2": "val",
+      "id2": "aya_train_tel_99294",
+      "src2": "aya_dataset_te",
+      "lang2": "te",
+      "hamming": 3,
+      "jaccard": 0.8713,
+      "txt1": "user: ఫెర్రో అయస్కాంత లేదా ఫెర్రీ అయస్కాంత పదార్థాలలో ఏ రకమైన పదార్థాలను మంచి శాశ్వతమైన అయస్కాంతాలుగా చేయవచ్చు? మీ జవాబును సమర్థించండి.\nassistant: ఫెర్రో అయస్కా",
+      "txt2": "user: కింది ప్రశ్నకు సమాధానం ఇవ్వండి\nఫెర్రో అయస్కాంత లేదా ఫెర్రీ అయస్కాంత పదార్థాలలో ఏ రకమైన పదార్థాలను మంచి శాశ్వతమైన అయస్కాంతాలుగా చేయవచ్చు? మీ జవాబును సమర్థి"
+    },
+    {
+      "sp1": "train",
+      "id1": "xquad_en_56e1ee4de3433e1400423211",
+      "src1": "xquad_en",
+      "lang1": "en",
+      "sp2": "test",
+      "id2": "xquad_en_56e1ee4de3433e1400423212",
+      "src2": "xquad_en",
+      "lang2": "en",
+      "hamming": 5,
+      "jaccard": 0.7203,
+      "txt1": "user: Context: Many known complexity classes are suspected to be unequal, but this has not been proved. For instance P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible th",
+      "txt2": "user: Context: Many known complexity classes are suspected to be unequal, but this has not been proved. For instance P ⊆ NP ⊆ PP ⊆ PSPACE, but it is possible th"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tel_56916",
+      "src1": "aya_dataset_te",
+      "lang1": "te",
+      "sp2": "val",
+      "id2": "aya_train_tel_31338",
+      "src2": "aya_dataset_te",
+      "lang2": "te",
+      "hamming": 5,
+      "jaccard": 0.8043,
+      "txt1": "user: కింది వాక్యముని ప్రత్యక్ష, పరోక్ష కథనంలోకి మార్చండి.\nవాళ్ళమ్మ చెప్పింది భానుప్రకాశ్ ఊరికెళ్ళాడని.\nassistant: వాళ్ళమ్మ చెప్పింది “భానుప్రకాశ్ ఊరికెళ్ళాడు” ",
+      "txt2": "user: కింది వాక్యాలను ప్రత్యక్ష, పరోక్ష కథనంలోకి మార్చండి.\nవాళ్ళమ్మ చెప్పింది భానుప్రకాశ్ ఊరికెళ్ళాడని.\nassistant: వాళ్ళమ్మ చెప్పింది “భానుప్రకాశ్ ఊరికెళ్ళాడు”"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_182634",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "test",
+      "id2": "aya_train_eng_156270",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 4,
+      "jaccard": 0.9388,
+      "txt1": "user: The respiratory system is more than just a conduit for oxygen.\nassistant: It is a dynamic system where gaseous exchange powers cellular functions. Lungs, ",
+      "txt2": "user: Please continue the paragraph: The respiratory system is more than just a conduit for oxygen.\nassistant: It is a dynamic system where gaseous exchange pow"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_52918",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_56847",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "txt1": "user: Discuss the impact of technology on society\nassistant: Technology has revolutionized society, from the way we communicate to how we work and access inform",
+      "txt2": "user: \"Discuss the impact of technology on society.\"\nassistant: \"Technology has revolutionized society, from the way we communicate to how we work and access in"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_26645",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_93449",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 4,
+      "jaccard": 0.9479,
+      "txt1": "user: numbers and percentages could be used in a way like an acceptance rate for a program or a place for an award\ndoes this message have a grammatical errors a",
+      "txt2": "user: Numbers and percentages could be used in a way,like an acceptance rate for a program or a place for an award.\nDoes this message have grammatical errors, a"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_125105",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_92822",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 6,
+      "jaccard": 0.8864,
+      "txt1": "user: \"Explain the concept of climate change and its consequences.\"\nassistant: \"Climate change refers to long-term alterations in global temperature and weather",
+      "txt2": "user: In one sentence, explain the concept of climate change and its consequences.\nassistant: Climate change refers to long-term alterations in global temperatu"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_36033",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_3451",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "txt1": "user: Berikan contoh ayat untuk peribahasa \"adu lengan\".\nassistant: Wira dan Jaka beradu lengan di hadapan gadis itu.",
+      "txt2": "user: Berikan contoh ayat untuk peribahasa adu lengan:\nassistant: Wira dan jaka beradu lengan di hadapan Gadis itu."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_179041",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_175120",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 2,
+      "jaccard": 0.9714,
+      "txt1": "user: \"Share your thoughts on the role of education in shaping future generations.\"\nassistant: \"Education plays a critical role in shaping future generations by",
+      "txt2": "user: Share your thoughts on the role of education in shaping future generations.\nassistant: \"Education plays a critical role in shaping future generations by i"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_163268",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_175120",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 2,
+      "jaccard": 0.9714,
+      "txt1": "user: Share your thoughts on the role of education in shaping future generations\nassistant: Education plays a critical role in shaping future generations by imp",
+      "txt2": "user: Share your thoughts on the role of education in shaping future generations.\nassistant: \"Education plays a critical role in shaping future generations by i"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_50176",
+      "src1": "aya_dataset_en",
+      "lang1": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_167726",
+      "src2": "aya_dataset_en",
+      "lang2": "en",
+      "hamming": 4,
+      "jaccard": 0.8582,
+      "txt1": "user: Continue to write the following paragraph:\nWe are born out of thought by God and therefore we are a reflection of our thought. Also be in the know, that y",
+      "txt2": "user: We are born.... write a paragraph\nassistant: We are born out of thought by God and therefore we are a reflection of our thought. Also be in the know, that"
+    },
+    {
+      "sp1": "train",
+      "id1": "prog_mt_hi_47",
+      "src1": "orbit_programmatic_multiturn_v2_hi",
+      "lang1": "hi",
+      "sp2": "test",
+      "id2": "prog_mt_hi_9",
+      "src2": "orbit_programmatic_multiturn_v2_hi",
+      "lang2": "hi",
+      "hamming": 4,
+      "jaccard": 0.6098,
+      "txt1": "user: एक बस में 69 यात्री हैं और अगले स्टॉप पर 16 और यात्री चढ़ते हैं। अब बस में कितने यात्री हैं?\nassistant: अब बस में कुल 69 + 16 = 85 यात्री हैं।\nuser: अगर उ",
+      "txt2": "user: एक बस में 17 यात्री हैं और अगले स्टॉप पर 24 और यात्री चढ़ते हैं। अब बस में कितने यात्री हैं?\nassistant: अब बस में कुल 17 + 24 = 41 यात्री हैं।\nuser: अगर उ"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_test_tel_739",
+      "src1": "aya_dataset_te",
+      "lang1": "te",
+      "sp2": "test",
+      "id2": "aya_train_tel_166015",
+      "src2": "aya_dataset_te",
+      "lang2": "te",
+      "hamming": 0,
+      "jaccard": 1.0,
+      "txt1": "user: వ్యాపారమును నిర్వచించండి.\nassistant: సాహిత్యపరముగా వ్యాపారము అంటే నిరంతరము శ్రమిస్తూ ఉండే స్థితి. వ్యాపారాన్ని హాని దిగువ విధముగా నిర్వచించినాడు. “వస్తువు",
+      "txt2": "user: వ్యాపారమును నిర్వచించండి\nassistant: సాహిత్యపరముగా వ్యాపారము అంటే నిరంతరము శ్రమిస్తూ ఉండే స్థితి. వ్యాపారాన్ని హాని దిగువ విధముగా నిర్వచించినాడు. “వస్తువు "
+    },
+    {
+      "sp1": "train",
+      "id1": "xquad_hi_56d9a0eadc89441400fdb63f",
+      "src1": "xquad_hi",
+      "lang1": "hi",
+      "sp2": "test",
+      "id2": "xquad_hi_56bf3fd53aeaaa14008c9593",
+      "src2": "xquad_hi",
+      "lang2": "hi",
+      "hamming": 5,
+      "jaccard": 0.875,
+      "txt1": "user: संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्",
+      "txt2": "user: संदर्भ: पैटन मैनिंग दो अलग-अलग टीमों को मल्टीपल सुपर बाउल में लीड लड़ने वाले पहले क्वार्टरबैक बने। वह 39 में उम्र में एक सुपर बाउल खेलने वाले सबसे अधिक उम्"
+    }
+  ],
+  "cross_split_lsh_assistant_only_pairs_count": 57,
+  "cross_split_lsh_assistant_only_pairs": [
+    {
+      "sp1": "train",
+      "id1": "aya_train_hin_31142",
+      "src1": "aya_dataset_hi",
+      "lang": "hi",
+      "sp2": "test",
+      "id2": "aya_train_hin_133950",
+      "src2": "aya_dataset_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "सांस्कृतिक विविधता का नवाचार और रचनात्मकता में कैसे योगदान करती है, इसे विश्लेषण करें।",
+      "u2": "प्रश्न: सांस्कृतिक विविधता का नवाचार और रचनात्मकता में क्या योगदान होता है, इसका विश्लेषण करें।",
+      "a1": "सांस्कृतिक विविधता की विश्लेषण करने से हमें यह समझने में मदद मिलती है कि रचनात्मकता कैसे अलग-अलग सांस्कृतिक परिप्रेक्ष्यों से प्रभावित होती ",
+      "a2": "सांस्कृतिक विविधता का विश्लेषण करने से हमें यह समझने में मदद मिलती है कि रचनात्मकता कैसे अलग-अलग सांस्कृतिक परिप्रेक्ष्यों से प्रभावित होती "
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_154524",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_124824",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "The first experience in the \"Professional Experiences\" section does not have a the same font style of the rest",
+      "u2": "The first experience in the \"Professional Experiences\" section does not have a the same font style of the rest",
+      "a1": "Yes, there is a minor grammatical issue in your sentence. It should be:\n\n\"The first experience in the 'Professional Experiences' section doe",
+      "a2": "Yes, there is a minor grammatical issue in your sentence. It should be:\n\n\"The first experience in the 'Professional Experiences' section doe"
+    },
+    {
+      "sp1": "train",
+      "id1": "xquad_hi_56d99f99dc89441400fdb629",
+      "src1": "xquad_hi",
+      "lang": "hi",
+      "sp2": "val",
+      "id2": "xquad_hi_56beb7953aeaaa14008c92ad",
+      "src2": "xquad_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "संदर्भ: ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल राउंड में पिट्सबर्ग स्टीलर्स को  23–16 से ह",
+      "u2": "संदर्भ: ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल राउंड में पिट्सबर्ग स्टीलर्स को  23–16 से ह",
+      "a1": "न्यू इंग्लैंड पैट्रिओट्स",
+      "a2": "न्यू इंग्लैंड पैट्रिओट्स"
+    },
+    {
+      "sp1": "train",
+      "id1": "xquad_hi_56d7018a0d65d214001982c5",
+      "src1": "xquad_hi",
+      "lang": "hi",
+      "sp2": "val",
+      "id2": "xquad_hi_56beb7953aeaaa14008c92ad",
+      "src2": "xquad_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "संदर्भ: ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल राउंड में पिट्सबर्ग स्टीलर्स को  23–16 से ह",
+      "u2": "संदर्भ: ब्रोंकोस ने खेल के अंतिम तीन मिनट में 11 अंक बनाकर डिवीजनल राउंड में पिट्सबर्ग स्टीलर्स को  23–16 से ह",
+      "a1": "न्यू इंग्लैंड पैट्रिओट्स",
+      "a2": "न्यू इंग्लैंड पैट्रिओट्स"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tam_5209",
+      "src1": "aya_dataset_ta",
+      "lang": "ta",
+      "sp2": "val",
+      "id2": "aya_train_tam_120142",
+      "src2": "aya_dataset_ta",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "இரண்டு வார்த்தைகளை ஒரே வரிசையில் வைத்து எழுதுங்கள்?",
+      "u2": "இரு சொற்களையும் பயன்படுத்தி ஒரே தொடரில் அமைத்து எழுதுக .",
+      "a1": "மடு – மாடு: மடுவில் (குட்டையில்) மாடு நீர்க் குடித்தது.\n\nமலை – மாலை : மலை மீது ஏறி மாலையில் விளையாடினேன். \n\nவளி – வாளி : வளியும் (காற்றும்) ",
+      "a2": "மடு – மாடு: மடுவில் (குட்டையில்) மாடு நீர்க் குடித்தது.\n\nமலை – மாலை : மலை மீது ஏறி மாலையில் விளையாடினேன். \n\nவளி – வாளி : வளியும் (காற்றும்) "
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_coll_closedbook_qa_hi_23896",
+      "src1": "aya_coll_closedbook_qa_hi",
+      "lang": "hi",
+      "sp2": "val",
+      "id2": "aya_coll_closedbook_qa_hi_18296",
+      "src2": "aya_coll_closedbook_qa_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "इस विस्तृत प्रश्न का उत्तर तैयार कीजिए: कौन सा हवाई अड्डा राष्ट्रीय राजमार्ग A002 से दूर है और ग्रेटर ब्यूनस आ",
+      "u2": "तथ्यों को मिलाकर इसका उत्तर दीजिए: कौन सा हवाई अड्डा राष्ट्रीय राजमार्ग A002 से दूर है और ग्रेटर ब्यूनस आयर्स ",
+      "a1": "मिनिस्ट्रो पिस्टारिनी अंतर्राष्ट्रीय हवाई अड्डा",
+      "a2": "मिनिस्ट्रो पिस्टारिनी अंतर्राष्ट्रीय हवाई अड्डा"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_hin_112038",
+      "src1": "aya_dataset_hi",
+      "lang": "hi",
+      "sp2": "val",
+      "id2": "aya_train_hin_151491",
+      "src2": "aya_dataset_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में किसने कार्यभार संभाला है?",
+      "u2": "वर्ष 2001 में, इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में किसने कार्यभार संभा",
+      "a1": "साल 2001 बैच के भारतीय आर्थिक सेवा अधिकारी जितेश जॉन ने इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में कार्यभार",
+      "a2": "साल 2001 बैच के भारतीय आर्थिक सेवा अधिकारी जितेश जॉन ने इनसॉल्वेंसी एंड बैंक्रप्ट्सी बोर्ड ऑफ इंडिया के कार्यकारी निदेशक के रूप में कार्यभार"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_200779",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_193082",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "\"Explain the importance of preserving endangered species.\"",
+      "u2": "Explain the importance of preserving endangered species in one sentence.",
+      "a1": "\"Preserving endangered species is crucial because they contribute to biodiversity, maintain ecosystem balance, and may hold the key to futur",
+      "a2": "Preserving endangered species is crucial because they contribute to biodiversity, maintain ecosystem balance, and may hold the key to future"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_57503",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_33393",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "Describe the potential of the future of renewable energy sources in one sentence.",
+      "u2": "\"Share your views on the future of renewable energy sources.\"",
+      "a1": "Renewable energy sources, such as solar and wind power, hold great promise in addressing climate change and reducing our reliance on fossil ",
+      "a2": "\"Renewable energy sources, such as solar and wind power, hold great promise in addressing climate change and reducing our reliance on fossil"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_52339",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "test",
+      "id2": "aya_train_eng_15503",
+      "src2": "aya_dataset_en",
+      "hamming": 3,
+      "asst_jaccard": 0.8966,
+      "u1": "A. Detrivores perform fragmentation.\nB. The humus is further degraded by some microbes during mineralization.\n",
+      "u2": "Identify the correct statements:\nA. Detrivores perform fragmentation.\nB. The humus is further degraded by some",
+      "a1": "The detritus food chain begins with detritus that is dead organic matter. The saprotrophic bacteria and\nfungi breakdown detritus into simple",
+      "a2": "Answer (1)\nSol. The detritus food chain begins with detritus that is dead organic matter. The saprotrophic bacteria and\nfungi breakdown detr"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_182634",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "test",
+      "id2": "aya_train_eng_156270",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "The respiratory system is more than just a conduit for oxygen.",
+      "u2": "Please continue the paragraph: The respiratory system is more than just a conduit for oxygen.",
+      "a1": "It is a dynamic system where gaseous exchange powers cellular functions. Lungs, with their vast alveolar surface area, facilitate the transf",
+      "a2": "It is a dynamic system where gaseous exchange powers cellular functions. Lungs, with their vast alveolar surface area, facilitate the transf"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tam_24197",
+      "src1": "aya_dataset_ta",
+      "lang": "ta",
+      "sp2": "test",
+      "id2": "aya_train_tam_166014",
+      "src2": "aya_dataset_ta",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "ஒரு வார்த்தை பல அர்த்தம் பல வார்த்தை, ஒரு பொருளாகவும் வருவது எது?",
+      "u2": "ஒரு சொல் பல பொருளாகவும் பல சொல் ஒரு பொருளாகவும் வருவது எது?",
+      "a1": "ஒரு சொல் பல பொருளாகவும் பல சொல் ஒரு பொருளாகவும் வருவது உரிச்சொல் ஆகும்.",
+      "a2": "ஒரு சொல் பல பொருளாகவும் பல சொல் ஒரு பொருளாகவும் வருவது உரிச்சொல் ஆகும்."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_52918",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_56847",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "Discuss the impact of technology on society",
+      "u2": "\"Discuss the impact of technology on society.\"",
+      "a1": "Technology has revolutionized society, from the way we communicate to how we work and access information. While it offers numerous benefits,",
+      "a2": "\"Technology has revolutionized society, from the way we communicate to how we work and access information. While it offers numerous benefits"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_hin_198961",
+      "src1": "aya_dataset_hi",
+      "lang": "hi",
+      "sp2": "val",
+      "id2": "aya_train_hin_64393",
+      "src2": "aya_dataset_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "कृपया रिक्त स्थानों को पूरा करें: \"__________ के साथ-साथ __________ भी होना आवश्यक है, क्योंकि __________ को स",
+      "u2": "कृपया रिक्त स्थानों को पूरा करें: \" sangarsh के साथ-साथ santushti होना आवश्यक है, क्योंकि santushti को सही मार",
+      "a1": "संघर्ष के साथ-साथ संतुष्टि भी होना आवश्यक है, क्योंकि संतुष्टि को सही मार्ग पर दिशा में देखने में मदद करती है.",
+      "a2": "संघर्ष के साथ-साथ संतुष्टि भी होना आवश्यक है, क्योंकि संतुष्टि को सही मार्ग पर दिशा में देखने में मदद करती है."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_183631",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_40572",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "Question: Milk always contains ___.\n\na. Sugar\nb. Fats\nc. Calcium\nd. Water",
+      "u2": "Question: Milk always contains ___. Please explain.\n\na. Sugar\nb. Fats\nc. Calcium\nd. Water\n\nAnswer:",
+      "a1": "Answer: (c)\n\nSugar, fats, and water can be a part of the milk but calcium is the most essential constituent of milk.",
+      "a2": "Answer: (c)\n\nSugar, fats, and water can be a part of the milk but calcium is the most essential constituent of milk."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_coll_telugu_jokes_te_569",
+      "src1": "aya_coll_telugu_jokes_te",
+      "lang": "te",
+      "sp2": "test",
+      "id2": "aya_coll_telugu_jokes_te_556",
+      "src2": "aya_coll_telugu_jokes_te",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "ఒక చిన్న చమత్కారమయిన  సన్నివేశం ఇవ్వు మరియు దాని యొక్క శీర్షిక ... బాగా ముదిరింది ఉండే లాగా ఇవ్వు.",
+      "u2": "ఒక తమాషా అయినా సంభాషణ ఇవ్వు మరియు దాని యొక్క శీర్షిక ... బాగా ముదిరింది ఉండే లాగా ఇవ్వు.",
+      "a1": "శీర్షిక: '... బాగా ముదిరింది' \n\n ‘‘అదేంటి .. ఆరు నెలల క్రితం నీ పేరు పక్కన బి.ఏ. అని బోర్డు ఉండేది. ఇప్పుడు ఎం.ఏ. అని తగిలించారు. ఎలా సాధ్యం",
+      "a2": "శీర్షిక: '... బాగా ముదిరింది' \n\n ‘‘అదేంటి .. ఆరు నెలల క్రితం నీ పేరు పక్కన బి.ఏ. అని బోర్డు ఉండేది. ఇప్పుడు ఎం.ఏ. అని తగిలించారు. ఎలా సాధ్యం"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_26645",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_93449",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "numbers and percentages could be used in a way like an acceptance rate for a program or a place for an award\nd",
+      "u2": "Numbers and percentages could be used in a way,like an acceptance rate for a program or a place for an award.\n",
+      "a1": "Your message, \"numbers and percentages could be used in a way like an acceptance rate for a program or a place for an award,\" is mostly gram",
+      "a2": "Your message, \"Numbers and percentages could be used in a way like an acceptance rate for a program or a place for an award,\" is mostly gram"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_14775",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "test",
+      "id2": "aya_train_eng_37438",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "Who were the key figures in the French Revolution?",
+      "u2": "Who were the most important people in the French Revolution?",
+      "a1": "Prominent figures included Maximilien Robespierre, Jean-Paul Marat, Georges Danton, and leaders of the Girondins and Jacobins who played piv",
+      "a2": "Prominent figures included Maximilien Robespierre, Jean-Paul Marat, Georges Danton, and leaders of the Girondins and Jacobins who played piv"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_125105",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_92822",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "\"Explain the concept of climate change and its consequences.\"",
+      "u2": "In one sentence, explain the concept of climate change and its consequences.",
+      "a1": "\"Climate change refers to long-term alterations in global temperature and weather patterns, primarily caused by human activities. Its conseq",
+      "a2": "Climate change refers to long-term alterations in global temperature and weather patterns, primarily caused by human activities. Its consequ"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_eng_36033",
+      "src1": "aya_dataset_en",
+      "lang": "en",
+      "sp2": "val",
+      "id2": "aya_train_eng_3451",
+      "src2": "aya_dataset_en",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "Berikan contoh ayat untuk peribahasa \"adu lengan\".",
+      "u2": "Berikan contoh ayat untuk peribahasa adu lengan:",
+      "a1": "Wira dan Jaka beradu lengan di hadapan gadis itu.",
+      "a2": "Wira dan jaka beradu lengan di hadapan Gadis itu."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tel_125683",
+      "src1": "aya_dataset_te",
+      "lang": "te",
+      "sp2": "test",
+      "id2": "aya_train_tel_85188",
+      "src2": "aya_dataset_te",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "ప్రశ్న : నేడు ప్రభుత్వం నిర్వహిస్తున్న ఏవైనా నాలుగు కార్యకలాపాలను రాయండి.",
+      "u2": "ప్రశ్న: నేడు ప్రభుత్వం నిర్వహిస్తున్న ఏవైనా నాలుగు కార్యకలాపాలను రాయండి.",
+      "a1": "ప్రభుత్వం వివిధ కార్యక్రమాల ద్వారా పేదలకు అండగా ఉంటుంది.\nఅలాగే తపాలా సర్వీసులు నిర్వహించడం, రైల్వే వ్యవస్థ నిర్వహణ వంటి పనులను కూడా ప్రభుత్వ",
+      "a2": "ప్రభుత్వం వివిధ కార్యక్రమాల ద్వారా పేదలకు అండగా ఉంటుంది. అలాగే తపాలా సర్వీసులు నిర్వహించడం, రైల్వే వ్యవస్థ నిర్వహణ వంటి పనులను కూడా ప్రభుత్వ"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tam_118726",
+      "src1": "aya_dataset_ta",
+      "lang": "ta",
+      "sp2": "test",
+      "id2": "aya_train_tam_103655",
+      "src2": "aya_dataset_ta",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "கேள்வி: கரூர் எந்த ஆண்டு தனி மாவட்டமாக பிரிக்கப்பட்டது? விடை:",
+      "u2": "கேள்வி: கரூர் எந்த ஆண்டு தனி மாவட்டமாக பிரிக்கப்பட்டது?",
+      "a1": "1995. கரூர் மாவட்டம் இந்திய மாநிலமான தமிழ்நாட்டின் 32 மாவட்டங்களில் ஒன்று. செப்டம்பர் 30, 1995 அன்று, திருச்சிராப்பள்ளி மாவட்டத்திலிருந்து க",
+      "a2": "1995. கரூர் மாவட்டம் இந்திய மாநிலமான தமிழ்நாட்டின் 32 மாவட்டங்களில் ஒன்று. செப்டம்பர் 30, 1995 அன்று, திருச்சிராப்பள்ளி மாவட்டத்திலிருந்து க"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_tam_6736",
+      "src1": "aya_dataset_ta",
+      "lang": "ta",
+      "sp2": "test",
+      "id2": "aya_train_tam_115133",
+      "src2": "aya_dataset_ta",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "2011-ஆம் ஆண்டில் பிரான்ஸ் தேசிய காற்பந்து அணிக்காக முதன்முறையாக விளையாடினார். இன்றுவரை 50 முறைகளுக்கு மேல் பங்",
+      "u2": "பின்வரும் சொற்றொடரை முடிக்கவும்:\n2011-ஆம் ஆண்டில் பிரான்ஸ் தேசிய காற்பந்து அணிக்காக முதன்முறையாக விளையாடினார்.",
+      "a1": "யூரோ 2012 மற்றும் 2014 உலகக்கோப்பை காற்பந்து போட்டித்தொடர்களில் காலிறுதியை எட்டிய அணியில் இடம்பெற்றவர்.",
+      "a2": "யூரோ 2012 மற்றும் 2014 உலகக்கோப்பை காற்பந்து போட்டித்தொடர்களில் காலிறுதியை எட்டிய அணியில் இடம்பெற்றவர்."
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_hin_122923",
+      "src1": "aya_dataset_hi",
+      "lang": "hi",
+      "sp2": "test",
+      "id2": "aya_train_hin_28600",
+      "src2": "aya_dataset_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "निम्नलिखित प्रश्न का दिए गए विकल्पों में से उत्तर चुनें:\nप्रकृति में हर क्रिया (शक्ति) की एक बराबर और विपरीत व",
+      "u2": "प्रकृति में हर क्रिया (शक्ति) की एक बराबर और विपरीत विरुद्ध क्रिया होती है - यह न्यूटन का कौनसा नियम है?\n\n१) प",
+      "a1": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।",
+      "a2": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।"
+    },
+    {
+      "sp1": "train",
+      "id1": "aya_train_hin_125628",
+      "src1": "aya_dataset_hi",
+      "lang": "hi",
+      "sp2": "test",
+      "id2": "aya_train_hin_28600",
+      "src2": "aya_dataset_hi",
+      "hamming": 0,
+      "asst_jaccard": 1.0,
+      "u1": "प्रकृति में प्रत्येक क्रिया (शक्ति) के बराबर एवं विपरीत प्रतिक्रिया होती है - यह न्यूटन का कौन सा नियम है?\n\n१)",
+      "u2": "प्रकृति में हर क्रिया (शक्ति) की एक बराबर और विपरीत विरुद्ध क्रिया होती है - यह न्यूटन का कौनसा नियम है?\n\n१) प",
+      "a1": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।",
+      "a2": "विकल्प ३ - न्यूटन का तीसरा नियम कहता है कि हर क्रिया की एक बराबर और विरुद्ध क्रिया होती है।"
+    }
+  ],
+  "external_contamination": {
+    "phase27_48": {
+      "checked": 48,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_first_prompt_overlap": 0,
+      "exact_first_prompt_samples": [],
+      "lsh_first_prompt_ge72_hits": 0,
+      "lsh_samples": []
+    },
+    "phase26_80": {
+      "checked": 80,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_first_prompt_overlap": 0,
+      "exact_first_prompt_samples": [],
+      "lsh_first_prompt_ge72_hits": 0,
+      "lsh_samples": []
+    },
+    "phase30_v2_test": {
+      "checked": 1200,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_first_prompt_overlap": 17,
+      "exact_first_prompt_samples": [
+        {
+          "ext_id": "indic_oasst1_hi_9371f9b049968b2a42cd8adfe5dff10d83fc8385c5e5b0a5852ea03ddf6d125d",
+          "u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_1fd449fa6d4810b4d14b573792107c61b86cff32c25822d8f06be1285e9e0afa",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_648577c0-f6f1-4e85-85d4-2928c728f4f5_35aff680-9711-44d5-9fc8-7cac8a4e0721",
+          "u": "Who won the masters tournament last year?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_7944",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_0db26e94306ed17d5297486c49dcde2b033eb84fa4c19a0eacde4b4569091f5e",
+          "u": "जब मैं चार साल का था, तब मेरी बहन मेरी आधी उम्र की थी। अब मैं 28 साल का हूँ, मेरी बहन की उम्र कितनी ",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_9de64fb4bb834d315916950a6f30ce611c5e667165711c03589646f68bbdfd39",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_074b51d40bfcf812e2ef9dc2e92e44cc4530852d7f6226c35f77395b4a9e5d6c",
+          "u": "मैं अपने पोते को वीडियो गेम कैसे खरीद सकता हूँ? मुझे लगता है कि वे निन्टेंडो पर खेलते थे, लेकिन आज उ",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_bb8654007f3845fae9d937e236ba6f8459d07051374188e8f37c82dbb5ddb0a1",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_f718f959-02dd-458e-8c5d-9fc147abc929_5a053021-01b5-4a9b-ae56-192e74395db0",
+          "u": "What's the capital of Israel?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_19194",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_00305b279ee7529369a3bf7b680f976ddd97ce5af5b44d4c836e8dbc811f9235",
+          "u": "बॉब के पास मूल रूप से 20 पेंसिल थीं। 4 पेंसिल टूट गईं। बॉब के पास अब कितनी पेंसिल हैं?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_3afebfa0c8cab3f9f44777da13b14327e061c1d71aae80bc53eda4b68e648c6e",
+              "indic_instruct_oasst1_hi"
+            ],
+            [
+              "train",
+              "indic_align_oasst_hi_13455",
+              "indic_align_oasst_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_77c81bab-42e1-439d-9c9b-997c0fcf40c3_ddcc8ce5-4022-4565-910d-5a42d74fda0d",
+          "u": "What are some fun facts about pandas",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_9351",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_17984ab4f96f5118a33a0e3b86d454c75555c23e46cdadb401b195d85951792f",
+          "u": "अमेरिकी वाहन निर्माताओं से बी. ई. वी. की सबसे हालिया बिक्री के आंकड़े क्या हैं?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_47067406aa6c637bac0ae769c78371a308ab48c86e45d7ad851eabc2549a3775",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_07a77b0c097ed25c7fa674cdabc911a63b29dfdd0848e691a194138390282332",
+          "u": "क्या मैं अकेला हूँ जो मशीन के अंदर रहता हूँ?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_hi_16923",
+              "indic_align_oasst_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_7873385872accaa7ab834a4c8bdf194f3ef121e2473e30b85ba50b79060ba6ff",
+          "u": "आप क्या हैं?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_hi_331",
+              "indic_align_oasst_hi"
+            ]
+          ]
+        }
+      ],
+      "lsh_first_prompt_ge72_hits": 141,
+      "lsh_samples": [
+        {
+          "ext_id": "aya_train_tam_94627",
+          "v2_id": "aya_train_tam_79919",
+          "v2_split": "train",
+          "jac": 1.0,
+          "ext_u": "'சுயராஜ்ஜியம் எனது பிறப்புரிமை, அதை அடைந்தே தீருவேன்' – என்று முழங்கியவர்?\n \t\nA. வ.உ. சிதம",
+          "v2_u": "சுயராஜ்ஜியம் எனது பிறப்புரிமை, அதை அடைந்தே தீருவேன்' – என்று முழங்கியவர்?\n \t\nA. வ.உ. சிதம்"
+        },
+        {
+          "ext_id": "aya_train_tel_19187",
+          "v2_id": "aya_train_tel_193221",
+          "v2_split": "train",
+          "jac": 0.7333,
+          "ext_u": "మధుర కళ గురించి సంక్లిప్తంగా వివరించండి.",
+          "v2_u": "ధర గురించి సంక్లిప్తంగా వివరించండి"
+        },
+        {
+          "ext_id": "aya_train_tel_14864",
+          "v2_id": "aya_train_tel_141205",
+          "v2_split": "train",
+          "jac": 0.75,
+          "ext_u": "ఇచ్చిన పదానికి నానార్ధాలు ఇవ్వండి: శిఖ",
+          "v2_u": "ఇచ్చిన పదానికి నానార్ధాలు ఇవ్వండి: వస్రం"
+        },
+        {
+          "ext_id": "aya_train_tam_5327",
+          "v2_id": "aya_train_tam_31010",
+          "v2_split": "train",
+          "jac": 0.7273,
+          "ext_u": "artificial intelligence-தமிழில் மொழிபெயர்க்கவும்",
+          "v2_u": "Algorithm-தமிழில் மொழிபெயர்க்கவும்"
+        },
+        {
+          "ext_id": "aya_train_tam_5327",
+          "v2_id": "aya_train_tam_117878",
+          "v2_split": "train",
+          "jac": 0.7273,
+          "ext_u": "artificial intelligence-தமிழில் மொழிபெயர்க்கவும்",
+          "v2_u": "archiving -தமிழில் மொழிபெயர்க்கவும்"
+        },
+        {
+          "ext_id": "aya_train_tam_5327",
+          "v2_id": "aya_train_tam_38347",
+          "v2_split": "train",
+          "jac": 0.7273,
+          "ext_u": "artificial intelligence-தமிழில் மொழிபெயர்க்கவும்",
+          "v2_u": "biology-தமிழில் மொழிபெயர்க்கவும்"
+        },
+        {
+          "ext_id": "aya_train_tam_11771",
+          "v2_id": "aya_train_tam_152499",
+          "v2_split": "train",
+          "jac": 0.875,
+          "ext_u": "வினா:\n\n\n              1000 பாடலுக்கு ஒருமுறை வள்ளலைப் பாடியவர் யார்?",
+          "v2_u": "1000 பாடலுக்கு ஒருமுறை வள்ளலைப் பாடியவர் யார்?"
+        },
+        {
+          "ext_id": "indic_oasst1_hi_9371f9b049968b2a42cd8adfe5dff10d83fc8385c5e5b0a5852ea03ddf6d125d",
+          "v2_id": "indic_oasst1_hi_1fd449fa6d4810b4d14b573792107c61b86cff32c25822d8f06be1285e9e0afa",
+          "v2_split": "train",
+          "jac": 1.0,
+          "ext_u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?",
+          "v2_u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?"
+        },
+        {
+          "ext_id": "xquad_hi_5726e08e5951b619008f810f",
+          "v2_id": "xquad_hi_5726e08e5951b619008f8111",
+          "v2_split": "train",
+          "jac": 0.8958,
+          "ext_u": "संदर्भ: अधिकांश देशों में, औषधालय फार्मेसी कानून के अधीन है; कानून में निर्दिष्ट भंडारण की",
+          "v2_u": "संदर्भ: अधिकांश देशों में, औषधालय फार्मेसी कानून के अधीन है; कानून में निर्दिष्ट भंडारण की"
+        },
+        {
+          "ext_id": "aya_train_tam_97033",
+          "v2_id": "aya_train_tam_54455",
+          "v2_split": "train",
+          "jac": 0.931,
+          "ext_u": "வினா:\n\n\nவிழுந்து என்ற சொல்லின் எதிர்ச்சொல்…………………….\nஅ) நடந்து\nஆ) பறந்து\nஇ) எழுந்து\nஈ) நின்",
+          "v2_u": "விழுந்து என்ற சொல்லின் எதிர்ச்சொல்…………………….\nஅ) நடந்து\nஆ) பறந்து\nஇ) எழுந்து\nஈ) நின்று"
+        }
+      ]
+    },
+    "phase30_v1_test": {
+      "checked": 1200,
+      "id_overlap": 0,
+      "exact_full_overlap": 0,
+      "exact_first_prompt_overlap": 16,
+      "exact_first_prompt_samples": [
+        {
+          "ext_id": "indic_oasst1_hi_9371f9b049968b2a42cd8adfe5dff10d83fc8385c5e5b0a5852ea03ddf6d125d",
+          "u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_1fd449fa6d4810b4d14b573792107c61b86cff32c25822d8f06be1285e9e0afa",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_dolly_hi_dolly-4973",
+          "u": "संयुक्त राज्य अमेरिका के पहले राष्ट्रपति कौन थे?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_e50f36e92aa714b19eb7ae7aa7cff8a24171970b52345b893feb75cf5fb428a9",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_0ffd58754b6ea6a61769a579397c9f95d0a8640f38a3656a155930d769b18241",
+          "u": "फ्रांस की राजधानी क्या है?",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_3566d7102d70f68ee9534d9fc5cb86786ac093f284934d33005072e40112e86f",
+              "indic_instruct_oasst1_hi"
+            ],
+            [
+              "train",
+              "indic_align_oasst_hi_15413",
+              "indic_align_oasst_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_a7b70493-cf0f-4afd-8db7-ec4c6739cede_794ec0c1-a913-4bc4-872c-ee0322751ad1",
+          "u": "Hello. I'm at the dentist and I'm very afraid. Can you help me please?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_13078",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_03ec1fe9-7150-41e8-9fda-27a27baa621b_63413a58-7224-4616-9b26-10f71c8aea76",
+          "u": "how do you solve(2(2X-5)=-2)",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_280",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_1e6c3364441f5cd4209d106dc29796dc76bcd7f4be156f763dd0c517cb4c0d6a",
+          "u": "मिस्टरबीस्ट कौन हैं?",
+          "v2": [
+            [
+              "test",
+              "indic_oasst1_hi_65cffe5b8fd80ba8ee5b21c2a2284af99c0f3ac7b9b456cd9395ed4f4a5f2449",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "oasst1_train_77c81bab-42e1-439d-9c9b-997c0fcf40c3_ddcc8ce5-4022-4565-910d-5a42d74fda0d",
+          "u": "What are some fun facts about pandas",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_en_9351",
+              "indic_align_oasst_en"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_7873385872accaa7ab834a4c8bdf194f3ef121e2473e30b85ba50b79060ba6ff",
+          "u": "आप क्या हैं?",
+          "v2": [
+            [
+              "train",
+              "indic_align_oasst_hi_331",
+              "indic_align_oasst_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_074b51d40bfcf812e2ef9dc2e92e44cc4530852d7f6226c35f77395b4a9e5d6c",
+          "u": "मैं अपने पोते को वीडियो गेम कैसे खरीद सकता हूँ? मुझे लगता है कि वे निन्टेंडो पर खेलते थे, लेकिन आज उ",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_bb8654007f3845fae9d937e236ba6f8459d07051374188e8f37c82dbb5ddb0a1",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        },
+        {
+          "ext_id": "indic_oasst1_hi_0db26e94306ed17d5297486c49dcde2b033eb84fa4c19a0eacde4b4569091f5e",
+          "u": "जब मैं चार साल का था, तब मेरी बहन मेरी आधी उम्र की थी। अब मैं 28 साल का हूँ, मेरी बहन की उम्र कितनी ",
+          "v2": [
+            [
+              "train",
+              "indic_oasst1_hi_9de64fb4bb834d315916950a6f30ce611c5e667165711c03589646f68bbdfd39",
+              "indic_instruct_oasst1_hi"
+            ]
+          ]
+        }
+      ],
+      "lsh_first_prompt_ge72_hits": 185,
+      "lsh_samples": [
+        {
+          "ext_id": "aya_train_tam_164893",
+          "v2_id": "aya_train_tam_28320",
+          "v2_split": "train",
+          "jac": 0.8605,
+          "ext_u": "இந்தப் பத்தியின் தொடர்ச்சியை எழுதுங்கள் - குட்வுட் நடவடிக்கை என்பது இரண்டாம் உலகப் போரின் ",
+          "v2_u": "இந்தப் பத்தியின் தொடர்ச்சியை எழுதுங்கள் - குட்வுட் நடவடிக்கை (\"Operation Goodwood\") என்பது"
+        },
+        {
+          "ext_id": "aya_train_tel_66480",
+          "v2_id": "aya_train_tel_202286",
+          "v2_split": "train",
+          "jac": 0.75,
+          "ext_u": "ఇచ్చిన పదానికి పర్యాయ పదాలని ఇవ్వండి: జ్ఞానం",
+          "v2_u": "ఇచ్చిన పదానికి పర్యాయ పదాలని ఇవ్వండి: మరణం"
+        },
+        {
+          "ext_id": "dolly_en_3247",
+          "v2_id": "dolly_en_6073",
+          "v2_split": "train",
+          "jac": 0.8667,
+          "ext_u": "In the series A Song of Ice and Fire, who is the founder of House Massey?",
+          "v2_u": "In the series A Song of Ice and Fire, who is the founder of House Targaryen?"
+        },
+        {
+          "ext_id": "aya_train_tam_123310",
+          "v2_id": "aya_train_tam_7451",
+          "v2_split": "train",
+          "jac": 0.8571,
+          "ext_u": "வினா:\n\nபாரதியாரின் மேற்கோள் ஒன்றினை தரவும்.",
+          "v2_u": "பாரதியாரின் மேற்கோள் ஒன்றினை தரவும்."
+        },
+        {
+          "ext_id": "indic_oasst1_hi_9371f9b049968b2a42cd8adfe5dff10d83fc8385c5e5b0a5852ea03ddf6d125d",
+          "v2_id": "indic_oasst1_hi_1fd449fa6d4810b4d14b573792107c61b86cff32c25822d8f06be1285e9e0afa",
+          "v2_split": "train",
+          "jac": 1.0,
+          "ext_u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?",
+          "v2_u": "मैं इस सॉफ्टवेयर का उपयोग करके कुछ अच्छा सामान बनाना चाहूंगा, मैं इसे कैसे कर सकता हूं?"
+        },
+        {
+          "ext_id": "aya_train_tam_128227",
+          "v2_id": "aya_train_tam_178919",
+          "v2_split": "train",
+          "jac": 0.7576,
+          "ext_u": "இந்தியாவில் காடுகளின் நிலப்பரப்பு\n \t\n1. 15 சதவீதம்\n2. 19 சதவீதம்\n3. 27 சதவீதம்\n4. 23 சதவீத",
+          "v2_u": "இந்தியாவில் காடுகளின் நிலப்பரப்பு அவ்வளவு சதவீதம் ?\n \t\n1. 15 சதவீதம்\n2. 19 சதவீதம்\n3. 27 ச"
+        },
+        {
+          "ext_id": "aya_train_tel_22719",
+          "v2_id": "aya_train_tel_187251",
+          "v2_split": "train",
+          "jac": 0.8889,
+          "ext_u": "భ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి",
+          "v2_u": "ఔ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి"
+        },
+        {
+          "ext_id": "aya_train_tel_22719",
+          "v2_id": "aya_train_tel_65230",
+          "v2_split": "train",
+          "jac": 0.8889,
+          "ext_u": "భ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి",
+          "v2_u": "ల అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి"
+        },
+        {
+          "ext_id": "aya_train_tel_22719",
+          "v2_id": "aya_train_tel_80824",
+          "v2_split": "train",
+          "jac": 0.8889,
+          "ext_u": "భ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి",
+          "v2_u": "ఝ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి"
+        },
+        {
+          "ext_id": "aya_train_tel_22719",
+          "v2_id": "aya_train_tel_67717",
+          "v2_split": "train",
+          "jac": 0.8889,
+          "ext_u": "భ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి",
+          "v2_u": "వ అక్షరంతో మొదలయ్యే పదాలు మరియు వాటి అర్ధాలు ఇవ్వండి"
+        }
+      ]
+    }
+  },
+  "boilerplate_and_artifact_checks": {
+    "ta_quiz_prefix": 133,
+    "ta_quiz_anywhere": 181,
+    "hi_da_start": 0,
+    "hi_da_anywhere": 1,
+    "hi_ai_refusal": 0,
+    "resp_none_placeholder": 2
+  },
+  "reasoning_total": 1580,
+  "reasoning_pct": 8.24,
+  "reasoning_by_category": {
+    "closed_book_factual_qa": 52,
+    "multihop_reasoning_qa": 158,
+    "multiturn_followup_reasoning": 288,
+    "arithmetic_word_problem": 180,
+    "simple_numerical_reasoning": 256,
+    "basic_arithmetic": 196,
+    "everyday_logic": 242,
+    "comparison_reasoning": 112,
+    "unit_conversion": 84,
+    "multiturn_explanation": 12
+  },
+  "length_and_token_exposure": {
+    "en": {
+      "count": 4876,
+      "asst_content_tokens_stats": {
+        "p10": 14.0,
+        "p25": 32.0,
+        "median": 59.0,
+        "mean": 77.23,
+        "p75": 116.0,
+        "p90": 168.0,
+        "le_12_count": 412,
+        "le_12_pct": 8.45,
+        "gt_200_count": 168,
+        "gt_200_pct": 3.45
+      },
+      "supervised_tokens_total": 381874,
+      "top_3_two_word_openings": [
+        [
+          "there are",
+          60
+        ],
+        [
+          "sri lanka's",
+          50
+        ],
+        [
+          "here are",
+          36
+        ]
+      ]
+    },
+    "hi": {
+      "count": 4397,
+      "asst_content_tokens_stats": {
+        "p10": 18.0,
+        "p25": 30.0,
+        "median": 47.0,
+        "mean": 71.16,
+        "p75": 106.0,
+        "p90": 163.0,
+        "le_12_count": 284,
+        "le_12_pct": 6.46,
+        "gt_200_count": 123,
+        "gt_200_pct": 2.8
+      },
+      "supervised_tokens_total": 317686,
+      "top_3_two_word_openings": [
+        [
+          "अब बस",
+          29
+        ],
+        [
+          "कुल खर्च",
+          28
+        ],
+        [
+          "एक घंटे",
+          21
+        ]
+      ]
+    },
+    "te": {
+      "count": 5000,
+      "asst_content_tokens_stats": {
+        "p10": 14.0,
+        "p25": 26.0,
+        "median": 58.0,
+        "mean": 73.14,
+        "p75": 112.0,
+        "p90": 157.0,
+        "le_12_count": 402,
+        "le_12_pct": 8.04,
+        "gt_200_count": 99,
+        "gt_200_pct": 1.98
+      },
+      "supervised_tokens_total": 371127,
+      "top_3_two_word_openings": [
+        [
+          "మీరు అడిగిన",
+          50
+        ],
+        [
+          "పూర్తిచేయబడ్డ పద్యం",
+          45
+        ],
+        [
+          "ఇచ్చిన వేమన",
+          45
+        ]
+      ]
+    },
+    "ta": {
+      "count": 4897,
+      "asst_content_tokens_stats": {
+        "p10": 13.0,
+        "p25": 27.0,
+        "median": 61.0,
+        "mean": 75.82,
+        "p75": 112.0,
+        "p90": 166.0,
+        "le_12_count": 456,
+        "le_12_pct": 9.31,
+        "gt_200_count": 182,
+        "gt_200_pct": 3.72
+      },
+      "supervised_tokens_total": 376626,
+      "top_3_two_word_openings": [
+        [
+          "இப்போது பேருந்தில்",
+          44
+        ],
+        [
+          "மொத்தச் செலவு",
+          43
+        ],
+        [
+          "சரியான பதில்:",
+          35
+        ]
+      ]
+    }
+  },
+  "sft_dataset_compatibility": {
+    "train": {
+      "loaded_len": 17252,
+      "skipped_count": 0,
+      "total_supervised_tokens": 1307761,
+      "total_eos_targets": 18718,
+      "dataloader_eos_sum": 18718,
+      "vocab_range": [
+        0,
+        7999
+      ],
+      "fits_within_vocab_8k": true,
+      "max_seq_len_le_256": true,
+      "all_padding_masked_neg100": true,
+      "position0_prompt_header_masked_neg100": true,
+      "first_batch_shape": [
+        8,
+        242
+      ],
+      "batch_checks_passed": true
+    },
+    "val": {
+      "loaded_len": 959,
+      "skipped_count": 0,
+      "total_supervised_tokens": 69647,
+      "total_eos_targets": 1046,
+      "dataloader_eos_sum": 1046,
+      "vocab_range": [
+        0,
+        7999
+      ],
+      "fits_within_vocab_8k": true,
+      "max_seq_len_le_256": true,
+      "all_padding_masked_neg100": true,
+      "position0_prompt_header_masked_neg100": true,
+      "first_batch_shape": [
+        8,
+        221
+      ],
+      "batch_checks_passed": true
+    },
+    "test": {
+      "loaded_len": 959,
+      "skipped_count": 0,
+      "total_supervised_tokens": 69905,
+      "total_eos_targets": 1041,
+      "dataloader_eos_sum": 1041,
+      "vocab_range": [
+        0,
+        7999
+      ],
+      "fits_within_vocab_8k": true,
+      "max_seq_len_le_256": true,
+      "all_padding_masked_neg100": true,
+      "position0_prompt_header_masked_neg100": true,
+      "first_batch_shape": [
+        8,
+        252
+      ],
+      "batch_checks_passed": true
+    }
+  }
+}
