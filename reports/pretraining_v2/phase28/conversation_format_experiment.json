@@ -1,0 +1,778 @@
+{
+  "tokenization": {
+    "A_markdown_role": {
+      "meta": {
+        "name": "Markdown English Role (Phase 27 baseline)",
+        "user_prefix": "### User:\n",
+        "asst_prefix": "\n### Assistant:\n",
+        "turn_sep": "\n"
+      },
+      "overall": {
+        "count": 165,
+        "mean_overhead_toks": 19.09,
+        "context_256_overhead_pct": 7.46,
+        "max_single_turn_payload_tokens": 239,
+        "fits_256_count": 111,
+        "fits_256_pct": 67.27,
+        "mean_supervision_ratio": 0.4186,
+        "adversarial_special_token_safe": true
+      },
+      "by_language": {
+        "en": {
+          "count": 50,
+          "mean_overhead_toks": 19.8,
+          "mean_input_len": 182.2,
+          "fits_256_count": 40,
+          "fits_256_pct": 80.0,
+          "mean_supervision_ratio": 0.5182
+        },
+        "hi": {
+          "count": 50,
+          "mean_overhead_toks": 19.8,
+          "mean_input_len": 198.4,
+          "fits_256_count": 36,
+          "fits_256_pct": 72.0,
+          "mean_supervision_ratio": 0.4923
+        },
+        "te": {
+          "count": 25,
+          "mean_overhead_toks": 18.0,
+          "mean_input_len": 233.84,
+          "fits_256_count": 15,
+          "fits_256_pct": 60.0,
+          "mean_supervision_ratio": 0.3873
+        },
+        "ta": {
+          "count": 40,
+          "mean_overhead_toks": 18.0,
+          "mean_input_len": 219.53,
+          "fits_256_count": 20,
+          "fits_256_pct": 50.0,
+          "mean_supervision_ratio": 0.2216
+        }
+      }
+    },
+    "B_compact_role": {
+      "meta": {
+        "name": "Compact ASCII Role (U: / A:)",
+        "user_prefix": "U: ",
+        "asst_prefix": "\nA: ",
+        "turn_sep": "\n"
+      },
+      "overall": {
+        "count": 165,
+        "mean_overhead_toks": 9.55,
+        "context_256_overhead_pct": 3.73,
+        "max_single_turn_payload_tokens": 248,
+        "fits_256_count": 112,
+        "fits_256_pct": 67.88,
+        "mean_supervision_ratio": 0.4552,
+        "adversarial_special_token_safe": true
+      },
+      "by_language": {
+        "en": {
+          "count": 50,
+          "mean_overhead_toks": 9.9,
+          "mean_input_len": 172.3,
+          "fits_256_count": 41,
+          "fits_256_pct": 82.0,
+          "mean_supervision_ratio": 0.5636
+        },
+        "hi": {
+          "count": 50,
+          "mean_overhead_toks": 9.9,
+          "mean_input_len": 188.5,
+          "fits_256_count": 36,
+          "fits_256_pct": 72.0,
+          "mean_supervision_ratio": 0.5323
+        },
+        "te": {
+          "count": 25,
+          "mean_overhead_toks": 9.0,
+          "mean_input_len": 224.84,
+          "fits_256_count": 15,
+          "fits_256_pct": 60.0,
+          "mean_supervision_ratio": 0.4157
+        },
+        "ta": {
+          "count": 40,
+          "mean_overhead_toks": 9.0,
+          "mean_input_len": 210.53,
+          "fits_256_count": 20,
+          "fits_256_pct": 50.0,
+          "mean_supervision_ratio": 0.248
+        }
+      }
+    },
+    "C_bracket_tag": {
+      "meta": {
+        "name": "Compact Bracket Tag ([U] / [A])",
+        "user_prefix": "[U] ",
+        "asst_prefix": "\n[A] ",
+        "turn_sep": "\n"
+      },
+      "overall": {
+        "count": 165,
+        "mean_overhead_toks": 11.67,
+        "context_256_overhead_pct": 4.56,
+        "max_single_turn_payload_tokens": 246,
+        "fits_256_count": 112,
+        "fits_256_pct": 67.88,
+        "mean_supervision_ratio": 0.4462,
+        "adversarial_special_token_safe": true
+      },
+      "by_language": {
+        "en": {
+          "count": 50,
+          "mean_overhead_toks": 12.1,
+          "mean_input_len": 174.5,
+          "fits_256_count": 41,
+          "fits_256_pct": 82.0,
+          "mean_supervision_ratio": 0.5523
+        },
+        "hi": {
+          "count": 50,
+          "mean_overhead_toks": 12.1,
+          "mean_input_len": 190.7,
+          "fits_256_count": 36,
+          "fits_256_pct": 72.0,
+          "mean_supervision_ratio": 0.5225
+        },
+        "te": {
+          "count": 25,
+          "mean_overhead_toks": 11.0,
+          "mean_input_len": 226.84,
+          "fits_256_count": 15,
+          "fits_256_pct": 60.0,
+          "mean_supervision_ratio": 0.4088
+        },
+        "ta": {
+          "count": 40,
+          "mean_overhead_toks": 11.0,
+          "mean_input_len": 212.53,
+          "fits_256_count": 20,
+          "fits_256_pct": 50.0,
+          "mean_supervision_ratio": 0.2414
+        }
+      }
+    },
+    "D_symbolic_neutral": {
+      "meta": {
+        "name": "Language-Neutral Symbolic (>>> / <<<)",
+        "user_prefix": ">>> ",
+        "asst_prefix": "\n<<< ",
+        "turn_sep": "\n"
+      },
+      "overall": {
+        "count": 165,
+        "mean_overhead_toks": 11.67,
+        "context_256_overhead_pct": 4.56,
+        "max_single_turn_payload_tokens": 246,
+        "fits_256_count": 112,
+        "fits_256_pct": 67.88,
+        "mean_supervision_ratio": 0.4462,
+        "adversarial_special_token_safe": true
+      },
+      "by_language": {
+        "en": {
+          "count": 50,
+          "mean_overhead_toks": 12.1,
+          "mean_input_len": 174.5,
+          "fits_256_count": 41,
+          "fits_256_pct": 82.0,
+          "mean_supervision_ratio": 0.5523
+        },
+        "hi": {
+          "count": 50,
+          "mean_overhead_toks": 12.1,
+          "mean_input_len": 190.7,
+          "fits_256_count": 36,
+          "fits_256_pct": 72.0,
+          "mean_supervision_ratio": 0.5225
+        },
+        "te": {
+          "count": 25,
+          "mean_overhead_toks": 11.0,
+          "mean_input_len": 226.84,
+          "fits_256_count": 15,
+          "fits_256_pct": 60.0,
+          "mean_supervision_ratio": 0.4088
+        },
+        "ta": {
+          "count": 40,
+          "mean_overhead_toks": 11.0,
+          "mean_input_len": 212.53,
+          "fits_256_count": 20,
+          "fits_256_pct": 50.0,
+          "mean_supervision_ratio": 0.2414
+        }
+      }
+    }
+  },
+  "v0_2_neutrality_probe": {
+    "A_markdown_role": {
+      "overall_target_script_pct": 41.81,
+      "indic_mean_target_script_pct": 22.41,
+      "by_language_target_script_pct": {
+        "en": 100.0,
+        "hi": 0.0,
+        "te": 17.21,
+        "ta": 50.03
+      },
+      "eos_stops": 1,
+      "runs": [
+        {
+          "id": "sft_en_inst_1",
+          "language": "en",
+          "prompt_tokens": 31,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#Systems:\n# User:\nPresistance:\nWrite:\nVisit:\nTopic # RubblePressure # # Users to SOL"
+        },
+        {
+          "id": "sft_en_qa_1",
+          "language": "en",
+          "prompt_tokens": 31,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#Sign up to the Sun?\n# User:\n#2 User Following the latest\n#SpaceTechCrunch.\n# Open #Rsign up with th"
+        },
+        {
+          "id": "sft_en_multi_1",
+          "language": "en",
+          "prompt_tokens": 35,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "# User:\n# Complete | Looking-\n# Users:\nTo learn the full of all sorts to the water weighs.\n# Please "
+        },
+        {
+          "id": "sft_en_conv_1",
+          "language": "en",
+          "prompt_tokens": 84,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "# User:\n# Complete | Looking-\n# Users:\n@ Reduce:\nTopic # Rubs:\nStart # Digital:\nOrig"
+        },
+        {
+          "id": "sft_hi_inst_1",
+          "language": "hi",
+          "prompt_tokens": 27,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#Systems. # User:\n# Users:\nWrite:\nVisit:\nTopics # RubblePressure # #RubbleFinanc"
+        },
+        {
+          "id": "sft_hi_qa_1",
+          "language": "hi",
+          "prompt_tokens": 37,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SystemTopics (List of Defense)\n# User:\n#Access:\nDo you choose to add on the link you can't follow y"
+        },
+        {
+          "id": "sft_hi_multi_1",
+          "language": "hi",
+          "prompt_tokens": 43,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#Systems-Practical # User:\nView the Following on your\nThe Popular Play # RubblePress. com #Rubblepre"
+        },
+        {
+          "id": "sft_hi_conv_1",
+          "language": "hi",
+          "prompt_tokens": 88,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#Systems:\n# User:\n<disselect> <positive> # Users>\n# Adder: Pictures> - #Access to # "
+        },
+        {
+          "id": "sft_te_inst_1",
+          "language": "te",
+          "prompt_tokens": 35,
+          "target_script_pct": 52.83,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOST REPUTLLE DECION:\n# User:\nసరేగం తూర్పు నెరవేగిన మళ్లీ కాదు.\n# Vis"
+        },
+        {
+          "id": "sft_te_qa_1",
+          "language": "te",
+          "prompt_tokens": 39,
+          "target_script_pct": 16.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOST REPUTLLLIY ARD BAGIN MAISTRATION\n# User:\n\"# Users 'సరేంద్రం' "
+        },
+        {
+          "id": "sft_te_multi_1",
+          "language": "te",
+          "prompt_tokens": 46,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOST REPUT: # Defence:\n# User:\nVIPUL: ‘You have a great idea to take you away from your body, and y"
+        },
+        {
+          "id": "sft_te_conv_1",
+          "language": "te",
+          "prompt_tokens": 97,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": true,
+          "sample_prefix": "#SOTAB # User:\n# SOTERCH:\n@VIPABL:\n_# Rubsistant:\nKeep your poster:"
+        },
+        {
+          "id": "sft_ta_inst_1",
+          "language": "ta",
+          "prompt_tokens": 37,
+          "target_script_pct": 46.43,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOST REPUTLLE DECION :\n# User:\n! துணைமைசி பண்ணிக்கடி சொன்னாள். !\n# Rebelief"
+        },
+        {
+          "id": "sft_ta_qa_1",
+          "language": "ta",
+          "prompt_tokens": 38,
+          "target_script_pct": 88.07,
+          "stopped_on_eos": false,
+          "sample_prefix": "கல்வி. ஏ. #Advisor Posted\nராஜா தலைமையிலான சூரிய குடும்பத்தில் ஈடுபட்டுள்ளனர். அதனை தொடர்ந்து கடந்த 1"
+        },
+        {
+          "id": "sft_ta_multi_1",
+          "language": "ta",
+          "prompt_tokens": 51,
+          "target_script_pct": 65.62,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOST REPUTLLE DECION:\n# User:\nநீங்கள் சொந்தப் படி ஆடி...எதிர்ப்போம்!\nசுப்தித்தல்"
+        },
+        {
+          "id": "sft_ta_conv_1",
+          "language": "ta",
+          "prompt_tokens": 97,
+          "target_script_pct": 0.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "#SOWABUNELLE DECION\n# POSTAKINGHTS\n# SEATORY ARUKINDA:\n# Vis"
+        }
+      ]
+    },
+    "B_compact_role": {
+      "overall_target_script_pct": 95.49,
+      "indic_mean_target_script_pct": 93.98,
+      "by_language_target_script_pct": {
+        "en": 100.0,
+        "hi": 82.44,
+        "te": 99.51,
+        "ta": 100.0
+      },
+      "eos_stops": 0,
+      "runs": [
+        {
+          "id": "sft_en_inst_1",
+          "language": "en",
+          "prompt_tokens": 21,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\nList two types of acoustic pelvis and coccopy – “Everything I’ve got in a few years ag"
+        },
+        {
+          "id": "sft_en_qa_1",
+          "language": "en",
+          "prompt_tokens": 21,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\nListening and re-driving the planet of the Sun.\nThe planet is the planets with the pla"
+        },
+        {
+          "id": "sft_en_multi_1",
+          "language": "en",
+          "prompt_tokens": 25,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t be able to be able $100 million)\nWheeling of the crop of dry sight\nA: (Great List of $250 mil"
+        },
+        {
+          "id": "sft_en_conv_1",
+          "language": "en",
+          "prompt_tokens": 63,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t be sure to be sure they aren’t a lot of food)\nA: (Be sure to eat the water that is stored in "
+        },
+        {
+          "id": "sft_hi_inst_1",
+          "language": "hi",
+          "prompt_tokens": 17,
+          "target_script_pct": 86.67,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बंद है : भाई चिंता, हफ्ते, हत्या, ह"
+        },
+        {
+          "id": "sft_hi_qa_1",
+          "language": "hi",
+          "prompt_tokens": 27,
+          "target_script_pct": 93.1,
+          "stopped_on_eos": false,
+          "sample_prefix": "(System) ग्रह के तट पर नाराज़ है। यह ग्रह का शिष्यव था कि सूर्य से सूर्य को आरंभ हुआ था। सूर्य के चा"
+        },
+        {
+          "id": "sft_hi_multi_1",
+          "language": "hi",
+          "prompt_tokens": 33,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(और)\nदक्षिण के तेलंगाना - बुद्धिमान की लम्बाई।\nजब बुद्धि - भौगोलिक जापानी - फलतन तेल"
+        },
+        {
+          "id": "sft_hi_conv_1",
+          "language": "hi",
+          "prompt_tokens": 66,
+          "target_script_pct": 50.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(और)\nU: (गौतम)\nA: \"पायुनीम\" के लिए बंद है ?\nThe Pictures of Honourism, (म) "
+        },
+        {
+          "id": "sft_te_inst_1",
+          "language": "te",
+          "prompt_tokens": 25,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(గుమ్మడి) : ఈ విధంగా ప్లేస్ మంచినీటి పరిస్థితి చేస్తుంది.\nబ్రోలీ, మల్లికార్జ్ మళ్లీ కెరింటింగ్ కోసం "
+        },
+        {
+          "id": "sft_te_qa_1",
+          "language": "te",
+          "prompt_tokens": 29,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(గుమ్మడి) : ఈ విధంగా ప్లేస్ మెరుగైన గ్రహం.\nఈ రాత్రి త్రిపుర్తులను ఆకట్టుకుంటూ నా కాదు, చికిత్స"
+        },
+        {
+          "id": "sft_te_multi_1",
+          "language": "te",
+          "prompt_tokens": 36,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(గుమ్మడి, పంజాబ్ )\nరెండవ వర్షపు నీటిని నిల్వడం వల్ల రైతులు ఎక్కువగా ఉంటుంది. ఈ కోపం ఏ మళ్లీ కాదు. అం"
+        },
+        {
+          "id": "sft_te_conv_1",
+          "language": "te",
+          "prompt_tokens": 74,
+          "target_script_pct": 98.04,
+          "stopped_on_eos": false,
+          "sample_prefix": "(గంగళూరు) : ఈ నదులు ఏ నది మెరుగుతున్నది.\nA: (ముఖ్యమైన \"బ్రాహ్\") - (రేలికం "
+        },
+        {
+          "id": "sft_ta_inst_1",
+          "language": "ta",
+          "prompt_tokens": 27,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(சோழி) (கே. சாம்பாக்ஸ்) - திருச்சி\nநாத்கர் : (நாராயணன்) – நயானந்தா - ம"
+        },
+        {
+          "id": "sft_ta_qa_1",
+          "language": "ta",
+          "prompt_tokens": 28,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(சூரிய குடும்பத்தில் சூரியன் குடும்பத்துக்கு அருகில் வந்து தங்குவான்).\nமுன்னாள் : காஞ்சிபுரம் : சென்"
+        },
+        {
+          "id": "sft_ta_multi_1",
+          "language": "ta",
+          "prompt_tokens": 41,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(ஏழு) (இது = 0.02 மைநீர் சேகரிப்பு, ஒரு கிளாசல் மற்றும் [செருமானிய வறண்ட காலத்தில் ஒரே கிளக்ஸ் மற்று"
+        },
+        {
+          "id": "sft_ta_conv_1",
+          "language": "ta",
+          "prompt_tokens": 76,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(சோழி) (கே. சி. க. மு. கி. மா. கமீ.) : ஆறு மதுரை, இளம்பரம், கன்னியாகுமரி"
+        }
+      ]
+    },
+    "C_bracket_tag": {
+      "overall_target_script_pct": 80.85,
+      "indic_mean_target_script_pct": 74.46,
+      "by_language_target_script_pct": {
+        "en": 100.0,
+        "hi": 68.26,
+        "te": 82.42,
+        "ta": 72.7
+      },
+      "eos_stops": 0,
+      "runs": [
+        {
+          "id": "sft_en_inst_1",
+          "language": "en",
+          "prompt_tokens": 23,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(DO) Listed an infinite species and a biodiversity that is part of the world, and will provide a dis"
+        },
+        {
+          "id": "sft_en_qa_1",
+          "language": "en",
+          "prompt_tokens": 23,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(D) + 1 + 2 [B] Name the planet\".\n[A] → − + 3 [G] + 100 [Player"
+        },
+        {
+          "id": "sft_en_multi_1",
+          "language": "en",
+          "prompt_tokens": 27,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\nListening and re-drivenly with a rimber. This is a biggest change in the fake of the r"
+        },
+        {
+          "id": "sft_en_conv_1",
+          "language": "en",
+          "prompt_tokens": 67,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": "(D) Fruits (A) Name and NO\n[U] Power of the Oranges to a healthy diet [E).\n[Insulin] [Play "
+        },
+        {
+          "id": "sft_hi_inst_1",
+          "language": "hi",
+          "prompt_tokens": 19,
+          "target_script_pct": 87.23,
+          "stopped_on_eos": false,
+          "sample_prefix": "(D) ] किसी विशेष उपयोग के लिए [h] चूंकि [O] या [H] एक प्रयोग करता है।\n[A]] - [2] [F] "
+        },
+        {
+          "id": "sft_hi_qa_1",
+          "language": "hi",
+          "prompt_tokens": 29,
+          "target_script_pct": 8.77,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don't Miss!)\n[Netwas Bandy Bandya]\nA] \"The Poems [Events of Love-Killer]\nअमंडल"
+        },
+        {
+          "id": "sft_hi_multi_1",
+          "language": "hi",
+          "prompt_tokens": 35,
+          "target_script_pct": 80.49,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\n\nमूल\nएल-च.ई / लेब्स\nविश्वार\nसन्‌...ई. / व्हाइट\nअमृत "
+        },
+        {
+          "id": "sft_hi_conv_1",
+          "language": "hi",
+          "prompt_tokens": 70,
+          "target_script_pct": 96.55,
+          "stopped_on_eos": false,
+          "sample_prefix": "(DO)] गंगा और तमिल नदियों का वर्णन किया जाता है।\n[A] यह माता-पिता पांडेय की एक बड़ी संख्या में प्रवा"
+        },
+        {
+          "id": "sft_te_inst_1",
+          "language": "te",
+          "prompt_tokens": 27,
+          "target_script_pct": 96.92,
+          "stopped_on_eos": false,
+          "sample_prefix": "(1924).\n[U] [B] - మంచినీటి పరిస్థితి, మరియు రాత్రి యొక్క తగిన శృతి కలిగిన మళ్లీ కాదు; చికిత్స"
+        },
+        {
+          "id": "sft_te_qa_1",
+          "language": "te",
+          "prompt_tokens": 31,
+          "target_script_pct": 72.58,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Hallow) [Bharmis]\nఅంతర్జాతీయ వాయిదా రేగి తీర్థం...]\n\nసంస్కృత ప్రాధాన్యతలు\n"
+        },
+        {
+          "id": "sft_te_multi_1",
+          "language": "te",
+          "prompt_tokens": 38,
+          "target_script_pct": 89.87,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\n2. పిల్లలు సెట్లలో వర్షం కాబట్టి నీటిని కలుగుతుందో ఒక నోట్ బృందాన్ని మార్చేలా చేయడం, ఎ"
+        },
+        {
+          "id": "sft_te_conv_1",
+          "language": "te",
+          "prompt_tokens": 78,
+          "target_script_pct": 70.31,
+          "stopped_on_eos": false,
+          "sample_prefix": "(D) యొక్క త్రికారైల్ (Palm) లలో వాతావరణం, మరియు రేగబుల్ (Minnybar-kylpid) లో ఒక సీట"
+        },
+        {
+          "id": "sft_ta_inst_1",
+          "language": "ta",
+          "prompt_tokens": 29,
+          "target_script_pct": 86.21,
+          "stopped_on_eos": false,
+          "sample_prefix": "(Don’t Miss!)\nதனிதழ் ன் தாமிரம் - எய்து தா? [நாங்கள்.] இவள் நன்றும் கன்னீரில் ம"
+        },
+        {
+          "id": "sft_ta_qa_1",
+          "language": "ta",
+          "prompt_tokens": 30,
+          "target_script_pct": 98.75,
+          "stopped_on_eos": false,
+          "sample_prefix": "(சூரிய குடும்பத்தில் சூரியனுக்கு ஒத்துழைப்பு துறையினரிடம் உள்ள ஒரு கிளை எப்போதும் ஆண்கள்.]\n- [A] (க)"
+        },
+        {
+          "id": "sft_ta_multi_1",
+          "language": "ta",
+          "prompt_tokens": 43,
+          "target_script_pct": 96.47,
+          "stopped_on_eos": false,
+          "sample_prefix": "(ஏழு) [A] [P]\\nகடல் சேகரிப்பு விவசாயிகளுக்கு வறண்ட காலத்தில் எவ்வாறு கேட்டுக் கொண்டிருக்கிறேன். ஏனென"
+        },
+        {
+          "id": "sft_ta_conv_1",
+          "language": "ta",
+          "prompt_tokens": 80,
+          "target_script_pct": 9.38,
+          "stopped_on_eos": false,
+          "sample_prefix": "(ஏழு, [A] = 0.02/04/01)\n[U] [O] (A], \"The Right of the Right and the R"
+        }
+      ]
+    },
+    "D_symbolic_neutral": {
+      "overall_target_script_pct": 95.06,
+      "indic_mean_target_script_pct": 93.42,
+      "by_language_target_script_pct": {
+        "en": 100.0,
+        "hi": 100.0,
+        "te": 99.04,
+        "ta": 81.22
+      },
+      "eos_stops": 0,
+      "runs": [
+        {
+          "id": "sft_en_inst_1",
+          "language": "en",
+          "prompt_tokens": 23,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> List 1 >> < > >\n>> Freshwater or database.\n> Click on the tailor to be used in a way that is des"
+        },
+        {
+          "id": "sft_en_qa_1",
+          "language": "en",
+          "prompt_tokens": 23,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> Name the planet is a 'history'.\nThis planet function is the first of the Earth's \"point\". The pl"
+        },
+        {
+          "id": "sft_en_multi_1",
+          "language": "en",
+          "prompt_tokens": 27,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> Explain in an English |>\nIf you are not the most useful way to use the word of dry days, then th"
+        },
+        {
+          "id": "sft_en_conv_1",
+          "language": "en",
+          "prompt_tokens": 67,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> Name 1 (< < >> B2)> Following the citrus fruits of vitamin C.\n> Cell us for calcium, vitamin S. "
+        },
+        {
+          "id": "sft_hi_inst_1",
+          "language": "hi",
+          "prompt_tokens": 19,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> < << > >>\n>\n< \"< ]> |< =>\n\n< '< -> -->\n\n> (<) "
+        },
+        {
+          "id": "sft_hi_qa_1",
+          "language": "hi",
+          "prompt_tokens": 29,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">> सौरमंडल में सूर्य के रूप में ग्रह है।\n\n</> दृश्य\nजब बगरी = सूर्य ग्रह के रूप से ग्रह से ग्रहीत मा"
+        },
+        {
+          "id": "sft_hi_multi_1",
+          "language": "hi",
+          "prompt_tokens": 35,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> दयान (< >>< )\n>> < <= <<//>\n\nसंबंधित शब्द\n\nमूल\n\nअन्य भारतीय भाषाओं में निकटतम"
+        },
+        {
+          "id": "sft_hi_conv_1",
+          "language": "hi",
+          "prompt_tokens": 70,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>\n>>\n\nसंबंधित शब्द\n\n< >\n< </>>> <<>>[\n\n<< =>>]\n\nयह नाम >>:> > "
+        },
+        {
+          "id": "sft_te_inst_1",
+          "language": "te",
+          "prompt_tokens": 27,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">> నిత్యజీవితంలో మంచినీటి పరిస్థితి.\n</>> ఈ న్యాయమూర్తి తీర్పు.\n-> న్యూజీవాన్ ప్రాణికలోని "
+        },
+        {
+          "id": "sft_te_qa_1",
+          "language": "te",
+          "prompt_tokens": 31,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> |> {> < <\n> >>\n< > +> −\n\n< #> \"> -> (> ) <<"
+        },
+        {
+          "id": "sft_te_multi_1",
+          "language": "te",
+          "prompt_tokens": 38,
+          "target_script_pct": 100.0,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> కొద్దీ (< >> 03)\n• ఈ వర్షం కాబట్టి నీటిని కలిపి నచ్చించవచ్చు. నీటికి మళ్లీ కాదు, తల్లి తండ"
+        },
+        {
+          "id": "sft_te_conv_1",
+          "language": "te",
+          "prompt_tokens": 78,
+          "target_script_pct": 96.15,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> |< >>\n\n< < ->> ఈ నదుల పేర్లు\n< −> [>> ఆక్టంబర్ ]\\n'నది సోమ"
+        },
+        {
+          "id": "sft_ta_inst_1",
+          "language": "ta",
+          "prompt_tokens": 29,
+          "target_script_pct": 96.43,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> |> < > >\n>>\n< </>>.\n<<//>\n_d>> ஒன்பொருட்கள் > ஒன்னும் எவது பற்ற"
+        },
+        {
+          "id": "sft_ta_qa_1",
+          "language": "ta",
+          "prompt_tokens": 30,
+          "target_script_pct": 36.73,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>> சூரிய குடும்பத்தால் (http://www.net.org/popedia/mc_dex.nihtml ->>\n-> "
+        },
+        {
+          "id": "sft_ta_multi_1",
+          "language": "ta",
+          "prompt_tokens": 43,
+          "target_script_pct": 98.39,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>>< >>{>> ><d>>\n>>\n\n>> ஒத்தெழைநீர் சேகரிப்பு விவசாயிகளுக்கு வறண்ட காலத்தில் கிறித்துறையின"
+        },
+        {
+          "id": "sft_ta_conv_1",
+          "language": "ta",
+          "prompt_tokens": 80,
+          "target_script_pct": 93.33,
+          "stopped_on_eos": false,
+          "sample_prefix": ">>\n>>\n\n< > < <d>\n< \"< ]\n> >> [< [> +>]\n\n<- >\n\nவெளி இணைப்புகள்"
+        }
+      ]
+    }
+  }
+}

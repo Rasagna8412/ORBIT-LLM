@@ -1,0 +1,415 @@
+{
+  "phase": "phase28_sft_source_manifest",
+  "total_raw_records": 96163,
+  "raw_records_by_language": {
+    "en": 28441,
+    "hi": 32003,
+    "ta": 19400,
+    "te": 16319
+  },
+  "downloaded_bytes_total": 312531082,
+  "protected_files_mismatch_count": 0,
+  "sources": [
+    {
+      "source_id": "aya_dataset_en",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+      "license": "apache-2.0",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/train-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 137195800,
+          "sha256": "51baa85043b569ba117f41516b32d1b0e4e2647fb203a08933f98a556fb1fb06"
+        },
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/test-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 977517,
+          "sha256": "52bbb79461bff9887c9987a5737d9a06f5ec6c78c08d770828c37fc182ce2cca"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\aya_dataset_en.jsonl",
+      "records": 4194,
+      "bytes": 5049879,
+      "sha256": "fd0fba00787c2df62c2d7945dd267b112140a8e925156f8bd1e0ebe500416b23"
+    },
+    {
+      "source_id": "aya_dataset_hi",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+      "license": "apache-2.0",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/train-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 137195800,
+          "sha256": "51baa85043b569ba117f41516b32d1b0e4e2647fb203a08933f98a556fb1fb06"
+        },
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/test-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 977517,
+          "sha256": "52bbb79461bff9887c9987a5737d9a06f5ec6c78c08d770828c37fc182ce2cca"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\aya_dataset_hi.jsonl",
+      "records": 1153,
+      "bytes": 2258081,
+      "sha256": "d24094fcd6e579001a66dea708825a3f8d42de2ce605af68deaf33a77fc04ef6"
+    },
+    {
+      "source_id": "aya_dataset_ta",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+      "license": "apache-2.0",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/train-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 137195800,
+          "sha256": "51baa85043b569ba117f41516b32d1b0e4e2647fb203a08933f98a556fb1fb06"
+        },
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/test-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 977517,
+          "sha256": "52bbb79461bff9887c9987a5737d9a06f5ec6c78c08d770828c37fc182ce2cca"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\aya_dataset_ta.jsonl",
+      "records": 14133,
+      "bytes": 45411170,
+      "sha256": "3e7b051666c485bc2a30b614c4f5e84c1e8431425677da9f90afdeaa7838a914"
+    },
+    {
+      "source_id": "aya_dataset_te",
+      "dataset_name": "CohereForAI/aya_dataset",
+      "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+      "license": "apache-2.0",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/train-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 137195800,
+          "sha256": "51baa85043b569ba117f41516b32d1b0e4e2647fb203a08933f98a556fb1fb06"
+        },
+        {
+          "repo": "CohereForAI/aya_dataset",
+          "filename": "data/test-00000-of-00001.parquet",
+          "revision": "f9ea04583f02a8f86404ff6c58bf75fe637df8a2",
+          "bytes": 977517,
+          "sha256": "52bbb79461bff9887c9987a5737d9a06f5ec6c78c08d770828c37fc182ce2cca"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\aya_dataset_te.jsonl",
+      "records": 8689,
+      "bytes": 23056162,
+      "sha256": "edb39d895be90fe15fb33f2fcf12397e270e168d48716859f0ee003c9bafcadd"
+    },
+    {
+      "source_id": "databricks_dolly_15k_en",
+      "dataset_name": "databricks/databricks-dolly-15k",
+      "revision": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+      "license": "cc-by-sa-3.0",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "databricks/databricks-dolly-15k",
+          "filename": "databricks-dolly-15k.jsonl",
+          "revision": "bdd27f4d94b9c1f951818a7da7fd7aeea5dbff1a",
+          "bytes": 13085339,
+          "sha256": "2df9083338b4abd6bceb5635764dab5d833b393b55759dffb0959b6fcbf794ec"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\databricks_dolly_15k_en.jsonl",
+      "records": 15011,
+      "bytes": 18491930,
+      "sha256": "75a394cf9e6bb450a215e82277598e61d504d6a9ea248f18fb00d32bc9449778"
+    },
+    {
+      "source_id": "oasst1_en",
+      "dataset_name": "OpenAssistant/oasst1",
+      "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+      "license": "apache-2.0",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "OpenAssistant/oasst1",
+          "filename": "data/train-00000-of-00001-b42a775f407cee45.parquet",
+          "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+          "bytes": 39516251,
+          "sha256": "bbfadf5ed1278ba2208c837fdcad865adf65f5df55d80abadab2745db13fcb5e"
+        },
+        {
+          "repo": "OpenAssistant/oasst1",
+          "filename": "data/validation-00000-of-00001-134b8fd0c89408b6.parquet",
+          "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+          "bytes": 2080179,
+          "sha256": "24002597bb13a7edd42d92f773762f25e285f72c31a70449393d0ded1dc7b416"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\oasst1_en.jsonl",
+      "records": 3910,
+      "bytes": 8704808,
+      "sha256": "4749768dd831cbcc69451a2419f7c03ee0ee7bc23f6cbeafd0f7d23175d2e8b4"
+    },
+    {
+      "source_id": "tydiqa_en",
+      "dataset_name": "google-research-datasets/tydiqa",
+      "revision": "da78f23f9119",
+      "license": "apache-2.0",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "google-research-datasets/tydiqa",
+          "filename": "secondary_task/train-00000-of-00001.parquet",
+          "revision": "da78f23f9119",
+          "bytes": 26918058,
+          "sha256": "8139944554bcd89f6c4b167b93c9a63ec44a6d97b8caebe049061f78fcc0e786"
+        },
+        {
+          "repo": "google-research-datasets/tydiqa",
+          "filename": "secondary_task/validation-00000-of-00001.parquet",
+          "revision": "da78f23f9119",
+          "bytes": 2484180,
+          "sha256": "38760fbfc8fa4d0765026d56cfbb65a39231ad8cf5afef40f9c962a26bd3f94d"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\tydiqa_en.jsonl",
+      "records": 4136,
+      "bytes": 4591213,
+      "sha256": "6e1bdc72468a41ad9fd52009828d7c2ced19c1d65288cd50a7070fa106f8e9b9"
+    },
+    {
+      "source_id": "tydiqa_te",
+      "dataset_name": "google-research-datasets/tydiqa",
+      "revision": "da78f23f9119",
+      "license": "apache-2.0",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "google-research-datasets/tydiqa",
+          "filename": "secondary_task/train-00000-of-00001.parquet",
+          "revision": "da78f23f9119",
+          "bytes": 26918058,
+          "sha256": "8139944554bcd89f6c4b167b93c9a63ec44a6d97b8caebe049061f78fcc0e786"
+        },
+        {
+          "repo": "google-research-datasets/tydiqa",
+          "filename": "secondary_task/validation-00000-of-00001.parquet",
+          "revision": "da78f23f9119",
+          "bytes": 2484180,
+          "sha256": "38760fbfc8fa4d0765026d56cfbb65a39231ad8cf5afef40f9c962a26bd3f94d"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\tydiqa_te.jsonl",
+      "records": 6232,
+      "bytes": 12576012,
+      "sha256": "e1a355a64a3f1e6e957f44e932a2b7d15a726139b67c8b8050f9169bd9c56b16"
+    },
+    {
+      "source_id": "indicqa_hi",
+      "dataset_name": "ai4bharat/IndicQA",
+      "revision": "d7e91454f5c8",
+      "license": "cc-by-4.0",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "ai4bharat/IndicQA",
+          "filename": "data/indicqa.hi.json",
+          "revision": "d7e91454f5c8",
+          "bytes": 2673518,
+          "sha256": "9c91d20e7c095956a097e8d2962c0e4bd7029006f2031e86fc4af16f7fef8cb5"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\indicqa_hi.jsonl",
+      "records": 1052,
+      "bytes": 7677826,
+      "sha256": "4426477c70c4aeef62dc6b37c71718511f5fb3b91374f6fd5f548277888df447"
+    },
+    {
+      "source_id": "indicqa_te",
+      "dataset_name": "ai4bharat/IndicQA",
+      "revision": "d7e91454f5c8",
+      "license": "cc-by-4.0",
+      "language": "te",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "ai4bharat/IndicQA",
+          "filename": "data/indicqa.te.json",
+          "revision": "d7e91454f5c8",
+          "bytes": 3119401,
+          "sha256": "6e32cd280bc4792c9b0852abe6450984a7ba807cb7d1d004df8c9e6eaf33dc6d"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\indicqa_te.jsonl",
+      "records": 1398,
+      "bytes": 12058500,
+      "sha256": "e5877014251daa7d0729cea631e56c5491ff57af98d3c74c35a231bd1bd042e9"
+    },
+    {
+      "source_id": "indicqa_ta",
+      "dataset_name": "ai4bharat/IndicQA",
+      "revision": "d7e91454f5c8",
+      "license": "cc-by-4.0",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "ai4bharat/IndicQA",
+          "filename": "data/indicqa.ta.json",
+          "revision": "d7e91454f5c8",
+          "bytes": 2709926,
+          "sha256": "247c9e74623f8e73e723f0dabd725c4504b3ca6690c4019c0c6e78f4a7aae77c"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\indicqa_ta.jsonl",
+      "records": 1277,
+      "bytes": 8592233,
+      "sha256": "5a8881ab71fa01eeffe9e401439a1726c53b549b96d5ed20a8f62a0b377dd818"
+    },
+    {
+      "source_id": "xquad_en",
+      "dataset_name": "google/xquad",
+      "revision": "51adfef1c128",
+      "license": "cc-by-sa-4.0",
+      "language": "en",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "google/xquad",
+          "filename": "xquad.en/validation-00000-of-00001.parquet",
+          "revision": "51adfef1c128",
+          "bytes": 212372,
+          "sha256": "e769714c0b750622a2a70e3b5250f6040ef8578e859dff0b9faf4612287e0083"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\xquad_en.jsonl",
+      "records": 1190,
+      "bytes": 1554450,
+      "sha256": "a43a8625ef1141554072669457f4504b509f6ff751c335ec5585262cc337cb6d"
+    },
+    {
+      "source_id": "xquad_hi",
+      "dataset_name": "google/xquad",
+      "revision": "51adfef1c128",
+      "license": "cc-by-sa-4.0",
+      "language": "hi",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "google/xquad",
+          "filename": "xquad.hi/validation-00000-of-00001.parquet",
+          "revision": "51adfef1c128",
+          "bytes": 322083,
+          "sha256": "e6c7be8500401994d4812db12380239b4ca844c21b650ebdd393d4aba045177e"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\xquad_hi.jsonl",
+      "records": 1190,
+      "bytes": 3146120,
+      "sha256": "22684388447540ced1ee32e8d5563b254a4e6dd9cb71fc0cf41820542cb9ae6e"
+    },
+    {
+      "source_id": "indic_instruct_dolly_hi",
+      "dataset_name": "ai4bharat/indic-instruct-data-v0.1 (dolly/hi)",
+      "revision": "82cd1437a0a59eec714dfa9521b6efcdc907de00",
+      "license": "cc-by-sa-3.0",
+      "language": "hi",
+      "is_human_written": false,
+      "is_translated": true,
+      "downloaded_files": [
+        {
+          "repo": "ai4bharat/indic-instruct-data-v0.1",
+          "filename": "dolly/hi-00000-of-00001.parquet",
+          "revision": "82cd1437a0a59eec714dfa9521b6efcdc907de00",
+          "bytes": 20087210,
+          "sha256": "0846761acea1c0ef9351f34d2d80ae10dbd36baad4eb50bf7e4bad0444008b19"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\indic_instruct_dolly_hi.jsonl",
+      "records": 15011,
+      "bytes": 37579930,
+      "sha256": "d74d05744bff7e209200146862116c32800e145d873bbd7071c3c923a4e7a618"
+    },
+    {
+      "source_id": "indic_instruct_oasst1_hi",
+      "dataset_name": "ai4bharat/indic-instruct-data-v0.1 (oasst1/hi)",
+      "revision": "82cd1437a0a59eec714dfa9521b6efcdc907de00",
+      "license": "apache-2.0",
+      "language": "hi",
+      "is_human_written": false,
+      "is_translated": true,
+      "downloaded_files": [
+        {
+          "repo": "ai4bharat/indic-instruct-data-v0.1",
+          "filename": "oasst1/hi-00000-of-00001.parquet",
+          "revision": "82cd1437a0a59eec714dfa9521b6efcdc907de00",
+          "bytes": 60611591,
+          "sha256": "19cd7b79d60938f68b607d667ae6f4948081d5d298a71aafe576a5fb42c9e153"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\indic_instruct_oasst1_hi.jsonl",
+      "records": 13597,
+      "bytes": 67770802,
+      "sha256": "2145b88835c4e0ebfed6e7c25a896a09b919b90e5c9c9dc456ba4010b36d9048"
+    },
+    {
+      "source_id": "thirukkural_instruct_ta",
+      "dataset_name": "aitamilnadu/thirukkural_instruct",
+      "revision": "a8597d20309cc97b5511fa6048735a78301ec74e",
+      "license": "apache-2.0",
+      "language": "ta",
+      "is_human_written": true,
+      "is_translated": false,
+      "downloaded_files": [
+        {
+          "repo": "aitamilnadu/thirukkural_instruct",
+          "filename": "thirukkural_QA.csv.zip",
+          "revision": "a8597d20309cc97b5511fa6048735a78301ec74e",
+          "bytes": 537657,
+          "sha256": "826f205425aca16fd4ed05465fd47406ced462d761ed27bab8dde465f3005b42"
+        }
+      ],
+      "path": "C:\\orbit_runs\\sft_v1\\raw\\thirukkural_instruct_ta.jsonl",
+      "records": 3990,
+      "bytes": 8981447,
+      "sha256": "e1ba938a12b0b8b64b16c55683a2f4c956703f6ebb26ef97c554eb14698a5b6b"
+    }
+  ]
+}
