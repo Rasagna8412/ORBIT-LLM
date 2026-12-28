@@ -1,0 +1,120 @@
+{
+  "phase": "phase33_1_sft_v2_1",
+  "seed": 42,
+  "elapsed_sec": 313.18,
+  "select_dedup_counts": {
+    "aya_dataset_en:dup_long_asst": 164,
+    "aya_dataset_en:dup_norm_conv": 80,
+    "aya_dataset_hi:dup_long_asst": 32,
+    "aya_dataset_hi:dup_norm_conv": 24,
+    "aya_dataset_te:dup_long_asst": 92,
+    "aya_dataset_te:dup_norm_conv": 42,
+    "aya_dataset_ta:dup_long_asst": 703,
+    "aya_dataset_ta:dup_norm_conv": 472,
+    "oasst1_en:dup_norm_conv": 35,
+    "oasst1_en:dup_long_asst": 1,
+    "indic_align_oasst_en:dup_oasst_t1_prompt": 1357,
+    "indic_align_oasst_en:dup_norm_conv": 238,
+    "databricks_dolly_15k_en:dup_norm_conv": 5,
+    "databricks_dolly_15k_en:dup_long_asst": 2,
+    "tydiqa_en:dup_long_asst": 3,
+    "tydiqa_te:dup_long_asst": 383,
+    "tydiqa_te:dup_norm_conv": 27,
+    "xquad_en:dup_norm_conv": 2,
+    "xquad_en:dup_long_asst": 3,
+    "aya_coll_telugu_jokes_te:dup_long_asst": 49,
+    "aya_coll_telugu_jokes_te:dup_norm_conv": 5,
+    "aya_coll_telugu_riddles_te:dup_long_asst": 160,
+    "xquad_hi:dup_long_asst": 14,
+    "indic_instruct_oasst1_hi:dup_norm_conv": 773,
+    "indic_instruct_oasst1_hi:dup_long_asst": 3,
+    "indic_align_oasst_hi:dup_long_asst": 51,
+    "indic_align_oasst_hi:dup_oasst_t1_prompt": 840,
+    "indic_align_oasst_hi:dup_norm_conv": 31,
+    "indic_align_oasst_te:dup_oasst_t1_prompt": 612,
+    "indic_align_oasst_te:dup_norm_conv": 10,
+    "indic_align_oasst_ta:dup_oasst_t1_prompt": 642,
+    "indic_align_oasst_ta:dup_norm_conv": 14,
+    "indic_instruct_dolly_hi:dup_norm_conv": 4,
+    "indic_instruct_dolly_hi:dup_long_asst": 3,
+    "indic_align_dolly_te:dup_long_asst": 2,
+    "indic_align_dolly_te:dup_norm_conv": 1,
+    "indic_align_dolly_ta:dup_norm_conv": 1,
+    "indic_align_dolly_ta:dup_long_asst": 3,
+    "aya_coll_closedbook_qa_hi:dup_long_asst": 5,
+    "aya_coll_closedbook_qa_te:dup_long_asst": 6,
+    "aya_coll_closedbook_qa_ta:dup_long_asst": 5,
+    "aya_coll_closedbook_qa_ta:dup_norm_conv": 3
+  },
+  "split_meta": {
+    "total_records": 17292,
+    "total_clusters": 15773,
+    "max_cluster_size": 48,
+    "multi_lang_clusters": 446,
+    "split_counts": {
+      "train": 15564,
+      "val": 864,
+      "test": 864
+    },
+    "by_lang_split": {
+      "train": {
+        "ta": 3852,
+        "en": 3926,
+        "hi": 3945,
+        "te": 3841
+      },
+      "val": {
+        "te": 213,
+        "hi": 219,
+        "en": 218,
+        "ta": 214
+      },
+      "test": {
+        "hi": 219,
+        "ta": 214,
+        "te": 213,
+        "en": 218
+      }
+    },
+    "supervised_tokens_by_lang_split": {
+      "train": {
+        "en": 333243,
+        "hi": 328616,
+        "te": 347317,
+        "ta": 318777
+      },
+      "val": {
+        "en": 17616,
+        "hi": 18254,
+        "te": 19937,
+        "ta": 18787
+      },
+      "test": {
+        "en": 17458,
+        "hi": 19470,
+        "te": 18984,
+        "ta": 17537
+      }
+    }
+  },
+  "processed_files": {
+    "train.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\processed\\train.jsonl",
+      "bytes": 25755172,
+      "records": 15564,
+      "sha256": "ef1c5e7b8c56b81f66ee90dc66babb8a84e672bcec9c5cc536331bced5df9331"
+    },
+    "val.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\processed\\val.jsonl",
+      "bytes": 1431786,
+      "records": 864,
+      "sha256": "14fdcda62b8c34e0d9b1d9a12118d0f07c79281aac0b63948c2faddc5e19b0a7"
+    },
+    "test.jsonl": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\processed\\test.jsonl",
+      "bytes": 1427697,
+      "records": 864,
+      "sha256": "43bdaaf938bcfb7704628c09f732f2e98eddd75bc56e928fc48df485c07e6033"
+    }
+  }
+}
