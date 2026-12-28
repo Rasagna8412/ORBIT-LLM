@@ -1,0 +1,220 @@
+{
+  "en": {
+    "total_examples": 4876,
+    "by_split": {
+      "train": 4388,
+      "val": 244,
+      "test": 244
+    },
+    "total_supervised_tokens": 381874,
+    "supervised_tokens_by_split": {
+      "train": 345230,
+      "val": 18714,
+      "test": 17930
+    },
+    "provenance_counts": {
+      "native_human": 4541,
+      "human_translated": 65,
+      "programmatic_synthetic": 270
+    },
+    "provenance_pct": {
+      "native_human": 93.13,
+      "human_translated": 1.33,
+      "programmatic_synthetic": 5.54
+    },
+    "by_source": {
+      "databricks_dolly_15k_en": 1599,
+      "oasst1_en": 499,
+      "indic_align_oasst_en": 183,
+      "xquad_en": 65,
+      "aya_dataset_en": 1960,
+      "orbit_programmatic_multiturn_v2_en": 60,
+      "tydiqa_en": 120,
+      "gsm8k_en": 180,
+      "orbit_programmatic_reasoning_v2_en": 210
+    },
+    "by_task_category": {
+      "brainstorming": 247,
+      "multi_turn_dialogue": 343,
+      "open_qa": 537,
+      "general_instruction": 2299,
+      "information_extraction": 58,
+      "general_qa": 269,
+      "closed_qa": 79,
+      "creative_writing": 73,
+      "summarization": 26,
+      "classification": 310,
+      "extractive_qa": 185,
+      "multiturn_followup_reasoning": 57,
+      "arithmetic_word_problem": 180,
+      "simple_numerical_reasoning": 64,
+      "basic_arithmetic": 49,
+      "everyday_logic": 48,
+      "comparison_reasoning": 28,
+      "unit_conversion": 21,
+      "multiturn_explanation": 3
+    }
+  },
+  "hi": {
+    "total_examples": 4397,
+    "by_split": {
+      "train": 3957,
+      "val": 220,
+      "test": 220
+    },
+    "total_supervised_tokens": 317686,
+    "supervised_tokens_by_split": {
+      "train": 287295,
+      "val": 15713,
+      "test": 14678
+    },
+    "provenance_counts": {
+      "machine_translated_human_origin": 2366,
+      "human_translated": 110,
+      "native_human": 1651,
+      "programmatic_synthetic": 270
+    },
+    "provenance_pct": {
+      "machine_translated_human_origin": 53.81,
+      "human_translated": 2.5,
+      "native_human": 37.55,
+      "programmatic_synthetic": 6.14
+    },
+    "by_source": {
+      "indic_instruct_dolly_hi": 1555,
+      "indic_align_oasst_hi": 161,
+      "indic_instruct_oasst1_hi": 580,
+      "aya_coll_closedbook_qa_hi": 70,
+      "xquad_hi": 110,
+      "aya_coll_indic_paraphrase_hi": 1000,
+      "aya_dataset_hi": 651,
+      "orbit_programmatic_reasoning_v2_hi": 210,
+      "orbit_programmatic_multiturn_v2_hi": 60
+    },
+    "by_task_category": {
+      "brainstorming": 270,
+      "multi_turn_dialogue": 321,
+      "classification": 106,
+      "open_qa": 694,
+      "general_instruction": 1071,
+      "closed_book_factual_qa": 19,
+      "information_extraction": 35,
+      "general_qa": 311,
+      "summarization": 18,
+      "multihop_reasoning_qa": 51,
+      "closed_qa": 68,
+      "creative_writing": 53,
+      "extractive_qa": 110,
+      "paraphrase": 1000,
+      "simple_numerical_reasoning": 64,
+      "everyday_logic": 48,
+      "multiturn_followup_reasoning": 57,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21
+    }
+  },
+  "te": {
+    "total_examples": 5000,
+    "by_split": {
+      "train": 4500,
+      "val": 250,
+      "test": 250
+    },
+    "total_supervised_tokens": 371127,
+    "supervised_tokens_by_split": {
+      "train": 334379,
+      "val": 18517,
+      "test": 18231
+    },
+    "provenance_counts": {
+      "machine_translated_human_origin": 635,
+      "native_human": 4065,
+      "programmatic_synthetic": 300
+    },
+    "provenance_pct": {
+      "machine_translated_human_origin": 12.7,
+      "native_human": 81.3,
+      "programmatic_synthetic": 6.0
+    },
+    "by_source": {
+      "indic_align_dolly_te": 235,
+      "aya_coll_closedbook_qa_te": 70,
+      "indic_align_oasst_te": 330,
+      "aya_dataset_te": 2295,
+      "aya_coll_telugu_poems_te": 210,
+      "aya_coll_indic_paraphrase_te": 1000,
+      "aya_coll_telugu_jokes_te": 330,
+      "tydiqa_te": 180,
+      "orbit_programmatic_reasoning_v2_te": 210,
+      "orbit_programmatic_multiturn_v2_te": 90,
+      "aya_coll_telugu_riddles_te": 50
+    },
+    "by_task_category": {
+      "general_instruction": 2530,
+      "closed_book_factual_qa": 23,
+      "multi_turn_dialogue": 330,
+      "multihop_reasoning_qa": 47,
+      "literature_explanation": 210,
+      "paraphrase": 1000,
+      "humor_dialogue": 330,
+      "extractive_qa": 180,
+      "everyday_logic": 98,
+      "multiturn_followup_reasoning": 87,
+      "simple_numerical_reasoning": 64,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3
+    }
+  },
+  "ta": {
+    "total_examples": 4897,
+    "by_split": {
+      "train": 4407,
+      "val": 245,
+      "test": 245
+    },
+    "total_supervised_tokens": 376626,
+    "supervised_tokens_by_split": {
+      "train": 340857,
+      "val": 16703,
+      "test": 19066
+    },
+    "provenance_counts": {
+      "machine_translated_human_origin": 1779,
+      "native_human": 2818,
+      "programmatic_synthetic": 300
+    },
+    "provenance_pct": {
+      "machine_translated_human_origin": 36.33,
+      "native_human": 57.55,
+      "programmatic_synthetic": 6.13
+    },
+    "by_source": {
+      "indic_align_oasst_ta": 330,
+      "indic_align_dolly_ta": 1379,
+      "aya_coll_closedbook_qa_ta": 70,
+      "aya_dataset_ta": 2682,
+      "thirukkural_instruct_ta": 120,
+      "orbit_programmatic_reasoning_v2_ta": 210,
+      "orbit_programmatic_multiturn_v2_ta": 90,
+      "aya_coll_tamil_stories_ta": 16
+    },
+    "by_task_category": {
+      "multi_turn_dialogue": 330,
+      "general_instruction": 4181,
+      "closed_book_factual_qa": 10,
+      "multihop_reasoning_qa": 60,
+      "everyday_logic": 48,
+      "basic_arithmetic": 49,
+      "unit_conversion": 21,
+      "multiturn_followup_reasoning": 87,
+      "simple_numerical_reasoning": 64,
+      "creative_writing": 16,
+      "comparison_reasoning": 28,
+      "multiturn_explanation": 3
+    }
+  }
+}
