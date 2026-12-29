@@ -64,7 +64,8 @@ class SFTRunConfig:
         default_factory=lambda: {
             "name": "compact_role",
             "user_prefix": "U: ",
-            "assistant_prefix": "\nA: ",
+            "assistant_prefix": "\nA:",
+            "assistant_response_prefix": " ",
             "turn_separator": "\n",
         }
     )
@@ -108,10 +109,14 @@ class SFTRunConfig:
 
     def to_chat_format(self) -> SFTChatFormat:
         cf = self.chat_format or {}
+        ap = str(cf.get("assistant_prefix", "\nA:"))
+        default_resp_pref = "" if ap.endswith((" ", "\n", "\t")) else " "
+        resp_pref = str(cf.get("assistant_response_prefix", default_resp_pref))
         return SFTChatFormat(
             name=str(cf.get("name", "compact_role")),
             user_prefix=str(cf.get("user_prefix", "U: ")),
-            assistant_prefix=str(cf.get("assistant_prefix", "\nA: ")),
+            assistant_prefix=ap,
+            assistant_response_prefix=resp_pref,
             turn_separator=str(cf.get("turn_separator", "\n")),
         )
 

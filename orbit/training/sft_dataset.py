@@ -21,15 +21,22 @@ from orbit.training.loss import compute_perplexity
 
 @dataclass(frozen=True)
 class SFTChatFormat:
-    """Tokenizer-compatible conversation template using existing 8K vocabulary tokens."""
+    """Tokenizer-compatible canonical conversation template using existing 8K vocabulary tokens.
+
+    To align Byte-Level BPE pretokenization boundaries across pretraining, SFT training, and
+    inference, ``assistant_prefix`` terminates at ``"\\nA:"`` (without trailing space), while
+    ``assistant_response_prefix`` (``" "``) is prepended directly to each assistant payload
+    so leading spaces merge naturally onto the response's first word or number.
+    """
 
     name: str = "compact_role"
     user_prefix: str = "U: "
-    assistant_prefix: str = "\nA: "
+    assistant_prefix: str = "\nA:"
+    assistant_response_prefix: str = " "
     turn_separator: str = "\n"
 
     def format_prompt_for_inference(self, turns: Sequence[Dict[str, str]]) -> str:
-        """Render conversation history ending cleanly at the assistant generation cue."""
+        """Render conversation history ending cleanly at the canonical assistant cue (``\\nA:``)."""
         if not turns:
             raise ValueError("turns cannot be empty when formatting inference prompt.")
         parts: List[str] = []
@@ -40,7 +47,9 @@ class SFTChatFormat:
                 pref = (self.turn_separator if idx > 0 else "") + self.user_prefix
                 parts.append(pref + content)
             elif role == "assistant":
-                parts.append(self.assistant_prefix + content + "<|eos|>")
+                parts.append(
+                    self.assistant_prefix + self.assistant_response_prefix + content + "<|eos|>"
+                )
             else:
                 raise ValueError(f"Unsupported turn role {role!r}; expected 'user' or 'assistant'.")
         if str(turns[-1].get("role", "")).strip().lower() != "user":
@@ -83,6 +92,112 @@ def normalize_sft_turns(record: Dict[str, Any]) -> List[Dict[str, str]]:
     raise ValueError("SFT record missing 'turns' or instruction/response fields.")
 
 
+def _encode_user_cue_ids(
+    tokenizer: ORBITTokenizer,
+    u_text: str,
+    turn_idx: int,
+    chat_format: SFTChatFormat,
+) -> List[int]:
+    pref = (chat_format.turn_separator if turn_idx > 0 else "") + chat_format.user_prefix
+    prompt_str = pref + u_text + chat_format.assistant_prefix
+    return tokenizer.encode(prompt_str, add_bos=False, add_eos=False, parse_special_tokens=False)
+
+
+def _encode_assistant_payload_ids(
+    tokenizer: ORBITTokenizer,
+    a_text: str,
+    chat_format: SFTChatFormat,
+    eos_id: Optional[int],
+) -> List[int]:
+    resp_str = chat_format.assistant_response_prefix + a_text
+    ids = tokenizer.encode(resp_str, add_bos=False, add_eos=False, parse_special_tokens=False)
+    if eos_id is not None:
+        ids.append(eos_id)
+    return ids
+
+
+def encode_inference_turns(
+    tokenizer: ORBITTokenizer,
+    turns: Sequence[Dict[str, str]],
+    chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
+    context_length: Optional[int] = None,
+    truncate_prompt: bool = True,
+) -> List[int]:
+    """Encode multi-turn conversation inference prompt identically to SFT training prefixes.
+
+    Guarantees exact token-for-token alignment between Turn-1..Turn-k context in inference and
+    the corresponding SFT training prefix produced by ``encode_sft_turns``.
+    """
+    if tokenizer.bos_token_id is None or tokenizer.eos_token_id is None:
+        raise ValueError("Tokenizer must define both bos_token_id and eos_token_id.")
+    if not turns or len(turns) % 2 == 0:
+        raise ValueError(
+            f"Inference conversation must contain odd turn count ending with 'user', got {len(turns)}."
+        )
+
+    bos_id = int(tokenizer.bos_token_id)
+    eos_id = int(tokenizer.eos_token_id)
+
+    segment_pairs: List[List[int]] = []
+    for pair_idx in range(0, len(turns) - 1, 2):
+        u_turn = turns[pair_idx]
+        a_turn = turns[pair_idx + 1]
+        if str(u_turn.get("role", "")).strip().lower() != "user":
+            raise ValueError(f"Expected 'user' at turn {pair_idx}, got {u_turn.get('role')!r}")
+        if str(a_turn.get("role", "")).strip().lower() != "assistant":
+            raise ValueError(f"Expected 'assistant' at turn {pair_idx + 1}, got {a_turn.get('role')!r}")
+        u_text = str(u_turn.get("content", "")).strip()
+        a_text = str(a_turn.get("content", "")).strip()
+        if not u_text:
+            raise ValueError(f"Empty user content at turn {pair_idx}.")
+        if not a_text:
+            raise ValueError(f"Empty assistant content at turn {pair_idx + 1}.")
+        p_ids = _encode_user_cue_ids(tokenizer, u_text, pair_idx, chat_format)
+        r_ids = _encode_assistant_payload_ids(tokenizer, a_text, chat_format, eos_id)
+        segment_pairs.append(p_ids + r_ids)
+
+    final_u = turns[-1]
+    if str(final_u.get("role", "")).strip().lower() != "user":
+        raise ValueError(f"Last turn in inference prompt must be 'user', got {final_u.get('role')!r}.")
+    final_u_text = str(final_u.get("content", "")).strip()
+    if not final_u_text:
+        raise ValueError("Final user turn cannot be empty.")
+    final_idx = len(turns) - 1
+    final_prompt_ids = _encode_user_cue_ids(tokenizer, final_u_text, final_idx, chat_format)
+
+    ids = [bos_id]
+    for seg in segment_pairs:
+        ids.extend(seg)
+    ids.extend(final_prompt_ids)
+
+    if context_length is not None and len(ids) > context_length:
+        if not truncate_prompt:
+            raise ValueError(
+                f"Encoded prompt length ({len(ids)}) exceeds context_length ({context_length})."
+            )
+        # First drop oldest historical pairs cleanly from Turn-0 while preserving BOS if needed
+        trimmed_pairs = list(segment_pairs)
+        while trimmed_pairs:
+            trimmed_pairs.pop(0)
+            # Re-encode oldest remaining turn header without leading turn_separator
+            cand_u_idx = len(turns) - 1 - 2 * len(trimmed_pairs)
+            rebuilt = [bos_id]
+            for offset, pair_idx in enumerate(range(cand_u_idx, len(turns) - 1, 2)):
+                ut = str(turns[pair_idx].get("content", "")).strip()
+                at = str(turns[pair_idx + 1].get("content", "")).strip()
+                rebuilt.extend(_encode_user_cue_ids(tokenizer, ut, 0 if offset == 0 else 2, chat_format))
+                rebuilt.extend(_encode_assistant_payload_ids(tokenizer, at, chat_format, eos_id))
+            f_ids = _encode_user_cue_ids(
+                tokenizer, final_u_text, 0 if not trimmed_pairs else final_idx, chat_format
+            )
+            rebuilt.extend(f_ids)
+            if len(rebuilt) <= context_length:
+                return rebuilt
+        ids = ([bos_id] + _encode_user_cue_ids(tokenizer, final_u_text, 0, chat_format))[-context_length:]
+
+    return ids
+
+
 def encode_sft_turns(
     tokenizer: ORBITTokenizer,
     turns: Sequence[Dict[str, str]],
@@ -90,14 +205,16 @@ def encode_sft_turns(
     chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
     ignore_index: int = -100,
     truncation_policy: str = "drop_trailing_turns",
+    append_final_eos: bool = True,
 ) -> Tuple[List[int], List[int], Dict[str, Any]]:
     """Encode an SFT conversation into ``(input_ids, target_ids)`` with assistant-only loss masking.
 
-    Layout before causal shifting:
+    Layout before causal shifting (canonical split at ``assistant_prefix``):
       ``<|bos|> U: {u1}\\nA: {a1}<|eos|> [\\nU: {u2}\\nA: {a2}<|eos|> ...]``
 
     Prompt tokens, BOS, role headers, and turn separators map to ``ignore_index`` (-100)
-    in ``target_ids``. Only assistant content tokens and terminal ``<|eos|>`` per turn are
+    in ``target_ids``. Only assistant content tokens (including the prepended leading space from
+    ``assistant_response_prefix``) and terminal ``<|eos|>`` per turn (when enabled) are
     supervised. User and assistant payloads are tokenized with ``parse_special_tokens=False``
     so embedded control-token strings cannot inject spurious EOS/BOS boundaries.
     """
@@ -116,9 +233,10 @@ def encode_sft_turns(
     bos_id = int(tokenizer.bos_token_id)
     eos_id = int(tokenizer.eos_token_id)
     max_full_tokens = context_length + 1
+    num_pairs = len(turns) // 2
 
     encoded_pairs: List[Tuple[List[int], List[int]]] = []
-    for idx in range(0, len(turns), 2):
+    for pair_idx, idx in enumerate(range(0, len(turns), 2)):
         u_turn = turns[idx]
         a_turn = turns[idx + 1]
         if str(u_turn.get("role", "")).strip().lower() != "user":
@@ -133,10 +251,9 @@ def encode_sft_turns(
         if not a_text:
             raise ValueError(f"Empty assistant response at turn {idx + 1}.")
 
-        pref = (chat_format.turn_separator if idx > 0 else "") + chat_format.user_prefix
-        prompt_str = pref + u_text + chat_format.assistant_prefix
-        prompt_ids = tokenizer.encode(prompt_str, add_bos=False, add_eos=False, parse_special_tokens=False)
-        resp_ids = tokenizer.encode(a_text, add_bos=False, add_eos=False, parse_special_tokens=False) + [eos_id]
+        prompt_ids = _encode_user_cue_ids(tokenizer, u_text, idx, chat_format)
+        use_eos = eos_id if (pair_idx < num_pairs - 1 or append_final_eos) else None
+        resp_ids = _encode_assistant_payload_ids(tokenizer, a_text, chat_format, use_eos)
         encoded_pairs.append((prompt_ids, resp_ids))
 
     full_ids: List[int] = [bos_id]
@@ -157,12 +274,18 @@ def encode_sft_turns(
                 f"SFT sequence length ({len(full_ids) + needed}) exceeds max shifted budget ({max_full_tokens})."
             )
         elif truncation_policy == "truncate_tail" and pair_idx == 0:
-            # Fit Turn 1 inside context_length by keeping prompt + truncated response ending in EOS.
+            # Fit Turn 1 inside context_length by keeping prompt + truncated response (with EOS if enabled).
             room_total = max_full_tokens - len(full_ids)
-            if len(p_ids) + 2 > room_total:
+            use_eos = (pair_idx < num_pairs - 1 or append_final_eos)
+            min_tail = 2 if use_eos else 1
+            if len(p_ids) + min_tail > room_total:
                 return [], [], {"fits": False, "reason": "prompt_exceeds_context", "kept_turns": 0}
-            resp_budget = room_total - len(p_ids) - 1  # reserve 1 slot for trailing EOS
-            trimmed_resp = r_ids[:-1][: max(1, resp_budget)] + [eos_id]
+            if use_eos:
+                resp_budget = room_total - len(p_ids) - 1
+                trimmed_resp = r_ids[:-1][: max(1, resp_budget)] + [eos_id]
+            else:
+                resp_budget = room_total - len(p_ids)
+                trimmed_resp = r_ids[: max(1, resp_budget)]
             full_ids.extend(p_ids)
             loss_mask.extend([0] * len(p_ids))
             full_ids.extend(trimmed_resp)
@@ -248,6 +371,7 @@ class SFTDataset(Dataset[Tuple[torch.Tensor, torch.Tensor]]):
                     chat_format=chat_format,
                     ignore_index=ignore_index,
                     truncation_policy=truncation_policy,
+                    append_final_eos=bool(rec.get("append_eos", True)),
                 )
             except ValueError:
                 if drop_unfit:
