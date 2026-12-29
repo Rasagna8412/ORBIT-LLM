@@ -1,0 +1,84 @@
+{
+  "phase": "phase36_architecture_audit",
+  "model_config": {
+    "model_name": "ORBIT-LLM",
+    "version": "0.1",
+    "vocab_size": 8000,
+    "n_layers": 6,
+    "n_heads": 6,
+    "d_model": 384,
+    "context_length": 256,
+    "d_ff": 1536,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "norm_eps": 1e-05,
+    "positional_encoding": "learned",
+    "bias": true,
+    "tie_word_embeddings": true,
+    "init_std": 0.02,
+    "pad_token_id": 0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "unk_token_id": 3
+  },
+  "parameter_breakdown": {
+    "total_parameters": 13817856,
+    "trainable_parameters": 13817856,
+    "tied_word_embeddings": true,
+    "breakdown": {
+      "token_embedding": 3072000,
+      "positional_encoding": 98304,
+      "transformer_blocks": 10646784,
+      "final_norm": 768,
+      "lm_head_untied": 0
+    }
+  },
+  "non_embedding_transformer_params": 10647552,
+  "code_audit_verdict": {
+    "attention_and_causal_mask": "CLEAN — CausalSelfAttention builds lower-triangular causal_mask with key_keep|eye padding safety and casts softmax to float32.",
+    "normalization_and_residuals": "CLEAN — Pre-norm ORBITLayerNorm in float32 + GPT-2 scaled residual projection init.",
+    "weight_tying": "CLEAN — lm_head.weight is tied to token_embedding.embedding.weight.",
+    "sft_loss_masking": "CLEAN (except BPE split bug below) — Prompt & padding tokens masked with -100; token-weighted gradient accumulation verified exact.",
+    "confirmed_pipeline_defect": "Leading-space BPE boundary split in SFTDataset.encode_sft_turns + monolithic encoding skew in ORBITInference multi-turn prompts."
+  },
+  "capacity_and_budget_constraints": {
+    "layers_width_context": "6 layers, 6 heads (d_head=64), d_model=384, d_ff=1536, ctx=256 (max prompt in bench160=98 tok, leaving 158 tok headroom; 0 SFT truncations).",
+    "embedding_overhead_share_pct": 22.23,
+    "vocab_allocation_and_fertility": {
+      "vocab_breakdown": {
+        "special": 4,
+        "punct_ws_other": 86,
+        "digits": 149,
+        "latin": 4035,
+        "partial_utf8_byte": 146,
+        "tamil": 970,
+        "devanagari": 1430,
+        "telugu": 1180
+      },
+      "new160_prompt_fertility": {
+        "en": {
+          "mean_tokens_last_user_turn": 26.43,
+          "tokens_per_word": 1.73,
+          "chars_per_token": 3.208
+        },
+        "hi": {
+          "mean_tokens_last_user_turn": 31.85,
+          "tokens_per_word": 1.922,
+          "chars_per_token": 2.527
+        },
+        "te": {
+          "mean_tokens_last_user_turn": 31.77,
+          "tokens_per_word": 2.97,
+          "chars_per_token": 2.426
+        },
+        "ta": {
+          "mean_tokens_last_user_turn": 29.32,
+          "tokens_per_word": 2.82,
+          "chars_per_token": 2.909
+        }
+      }
+    },
+    "pretraining_vs_chinchilla_heuristic": "13.82M params trained on ~83.17M raw tokens (3 epochs = 249.5M token passes) has solid optimization ratio (~6x unique tokens, ~18x cumulative passes), meaning reasoning failure reflects small 10.65M non-embedding circuit capacity split across 4 distinct scripts + weak SFT objective/format alignment rather than broken architecture code."
+  }
+}

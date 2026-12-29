@@ -1,0 +1,1902 @@
+{
+  "phase": "phase36_training_objective_audit",
+  "pretraining_exposure_ledger": {
+    "stage1_v0_1": {
+      "steps_completed": 11157,
+      "epochs_completed": 1,
+      "initial_loss": 9.066886901855469,
+      "final_train_loss": 3.52247268812997,
+      "final_val_loss": 3.6816995485237
+    },
+    "stage2_v0_2": {
+      "first_logged_step": 1,
+      "steps_completed_additional": 22314,
+      "cumulative_epochs_completed": 3,
+      "cumulative_optimizer_steps": 33471,
+      "corpus_documents": 64966,
+      "corpus_raw_tokens": 83172859,
+      "corpus_windows_per_epoch": 357006,
+      "raw_tokens_seen_across_3_epochs": 249518577,
+      "final_val_loss_full_heldout_phase23": 3.451696,
+      "final_val_ppl_full_heldout_phase23": 31.5538
+    }
+  },
+  "sft_token_loss_accounting": {
+    "sft_v1_phase29": {
+      "epochs": 3,
+      "optimizer_steps": 2025,
+      "lr_peak": 3e-05,
+      "lr_min": 3e-06,
+      "warmup_steps": 150,
+      "examples_per_epoch": 21600,
+      "supervised_tokens_per_epoch": 1440304,
+      "supervised_tokens_seen_total": 4320912,
+      "prompt_masked_fraction_pct": 47.89,
+      "eos_loss_weight_pct": 1.53,
+      "eval_trajectory": [
+        {
+          "step": 225,
+          "epoch": 1,
+          "val_loss": 3.03168,
+          "val_ppl": 20.732,
+          "lr": 2.9893548467745453e-05
+        },
+        {
+          "step": 450,
+          "epoch": 1,
+          "val_loss": 2.973631,
+          "val_ppl": 19.5628,
+          "lr": 2.833014018059216e-05
+        },
+        {
+          "step": 675,
+          "epoch": 1,
+          "val_loss": 2.940647,
+          "val_ppl": 18.9281,
+          "lr": 2.5105223861607312e-05
+        },
+        {
+          "step": 900,
+          "epoch": 2,
+          "val_loss": 2.925991,
+          "val_ppl": 18.6527,
+          "lr": 2.067172942406179e-05
+        },
+        {
+          "step": 1125,
+          "epoch": 2,
+          "val_loss": 2.913807,
+          "val_ppl": 18.4268,
+          "lr": 1.565232798635427e-05
+        },
+        {
+          "step": 1350,
+          "epoch": 2,
+          "val_loss": 2.903424,
+          "val_ppl": 18.2365,
+          "lr": 1.075197956387152e-05
+        },
+        {
+          "step": 1575,
+          "epoch": 3,
+          "val_loss": 2.900226,
+          "val_ppl": 18.1782,
+          "lr": 6.658923529810947e-06
+        },
+        {
+          "step": 1800,
+          "epoch": 3,
+          "val_loss": 2.89475,
+          "val_ppl": 18.079,
+          "lr": 3.948017440508608e-06
+        },
+        {
+          "step": 2025,
+          "epoch": 3,
+          "val_loss": 2.892696,
+          "val_ppl": 18.0419,
+          "lr": 3e-06
+        }
+      ],
+      "weight_drift_from_pretrained_v0_2": {
+        "overall_rel_l2_pct": 4.5303,
+        "token_emb_rel_l2_pct": 6.0786,
+        "pos_emb_rel_l2_pct": 6.3195,
+        "norms_rel_l2_pct": 0.2872,
+        "attention_rel_l2_pct": 4.1387,
+        "ffn_rel_l2_pct": 4.2922
+      }
+    },
+    "sft_v2_1_phase34": {
+      "epochs": 3,
+      "optimizer_steps": 1461,
+      "lr_peak": 3e-05,
+      "lr_min": 3e-06,
+      "warmup_steps": 150,
+      "examples_per_epoch": 15564,
+      "supervised_tokens_per_epoch": 1327953,
+      "supervised_tokens_seen_total": 3983859,
+      "sft_to_pretraining_token_exposure_ratio_pct": 1.6,
+      "prompt_masked_fraction_pct": 35.11,
+      "eos_loss_weight_pct": 1.3,
+      "truncation_drop_rate_pct": 0.0,
+      "eval_trajectory": [
+        {
+          "step": 162,
+          "epoch": 1,
+          "val_loss": 3.099827,
+          "val_ppl": 22.1941,
+          "lr": 2.99901385881434e-05
+        },
+        {
+          "step": 324,
+          "epoch": 1,
+          "val_loss": 3.044344,
+          "val_ppl": 20.9963,
+          "lr": 2.8797632019179754e-05
+        },
+        {
+          "step": 486,
+          "epoch": 1,
+          "val_loss": 3.016407,
+          "val_ppl": 20.4178,
+          "lr": 2.5785961021173198e-05
+        },
+        {
+          "step": 648,
+          "epoch": 2,
+          "val_loss": 2.997514,
+          "val_ppl": 20.0357,
+          "lr": 2.1400636139813245e-05
+        },
+        {
+          "step": 810,
+          "epoch": 2,
+          "val_loss": 2.985009,
+          "val_ppl": 19.7867,
+          "lr": 1.6290369828157907e-05
+        },
+        {
+          "step": 972,
+          "epoch": 2,
+          "val_loss": 2.973382,
+          "val_ppl": 19.558,
+          "lr": 1.121111369401273e-05
+        },
+        {
+          "step": 1134,
+          "epoch": 3,
+          "val_loss": 2.968404,
+          "val_ppl": 19.4608,
+          "lr": 6.914232070838314e-06
+        },
+        {
+          "step": 1296,
+          "epoch": 3,
+          "val_loss": 2.96441,
+          "val_ppl": 19.3833,
+          "lr": 4.035354175096493e-06
+        },
+        {
+          "step": 1458,
+          "epoch": 3,
+          "val_loss": 2.961367,
+          "val_ppl": 19.3244,
+          "lr": 3.0003467309926623e-06
+        },
+        {
+          "step": 1461,
+          "epoch": 3,
+          "val_loss": 2.961441,
+          "val_ppl": 19.3258,
+          "lr": 3e-06
+        }
+      ],
+      "val_loss_trajectory_slope": "Monotonically decreasing every checkpoint (3.3518 -> 3.0998 -> 2.9614) without overfitting spike; conservative lr=3e-5 + 3 epochs under-updated deeper weights (3.72% relative L2 drift).",
+      "weight_drift_from_pretrained_v0_2": {
+        "overall_rel_l2_pct": 3.7196,
+        "token_emb_rel_l2_pct": 4.9366,
+        "pos_emb_rel_l2_pct": 5.5769,
+        "norms_rel_l2_pct": 0.2182,
+        "attention_rel_l2_pct": 3.5,
+        "ffn_rel_l2_pct": 3.6173
+      },
+      "weight_diff_sft_v1_vs_sft_v2_1": {
+        "overall_rel_l2_pct": 3.0197,
+        "token_emb_rel_l2_pct": 3.5113,
+        "pos_emb_rel_l2_pct": 6.6126,
+        "norms_rel_l2_pct": 0.1044,
+        "attention_rel_l2_pct": 3.5132,
+        "ffn_rel_l2_pct": 3.6876
+      }
+    }
+  },
+  "critical_objective_bugs_and_mismatches": {
+    "leading_space_bpe_boundary_split": {
+      "mechanism": "orbit/tokenizer/byte_encoder.py merges a single leading ASCII space onto the next WORD/NUM token during pretokenize(). Because SFTDataset (orbit/training/sft_dataset.py:130-140) encodes prompt_str ('U: ...\\nA: ') separately from resp_str, EVERY assistant turn receives a trailing standalone space token (id=36, ' ') followed by an unspaced first-word subword (e.g. [87,'S'] instead of [390,' S'], [725,'श'] instead of [637,' श']).",
+      "empirical_displacement_evidence": [
+        {
+          "id": "p35_en_fact_1",
+          "lang": "en",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.011483,
+            "words": [
+              {
+                "word": "6",
+                "unspaced_tid": [
+                  58,
+                  "6"
+                ],
+                "spaced_tid": [
+                  1182,
+                  " 6"
+                ],
+                "p_unspaced_given_trailing_space": 1.9e-05,
+                "p_spaced_given_trailing_space": 0.0,
+                "p_spaced_given_no_trailing_space": 0.000295
+              },
+              {
+                "word": "six",
+                "unspaced_tid": [
+                  119,
+                  "s"
+                ],
+                "spaced_tid": [
+                  3491,
+                  " six"
+                ],
+                "p_unspaced_given_trailing_space": 1e-06,
+                "p_spaced_given_trailing_space": 0.0,
+                "p_spaced_given_no_trailing_space": 2.4e-05
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.23939
+              ],
+              [
+                927,
+                "“",
+                0.21998
+              ],
+              [
+                44,
+                "(",
+                0.10896
+              ],
+              [
+                43,
+                "'",
+                0.05539
+              ],
+              [
+                39,
+                "#",
+                0.04202
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                1929,
+                " How",
+                0.09506
+              ],
+              [
+                4126,
+                " What",
+                0.06708
+              ],
+              [
+                501,
+                " The",
+                0.05556
+              ],
+              [
+                1702,
+                " Wh",
+                0.04752
+              ],
+              [
+                375,
+                " A",
+                0.03423
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.041717,
+            "words": [
+              {
+                "word": "6",
+                "unspaced_tid": [
+                  58,
+                  "6"
+                ],
+                "spaced_tid": [
+                  1182,
+                  " 6"
+                ],
+                "p_unspaced_given_trailing_space": 0.000399,
+                "p_spaced_given_trailing_space": 6e-06,
+                "p_spaced_given_no_trailing_space": 0.001946
+              },
+              {
+                "word": "six",
+                "unspaced_tid": [
+                  119,
+                  "s"
+                ],
+                "spaced_tid": [
+                  3491,
+                  " six"
+                ],
+                "p_unspaced_given_trailing_space": 0.000285,
+                "p_spaced_given_trailing_space": 2e-06,
+                "p_spaced_given_no_trailing_space": 0.000119
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                671,
+                "The",
+                0.18084
+              ],
+              [
+                87,
+                "S",
+                0.09435
+              ],
+              [
+                69,
+                "A",
+                0.08144
+              ],
+              [
+                71,
+                "C",
+                0.06173
+              ],
+              [
+                3609,
+                "There",
+                0.0384
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                501,
+                " The",
+                0.06279
+              ],
+              [
+                375,
+                " A",
+                0.06004
+              ],
+              [
+                36,
+                " ",
+                0.04172
+              ],
+              [
+                1179,
+                " This",
+                0.03175
+              ],
+              [
+                996,
+                " It",
+                0.02636
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_en_fact_2",
+          "lang": "en",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.013865,
+            "words": [
+              {
+                "word": "heart",
+                "unspaced_tid": [
+                  271,
+                  "he"
+                ],
+                "spaced_tid": [
+                  3613,
+                  " heart"
+                ],
+                "p_unspaced_given_trailing_space": 1e-06,
+                "p_spaced_given_trailing_space": 2e-06,
+                "p_spaced_given_no_trailing_space": 8e-06
+              },
+              {
+                "word": "The",
+                "unspaced_tid": [
+                  671,
+                  "The"
+                ],
+                "spaced_tid": [
+                  501,
+                  " The"
+                ],
+                "p_unspaced_given_trailing_space": 8.3e-05,
+                "p_spaced_given_trailing_space": 5e-06,
+                "p_spaced_given_no_trailing_space": 0.072836
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                927,
+                "“",
+                0.23551
+              ],
+              [
+                38,
+                "\"",
+                0.18051
+              ],
+              [
+                44,
+                "(",
+                0.1212
+              ],
+              [
+                39,
+                "#",
+                0.04901
+              ],
+              [
+                43,
+                "'",
+                0.03912
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                1702,
+                " Wh",
+                0.11235
+              ],
+              [
+                501,
+                " The",
+                0.07284
+              ],
+              [
+                4126,
+                " What",
+                0.03658
+              ],
+              [
+                570,
+                " W",
+                0.03448
+              ],
+              [
+                1929,
+                " How",
+                0.02688
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.040516,
+            "words": [
+              {
+                "word": "heart",
+                "unspaced_tid": [
+                  271,
+                  "he"
+                ],
+                "spaced_tid": [
+                  3613,
+                  " heart"
+                ],
+                "p_unspaced_given_trailing_space": 3.4e-05,
+                "p_spaced_given_trailing_space": 0.0,
+                "p_spaced_given_no_trailing_space": 1.6e-05
+              },
+              {
+                "word": "The",
+                "unspaced_tid": [
+                  671,
+                  "The"
+                ],
+                "spaced_tid": [
+                  501,
+                  " The"
+                ],
+                "p_unspaced_given_trailing_space": 0.236632,
+                "p_spaced_given_trailing_space": 5.4e-05,
+                "p_spaced_given_no_trailing_space": 0.115604
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                671,
+                "The",
+                0.23663
+              ],
+              [
+                87,
+                "S",
+                0.05885
+              ],
+              [
+                69,
+                "A",
+                0.0485
+              ],
+              [
+                71,
+                "C",
+                0.04233
+              ],
+              [
+                74,
+                "F",
+                0.04093
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                501,
+                " The",
+                0.1156
+              ],
+              [
+                1179,
+                " This",
+                0.05572
+              ],
+              [
+                996,
+                " It",
+                0.05157
+              ],
+              [
+                36,
+                " ",
+                0.04052
+              ],
+              [
+                375,
+                " A",
+                0.03415
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_en_arith_1",
+          "lang": "en",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.013877,
+            "words": [
+              {
+                "word": "27",
+                "unspaced_tid": [
+                  4956,
+                  "27"
+                ],
+                "spaced_tid": [
+                  4088,
+                  " 27"
+                ],
+                "p_unspaced_given_trailing_space": 2e-05,
+                "p_spaced_given_trailing_space": 1e-06,
+                "p_spaced_given_no_trailing_space": 0.000108
+              },
+              {
+                "word": "Twenty",
+                "unspaced_tid": [
+                  88,
+                  "T"
+                ],
+                "spaced_tid": [
+                  4491,
+                  " Tw"
+                ],
+                "p_unspaced_given_trailing_space": 6.9e-05,
+                "p_spaced_given_trailing_space": 1e-06,
+                "p_spaced_given_no_trailing_space": 0.002173
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.28965
+              ],
+              [
+                927,
+                "“",
+                0.21557
+              ],
+              [
+                44,
+                "(",
+                0.08435
+              ],
+              [
+                39,
+                "#",
+                0.05703
+              ],
+              [
+                2011,
+                "‘",
+                0.03388
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                390,
+                " S",
+                0.12291
+              ],
+              [
+                501,
+                " The",
+                0.05611
+              ],
+              [
+                14,
+                "\n",
+                0.03591
+              ],
+              [
+                375,
+                " A",
+                0.026
+              ],
+              [
+                627,
+                " L",
+                0.02134
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.046978,
+            "words": [
+              {
+                "word": "27",
+                "unspaced_tid": [
+                  4956,
+                  "27"
+                ],
+                "spaced_tid": [
+                  4088,
+                  " 27"
+                ],
+                "p_unspaced_given_trailing_space": 5e-05,
+                "p_spaced_given_trailing_space": 3e-06,
+                "p_spaced_given_no_trailing_space": 0.003085
+              },
+              {
+                "word": "Twenty",
+                "unspaced_tid": [
+                  88,
+                  "T"
+                ],
+                "spaced_tid": [
+                  4491,
+                  " Tw"
+                ],
+                "p_unspaced_given_trailing_space": 0.014713,
+                "p_spaced_given_trailing_space": 4e-06,
+                "p_spaced_given_no_trailing_space": 0.001002
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                87,
+                "S",
+                0.38383
+              ],
+              [
+                671,
+                "The",
+                0.12293
+              ],
+              [
+                69,
+                "A",
+                0.05837
+              ],
+              [
+                72,
+                "D",
+                0.02799
+              ],
+              [
+                71,
+                "C",
+                0.0253
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                36,
+                " ",
+                0.04698
+              ],
+              [
+                961,
+                " 5",
+                0.04632
+              ],
+              [
+                501,
+                " The",
+                0.0435
+              ],
+              [
+                1279,
+                " 7",
+                0.04015
+              ],
+              [
+                990,
+                " 4",
+                0.0397
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_hi_fact_1",
+          "lang": "hi",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.014145,
+            "words": [
+              {
+                "word": "8",
+                "unspaced_tid": [
+                  60,
+                  "8"
+                ],
+                "spaced_tid": [
+                  1396,
+                  " 8"
+                ],
+                "p_unspaced_given_trailing_space": 1.9e-05,
+                "p_spaced_given_trailing_space": 0.0,
+                "p_spaced_given_no_trailing_space": 0.000318
+              },
+              {
+                "word": "आठ",
+                "unspaced_tid": [
+                  1947,
+                  "आ"
+                ],
+                "spaced_tid": [
+                  569,
+                  " आ"
+                ],
+                "p_unspaced_given_trailing_space": 4.7e-05,
+                "p_spaced_given_trailing_space": 1.5e-05,
+                "p_spaced_given_no_trailing_space": 0.003854
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.26977
+              ],
+              [
+                44,
+                "(",
+                0.21297
+              ],
+              [
+                43,
+                "'",
+                0.16617
+              ],
+              [
+                49,
+                "-",
+                0.05655
+              ],
+              [
+                927,
+                "“",
+                0.04439
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2893,
+                " भारतीय",
+                0.04714
+              ],
+              [
+                951,
+                " यह",
+                0.02448
+              ],
+              [
+                1957,
+                " भारत",
+                0.02252
+              ],
+              [
+                440,
+                " ब",
+                0.01741
+              ],
+              [
+                708,
+                " इस",
+                0.01549
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.005857,
+            "words": [
+              {
+                "word": "8",
+                "unspaced_tid": [
+                  60,
+                  "8"
+                ],
+                "spaced_tid": [
+                  1396,
+                  " 8"
+                ],
+                "p_unspaced_given_trailing_space": 0.000473,
+                "p_spaced_given_trailing_space": 1e-05,
+                "p_spaced_given_no_trailing_space": 0.000385
+              },
+              {
+                "word": "आठ",
+                "unspaced_tid": [
+                  1947,
+                  "आ"
+                ],
+                "spaced_tid": [
+                  569,
+                  " आ"
+                ],
+                "p_unspaced_given_trailing_space": 0.007176,
+                "p_spaced_given_trailing_space": 3.4e-05,
+                "p_spaced_given_no_trailing_space": 0.001698
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                7478,
+                "भारत",
+                0.11132
+              ],
+              [
+                451,
+                "व",
+                0.05444
+              ],
+              [
+                355,
+                "स",
+                0.04413
+              ],
+              [
+                607,
+                "ज",
+                0.04066
+              ],
+              [
+                339,
+                "क",
+                0.03647
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2893,
+                " भारतीय",
+                0.33088
+              ],
+              [
+                1957,
+                " भारत",
+                0.04668
+              ],
+              [
+                5902,
+                " राष्ट्रीय",
+                0.03261
+              ],
+              [
+                440,
+                " ब",
+                0.01455
+              ],
+              [
+                496,
+                " ल",
+                0.01452
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_hi_fact_2",
+          "lang": "hi",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.031184,
+            "words": [
+              {
+                "word": "ऑक्सीजन",
+                "unspaced_tid": [
+                  260,
+                  "�"
+                ],
+                "spaced_tid": [
+                  2744,
+                  " ऑ"
+                ],
+                "p_unspaced_given_trailing_space": 2.2e-05,
+                "p_spaced_given_trailing_space": 5.1e-05,
+                "p_spaced_given_no_trailing_space": 0.000765
+              },
+              {
+                "word": "यह",
+                "unspaced_tid": [
+                  5794,
+                  "यह"
+                ],
+                "spaced_tid": [
+                  951,
+                  " यह"
+                ],
+                "p_unspaced_given_trailing_space": 1.1e-05,
+                "p_spaced_given_trailing_space": 1.2e-05,
+                "p_spaced_given_no_trailing_space": 0.040372
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.31
+              ],
+              [
+                44,
+                "(",
+                0.20622
+              ],
+              [
+                43,
+                "'",
+                0.10964
+              ],
+              [
+                49,
+                "-",
+                0.06901
+              ],
+              [
+                927,
+                "“",
+                0.051
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                780,
+                " एक",
+                0.11311
+              ],
+              [
+                951,
+                " यह",
+                0.04037
+              ],
+              [
+                14,
+                "\n",
+                0.03406
+              ],
+              [
+                36,
+                " ",
+                0.03118
+              ],
+              [
+                49,
+                "-",
+                0.02518
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.018411,
+            "words": [
+              {
+                "word": "ऑक्सीजन",
+                "unspaced_tid": [
+                  260,
+                  "�"
+                ],
+                "spaced_tid": [
+                  2744,
+                  " ऑ"
+                ],
+                "p_unspaced_given_trailing_space": 0.005449,
+                "p_spaced_given_trailing_space": 9e-06,
+                "p_spaced_given_no_trailing_space": 0.001227
+              },
+              {
+                "word": "यह",
+                "unspaced_tid": [
+                  5794,
+                  "यह"
+                ],
+                "spaced_tid": [
+                  951,
+                  " यह"
+                ],
+                "p_unspaced_given_trailing_space": 0.040465,
+                "p_spaced_given_trailing_space": 7e-05,
+                "p_spaced_given_no_trailing_space": 0.086059
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                7756,
+                "एक",
+                0.09978
+              ],
+              [
+                339,
+                "क",
+                0.05999
+              ],
+              [
+                387,
+                "म",
+                0.05021
+              ],
+              [
+                1631,
+                "अ",
+                0.04806
+              ],
+              [
+                355,
+                "स",
+                0.04802
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                780,
+                " एक",
+                0.15866
+              ],
+              [
+                951,
+                " यह",
+                0.08606
+              ],
+              [
+                36,
+                " ",
+                0.01841
+              ],
+              [
+                436,
+                " व",
+                0.01835
+              ],
+              [
+                5933,
+                " यदि",
+                0.01604
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_te_fact_1",
+          "lang": "te",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.025272,
+            "words": [
+              {
+                "word": "7",
+                "unspaced_tid": [
+                  59,
+                  "7"
+                ],
+                "spaced_tid": [
+                  1279,
+                  " 7"
+                ],
+                "p_unspaced_given_trailing_space": 2.7e-05,
+                "p_spaced_given_trailing_space": 2e-06,
+                "p_spaced_given_no_trailing_space": 0.002324
+              },
+              {
+                "word": "ఏడు",
+                "unspaced_tid": [
+                  6941,
+                  "ఏ"
+                ],
+                "spaced_tid": [
+                  1454,
+                  " ఏ"
+                ],
+                "p_unspaced_given_trailing_space": 1.2e-05,
+                "p_spaced_given_trailing_space": 2e-05,
+                "p_spaced_given_no_trailing_space": 0.020754
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.24004
+              ],
+              [
+                44,
+                "(",
+                0.18664
+              ],
+              [
+                43,
+                "'",
+                0.16672
+              ],
+              [
+                39,
+                "#",
+                0.06339
+              ],
+              [
+                49,
+                "-",
+                0.04114
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                811,
+                " ఇ",
+                0.06843
+              ],
+              [
+                1032,
+                " ఈ",
+                0.05161
+              ],
+              [
+                1547,
+                " ట",
+                0.04046
+              ],
+              [
+                970,
+                " ఎ",
+                0.03383
+              ],
+              [
+                36,
+                " ",
+                0.02527
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.041122,
+            "words": [
+              {
+                "word": "7",
+                "unspaced_tid": [
+                  59,
+                  "7"
+                ],
+                "spaced_tid": [
+                  1279,
+                  " 7"
+                ],
+                "p_unspaced_given_trailing_space": 0.001884,
+                "p_spaced_given_trailing_space": 3.5e-05,
+                "p_spaced_given_no_trailing_space": 0.005592
+              },
+              {
+                "word": "ఏడు",
+                "unspaced_tid": [
+                  6941,
+                  "ఏ"
+                ],
+                "spaced_tid": [
+                  1454,
+                  " ఏ"
+                ],
+                "p_unspaced_given_trailing_space": 0.005433,
+                "p_spaced_given_trailing_space": 2.8e-05,
+                "p_spaced_given_no_trailing_space": 0.009264
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                3313,
+                "ఇ",
+                0.14086
+              ],
+              [
+                2200,
+                "అ",
+                0.09982
+              ],
+              [
+                261,
+                "�",
+                0.06306
+              ],
+              [
+                53,
+                "1",
+                0.04296
+              ],
+              [
+                457,
+                "స",
+                0.04036
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                7175,
+                " మొత్త",
+                0.09543
+              ],
+              [
+                811,
+                " ఇ",
+                0.05269
+              ],
+              [
+                1032,
+                " ఈ",
+                0.04448
+              ],
+              [
+                36,
+                " ",
+                0.04112
+              ],
+              [
+                503,
+                " అ",
+                0.03669
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_te_fact_2",
+          "lang": "te",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.035231,
+            "words": [
+              {
+                "word": "కిరణజన్య",
+                "unspaced_tid": [
+                  382,
+                  "క"
+                ],
+                "spaced_tid": [
+                  427,
+                  " క"
+                ],
+                "p_unspaced_given_trailing_space": 1.6e-05,
+                "p_spaced_given_trailing_space": 9.5e-05,
+                "p_spaced_given_no_trailing_space": 0.01581
+              },
+              {
+                "word": "ఆకులు",
+                "unspaced_tid": [
+                  2190,
+                  "ఆ"
+                ],
+                "spaced_tid": [
+                  692,
+                  " ఆ"
+                ],
+                "p_unspaced_given_trailing_space": 0.000113,
+                "p_spaced_given_trailing_space": 0.000436,
+                "p_spaced_given_no_trailing_space": 0.020849
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.23249
+              ],
+              [
+                43,
+                "'",
+                0.17833
+              ],
+              [
+                44,
+                "(",
+                0.17132
+              ],
+              [
+                49,
+                "-",
+                0.04097
+              ],
+              [
+                927,
+                "“",
+                0.03302
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2830,
+                " భారత",
+                0.09831
+              ],
+              [
+                36,
+                " ",
+                0.03523
+              ],
+              [
+                1032,
+                " ఈ",
+                0.0322
+              ],
+              [
+                692,
+                " ఆ",
+                0.02085
+              ],
+              [
+                482,
+                " మ",
+                0.01966
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.03505,
+            "words": [
+              {
+                "word": "కిరణజన్య",
+                "unspaced_tid": [
+                  382,
+                  "క"
+                ],
+                "spaced_tid": [
+                  427,
+                  " క"
+                ],
+                "p_unspaced_given_trailing_space": 0.047097,
+                "p_spaced_given_trailing_space": 3.7e-05,
+                "p_spaced_given_no_trailing_space": 0.007233
+              },
+              {
+                "word": "ఆకులు",
+                "unspaced_tid": [
+                  2190,
+                  "ఆ"
+                ],
+                "spaced_tid": [
+                  692,
+                  " ఆ"
+                ],
+                "p_unspaced_given_trailing_space": 0.026395,
+                "p_spaced_given_trailing_space": 0.000166,
+                "p_spaced_given_no_trailing_space": 0.006872
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                812,
+                "జ",
+                0.06928
+              ],
+              [
+                1866,
+                "ప్ర",
+                0.06227
+              ],
+              [
+                983,
+                "భ",
+                0.05232
+              ],
+              [
+                457,
+                "స",
+                0.05155
+              ],
+              [
+                382,
+                "క",
+                0.0471
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2830,
+                " భారత",
+                0.22306
+              ],
+              [
+                6271,
+                " జాతీయ",
+                0.05685
+              ],
+              [
+                7334,
+                " ప్రపంచ",
+                0.03739
+              ],
+              [
+                36,
+                " ",
+                0.03505
+              ],
+              [
+                3944,
+                " దేశ",
+                0.03109
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_ta_fact_1",
+          "lang": "ta",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.011472,
+            "words": [
+              {
+                "word": "365",
+                "unspaced_tid": [
+                  7050,
+                  "36"
+                ],
+                "spaced_tid": [
+                  6455,
+                  " 36"
+                ],
+                "p_unspaced_given_trailing_space": 1.3e-05,
+                "p_spaced_given_trailing_space": 1e-06,
+                "p_spaced_given_no_trailing_space": 3.3e-05
+              },
+              {
+                "word": "ஒரு",
+                "unspaced_tid": [
+                  6264,
+                  "ஒ"
+                ],
+                "spaced_tid": [
+                  1538,
+                  " ஒரு"
+                ],
+                "p_unspaced_given_trailing_space": 0.00016,
+                "p_spaced_given_trailing_space": 1.3e-05,
+                "p_spaced_given_no_trailing_space": 0.002936
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.31584
+              ],
+              [
+                44,
+                "(",
+                0.12923
+              ],
+              [
+                39,
+                "#",
+                0.08282
+              ],
+              [
+                43,
+                "'",
+                0.08259
+              ],
+              [
+                927,
+                "“",
+                0.04749
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2359,
+                " தமிழ",
+                0.21434
+              ],
+              [
+                464,
+                " த",
+                0.03454
+              ],
+              [
+                424,
+                " ம",
+                0.0344
+              ],
+              [
+                480,
+                " இ",
+                0.01922
+              ],
+              [
+                405,
+                " க",
+                0.01914
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.001899,
+            "words": [
+              {
+                "word": "365",
+                "unspaced_tid": [
+                  7050,
+                  "36"
+                ],
+                "spaced_tid": [
+                  6455,
+                  " 36"
+                ],
+                "p_unspaced_given_trailing_space": 1.3e-05,
+                "p_spaced_given_trailing_space": 2e-06,
+                "p_spaced_given_no_trailing_space": 3.9e-05
+              },
+              {
+                "word": "ஒரு",
+                "unspaced_tid": [
+                  6264,
+                  "ஒ"
+                ],
+                "spaced_tid": [
+                  1538,
+                  " ஒரு"
+                ],
+                "p_unspaced_given_trailing_space": 0.003085,
+                "p_spaced_given_trailing_space": 7e-06,
+                "p_spaced_given_no_trailing_space": 0.002049
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                6287,
+                "தமிழ",
+                0.66992
+              ],
+              [
+                441,
+                "ப",
+                0.04985
+              ],
+              [
+                386,
+                "க",
+                0.03878
+              ],
+              [
+                481,
+                "ம",
+                0.0233
+              ],
+              [
+                1310,
+                "ந",
+                0.02279
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                2359,
+                " தமிழ",
+                0.73083
+              ],
+              [
+                6287,
+                "தமிழ",
+                0.02579
+              ],
+              [
+                464,
+                " த",
+                0.01902
+              ],
+              [
+                6036,
+                " தமிழ்",
+                0.01867
+              ],
+              [
+                480,
+                " இ",
+                0.00667
+              ]
+            ]
+          }
+        },
+        {
+          "id": "p35_ta_fact_2",
+          "lang": "ta",
+          "last_tok_with_space": [
+            36,
+            " "
+          ],
+          "last_tok_no_space": [
+            62,
+            ":"
+          ],
+          "pretrained_v0_2": {
+            "p_space_after_colon": 0.034366,
+            "words": [
+              {
+                "word": "இரும்பு",
+                "unspaced_tid": [
+                  1364,
+                  "இ"
+                ],
+                "spaced_tid": [
+                  1477,
+                  " இரு�"
+                ],
+                "p_unspaced_given_trailing_space": 1.6e-05,
+                "p_spaced_given_trailing_space": 1.8e-05,
+                "p_spaced_given_no_trailing_space": 0.000387
+              },
+              {
+                "word": "இது",
+                "unspaced_tid": [
+                  1364,
+                  "இ"
+                ],
+                "spaced_tid": [
+                  2957,
+                  " இது"
+                ],
+                "p_unspaced_given_trailing_space": 1.6e-05,
+                "p_spaced_given_trailing_space": 2.5e-05,
+                "p_spaced_given_no_trailing_space": 0.003911
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                38,
+                "\"",
+                0.2175
+              ],
+              [
+                44,
+                "(",
+                0.17461
+              ],
+              [
+                49,
+                "-",
+                0.09677
+              ],
+              [
+                927,
+                "“",
+                0.07983
+              ],
+              [
+                43,
+                "'",
+                0.06829
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                1759,
+                " கட",
+                0.03736
+              ],
+              [
+                36,
+                " ",
+                0.03437
+              ],
+              [
+                14,
+                "\n",
+                0.02923
+              ],
+              [
+                424,
+                " ம",
+                0.01859
+              ],
+              [
+                464,
+                " த",
+                0.01669
+              ]
+            ]
+          },
+          "sft_v2_1": {
+            "p_space_after_colon": 0.015869,
+            "words": [
+              {
+                "word": "இரும்பு",
+                "unspaced_tid": [
+                  1364,
+                  "இ"
+                ],
+                "spaced_tid": [
+                  1477,
+                  " இரு�"
+                ],
+                "p_unspaced_given_trailing_space": 0.051599,
+                "p_spaced_given_trailing_space": 6e-06,
+                "p_spaced_given_no_trailing_space": 0.000996
+              },
+              {
+                "word": "இது",
+                "unspaced_tid": [
+                  1364,
+                  "இ"
+                ],
+                "spaced_tid": [
+                  2957,
+                  " இது"
+                ],
+                "p_unspaced_given_trailing_space": 0.051599,
+                "p_spaced_given_trailing_space": 4.4e-05,
+                "p_spaced_given_no_trailing_space": 0.013419
+              }
+            ],
+            "top5_given_trailing_space": [
+              [
+                386,
+                "க",
+                0.09346
+              ],
+              [
+                614,
+                "ச",
+                0.0872
+              ],
+              [
+                481,
+                "ம",
+                0.08344
+              ],
+              [
+                441,
+                "ப",
+                0.08198
+              ],
+              [
+                4083,
+                "உ",
+                0.07771
+              ]
+            ],
+            "top5_given_no_trailing_space": [
+              [
+                1759,
+                " கட",
+                0.12016
+              ],
+              [
+                424,
+                " ம",
+                0.02929
+              ],
+              [
+                6050,
+                " நீர",
+                0.0256
+              ],
+              [
+                2398,
+                " நீ",
+                0.02508
+              ],
+              [
+                405,
+                " க",
+                0.02071
+              ]
+            ]
+          }
+        }
+      ],
+      "inference_vs_training_multiturn_skew": "In multi-turn inference, ORBITInference.generate_with_metrics encodes the joined string 'U: u1\\nA: a1<|eos|>\\nU: u2\\nA: ' monolithically, so Turn-1 assistant's first word DOES get leading-space BPE merged — differing by 1 token and shifting 8/16 Turn-2 argmax predictions in sft_v2_1."
+    },
+    "absence_of_incomplete_continuation_negatives": "100% of SFT examples (17,220 Turn-ends across 15,564 conversations) end every assistant sequence with <|eos|>. No SFT training example models incomplete-passage continuation, explaining why sft_v2_1 fires rank-1 EOS (0.23-0.46 prob) within 5-8 tokens on Phase 26 mid-clause completions.",
+    "code_verified_clean_components": [
+      "CausalSelfAttention lower-triangular mask + key_keep|eye padding safety (no NaN softmax, no cross-doc leakage)",
+      "SFTDataset shifted next-token target masking (input_ids = full_ids[:-1], target_ids = full_ids[1:] with -100 prompt/pad mask)",
+      "ORBITTrainer valid-token-weighted gradient accumulation"
+    ]
+  }
+}

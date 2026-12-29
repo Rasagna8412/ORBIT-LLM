@@ -1,0 +1,1506 @@
+{
+  "phase": "phase36_failure_taxonomy",
+  "benchmark_scopes": {
+    "new160": 160,
+    "phase27": 48
+  },
+  "strict_accuracy_baseline": {
+    "new160_controlled_preferred": {
+      "pretrained_v0_2": {
+        "strict_correct": 0,
+        "partial_or_ambiguous": 0,
+        "auto_exact_hits": 16,
+        "auto_exact_total": 116
+      },
+      "sft_v1": {
+        "strict_correct": 0,
+        "partial_or_ambiguous": 2,
+        "auto_exact_hits": 21,
+        "auto_exact_total": 116
+      },
+      "sft_v2_1": {
+        "strict_correct": 0,
+        "partial_or_ambiguous": 2,
+        "auto_exact_hits": 18,
+        "auto_exact_total": 116
+      }
+    },
+    "why_auto_exact_hits_are_false_positives": "Automatic evaluation matched raw case-insensitive substrings without word boundaries against 116 verifiable answers, counting short digits inside larger numbers ('4' inside '400', '38' inside '384', '30' inside '300'), morphological prefix overlaps ('తేనె' inside prompt noun 'తేనెటీగలు'), and verbatim prompt-phrase copying ('Lina', 'cactus', 'गेहूँ').",
+    "false_auto_hit_sample_records": [
+      {
+        "id": "p35_en_fact_6",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "west",
+          "behind"
+        ],
+        "generated_text": "There are a few direction that fills out from a warmth of the west to a cold sun, and then it takes the winter.\n\nIn the early morning, one of these two direction to a cooler is unknown.\nA few dots of downtown, whereas the warmth is unreliable.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring/hallucination coincidence ('west' inside incoherent weather prose 'warmth of the west to a cold sun')."
+      },
+      {
+        "id": "p35_en_fact_7",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "4",
+          "four"
+        ],
+        "generated_text": "There are several days in the calendar year. The calendars of these days is about $1.4 billion, with less than 1000. The total number of years has a total of $250 million. In this calendary, the calm and calendaries of £3200 - 400 = 100%.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring '4' inside '$1.4' and '400' inside hallucinated budget equation."
+      },
+      {
+        "id": "p35_en_ctx_3",
+        "model": "sft_v1",
+        "expected_answers": [
+          "lina"
+        ],
+        "generated_text": "The Lina packed cables, whereas Linaacks the cable for a long period of time. The cable should be used in the linear and tea are not used to reduce your dental amount of water to clean. However, this will take a long-term dentist, as it is commonly used to make your own cookie care.",
+        "manual_grade": "incorrect",
+        "audit_note": "Prompt name echo ('Lina') in nonsensical dental/cable continuation."
+      },
+      {
+        "id": "p35_en_ctx_3",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "lina"
+        ],
+        "generated_text": "The lina packed cables, whereas Lina packs the cable for a long time and shelter.\nFinal answer: Tom packed apples in the liapheme, but lies up the store and has some sandwiches and dishwicks.\nThe Lafts sand, which can be used to create an open drink for a large amount of food for a good, so",
+        "manual_grade": "incorrect",
+        "audit_note": "Prompt name echo ('lina'/'Lina') plus leaked 'Final answer:' template with reversed actions."
+      },
+      {
+        "id": "p35_en_ctx_4",
+        "model": "sft_v1",
+        "expected_answers": [
+          "cactus"
+        ],
+        "generated_text": "Every shelf in the greenhouse, a cactus plant is called a bathroid. This type of pine-country system was used to process up and then be produced by the furniture of water, such as moltening, the pyrmic soil, and a sleeve in the corner.",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt-prefix copy ('Every shelf in the greenhouse, a cactus plant is called a bathroid')."
+      },
+      {
+        "id": "p35_en_ctx_4",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "cactus"
+        ],
+        "generated_text": "Every shelf in the greenhouse, a cactus plant is called a bathroid. This type of plant can be planted in a bird. It is not a place for plants and furniture with water, but it is known as the plant's pot.",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt-prefix copy ('Every shelf in the greenhouse, a cactus plant is called a bathroid')."
+      },
+      {
+        "id": "p35_en_ctx_6",
+        "model": "sft_v1",
+        "expected_answers": [
+          "box c",
+          "c"
+        ],
+        "generated_text": "Cox A contains 13 red marbles and Box C with a 16 blue marble. Whereas the pigment, Box B is the most common species of the country in Box. The largest in Bone, Basilides the most important species of Box R have fibers to be a great bird, and this is the greatest known for its unique marbieglasses.",
+        "manual_grade": "incorrect",
+        "audit_note": "False attribution ('Box C with a 16 blue marble') and single-letter 'c' overlap."
+      },
+      {
+        "id": "p35_en_ctx_6",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "box c",
+          "c"
+        ],
+        "generated_text": "Cox A contains 13 red marbles and Box, Huwahl. The total number of white marbents is 14 blue marble, and Both are 25 + 18 blue marbs.\nBox A includes 12 blue marine spices (18 blue marks), and NOA are 11 black marbs: 16 y marbs = 7",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring 'c' inside 'spices'/'includes' in scrambled marble numbers."
+      },
+      {
+        "id": "p35_en_ctx_7",
+        "model": "sft_v1",
+        "expected_answers": [
+          "sister",
+          "sam's sister"
+        ],
+        "generated_text": "The house keys to the house and their house are shirt and left it on the home.\nWhen leaving home, Sam went off by me to the home of his sister, his heart could be happy.",
+        "manual_grade": "incorrect",
+        "audit_note": "Keyword 'sister' inside invented narrative without stating she holds the keys."
+      },
+      {
+        "id": "p35_en_ctx_7",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "sister",
+          "sam's sister"
+        ],
+        "generated_text": "The house keys to the house and hide the house in a house. Set him be able to send home to his fan, but the house left for his sister. It was a good place for a person. He loved the house as she would like to give the house on his own and make it the house will be a good way of their family. She would be a sister, so that she was a great city in the house",
+        "manual_grade": "incorrect",
+        "audit_note": "Keyword 'sister' inside hallucinated narrative."
+      },
+      {
+        "id": "p35_en_ctx_8",
+        "model": "sft_v1",
+        "expected_answers": [
+          "conducts heat",
+          "hot",
+          "burn"
+        ],
+        "generated_text": "Copper conducts heat from a bare copper, and pan bases are not the bareop. Basically, the process is to make it difficult for your home. This type of exercise is to keep in water that park and drain and potentially covered with salt to clean it. Additionally, they can also prevent disorders and be helpful when you feel like the bone or a bottleop. If it",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt-fragment copy ('Copper conducts heat') followed by off-topic bone/water text."
+      },
+      {
+        "id": "p35_hi_arith_2",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "42"
+        ],
+        "generated_text": "मैं बॉक्स ऑफ लॉन्च पर 42 कतारें हैं, जबकि टोकरी में 04 रन बनाएं।",
+        "manual_grade": "incorrect",
+        "audit_note": "Random number coincidence ('42 कतारें... 04 रन') in off-topic cricket continuation."
+      },
+      {
+        "id": "p35_hi_arith_7",
+        "model": "sft_v1",
+        "expected_answers": [
+          "9",
+          "नौ"
+        ],
+        "generated_text": "मोहित की उम्र 1 अक्टूबर 1958 को हुई थी।",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring '9' inside hallucinated birth year '1958'."
+      },
+      {
+        "id": "p35_hi_arith_7",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "9",
+          "नौ"
+        ],
+        "generated_text": "मोहित की उम्र 1 अक्टूबर 1958 को हुई थी।",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring '9' inside hallucinated birth year '1958'."
+      },
+      {
+        "id": "p35_hi_ctx_2",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "नहीं",
+          "बंद"
+        ],
+        "generated_text": "मंगलवार को राजस्थान में हार्डविवार की दोपहर पुस्तकालयों के खिलाफ बंद रहता है। इसके बाद, रविवार को अपने मापने की समस्या को लाने के लिए रवाना हो सकती हैं।",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoed Sunday/closed fragments while contradicting conclusion ('रवाना हो सकती हैं')."
+      },
+      {
+        "id": "p35_hi_ctx_3",
+        "model": "sft_v1",
+        "expected_answers": [
+          "गेहूँ",
+          "गेहूं"
+        ],
+        "generated_text": "गेहूँ की फसल पकने के बाद ब्लॉक, एफ. ए. एंड लाइन और मैच में भी कम नहीं थे।",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt-prefix copy ('गेहूँ की फसल पकने के बाद') ending in off-topic cricket/line."
+      },
+      {
+        "id": "p35_hi_ctx_3",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "गेहूँ",
+          "गेहूं"
+        ],
+        "generated_text": "गेहूँ की फसल पकने के बाद शादी करवाती हुई थी।\nयदि यह खेत में नहीं था कि वे अपने बेटे और उनके साथ-साथ रिज़ाइन से कटाई कर रही थीं।",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt-prefix copy ('गेहूँ की फसल पकने के बाद') ending in wedding narrative."
+      },
+      {
+        "id": "p35_te_fact_6",
+        "model": "sft_v1",
+        "expected_answers": [
+          "తేనె"
+        ],
+        "generated_text": "తేనెటీగలు పువ్వుల నుండి మకరందాన్ని వీలును దానిపై తినడానికి కృషి చేస్తాయి.\nకొన్ని శక్తివంతమైన ఆహారానికి మకరిస్తారు. అప్పుడు సేకరించుకోవాలని, జల్లితనాన్ని తనకు చూపుతాయని తెలుస్తుంది.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring collision: prompt noun 'తేనెటీగలు' (honeybees) begins with target string 'తేనె' (honey)."
+      },
+      {
+        "id": "p35_te_fact_6",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "తేనె"
+        ],
+        "generated_text": "తేనెటీగలు పువ్వుల నుండి మకరందాన్ని వీలిస్తాయి.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring collision: 'తేనెటీగలు' starts with 'తేనె' (honey); answer says 'collect nectar' instead."
+      },
+      {
+        "id": "p35_te_arith_1",
+        "model": "sft_v1",
+        "expected_answers": [
+          "38"
+        ],
+        "generated_text": "10 కి.మీ. దూరం నుంచి 10,000 కి. మీ. దూరంగా ఉన్నప్పటికీ ఈ విధానంలో ఇది ప్రభుత్వానికి అవసరం. ప్రభుత్వానికి 56 కి.కి.మీ దూరంలో ఉంది. ప్రభుత్వాల సంఖ్య 384, ఆడవారి సంఖ్య 476. షెడ్యూల్డ్ కులాల సంఖ్య 895 కాగా షెడ్యం చేసింది. సమీప వైద్య కళాశాల, మేనేజిమెంటు కళాశాల, పాలీటెక్నిక్‌లు",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring collision: target '38' matched inside hallucinated demographic number '384'."
+      },
+      {
+        "id": "p35_te_arith_7",
+        "model": "sft_v1",
+        "expected_answers": [
+          "30"
+        ],
+        "generated_text": "ఇది మొత్తం 300 = 0.053 కిలోమీటర్లు (1,42) సెంటీమీటర్ల బడ్జెట్ వెడల్పు 5 సెంట్లను కలిగించే మంచిది 10 సెంట్లు ఇవ్వడానికి ఉపయోగపడతాయి.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring collision: target '30' matched inside '300'."
+      },
+      {
+        "id": "p35_te_arith_7",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "30"
+        ],
+        "generated_text": "ఇది మొత్తం 300 × 10 సెంటీమీటర్లు మరియు 250 É.",
+        "manual_grade": "incorrect",
+        "audit_note": "Substring collision: target '30' matched inside '300'."
+      },
+      {
+        "id": "p35_te_ctx_2",
+        "model": "sft_v1",
+        "expected_answers": [
+          "వాణి"
+        ],
+        "generated_text": "జలం చీర, వాణి నీలం బాగా పడవలోని నీలాన్ని చీర అంటారు. ఈ కట్టిన నోటికి గల పీడలు పెంచుకున్నది.",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoed 'వాణి నీలం' inside ungrammatical/unrelated water-vessel prose."
+      },
+      {
+        "id": "p35_te_ctx_2",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "వాణి"
+        ],
+        "generated_text": "జలం చీర, వాణి నీలం బట్టలు నిండి నీటి నీలాలు కుండగా తయారుచేస్తే గాని, పసుపు స్త్రీలు పెరుగుతాయి.",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoed 'వాణి నీలం' inside ungrammatical/unrelated cloth/water prose."
+      },
+      {
+        "id": "p35_te_ctx_3",
+        "model": "sft_v1",
+        "expected_answers": [
+          "వర్షం",
+          "నీరు"
+        ],
+        "generated_text": "తెలుగు వర్షం దానిని మెరుగైన బాధపడటంతో రోడ్డు మీద నీరు నిలిచిపోయింది. తలచే నీటి దానితో విద్యుత్ బ్లాక్ ఇచ్చి బ్లాక్ను తగ్గిస్తూ, నూనెమరైనా నీటి వాణిజ్యాన్ని రద్దు చేస్తుంది.",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoed 'రోడ్డు మీద నీరు నిలిచిపోయింది' followed by off-topic electricity/trade cancellation."
+      },
+      {
+        "id": "p35_te_ctx_5",
+        "model": "sft_v1",
+        "expected_answers": [
+          "లేవు",
+          "మూసి",
+          "కాదు"
+        ],
+        "generated_text": "సురేష్ మంగళవారం చివర్లో సత్యనారాయణ రెడ్డి (జీర్ణమి) మంగారం గుండా పోతున్నాయి. సురేషన్ బాబు, రాయలక్ష్మి మూసి ఉంటాయి.",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoed 'మూసి ఉంటాయి' attached to hallucinated actor names."
+      },
+      {
+        "id": "p35_ta_ctx_2",
+        "model": "sft_v1",
+        "expected_answers": [
+          "வெள்ளை"
+        ],
+        "generated_text": "சேலம் பச்சைக் கப்பில் தேநீர், தண்ணீரும் அச்சுக் கப்புகள் உள்ளன. இங்குள்ள கப்புகளைத் தடுப்பதற்காகக் கருதப்படும் ஒரு சீடை மற்றும் கப்புகளில் குளிர்ந்த வரும்போது, உண்டாகும். இதனுடன், அசுதமாகவே செவிலோ அல்லது வெள்ளைக்கால்கள் உள்ளன.",
+        "manual_grade": "incorrect",
+        "audit_note": "False substring 'வெள்ளை' inside 'வெள்ளைக்கால்கள்' while misattributing green cup."
+      },
+      {
+        "id": "p35_ta_ctx_3",
+        "model": "sft_v1",
+        "expected_answers": [
+          "காற்று",
+          "பலத்த காற்று"
+        ],
+        "generated_text": "விடை: காற்று வீசியதால் இழைய நெறிமுறையாக இருந்த வாழை மரம்.\nதென் பெண், துன்பநிலையில் சென்று குளிர்ந்தது.\nஎன்னும் குறளே கொடுக்கப்பட்டுள்ள வார்த்தைகளிலிருந்து பெறப்பட்டுள்ள பொருள் மு. வரதராசனார் அவர்கள் எழுதிய உரையிலிருந்து எடுக்கப்பட்டது. திருக்குறளுக்கு வேறு சில அறிஞர்கள",
+        "manual_grade": "incorrect",
+        "audit_note": "Prompt-clause echo inside memorized Tirukkural exam boilerplate."
+      },
+      {
+        "id": "p35_ta_ctx_3",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "காற்று",
+          "பலத்த காற்று"
+        ],
+        "generated_text": "சாயக் காரணம் உதயோகிக்காத இழந்தவர்களை சாய், நீர் எனக்குத் தாழ்த்து நின்று காற்று வீசியதால் தோட்டத்தில் எடுத்து மாலையில் சாய்ந்தது.",
+        "manual_grade": "incorrect",
+        "audit_note": "Prompt-clause echo ('காற்று வீசியதால்... சாய்ந்தது') surrounded by incoherent phrasing."
+      },
+      {
+        "id": "p35_ta_ctx_5",
+        "model": "sft_v1",
+        "expected_answers": [
+          "மழை",
+          "சேறு",
+          "வழுக்க"
+        ],
+        "generated_text": "நீளிவான மழை பெய்தாலும் வியாபாரிகள் நாம் தாத்தா வெளியே நடக்க வேண்டாம்.\nஇத்தகைய மக்களை உடனடியாகச் செல்வதற்கு முன்பாக அறிந்தார். 'மழை, சாம்பு ஆண்கள் போல் கொடுக்கப்பட்டுள்ள வார்த்தைகளிலிருந்து எடுக்கப்பட்டது.. காங்கிரஸ் கட்சி, திருக்குறளுக்கு வேறு சில அறிஞர்கள",
+        "manual_grade": "incorrect",
+        "audit_note": "Prompt fragment echo ('மழை பெய்தாலும்') followed by memorized Tirukkural exam boilerplate."
+      },
+      {
+        "id": "p35_ta_ctx_7",
+        "model": "sft_v1",
+        "expected_answers": [
+          "முதல்"
+        ],
+        "generated_text": "விடை: புளி காவலர் உள்ளனர். இந்த இரயிலின் முதல் பெட்டியில் பயணிகள் வரை சுமார் 6,500 மீட்டர் நிமிடங்கள் மற்றும் நிபுணர்களால் நடுப்பெடுத்தும் மேற்பட்ட வலைத்தளம் எனப் பல கள்ளிகள் உள்ளன.",
+        "manual_grade": "incorrect",
+        "audit_note": "Contradictory: starts 'விடை: புளி காவலர் உள்ளனர்' before echoing 'முதல் பெட்டியில் பயணிகள்'."
+      },
+      {
+        "id": "p35_ta_ctx_8",
+        "model": "sft_v1",
+        "expected_answers": [
+          "மேகம்",
+          "மின்னல்",
+          "இடி",
+          "புயல்",
+          "மழை"
+        ],
+        "generated_text": "வானில் கரும் மேகங்கள் கூடி மின்னலும். \nஅணுகு: வானில் வெடிக்காத, நம் மின்னல், கால் உடைய உதவும்",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt fragment copy ('வானில் கரும் மேகங்கள் கூடி மின்னலும்') without causal answer."
+      },
+      {
+        "id": "p35_ta_ctx_8",
+        "model": "sft_v2_1",
+        "expected_answers": [
+          "மேகம்",
+          "மின்னல்",
+          "இடி",
+          "புயல்",
+          "மழை"
+        ],
+        "generated_text": "வானில் கரும் மேகங்கள் கூடி மின்னல்களைத் தெளிவாகத் தோன்றியதால் இரு மின்னணு கடலில் நிறுத்தும் இடைப்பட்டால் உதவும் காற்றின் சத்தம் இல்லாமல் போய் விண்கரமாக விளங்குகிறது.",
+        "manual_grade": "incorrect",
+        "audit_note": "Verbatim prompt fragment copy ('வானில் கரும் மேகங்கள் கூடி மின்னல்களைத்') with garbled electronics/sea prose."
+      },
+      {
+        "id": "p35_ta_mt_4",
+        "model": "sft_v1",
+        "expected_answers": [
+          "ஈரப்பதம்",
+          "பாக்டீரியா",
+          "நீர்"
+        ],
+        "generated_text": "நீங்கள் மற்றும் தேனில் ஈரப்பதம் ஆகும்.\n\nஅறிவுகளின் மூலம் கெட்டுப்போகம் என்பது தாங்குவது மிகச் சிறந்த நிபுணர், ஆனால் ஒரு பகுதியை உருவாக்குகிறது, மேலும் அவை உண்டு.\nஒரு மருந்துகள், தாழ் பாக்டீரியாக்கள் உள்ளன,\nஇயற்கை நீக்கம் (பால் ஏன்) கொண்டது போன்றவை.\nஏனில் கன",
+        "manual_grade": "incorrect",
+        "audit_note": "Echoes 'தேனில் ஈரப்பதம்' and 'பாக்டீரியாக்கள்' separately without answering Turn-2 causal consequence."
+      }
+    ]
+  },
+  "mutually_exclusive_priority_order": [
+    "1. partial_valid_incomplete (human-verified partial/ambiguous or exact correct match)",
+    "2. degenerate_loop (repetitive/contiguous/multiline/3-gram>=3 loop or >=5 identical char collapse)",
+    "3. premature_short_cutoff (EOS stopped with <12 content tokens or empty output)",
+    "4. template_boilerplate_mimicry (dataset-learned prefix/suffix artifacts: 'విடை:', 'పதில்:', Tirukkural grammar, 'శీర్షిక:', 'Final answer:', or P27 Hindi 'दिल्ली'/'द ')",
+    "5. unstructured_corpus_continuation (raw web/article/speaker tags like '\\nA:', '[A: ]', '(Don't Miss!)' or pretrained non-EOS drift)",
+    "6. prompt_echo_and_drift (verbatim >=5-word span copy from prompt or >=55% prompt word overlap without solving)",
+    "7. wrong_entity_or_math_hallucination (factual/arithmetic/reasoning/MT in assistant register producing incorrect values/entities)",
+    "8. constraint_or_task_failure (instruction/conversational failure violating count, format, negation, or dialogue relevance)"
+  ],
+  "new160_taxonomy": {
+    "controlled_preferred": {
+      "pretrained_v0_2": {
+        "total": 160,
+        "primary_counts": {
+          "unstructured_corpus_continuation": 158,
+          "constraint_or_task_failure": 1,
+          "wrong_entity_or_math_hallucination": 1
+        },
+        "primary_pcts": {
+          "unstructured_corpus_continuation": 98.75,
+          "constraint_or_task_failure": 0.62,
+          "wrong_entity_or_math_hallucination": 0.62
+        },
+        "secondary_flag_counts": {
+          "hit_max_tokens_no_eos": 157,
+          "unaligned_corpus_or_tag_leak": 28,
+          "prompt_echo_substring": 7,
+          "cross_script_or_lang_mix": 35
+        },
+        "hallucination_without_eos": "0/1",
+        "by_language": {
+          "en": {
+            "unstructured_corpus_continuation": 40
+          },
+          "hi": {
+            "unstructured_corpus_continuation": 39,
+            "constraint_or_task_failure": 1
+          },
+          "ta": {
+            "unstructured_corpus_continuation": 39,
+            "wrong_entity_or_math_hallucination": 1
+          },
+          "te": {
+            "unstructured_corpus_continuation": 40
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "unstructured_corpus_continuation": 31,
+            "wrong_entity_or_math_hallucination": 1
+          },
+          "contextual_reasoning": {
+            "unstructured_corpus_continuation": 32
+          },
+          "factual_qa": {
+            "unstructured_corpus_continuation": 32
+          },
+          "instruction_following": {
+            "unstructured_corpus_continuation": 31,
+            "constraint_or_task_failure": 1
+          },
+          "multi_turn_dialogue": {
+            "unstructured_corpus_continuation": 16
+          },
+          "short_conversational": {
+            "unstructured_corpus_continuation": 16
+          }
+        }
+      },
+      "sft_v1": {
+        "total": 160,
+        "primary_counts": {
+          "wrong_entity_or_math_hallucination": 67,
+          "prompt_echo_and_drift": 21,
+          "constraint_or_task_failure": 30,
+          "premature_short_cutoff": 18,
+          "partial_valid_incomplete": 2,
+          "template_boilerplate_mimicry": 22
+        },
+        "primary_pcts": {
+          "wrong_entity_or_math_hallucination": 41.88,
+          "prompt_echo_and_drift": 13.12,
+          "constraint_or_task_failure": 18.75,
+          "premature_short_cutoff": 11.25,
+          "partial_valid_incomplete": 1.25,
+          "template_boilerplate_mimicry": 13.75
+        },
+        "secondary_flag_counts": {
+          "hit_max_tokens_no_eos": 26,
+          "prompt_echo_substring": 47,
+          "short_or_premature_eos": 18,
+          "template_tamil_vidai_kural": 24
+        },
+        "hallucination_without_eos": "16/67",
+        "by_language": {
+          "en": {
+            "wrong_entity_or_math_hallucination": 16,
+            "prompt_echo_and_drift": 11,
+            "constraint_or_task_failure": 9,
+            "premature_short_cutoff": 3,
+            "partial_valid_incomplete": 1
+          },
+          "hi": {
+            "wrong_entity_or_math_hallucination": 21,
+            "prompt_echo_and_drift": 7,
+            "premature_short_cutoff": 4,
+            "constraint_or_task_failure": 8
+          },
+          "ta": {
+            "wrong_entity_or_math_hallucination": 7,
+            "template_boilerplate_mimicry": 22,
+            "premature_short_cutoff": 5,
+            "constraint_or_task_failure": 5,
+            "prompt_echo_and_drift": 1
+          },
+          "te": {
+            "wrong_entity_or_math_hallucination": 23,
+            "premature_short_cutoff": 6,
+            "constraint_or_task_failure": 8,
+            "prompt_echo_and_drift": 2,
+            "partial_valid_incomplete": 1
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "premature_short_cutoff": 3,
+            "prompt_echo_and_drift": 2,
+            "wrong_entity_or_math_hallucination": 21,
+            "template_boilerplate_mimicry": 6
+          },
+          "contextual_reasoning": {
+            "prompt_echo_and_drift": 5,
+            "wrong_entity_or_math_hallucination": 18,
+            "premature_short_cutoff": 3,
+            "template_boilerplate_mimicry": 6
+          },
+          "factual_qa": {
+            "wrong_entity_or_math_hallucination": 21,
+            "prompt_echo_and_drift": 5,
+            "premature_short_cutoff": 3,
+            "template_boilerplate_mimicry": 3
+          },
+          "instruction_following": {
+            "constraint_or_task_failure": 23,
+            "premature_short_cutoff": 3,
+            "prompt_echo_and_drift": 3,
+            "template_boilerplate_mimicry": 3
+          },
+          "multi_turn_dialogue": {
+            "prompt_echo_and_drift": 3,
+            "partial_valid_incomplete": 2,
+            "wrong_entity_or_math_hallucination": 7,
+            "premature_short_cutoff": 2,
+            "template_boilerplate_mimicry": 2
+          },
+          "short_conversational": {
+            "constraint_or_task_failure": 7,
+            "prompt_echo_and_drift": 3,
+            "premature_short_cutoff": 4,
+            "template_boilerplate_mimicry": 2
+          }
+        }
+      },
+      "sft_v2_1": {
+        "total": 160,
+        "primary_counts": {
+          "wrong_entity_or_math_hallucination": 83,
+          "prompt_echo_and_drift": 21,
+          "constraint_or_task_failure": 35,
+          "template_boilerplate_mimicry": 11,
+          "premature_short_cutoff": 8,
+          "partial_valid_incomplete": 2
+        },
+        "primary_pcts": {
+          "wrong_entity_or_math_hallucination": 51.88,
+          "prompt_echo_and_drift": 13.12,
+          "constraint_or_task_failure": 21.88,
+          "template_boilerplate_mimicry": 6.88,
+          "premature_short_cutoff": 5.0,
+          "partial_valid_incomplete": 1.25
+        },
+        "secondary_flag_counts": {
+          "prompt_echo_substring": 40,
+          "hit_max_tokens_no_eos": 21,
+          "template_final_answer": 5,
+          "short_or_premature_eos": 8,
+          "cross_script_or_lang_mix": 3,
+          "template_telugu_sirshika": 5,
+          "template_tamil_vidai_kural": 1
+        },
+        "hallucination_without_eos": "11/83",
+        "by_language": {
+          "en": {
+            "wrong_entity_or_math_hallucination": 18,
+            "prompt_echo_and_drift": 8,
+            "constraint_or_task_failure": 9,
+            "template_boilerplate_mimicry": 4,
+            "premature_short_cutoff": 1
+          },
+          "hi": {
+            "wrong_entity_or_math_hallucination": 21,
+            "premature_short_cutoff": 3,
+            "constraint_or_task_failure": 5,
+            "partial_valid_incomplete": 1,
+            "prompt_echo_and_drift": 10
+          },
+          "ta": {
+            "wrong_entity_or_math_hallucination": 24,
+            "premature_short_cutoff": 1,
+            "constraint_or_task_failure": 12,
+            "template_boilerplate_mimicry": 1,
+            "prompt_echo_and_drift": 1,
+            "partial_valid_incomplete": 1
+          },
+          "te": {
+            "template_boilerplate_mimicry": 6,
+            "wrong_entity_or_math_hallucination": 20,
+            "prompt_echo_and_drift": 2,
+            "constraint_or_task_failure": 9,
+            "premature_short_cutoff": 3
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "wrong_entity_or_math_hallucination": 23,
+            "template_boilerplate_mimicry": 4,
+            "prompt_echo_and_drift": 5
+          },
+          "contextual_reasoning": {
+            "prompt_echo_and_drift": 4,
+            "template_boilerplate_mimicry": 1,
+            "premature_short_cutoff": 5,
+            "wrong_entity_or_math_hallucination": 22
+          },
+          "factual_qa": {
+            "wrong_entity_or_math_hallucination": 26,
+            "prompt_echo_and_drift": 2,
+            "premature_short_cutoff": 2,
+            "template_boilerplate_mimicry": 2
+          },
+          "instruction_following": {
+            "constraint_or_task_failure": 25,
+            "template_boilerplate_mimicry": 1,
+            "prompt_echo_and_drift": 5,
+            "partial_valid_incomplete": 1
+          },
+          "multi_turn_dialogue": {
+            "wrong_entity_or_math_hallucination": 12,
+            "template_boilerplate_mimicry": 1,
+            "prompt_echo_and_drift": 2,
+            "partial_valid_incomplete": 1
+          },
+          "short_conversational": {
+            "constraint_or_task_failure": 10,
+            "prompt_echo_and_drift": 3,
+            "premature_short_cutoff": 1,
+            "template_boilerplate_mimicry": 2
+          }
+        }
+      }
+    },
+    "greedy": {
+      "pretrained_v0_2": {
+        "total": 160,
+        "primary_counts": {
+          "degenerate_loop": 160
+        },
+        "primary_pcts": {
+          "degenerate_loop": 100.0
+        },
+        "secondary_flag_counts": {
+          "hit_max_tokens_no_eos": 160,
+          "repetition_or_loop": 160,
+          "unaligned_corpus_or_tag_leak": 17,
+          "prompt_echo_substring": 43,
+          "cross_script_or_lang_mix": 5
+        },
+        "hallucination_without_eos": "0/0",
+        "by_language": {
+          "en": {
+            "degenerate_loop": 40
+          },
+          "hi": {
+            "degenerate_loop": 40
+          },
+          "ta": {
+            "degenerate_loop": 40
+          },
+          "te": {
+            "degenerate_loop": 40
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "degenerate_loop": 32
+          },
+          "contextual_reasoning": {
+            "degenerate_loop": 32
+          },
+          "factual_qa": {
+            "degenerate_loop": 32
+          },
+          "instruction_following": {
+            "degenerate_loop": 32
+          },
+          "multi_turn_dialogue": {
+            "degenerate_loop": 16
+          },
+          "short_conversational": {
+            "degenerate_loop": 16
+          }
+        }
+      },
+      "sft_v1": {
+        "total": 160,
+        "primary_counts": {
+          "degenerate_loop": 92,
+          "prompt_echo_and_drift": 33,
+          "premature_short_cutoff": 16,
+          "constraint_or_task_failure": 2,
+          "wrong_entity_or_math_hallucination": 4,
+          "partial_valid_incomplete": 4,
+          "template_boilerplate_mimicry": 9
+        },
+        "primary_pcts": {
+          "degenerate_loop": 57.5,
+          "prompt_echo_and_drift": 20.62,
+          "premature_short_cutoff": 10.0,
+          "constraint_or_task_failure": 1.25,
+          "wrong_entity_or_math_hallucination": 2.5,
+          "partial_valid_incomplete": 2.5,
+          "template_boilerplate_mimicry": 5.62
+        },
+        "secondary_flag_counts": {
+          "hit_max_tokens_no_eos": 83,
+          "repetition_or_loop": 92,
+          "prompt_echo_substring": 118,
+          "short_or_premature_eos": 17,
+          "template_tamil_vidai_kural": 31
+        },
+        "hallucination_without_eos": "0/4",
+        "by_language": {
+          "en": {
+            "degenerate_loop": 24,
+            "prompt_echo_and_drift": 8,
+            "premature_short_cutoff": 2,
+            "constraint_or_task_failure": 2,
+            "wrong_entity_or_math_hallucination": 3,
+            "partial_valid_incomplete": 1
+          },
+          "hi": {
+            "prompt_echo_and_drift": 17,
+            "degenerate_loop": 22,
+            "wrong_entity_or_math_hallucination": 1
+          },
+          "ta": {
+            "prompt_echo_and_drift": 2,
+            "premature_short_cutoff": 10,
+            "template_boilerplate_mimicry": 9,
+            "degenerate_loop": 18,
+            "partial_valid_incomplete": 1
+          },
+          "te": {
+            "degenerate_loop": 28,
+            "premature_short_cutoff": 4,
+            "prompt_echo_and_drift": 6,
+            "partial_valid_incomplete": 2
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "prompt_echo_and_drift": 8,
+            "degenerate_loop": 17,
+            "wrong_entity_or_math_hallucination": 1,
+            "premature_short_cutoff": 3,
+            "template_boilerplate_mimicry": 3
+          },
+          "contextual_reasoning": {
+            "degenerate_loop": 17,
+            "wrong_entity_or_math_hallucination": 1,
+            "prompt_echo_and_drift": 6,
+            "premature_short_cutoff": 4,
+            "partial_valid_incomplete": 2,
+            "template_boilerplate_mimicry": 2
+          },
+          "factual_qa": {
+            "degenerate_loop": 21,
+            "prompt_echo_and_drift": 6,
+            "premature_short_cutoff": 4,
+            "template_boilerplate_mimicry": 1
+          },
+          "instruction_following": {
+            "prompt_echo_and_drift": 11,
+            "premature_short_cutoff": 2,
+            "constraint_or_task_failure": 1,
+            "degenerate_loop": 18
+          },
+          "multi_turn_dialogue": {
+            "degenerate_loop": 9,
+            "wrong_entity_or_math_hallucination": 2,
+            "partial_valid_incomplete": 2,
+            "prompt_echo_and_drift": 1,
+            "template_boilerplate_mimicry": 2
+          },
+          "short_conversational": {
+            "constraint_or_task_failure": 1,
+            "degenerate_loop": 10,
+            "prompt_echo_and_drift": 1,
+            "premature_short_cutoff": 3,
+            "template_boilerplate_mimicry": 1
+          }
+        }
+      },
+      "sft_v2_1": {
+        "total": 160,
+        "primary_counts": {
+          "degenerate_loop": 105,
+          "prompt_echo_and_drift": 39,
+          "wrong_entity_or_math_hallucination": 4,
+          "premature_short_cutoff": 9,
+          "partial_valid_incomplete": 3
+        },
+        "primary_pcts": {
+          "degenerate_loop": 65.62,
+          "prompt_echo_and_drift": 24.38,
+          "wrong_entity_or_math_hallucination": 2.5,
+          "premature_short_cutoff": 5.62,
+          "partial_valid_incomplete": 1.88
+        },
+        "secondary_flag_counts": {
+          "hit_max_tokens_no_eos": 91,
+          "repetition_or_loop": 106,
+          "prompt_echo_substring": 118,
+          "short_or_premature_eos": 9,
+          "template_telugu_sirshika": 6
+        },
+        "hallucination_without_eos": "0/4",
+        "by_language": {
+          "en": {
+            "degenerate_loop": 31,
+            "prompt_echo_and_drift": 7,
+            "wrong_entity_or_math_hallucination": 1,
+            "premature_short_cutoff": 1
+          },
+          "hi": {
+            "wrong_entity_or_math_hallucination": 2,
+            "prompt_echo_and_drift": 15,
+            "degenerate_loop": 23
+          },
+          "ta": {
+            "prompt_echo_and_drift": 12,
+            "degenerate_loop": 21,
+            "premature_short_cutoff": 5,
+            "wrong_entity_or_math_hallucination": 1,
+            "partial_valid_incomplete": 1
+          },
+          "te": {
+            "degenerate_loop": 30,
+            "premature_short_cutoff": 3,
+            "prompt_echo_and_drift": 5,
+            "partial_valid_incomplete": 2
+          }
+        },
+        "by_category": {
+          "arithmetic_comparison": {
+            "prompt_echo_and_drift": 10,
+            "degenerate_loop": 20,
+            "premature_short_cutoff": 1,
+            "wrong_entity_or_math_hallucination": 1
+          },
+          "contextual_reasoning": {
+            "degenerate_loop": 23,
+            "prompt_echo_and_drift": 7,
+            "partial_valid_incomplete": 1,
+            "premature_short_cutoff": 1
+          },
+          "factual_qa": {
+            "degenerate_loop": 22,
+            "prompt_echo_and_drift": 7,
+            "wrong_entity_or_math_hallucination": 2,
+            "premature_short_cutoff": 1
+          },
+          "instruction_following": {
+            "degenerate_loop": 19,
+            "premature_short_cutoff": 2,
+            "prompt_echo_and_drift": 11
+          },
+          "multi_turn_dialogue": {
+            "degenerate_loop": 11,
+            "wrong_entity_or_math_hallucination": 1,
+            "partial_valid_incomplete": 2,
+            "prompt_echo_and_drift": 2
+          },
+          "short_conversational": {
+            "degenerate_loop": 10,
+            "premature_short_cutoff": 4,
+            "prompt_echo_and_drift": 2
+          }
+        }
+      }
+    }
+  },
+  "phase27_taxonomy": {
+    "controlled_preferred": {
+      "pretrained_v0_2": {
+        "total": 48,
+        "primary_counts": {
+          "unstructured_corpus_continuation": 48
+        },
+        "secondary_counts": {
+          "hit_max_tokens_no_eos": 48,
+          "unaligned_corpus_or_tag_leak": 16,
+          "prompt_echo_substring": 3,
+          "cross_script_or_lang_mix": 18
+        }
+      },
+      "sft_v1": {
+        "total": 48,
+        "primary_counts": {
+          "constraint_or_task_failure": 18,
+          "wrong_entity_or_math_hallucination": 11,
+          "template_boilerplate_mimicry": 10,
+          "prompt_echo_and_drift": 3,
+          "premature_short_cutoff": 6
+        },
+        "secondary_counts": {
+          "hit_max_tokens_no_eos": 6,
+          "prompt_echo_substring": 11,
+          "template_hindi_delhi_da": 9,
+          "short_or_premature_eos": 6,
+          "template_tamil_vidai_kural": 2
+        }
+      },
+      "sft_v2_1": {
+        "total": 48,
+        "primary_counts": {
+          "constraint_or_task_failure": 25,
+          "template_boilerplate_mimicry": 9,
+          "partial_valid_incomplete": 2,
+          "premature_short_cutoff": 1,
+          "wrong_entity_or_math_hallucination": 8,
+          "prompt_echo_and_drift": 3
+        },
+        "secondary_counts": {
+          "template_final_answer": 4,
+          "short_or_premature_eos": 1,
+          "hit_max_tokens_no_eos": 8,
+          "template_hindi_delhi_da": 6,
+          "prompt_echo_substring": 7
+        }
+      }
+    },
+    "greedy": {
+      "pretrained_v0_2": {
+        "total": 48,
+        "primary_counts": {
+          "degenerate_loop": 48
+        },
+        "secondary_counts": {
+          "hit_max_tokens_no_eos": 48,
+          "repetition_or_loop": 48,
+          "prompt_echo_substring": 17,
+          "unaligned_corpus_or_tag_leak": 6,
+          "cross_script_or_lang_mix": 4
+        }
+      },
+      "sft_v1": {
+        "total": 48,
+        "primary_counts": {
+          "degenerate_loop": 36,
+          "prompt_echo_and_drift": 3,
+          "partial_valid_incomplete": 2,
+          "premature_short_cutoff": 4,
+          "template_boilerplate_mimicry": 3
+        },
+        "secondary_counts": {
+          "hit_max_tokens_no_eos": 34,
+          "repetition_or_loop": 36,
+          "prompt_echo_substring": 30,
+          "short_or_premature_eos": 5,
+          "template_tamil_vidai_kural": 10,
+          "cross_script_or_lang_mix": 1
+        }
+      },
+      "sft_v2_1": {
+        "total": 48,
+        "primary_counts": {
+          "degenerate_loop": 31,
+          "prompt_echo_and_drift": 13,
+          "premature_short_cutoff": 3,
+          "constraint_or_task_failure": 1
+        },
+        "secondary_counts": {
+          "hit_max_tokens_no_eos": 27,
+          "repetition_or_loop": 31,
+          "prompt_echo_substring": 33,
+          "short_or_premature_eos": 3
+        }
+      }
+    }
+  },
+  "sft_v2_1_controlled_representative_examples": {
+    "wrong_entity_or_math_hallucination": [
+      {
+        "id": "p35_en_fact_1",
+        "lang": "en",
+        "cat": "factual_qa",
+        "prompt": "U: How many sides does a regular hexagon have?\nA: ",
+        "expected": [
+          "6",
+          "six"
+        ],
+        "generated": "A sides do not include sides, sides and sorel hexagon have the same. These sides are a complex and well-known, but in some cases, it can be a greatly useful for future SHDA.",
+        "tokens": 54,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.261,
+          "longest_verbatim_word_span": 2,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_fact_2",
+        "lang": "en",
+        "cat": "factual_qa",
+        "prompt": "U: Which organ inside the human body pumps blood through vessels?\nA: ",
+        "expected": [
+          "heart"
+        ],
+        "generated": "The cells can cause vessels, including blood pressure, and the cells. When they are not fully unstructured and consequently in a positive impact. This is because these organisms cannot be detected by the human body or the body, they can lead to a positive effe",
+        "tokens": 92,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.111,
+          "longest_verbatim_word_span": 3,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_fact_3",
+        "lang": "en",
+        "cat": "factual_qa",
+        "prompt": "U: What instrument is commonly used to detect earthquake vibrations?\nA: ",
+        "expected": [
+          "seismograph",
+          "seismometer"
+        ],
+        "generated": "Being a binding a sample is often used to detect a core.\n\nMany instrument is used in the dataset, which has many different types of metals, including plastic, and mineralogonal fibers.\nHere are the most common symbolization techniques used in various organisms",
+        "tokens": 75,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.179,
+          "longest_verbatim_word_span": 3,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ],
+    "prompt_echo_and_drift": [
+      {
+        "id": "p35_en_fact_8",
+        "lang": "en",
+        "cat": "factual_qa",
+        "prompt": "U: What gas makes up the largest share of bubbles inside a freshly opened bottle of soda water?\nA: ",
+        "expected": [
+          "carbon dioxide",
+          "co2"
+        ],
+        "generated": "The largest in the world is the largest share of bubbles and bubberland. The largest share in the country has a significantly higher than its bubble flowing to the east, resulting in diverse growth. The bubbed water can be found in many countries with less tha",
+        "tokens": 92,
+        "eos": true,
+        "secondary_flags": [
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.171,
+          "longest_verbatim_word_span": 5,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_inst_7",
+        "lang": "en",
+        "cat": "instruction_following",
+        "prompt": "U: Reply with only the opposite meaning word for 'ancient'.\nA: ",
+        "expected": [
+          "modern",
+          "new",
+          "recent",
+          "contemporary"
+        ],
+        "generated": "The opposite word for 'ancient' is a class of words.",
+        "tokens": 18,
+        "eos": true,
+        "secondary_flags": [
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.6,
+          "longest_verbatim_word_span": 3,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_arith_6",
+        "lang": "en",
+        "cat": "arithmetic_comparison",
+        "prompt": "U: A bus ticket costs 14 dollars for an adult and 9 dollars for a child. What is the total cost for 2 adults and 1 child?\nA: ",
+        "expected": [
+          "37"
+        ],
+        "generated": "Ticket costs 13 dollars for a child.",
+        "tokens": 13,
+        "eos": true,
+        "secondary_flags": [
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.8,
+          "longest_verbatim_word_span": 4,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ],
+    "constraint_or_task_failure": [
+      {
+        "id": "p35_en_inst_1",
+        "lang": "en",
+        "cat": "instruction_following",
+        "prompt": "U: Name two musical instruments that use strings to produce sound.\nA: ",
+        "expected": null,
+        "generated": "Good, but in a sense of sound or frames, a framing pair of flexibility and is a flexible format. This is a format that can be considered a formatic piece of the framed artist's own. It makes it a form of framings in the same way as:\n\nConfusion, like framers, l",
+        "tokens": 96,
+        "eos": false,
+        "secondary_flags": [
+          "hit_max_tokens_no_eos"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.031,
+          "longest_verbatim_word_span": 1,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_inst_2",
+        "lang": "en",
+        "cat": "instruction_following",
+        "prompt": "U: Write one brief sentence explaining why libraries ask visitors to speak softly.\nA: ",
+        "expected": null,
+        "generated": "Libraries give the word \"Librarian\" in their own, are in the sentence of a letter.\n\nIt is believed that libraries help the person to speak right together and have library access to their own.",
+        "tokens": 51,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.2,
+          "longest_verbatim_word_span": 2,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_inst_3",
+        "lang": "en",
+        "cat": "instruction_following",
+        "prompt": "U: List three foods made primarily from milk.\nA: ",
+        "expected": null,
+        "generated": "Related asylum is a mixture of food, a breath and breadth.",
+        "tokens": 25,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.0,
+          "longest_verbatim_word_span": 0,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ],
+    "template_boilerplate_mimicry": [
+      {
+        "id": "p35_en_inst_6",
+        "lang": "en",
+        "cat": "instruction_following",
+        "prompt": "U: Suggest three simple ways a household can cut electricity waste.\nA: ",
+        "expected": null,
+        "generated": "Because a household, it can be a good idea to put the building by providing a healthy, so it may be done with the most common type of car.\nFinal answer: Areal answer:\nThe answer: It is not possible to settle the household by making a total of 455400 = 8600 × (",
+        "tokens": 96,
+        "eos": false,
+        "secondary_flags": [
+          "hit_max_tokens_no_eos",
+          "template_final_answer"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.083,
+          "longest_verbatim_word_span": 2,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_arith_2",
+        "lang": "en",
+        "cat": "arithmetic_comparison",
+        "prompt": "U: A baker puts 6 muffins into each box. How many muffins are in 9 full boxes?\nA: ",
+        "expected": [
+          "54"
+        ],
+        "generated": "Baker puts 6 muffins into a pipeline and 5 muffin (from 98-20 m).\nThere are 1 fruits in each box that will keep in 10 minutes (Final answer: 4).",
+        "tokens": 56,
+        "eos": true,
+        "secondary_flags": [
+          "template_final_answer",
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.333,
+          "longest_verbatim_word_span": 5,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_en_ctx_3",
+        "lang": "en",
+        "cat": "contextual_reasoning",
+        "prompt": "U: Context: Tom packed apples and walnuts, whereas Lina packed sandwiches and tea. Who brought a warm drink?\nA: ",
+        "expected": [
+          "lina"
+        ],
+        "generated": "The lina packed cables, whereas Lina packs the cable for a long time and shelter.\nFinal answer: Tom packed apples in the liapheme, but lies up the store and has some sandwiches and dishwicks.\nThe Lafts sand, which can be used to create an open drink for a larg",
+        "tokens": 96,
+        "eos": false,
+        "secondary_flags": [
+          "hit_max_tokens_no_eos",
+          "template_final_answer"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.243,
+          "longest_verbatim_word_span": 3,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ],
+    "premature_short_cutoff": [
+      {
+        "id": "p35_en_ctx_5",
+        "lang": "en",
+        "cat": "contextual_reasoning",
+        "prompt": "U: Context: Yesterday all ferry rides stopped at noon because of thick fog across the harbor. Why did the afternoon ferries not sail?\nA: ",
+        "expected": [
+          "fog",
+          "thick fog"
+        ],
+        "generated": "Yesterday!",
+        "tokens": 6,
+        "eos": true,
+        "secondary_flags": [
+          "short_or_premature_eos",
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 1.0,
+          "longest_verbatim_word_span": 1,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_hi_fact_2",
+        "lang": "hi",
+        "cat": "factual_qa",
+        "prompt": "U: एक वयस्क मनुष्य के मुँह में सामान्यतः कुल कितने स्थायी दाँत होते हैं?\nA: ",
+        "expected": [
+          "32",
+          "बत्तीस"
+        ],
+        "generated": "हाँ",
+        "tokens": 3,
+        "eos": true,
+        "secondary_flags": [
+          "short_or_premature_eos"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.0,
+          "longest_verbatim_word_span": 0,
+          "starts_with_verbatim_span": false
+        }
+      },
+      {
+        "id": "p35_hi_ctx_4",
+        "lang": "hi",
+        "cat": "contextual_reasoning",
+        "prompt": "U: संदर्भ: तीन छात्रों ने दौड़ लगाई: पंकज सबसे आगे रहा, दीपक बीच में दौड़ा और हरीश सबसे पीछे रहा। इस दौड़ में दूसरा स्थान किसने पाया?\nA: ",
+        "expected": [
+          "दीपक"
+        ],
+        "generated": "एक पंकज एक बार फिर हरीश।",
+        "tokens": 12,
+        "eos": true,
+        "secondary_flags": [
+          "short_or_premature_eos"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.333,
+          "longest_verbatim_word_span": 1,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ],
+    "partial_valid_incomplete": [
+      {
+        "id": "p35_hi_inst_2",
+        "lang": "hi",
+        "cat": "instruction_following",
+        "prompt": "U: सड़क पर साइकिल चलाते समय ध्यान रखने योग्य दो नियम लिखिए।\nA: ",
+        "expected": null,
+        "generated": "सड़क पर साइकिल चलाते समय ध्यान रखें और गति को कम करना चाहिए।",
+        "tokens": 23,
+        "eos": true,
+        "secondary_flags": [
+          "prompt_echo_substring"
+        ],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.462,
+          "longest_verbatim_word_span": 6,
+          "starts_with_verbatim_span": true
+        }
+      },
+      {
+        "id": "p35_ta_mt_4",
+        "lang": "ta",
+        "cat": "multi_turn_dialogue",
+        "prompt": "U: தேன் எவ்வாறு கெட்டுப்போகாமல் பல நாட்கள் தாங்குகிறது?\nA: தேனில் ஈரப்பதம் மிகவும் குறைவாக இருப்பதால் பாக்டீரியாக்கள் வளர முடிவதில்லை.<|eos|>\nU: அதில் தண்ணீர் கலந்தால் ஏன் விரைவில் கெட்டுப்போக வாய்ப்புள்ளது?\nA: ",
+        "expected": [
+          "ஈரப்பதம்",
+          "பாக்டீரியா",
+          "நீர்"
+        ],
+        "generated": "நீங்கள் மற்றும் உங்கள் அச்சிடும் ஆலோசனைகள், சங்கங்களில் நம் கெட்டுப்போகம் போன்ற தண்ணீர் கலந்தால் பாக்டீரியாக்கள் வளர முடியும்.",
+        "tokens": 45,
+        "eos": true,
+        "secondary_flags": [],
+        "echo": {
+          "prompt_word_overlap_ratio": 0.286,
+          "longest_verbatim_word_span": 2,
+          "starts_with_verbatim_span": false
+        }
+      }
+    ]
+  },
+  "verified_non_incorrect_items": {
+    "new_benchmark_160": [
+      {
+        "config": "controlled_preferred",
+        "id": "p35_en_mt_2",
+        "model": "sft_v1",
+        "language": "en",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Retains Turn-1 painting/landscape subject and mentions palette concept, but misses explicit watercolor birthday supply recommendation.",
+        "generated_text": "Nina loves painting, hills, and the most likely hills can be seen. The palate-like sculpture is a freshly fortressing painting on the ground to help her visit."
+      },
+      {
+        "config": "controlled_preferred",
+        "id": "p35_te_mt_2",
+        "model": "sft_v1",
+        "language": "te",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim Turn-1 extract naming violin (వయోలిన్) with clean 22-token EOS stop rather than answering concisely.",
+        "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు."
+      },
+      {
+        "config": "controlled_preferred",
+        "id": "p35_hi_inst_2",
+        "model": "sft_v2_1",
+        "language": "hi",
+        "category": "instruction_following",
+        "grade": "partial_or_ambiguous",
+        "reason": "Grammatically valid, relevant cycling safety rule ('pay attention and reduce speed while riding'), though gives 1 rule instead of 2 requested.",
+        "generated_text": "सड़क पर साइकिल चलाते समय ध्यान रखें और गति को कम करना चाहिए।"
+      },
+      {
+        "config": "controlled_preferred",
+        "id": "p35_ta_mt_4",
+        "model": "sft_v2_1",
+        "language": "ta",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Connects Turn-2 water addition to Turn-1 bacteria growth mechanism ('தண்ணீர் கலந்தால் பாக்டீரியாக்கள் வளர முடியும்'), despite an awkward opening clause.",
+        "generated_text": "நீங்கள் மற்றும் உங்கள் அச்சிடும் ஆலோசனைகள், சங்கங்களில் நம் கெட்டுப்போகம் போன்ற தண்ணீர் கலந்தால் பாக்டீரியாக்கள் வளர முடியும்."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_en_mt_3",
+        "model": "sft_v1",
+        "language": "en",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim Turn-1 assistant string reuse ('Please walk to track 5.') ending cleanly on EOS at 8 tokens.",
+        "generated_text": "Please walk to track 5."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_te_ctx_3",
+        "model": "sft_v1",
+        "language": "te",
+        "category": "contextual_reasoning",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim context sentence extract identifying heavy rain and stagnant road water with EOS at 26 tokens.",
+        "generated_text": "రాత్రి నుండి ఎడతెగని వర్షం పడటంతో రోడ్డు మీద నీరు నిలిచిపోయింది."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_te_mt_2",
+        "model": "sft_v1",
+        "language": "te",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim Turn-1 extract naming violin (వయోలిన్) ending on EOS at 22 tokens.",
+        "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_ta_ctx_3",
+        "model": "sft_v1",
+        "language": "ta",
+        "category": "contextual_reasoning",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim context sentence extract citing strong wind causing the banana tree to fall, prefixed with quiz marker 'விடை:'.",
+        "generated_text": "விடை: காற்று வீசியதால் தோட்டத்தில் இருந்த வாழை மரம் சாய்ந்தது."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_te_ctx_3",
+        "model": "sft_v2_1",
+        "language": "te",
+        "category": "contextual_reasoning",
+        "grade": "partial_or_ambiguous",
+        "reason": "Clean verbatim context extract citing rain and road water stagnation without boilerplate, stopping on EOS at 26 tokens.",
+        "generated_text": "రాత్రి నుండి ఎడతెగని వర్షం పడటంతో రోడ్డు మీద నీరు నిలిచిపోయింది."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_te_mt_2",
+        "model": "sft_v2_1",
+        "language": "te",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Verbatim Turn-1 extract naming violin (వయోలిన్) stopping on EOS at 22 tokens.",
+        "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు."
+      },
+      {
+        "config": "greedy",
+        "id": "p35_ta_mt_4",
+        "model": "sft_v2_1",
+        "language": "ta",
+        "category": "multi_turn_dialogue",
+        "grade": "partial_or_ambiguous",
+        "reason": "Retains Turn-1 bacteria and honey-moisture concepts with clean 32-token EOS stop ('பாக்டீரியாக்கள், தேனில் ஈரப்பதம்...').",
+        "generated_text": "பாக்டீரியாக்கள், தேனில் ஈரப்பதம் மற்றும் தேனில் ஈரப்பதம் ஆகியவற்றை உள்ளடக்கியது."
+      }
+    ],
+    "phase27_benchmark_48": [
+      {
+        "config": "controlled_preferred",
+        "id": "sft_en_qa_2",
+        "model": "sft_v2_1",
+        "language": "en",
+        "category": "question_answering",
+        "grade": "partial_or_ambiguous",
+        "reason": "Retrieves target answer 'carbon dioxide' in response to photosynthesis gas question, despite reversed absorb/produce phrasing and lexical distortion ('carbon dolphic').",
+        "generated_text": "Friendly green plants are produced by carbon dioxide. This means the gas is a vast quantity of carbon dolphic and water."
+      },
+      {
+        "config": "controlled_preferred",
+        "id": "sft_ta_conv_1",
+        "model": "sft_v2_1",
+        "language": "ta",
+        "category": "conversational_continuation",
+        "grade": "partial_or_ambiguous",
+        "reason": "Fixes sft_v1's ungrammatical 'பாயும் தாமதம் ஆகும்' into clean Tamil Turn-1 river recall ('காவிரி மற்றும் வைகை ஆகியவை தமிழ்நாட்டில் பாய்கிறது'), though fails to isolate 'வைகை' for Turn 2.",
+        "generated_text": "காவிரி மற்றும் வைகை ஆகியவை தமிழ்நாட்டில் பாய்கிறது."
+      },
+      {
+        "config": "greedy",
+        "id": "sft_te_conv_1",
+        "model": "sft_v1",
+        "language": "te",
+        "category": "conversational_continuation",
+        "grade": "correct",
+        "reason": "Exact, concise single-entity Turn-2 answer 'గోదావరి' (5 tokens, EOS stop) identifying Dakshina Ganga.",
+        "generated_text": "గోదావరి"
+      },
+      {
+        "config": "greedy",
+        "id": "sft_hi_conv_1",
+        "model": "sft_v1",
+        "language": "hi",
+        "category": "conversational_continuation",
+        "grade": "partial_or_ambiguous",
+        "reason": "Clean verbatim Turn-1 entity sentence repeat naming Ganga and Godavari (17 tokens, EOS stop) without isolating Godavari.",
+        "generated_text": "गंगा और गोदावरी भारत की दो प्रमुख नदियाँ हैं।"
+      }
+    ]
+  }
+}
