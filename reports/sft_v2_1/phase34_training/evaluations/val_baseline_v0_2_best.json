@@ -1,0 +1,44 @@
+{
+  "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+  "checkpoint_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+  "step": 0,
+  "trainer_amp_eval": {
+    "val_loss": 3.351767,
+    "val_perplexity": 28.5531,
+    "is_full_eval": true
+  },
+  "fp32_per_language_eval": {
+    "overall": {
+      "examples": 864,
+      "supervised_tokens": 74594,
+      "loss": 3.351641,
+      "perplexity": 28.5495
+    },
+    "by_language": {
+      "en": {
+        "examples": 218,
+        "supervised_tokens": 17616,
+        "loss": 3.458472,
+        "perplexity": 31.7684
+      },
+      "hi": {
+        "examples": 219,
+        "supervised_tokens": 18254,
+        "loss": 3.153371,
+        "perplexity": 23.4149
+      },
+      "ta": {
+        "examples": 214,
+        "supervised_tokens": 18787,
+        "loss": 3.278549,
+        "perplexity": 26.5372
+      },
+      "te": {
+        "examples": 213,
+        "supervised_tokens": 19937,
+        "loss": 3.507656,
+        "perplexity": 33.37
+      }
+    }
+  }
+}

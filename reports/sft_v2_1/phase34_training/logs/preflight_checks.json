@@ -1,0 +1,126 @@
+{
+  "preflight_passed": true,
+  "step_math": {
+    "train_examples": 15564,
+    "val_examples": 864,
+    "batch_size": 8,
+    "grad_accum": 4,
+    "effective_batch_size": 32,
+    "microbatches_per_epoch": 1946,
+    "partial_final_microbatch_size": 4,
+    "steps_per_epoch": 487,
+    "epochs": 3,
+    "total_optimizer_steps": 1461,
+    "warmup_steps": 146
+  },
+  "lr_schedule_sample": {
+    "1": 2.05479e-07,
+    "2": 4.10959e-07,
+    "73": 1.5e-05,
+    "145": 2.9794521e-05,
+    "146": 3e-05,
+    "147": 3e-05,
+    "162": 2.9991333e-05,
+    "487": 2.5785961e-05,
+    "730": 1.8890115e-05,
+    "974": 1.1181455e-05,
+    "1296": 4.047777e-06,
+    "1460": 3.000154e-06,
+    "1461": 3.000039e-06
+  },
+  "assistant_masking_samples": [
+    {
+      "split": "train",
+      "idx": 0,
+      "seq_len": 71,
+      "supervised_tokens": 50,
+      "masked_tokens": 21,
+      "first_supervised_pos": 21,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "train",
+      "idx": 1,
+      "seq_len": 179,
+      "supervised_tokens": 160,
+      "masked_tokens": 19,
+      "first_supervised_pos": 19,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "train",
+      "idx": 2,
+      "seq_len": 195,
+      "supervised_tokens": 86,
+      "masked_tokens": 109,
+      "first_supervised_pos": 109,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "train",
+      "idx": 3,
+      "seq_len": 55,
+      "supervised_tokens": 30,
+      "masked_tokens": 25,
+      "first_supervised_pos": 25,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "val",
+      "idx": 0,
+      "seq_len": 158,
+      "supervised_tokens": 131,
+      "masked_tokens": 27,
+      "first_supervised_pos": 27,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "val",
+      "idx": 1,
+      "seq_len": 132,
+      "supervised_tokens": 117,
+      "masked_tokens": 15,
+      "first_supervised_pos": 15,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "val",
+      "idx": 2,
+      "seq_len": 52,
+      "supervised_tokens": 6,
+      "masked_tokens": 46,
+      "first_supervised_pos": 46,
+      "eos_supervised_count": 1
+    },
+    {
+      "split": "val",
+      "idx": 3,
+      "seq_len": 158,
+      "supervised_tokens": 123,
+      "masked_tokens": 35,
+      "first_supervised_pos": 35,
+      "eos_supervised_count": 1
+    }
+  ],
+  "cuda_bf16": {
+    "cuda_available": true,
+    "bf16_supported": true,
+    "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "free_vram_mb_before": 5153.0,
+    "total_vram_mb": 6143.5,
+    "fwd_bwd_peak_vram_mb": 642.69
+  },
+  "forward_backward_no_step_smoke": {
+    "passed": true,
+    "loss": 3.54184,
+    "nonzero_grad_tensors": 100,
+    "weights_unchanged": true
+  },
+  "isolated_temp_optimizer_smoke": {
+    "passed": true,
+    "temp_grad_norm": 6.175051,
+    "temp_weights_updated": true,
+    "temp_checkpoint_roundtrip": true,
+    "real_model_weights_unchanged": true
+  }
+}

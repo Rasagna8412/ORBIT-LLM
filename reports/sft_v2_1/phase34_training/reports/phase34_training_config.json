@@ -1,0 +1,313 @@
+{
+  "phase": "phase34_controlled_sft_v2_1",
+  "config": {
+    "phase": "phase34_controlled_sft_v2_1",
+    "seed": 42,
+    "device": "auto",
+    "model_config_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+    "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+    "train_jsonl": "C:\\orbit_runs\\sft_v2_1\\processed\\train.jsonl",
+    "val_jsonl": "C:\\orbit_runs\\sft_v2_1\\processed\\val.jsonl",
+    "test_jsonl_untouched_protected": "C:\\orbit_runs\\sft_v2_1\\processed\\test.jsonl",
+    "expected_dataset_hashes": {
+      "train.jsonl": "ef1c5e7b8c56b81f66ee90dc66babb8a84e672bcec9c5cc536331bced5df9331",
+      "val.jsonl": "14fdcda62b8c34e0d9b1d9a12118d0f07c79281aac0b63948c2faddc5e19b0a7",
+      "test.jsonl": "43bdaaf938bcfb7704628c09f732f2e98eddd75bc56e928fc48df485c07e6033"
+    },
+    "init_from_weights": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "init_expected_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "checkpoint_dir": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints",
+    "checkpoint_prefix": "orbit_sft_v2_1",
+    "log_dir": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\logs",
+    "evaluations_dir": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\evaluations",
+    "reports_dir": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\reports",
+    "recovery_dir": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\recovery",
+    "training_stage": "instruction_tuning",
+    "chat_format": {
+      "name": "compact_role",
+      "user_prefix": "U: ",
+      "assistant_prefix": "\nA: ",
+      "turn_separator": "\n"
+    },
+    "truncation_policy": "drop_trailing_turns",
+    "epochs": 3,
+    "batch_size": 8,
+    "gradient_accumulation_steps": 4,
+    "effective_batch_size": 32,
+    "drop_last": false,
+    "steps_per_epoch": 487,
+    "max_steps": 1461,
+    "warmup_steps": 146,
+    "warmup_ratio_approx": 0.1,
+    "context_length": 256,
+    "shuffle": true,
+    "optimizer": "adamw",
+    "learning_rate": 3e-05,
+    "min_learning_rate": 3e-06,
+    "scheduler": "cosine",
+    "weight_decay": 0.01,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "max_grad_norm": 1.0,
+    "use_amp": true,
+    "amp_dtype": "bfloat16",
+    "num_workers": 0,
+    "pin_memory": false,
+    "ignore_index": -100,
+    "eval_interval": 162,
+    "max_eval_batches": null,
+    "final_full_eval": true,
+    "early_stopping_patience": 3,
+    "early_stopping_min_delta": 0.0,
+    "save_interval": 487,
+    "log_interval": 10
+  },
+  "resolved_device": "cuda",
+  "hardware": {
+    "os_name": "Windows",
+    "os_release": "11",
+    "python_version": "3.14.3",
+    "pytorch_version": "2.14.1+cu126",
+    "cuda_available": true,
+    "torch_cuda_version": "12.6",
+    "cudnn_version": 91002,
+    "gpu_count": 1,
+    "gpu_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+    "gpu_total_memory_mb": 6143.5,
+    "gpu_free_memory_mb": 5153.0,
+    "gpu_compute_capability": "8.6",
+    "cpu_processor": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+    "cpu_physical_cores": 4,
+    "cpu_logical_cores": 8,
+    "ram_total_gb": 23.69,
+    "ram_available_gb": 2.65,
+    "recommended_device": "cuda",
+    "amp_bf16_supported": true,
+    "amp_fp16_supported": true,
+    "nvidia_smi_detected_gpu": null,
+    "diagnostic_notes": "Detected <=6.5GB VRAM (6144 MB). Keep batch sizes small (e.g. 2-8) and context_length <= 512."
+  },
+  "model_config": {
+    "model_name": "ORBIT-LLM",
+    "version": "0.1",
+    "vocab_size": 8000,
+    "n_layers": 6,
+    "n_heads": 6,
+    "d_model": 384,
+    "context_length": 256,
+    "d_ff": 1536,
+    "dropout": 0.1,
+    "activation": "gelu",
+    "normalization": "layernorm",
+    "norm_eps": 1e-05,
+    "positional_encoding": "learned",
+    "bias": true,
+    "tie_word_embeddings": true,
+    "init_std": 0.02,
+    "pad_token_id": 0,
+    "bos_token_id": 1,
+    "eos_token_id": 2,
+    "unk_token_id": 3
+  },
+  "tokenizer_metadata": {
+    "tokenizer_type": "ORBITByteLevelBPE",
+    "version": "0.1",
+    "vocab_size": 8000,
+    "target_vocab_size": 8000,
+    "reached_target_vocab": true,
+    "num_merges": 7740,
+    "special_tokens": {
+      "pad_token": "<|pad|>",
+      "bos_token": "<|bos|>",
+      "eos_token": "<|eos|>",
+      "unk_token": "<|unk|>"
+    }
+  },
+  "source_checkpoint_metadata": {
+    "mode": "phase34_sft_v2_1_init_from_v0_2_best",
+    "source_path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "source_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "strict_load_missing_keys": [],
+    "strict_load_unexpected_keys": [],
+    "total_parameters": 13817856,
+    "dataset_hashes": {
+      "train.jsonl": {
+        "path": "C:\\orbit_runs\\sft_v2_1\\processed\\train.jsonl",
+        "bytes": 25755172,
+        "sha256": "ef1c5e7b8c56b81f66ee90dc66babb8a84e672bcec9c5cc536331bced5df9331",
+        "expected_records": 15564,
+        "matches_phase33_1_manifest": true
+      },
+      "val.jsonl": {
+        "path": "C:\\orbit_runs\\sft_v2_1\\processed\\val.jsonl",
+        "bytes": 1431786,
+        "sha256": "14fdcda62b8c34e0d9b1d9a12118d0f07c79281aac0b63948c2faddc5e19b0a7",
+        "expected_records": 864,
+        "matches_phase33_1_manifest": true
+      },
+      "test.jsonl": {
+        "path": "C:\\orbit_runs\\sft_v2_1\\processed\\test.jsonl",
+        "bytes": 1427697,
+        "sha256": "43bdaaf938bcfb7704628c09f732f2e98eddd75bc56e928fc48df485c07e6033",
+        "expected_records": 864,
+        "matches_phase33_1_manifest": true
+      }
+    },
+    "seed": 42
+  },
+  "dataset_stats": {
+    "train": {
+      "examples": 15564,
+      "skipped": 0,
+      "supervised_tokens": 1327953,
+      "eos_targets": 17220,
+      "by_language": {
+        "en": 3926,
+        "hi": 3945,
+        "ta": 3852,
+        "te": 3841
+      }
+    },
+    "val": {
+      "examples": 864,
+      "skipped": 0,
+      "supervised_tokens": 74594,
+      "eos_targets": 938,
+      "by_language": {
+        "en": 218,
+        "hi": 219,
+        "ta": 214,
+        "te": 213
+      }
+    }
+  },
+  "preflight_summary": {
+    "preflight_passed": true,
+    "step_math": {
+      "train_examples": 15564,
+      "val_examples": 864,
+      "batch_size": 8,
+      "grad_accum": 4,
+      "effective_batch_size": 32,
+      "microbatches_per_epoch": 1946,
+      "partial_final_microbatch_size": 4,
+      "steps_per_epoch": 487,
+      "epochs": 3,
+      "total_optimizer_steps": 1461,
+      "warmup_steps": 146
+    },
+    "lr_schedule_sample": {
+      "1": 2.05479e-07,
+      "2": 4.10959e-07,
+      "73": 1.5e-05,
+      "145": 2.9794521e-05,
+      "146": 3e-05,
+      "147": 3e-05,
+      "162": 2.9991333e-05,
+      "487": 2.5785961e-05,
+      "730": 1.8890115e-05,
+      "974": 1.1181455e-05,
+      "1296": 4.047777e-06,
+      "1460": 3.000154e-06,
+      "1461": 3.000039e-06
+    },
+    "assistant_masking_samples": [
+      {
+        "split": "train",
+        "idx": 0,
+        "seq_len": 71,
+        "supervised_tokens": 50,
+        "masked_tokens": 21,
+        "first_supervised_pos": 21,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 1,
+        "seq_len": 179,
+        "supervised_tokens": 160,
+        "masked_tokens": 19,
+        "first_supervised_pos": 19,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 2,
+        "seq_len": 195,
+        "supervised_tokens": 86,
+        "masked_tokens": 109,
+        "first_supervised_pos": 109,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "train",
+        "idx": 3,
+        "seq_len": 55,
+        "supervised_tokens": 30,
+        "masked_tokens": 25,
+        "first_supervised_pos": 25,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 0,
+        "seq_len": 158,
+        "supervised_tokens": 131,
+        "masked_tokens": 27,
+        "first_supervised_pos": 27,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 1,
+        "seq_len": 132,
+        "supervised_tokens": 117,
+        "masked_tokens": 15,
+        "first_supervised_pos": 15,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 2,
+        "seq_len": 52,
+        "supervised_tokens": 6,
+        "masked_tokens": 46,
+        "first_supervised_pos": 46,
+        "eos_supervised_count": 1
+      },
+      {
+        "split": "val",
+        "idx": 3,
+        "seq_len": 158,
+        "supervised_tokens": 123,
+        "masked_tokens": 35,
+        "first_supervised_pos": 35,
+        "eos_supervised_count": 1
+      }
+    ],
+    "cuda_bf16": {
+      "cuda_available": true,
+      "bf16_supported": true,
+      "device_name": "NVIDIA GeForce RTX 3050 6GB Laptop GPU",
+      "free_vram_mb_before": 5153.0,
+      "total_vram_mb": 6143.5,
+      "fwd_bwd_peak_vram_mb": 642.69
+    },
+    "forward_backward_no_step_smoke": {
+      "passed": true,
+      "loss": 3.54184,
+      "nonzero_grad_tensors": 100,
+      "weights_unchanged": true
+    },
+    "isolated_temp_optimizer_smoke": {
+      "passed": true,
+      "temp_grad_norm": 6.175051,
+      "temp_weights_updated": true,
+      "temp_checkpoint_roundtrip": true,
+      "real_model_weights_unchanged": true
+    }
+  }
+}
