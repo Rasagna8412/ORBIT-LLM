@@ -1,0 +1,42 @@
+{
+  "phase": "phase35_new_benchmark_manifest",
+  "benchmark_file": "C:\\orbit_runs\\sft_v2_1\\phase35_evaluation\\benchmarks\\phase35_new_benchmark_160.json",
+  "benchmark_bytes": 169415,
+  "benchmark_sha256": "af051dd5a47ac889ce50317f3f54b715e94853641a0afe33a02f40bad51b13ff",
+  "locked_before_inference": true,
+  "total_prompts": 160,
+  "counts_by_language": {
+    "en": 40,
+    "hi": 40,
+    "te": 40,
+    "ta": 40
+  },
+  "counts_by_category": {
+    "factual_qa": 32,
+    "instruction_following": 32,
+    "arithmetic_comparison": 32,
+    "contextual_reasoning": 32,
+    "short_conversational": 16,
+    "multi_turn_dialogue": 16
+  },
+  "leakage_and_token_audit": {
+    "total_items": 160,
+    "max_prompt_tokens": 98,
+    "corpus_records_scanned": 41420,
+    "exact_matches_count": 0,
+    "exact_matches": [],
+    "span6_hits_count": 0,
+    "span6_hits": [],
+    "corpus_jaccard_ge55_count": 0,
+    "corpus_jaccard_ge55": [],
+    "historical_jaccard_ge45_count": 0,
+    "historical_jaccard_ge45": [],
+    "zero_leakage_verified": true
+  },
+  "rubric_levels": {
+    "exact_answer_accuracy": "Strict automatic + human-verified match against canonical expected_answers for verifiable items (factual_qa, arithmetic_comparison, contextual_reasoning, verifiable multi_turn_dialogue).",
+    "semantic_answer_correctness": "Manual/rubric review classified as: correct (factually/mathematically accurate or fulfilled task without contradiction), partial_or_ambiguous (on-topic partial fulfillment or vague correctness), or incorrect (wrong answer, hallucinated/ungrounded, off-topic, or incoherent).",
+    "instruction_adherence": "Followed requested format, count, sentence limit, negation, or task action cleanly without drifting into unrelated templates."
+  },
+  "provenance_statement": "All 160 prompts (40 per language: 8 factual_qa, 8 instruction_following, 8 arithmetic_comparison, 8 contextual_reasoning, 4 short_conversational, 4 multi_turn_dialogue) were independently authored for Phase 35 with zero cross-lingual translations and verified against SFT v1, SFT v2.1, Phase 26, and Phase 27."
+}

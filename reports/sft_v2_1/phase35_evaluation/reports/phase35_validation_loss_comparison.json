@@ -1,0 +1,441 @@
+{
+  "phase": "phase35_validation_loss_comparison",
+  "sft_v2_1_val_dataset": {
+    "path": "C:\\orbit_runs\\sft_v2_1\\processed\\val.jsonl",
+    "sha256": "14fdcda62b8c34e0d9b1d9a12118d0f07c79281aac0b63948c2faddc5e19b0a7",
+    "examples": 864,
+    "supervised_tokens": 74594
+  },
+  "sft_v2_1_test_dataset": {
+    "path": "C:\\orbit_runs\\sft_v2_1\\processed\\test.jsonl",
+    "sha256": "43bdaaf938bcfb7704628c09f732f2e98eddd75bc56e928fc48df485c07e6033",
+    "examples": 864,
+    "supervised_tokens": 73449
+  },
+  "models": {
+    "pretrained_v0_2": {
+      "label": "Pretrained v0.2 (best)",
+      "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "val_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 3.351641,
+          "perplexity": 28.5495
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.458472,
+            "perplexity": 31.7684
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 3.153371,
+            "perplexity": 23.4149
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 3.278549,
+            "perplexity": 26.5372
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.507656,
+            "perplexity": 33.37
+          }
+        }
+      },
+      "val_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 3.351685,
+          "perplexity": 28.5508
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.458398,
+            "perplexity": 31.7661
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 3.153577,
+            "perplexity": 23.4197
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 3.278511,
+            "perplexity": 26.5362
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.507731,
+            "perplexity": 33.3725
+          }
+        }
+      },
+      "test_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 3.354763,
+          "perplexity": 28.6388
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.489969,
+            "perplexity": 32.7849
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 3.226481,
+            "perplexity": 25.1909
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 3.248665,
+            "perplexity": 25.7559
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 3.460002,
+            "perplexity": 31.817
+          }
+        }
+      },
+      "test_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 3.354901,
+          "perplexity": 28.6428
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.48995,
+            "perplexity": 32.7843
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 3.226721,
+            "perplexity": 25.1969
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 3.24878,
+            "perplexity": 25.7589
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 3.460203,
+            "perplexity": 31.8234
+          }
+        }
+      }
+    },
+    "sft_v1": {
+      "label": "SFT v1 (Phase 29 best)",
+      "checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "val_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.966661,
+          "perplexity": 19.4269
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.04135,
+            "perplexity": 20.9335
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.732419,
+            "perplexity": 15.37
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.921749,
+            "perplexity": 18.5737
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.157456,
+            "perplexity": 23.5107
+          }
+        }
+      },
+      "val_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.966711,
+          "perplexity": 19.4279
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.041342,
+            "perplexity": 20.9333
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.732353,
+            "perplexity": 15.369
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.921826,
+            "perplexity": 18.5752
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.157639,
+            "perplexity": 23.515
+          }
+        }
+      },
+      "test_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 2.969963,
+          "perplexity": 19.4912
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.074285,
+            "perplexity": 21.6344
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 2.833423,
+            "perplexity": 17.0036
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 2.902105,
+            "perplexity": 18.2124
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 3.076749,
+            "perplexity": 21.6878
+          }
+        }
+      },
+      "test_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 2.970091,
+          "perplexity": 19.4937
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.074352,
+            "perplexity": 21.6359
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 2.833632,
+            "perplexity": 17.0071
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 2.902213,
+            "perplexity": 18.2144
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 3.076869,
+            "perplexity": 21.6904
+          }
+        }
+      }
+    },
+    "sft_v2_1": {
+      "label": "SFT v2.1 (Phase 34 best)",
+      "checkpoint": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "sha256": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "val_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961425,
+          "perplexity": 19.3255
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084598,
+            "perplexity": 21.8587
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775755,
+            "perplexity": 16.0507
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945301,
+            "perplexity": 19.0164
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.037782,
+            "perplexity": 20.8589
+          }
+        }
+      },
+      "val_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961418,
+          "perplexity": 19.3254
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084449,
+            "perplexity": 21.8554
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775675,
+            "perplexity": 16.0495
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945365,
+            "perplexity": 19.0176
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.0379,
+            "perplexity": 20.8614
+          }
+        }
+      },
+      "test_fp32": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 2.973356,
+          "perplexity": 19.5574
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.113995,
+            "perplexity": 22.5108
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 2.887539,
+            "perplexity": 17.9491
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 2.905406,
+            "perplexity": 18.2727
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 2.994807,
+            "perplexity": 19.9815
+          }
+        }
+      },
+      "test_bf16": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 73449,
+          "loss": 2.973419,
+          "perplexity": 19.5587
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17458,
+            "loss": 3.114175,
+            "perplexity": 22.5148
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 19470,
+            "loss": 2.887693,
+            "perplexity": 17.9518
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 17537,
+            "loss": 2.905164,
+            "perplexity": 18.2682
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 18984,
+            "loss": 2.994952,
+            "perplexity": 19.9844
+          }
+        }
+      }
+    }
+  },
+  "phase29_reference_note": "Phase 29 measured val/test cross-entropy on sft_v1/processed_v2 (val=2.892633 fp32, test=2.847591 fp32); Phase 35 measures on deduplicated zero-leakage sft_v2_1/processed. Raw losses across different distributions must not be compared directly."
+}

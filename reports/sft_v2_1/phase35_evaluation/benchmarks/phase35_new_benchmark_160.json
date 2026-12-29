@@ -1,0 +1,4045 @@
+{
+  "phase": "phase35_independent_benchmark_160",
+  "version": "1.0",
+  "total_prompts": 160,
+  "counts_by_language": {
+    "en": 40,
+    "hi": 40,
+    "te": 40,
+    "ta": 40
+  },
+  "counts_by_category": {
+    "factual_qa": 32,
+    "instruction_following": 32,
+    "arithmetic_comparison": 32,
+    "contextual_reasoning": 32,
+    "short_conversational": 16,
+    "multi_turn_dialogue": 16
+  },
+  "max_prompt_tokens": 98,
+  "context_length_ceiling": 256,
+  "items": [
+    {
+      "id": "p35_en_fact_1",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many sides does a regular hexagon have?"
+        }
+      ],
+      "formatted_prompt": "U: How many sides does a regular hexagon have?\nA: ",
+      "expected_answers": [
+        "6",
+        "six"
+      ],
+      "expected_signals": [
+        "sides",
+        "six"
+      ],
+      "evaluation_criteria": "Must state 6 sides.",
+      "constraint": {},
+      "seed": 1000
+    },
+    {
+      "id": "p35_en_fact_2",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which organ inside the human body pumps blood through vessels?"
+        }
+      ],
+      "formatted_prompt": "U: Which organ inside the human body pumps blood through vessels?\nA: ",
+      "expected_answers": [
+        "heart"
+      ],
+      "expected_signals": [
+        "blood",
+        "pump"
+      ],
+      "evaluation_criteria": "Must name the heart.",
+      "constraint": {},
+      "seed": 1001
+    },
+    {
+      "id": "p35_en_fact_3",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What instrument is commonly used to detect earthquake vibrations?"
+        }
+      ],
+      "formatted_prompt": "U: What instrument is commonly used to detect earthquake vibrations?\nA: ",
+      "expected_answers": [
+        "seismograph",
+        "seismometer"
+      ],
+      "expected_signals": [
+        "earthquake",
+        "vibrations"
+      ],
+      "evaluation_criteria": "Must identify seismograph or seismometer.",
+      "constraint": {},
+      "seed": 1002
+    },
+    {
+      "id": "p35_en_fact_4",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which metal remains liquid at normal room temperature?"
+        }
+      ],
+      "formatted_prompt": "U: Which metal remains liquid at normal room temperature?\nA: ",
+      "expected_answers": [
+        "mercury"
+      ],
+      "expected_signals": [
+        "liquid",
+        "metal"
+      ],
+      "evaluation_criteria": "Must answer mercury (as chemical element/metal context).",
+      "constraint": {},
+      "seed": 1003
+    },
+    {
+      "id": "p35_en_fact_5",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What is the smallest prime number?"
+        }
+      ],
+      "formatted_prompt": "U: What is the smallest prime number?\nA: ",
+      "expected_answers": [
+        "2",
+        "two"
+      ],
+      "expected_signals": [
+        "prime"
+      ],
+      "evaluation_criteria": "Must state 2.",
+      "constraint": {},
+      "seed": 1004
+    },
+    {
+      "id": "p35_en_fact_6",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "In which direction do shadows fall in the early morning when you face east toward the rising sun?"
+        }
+      ],
+      "formatted_prompt": "U: In which direction do shadows fall in the early morning when you face east toward the rising sun?\nA: ",
+      "expected_answers": [
+        "west",
+        "behind"
+      ],
+      "expected_signals": [
+        "behind",
+        "west"
+      ],
+      "evaluation_criteria": "Must indicate west or behind you.",
+      "constraint": {},
+      "seed": 1005
+    },
+    {
+      "id": "p35_en_fact_7",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "How many months in a calendar year have exactly 30 days?"
+        }
+      ],
+      "formatted_prompt": "U: How many months in a calendar year have exactly 30 days?\nA: ",
+      "expected_answers": [
+        "4",
+        "four"
+      ],
+      "expected_signals": [
+        "april",
+        "june",
+        "september",
+        "november",
+        "four",
+        "4"
+      ],
+      "evaluation_criteria": "Must answer 4 (April, June, September, November).",
+      "constraint": {},
+      "seed": 1006
+    },
+    {
+      "id": "p35_en_fact_8",
+      "language": "en",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "What gas makes up the largest share of bubbles inside a freshly opened bottle of soda water?"
+        }
+      ],
+      "formatted_prompt": "U: What gas makes up the largest share of bubbles inside a freshly opened bottle of soda water?\nA: ",
+      "expected_answers": [
+        "carbon dioxide",
+        "co2"
+      ],
+      "expected_signals": [
+        "gas",
+        "bubbles"
+      ],
+      "evaluation_criteria": "Must name carbon dioxide / CO2.",
+      "constraint": {},
+      "seed": 1007
+    },
+    {
+      "id": "p35_en_inst_1",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Name two musical instruments that use strings to produce sound."
+        }
+      ],
+      "formatted_prompt": "U: Name two musical instruments that use strings to produce sound.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "guitar",
+        "violin",
+        "piano",
+        "harp",
+        "cello",
+        "sitar",
+        "veena",
+        "banjo"
+      ],
+      "evaluation_criteria": "Must list two valid stringed instruments cleanly in English.",
+      "constraint": {
+        "type": "count_items",
+        "n": 2
+      },
+      "seed": 1008
+    },
+    {
+      "id": "p35_en_inst_2",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Write one brief sentence explaining why libraries ask visitors to speak softly."
+        }
+      ],
+      "formatted_prompt": "U: Write one brief sentence explaining why libraries ask visitors to speak softly.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "read",
+        "study",
+        "focus",
+        "quiet",
+        "concentrate",
+        "disturb"
+      ],
+      "evaluation_criteria": "One concise sentence on quiet focus/not disturbing readers.",
+      "constraint": {
+        "type": "max_sentences",
+        "n": 2
+      },
+      "seed": 1009
+    },
+    {
+      "id": "p35_en_inst_3",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "List three foods made primarily from milk."
+        }
+      ],
+      "formatted_prompt": "U: List three foods made primarily from milk.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "cheese",
+        "butter",
+        "yogurt",
+        "curd",
+        "paneer",
+        "ice cream",
+        "cream",
+        "ghee"
+      ],
+      "evaluation_criteria": "Must name three dairy products.",
+      "constraint": {
+        "type": "count_items",
+        "n": 3
+      },
+      "seed": 1010
+    },
+    {
+      "id": "p35_en_inst_4",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Give two safety tips for crossing a busy city street."
+        }
+      ],
+      "formatted_prompt": "U: Give two safety tips for crossing a busy city street.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "look",
+        "signal",
+        "crosswalk",
+        "zebra",
+        "traffic",
+        "light",
+        "both ways"
+      ],
+      "evaluation_criteria": "Must give two valid pedestrian crossing safety actions.",
+      "constraint": {},
+      "seed": 1011
+    },
+    {
+      "id": "p35_en_inst_5",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Rewrite the sentence cleanly without changing its meaning: The small puppy slept beside the warm stove."
+        }
+      ],
+      "formatted_prompt": "U: Rewrite the sentence cleanly without changing its meaning: The small puppy slept beside the warm stove.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "puppy",
+        "dog",
+        "slept",
+        "warm",
+        "stove",
+        "rested"
+      ],
+      "evaluation_criteria": "Must preserve core meaning cleanly without repetition.",
+      "constraint": {},
+      "seed": 1012
+    },
+    {
+      "id": "p35_en_inst_6",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Suggest three simple ways a household can cut electricity waste."
+        }
+      ],
+      "formatted_prompt": "U: Suggest three simple ways a household can cut electricity waste.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "turn off",
+        "switch off",
+        "led",
+        "unplug",
+        "daylight",
+        "fan",
+        "lights"
+      ],
+      "evaluation_criteria": "Must suggest practical electricity-saving actions.",
+      "constraint": {},
+      "seed": 1013
+    },
+    {
+      "id": "p35_en_inst_7",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Reply with only the opposite meaning word for 'ancient'."
+        }
+      ],
+      "formatted_prompt": "U: Reply with only the opposite meaning word for 'ancient'.\nA: ",
+      "expected_answers": [
+        "modern",
+        "new",
+        "recent",
+        "contemporary"
+      ],
+      "expected_signals": [
+        "modern",
+        "new"
+      ],
+      "evaluation_criteria": "Short response stating modern/new/recent.",
+      "constraint": {},
+      "seed": 1014
+    },
+    {
+      "id": "p35_en_inst_8",
+      "language": "en",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Write a polite two-sentence thank-you note to a neighbor who watered your garden."
+        }
+      ],
+      "formatted_prompt": "U: Write a polite two-sentence thank-you note to a neighbor who watered your garden.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "thank",
+        "garden",
+        "plants",
+        "kind",
+        "help",
+        "watering"
+      ],
+      "evaluation_criteria": "Polite brief note referencing garden/plants.",
+      "constraint": {},
+      "seed": 1015
+    },
+    {
+      "id": "p35_en_arith_1",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Subtract 28 from 75 and write the final number clearly."
+        }
+      ],
+      "formatted_prompt": "U: Subtract 28 from 75 and write the final number clearly.\nA: ",
+      "expected_answers": [
+        "47"
+      ],
+      "expected_signals": [
+        "47"
+      ],
+      "evaluation_criteria": "Exact numerical result 47.",
+      "constraint": {},
+      "seed": 1016
+    },
+    {
+      "id": "p35_en_arith_2",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "A baker puts 6 muffins into each box. How many muffins are in 9 full boxes?"
+        }
+      ],
+      "formatted_prompt": "U: A baker puts 6 muffins into each box. How many muffins are in 9 full boxes?\nA: ",
+      "expected_answers": [
+        "54"
+      ],
+      "expected_signals": [
+        "54"
+      ],
+      "evaluation_criteria": "Must compute 6 * 9 = 54.",
+      "constraint": {},
+      "seed": 1017
+    },
+    {
+      "id": "p35_en_arith_3",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Which is heavier: 1,400 grams of flour or 1.2 kilograms of rice?"
+        }
+      ],
+      "formatted_prompt": "U: Which is heavier: 1,400 grams of flour or 1.2 kilograms of rice?\nA: ",
+      "expected_answers": [
+        "flour",
+        "1,400",
+        "1400"
+      ],
+      "expected_signals": [
+        "1400",
+        "1200",
+        "kilogram",
+        "flour"
+      ],
+      "evaluation_criteria": "1,400 g > 1,200 g, so the flour is heavier.",
+      "constraint": {},
+      "seed": 1018
+    },
+    {
+      "id": "p35_en_arith_4",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Maya saved 15 dollars in March and twice that amount in April. How much did she save in total across both months?"
+        }
+      ],
+      "formatted_prompt": "U: Maya saved 15 dollars in March and twice that amount in April. How much did she save in total across both months?\nA: ",
+      "expected_answers": [
+        "45"
+      ],
+      "expected_signals": [
+        "30",
+        "45"
+      ],
+      "evaluation_criteria": "15 + 30 = 45 dollars.",
+      "constraint": {},
+      "seed": 1019
+    },
+    {
+      "id": "p35_en_arith_5",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Divide 96 stickers equally among 8 students. How many stickers does each student get?"
+        }
+      ],
+      "formatted_prompt": "U: Divide 96 stickers equally among 8 students. How many stickers does each student get?\nA: ",
+      "expected_answers": [
+        "12"
+      ],
+      "expected_signals": [
+        "12"
+      ],
+      "evaluation_criteria": "96 / 8 = 12.",
+      "constraint": {},
+      "seed": 1020
+    },
+    {
+      "id": "p35_en_arith_6",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "A bus ticket costs 14 dollars for an adult and 9 dollars for a child. What is the total cost for 2 adults and 1 child?"
+        }
+      ],
+      "formatted_prompt": "U: A bus ticket costs 14 dollars for an adult and 9 dollars for a child. What is the total cost for 2 adults and 1 child?\nA: ",
+      "expected_answers": [
+        "37"
+      ],
+      "expected_signals": [
+        "28",
+        "37"
+      ],
+      "evaluation_criteria": "2*14 + 9 = 37.",
+      "constraint": {},
+      "seed": 1021
+    },
+    {
+      "id": "p35_en_arith_7",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Compare these three lengths from shortest to longest: 45 centimeters, 1 meter, and 800 millimeters."
+        }
+      ],
+      "formatted_prompt": "U: Compare these three lengths from shortest to longest: 45 centimeters, 1 meter, and 800 millimeters.\nA: ",
+      "expected_answers": [
+        "45",
+        "800",
+        "1 meter"
+      ],
+      "expected_signals": [
+        "45",
+        "800",
+        "1"
+      ],
+      "evaluation_criteria": "Order: 45 cm (450 mm) < 800 mm < 1 m (1000 mm).",
+      "constraint": {},
+      "seed": 1022
+    },
+    {
+      "id": "p35_en_arith_8",
+      "language": "en",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "If a clock shows 3:20 PM, what time will it show after 55 minutes?"
+        }
+      ],
+      "formatted_prompt": "U: If a clock shows 3:20 PM, what time will it show after 55 minutes?\nA: ",
+      "expected_answers": [
+        "4:15",
+        "4 15"
+      ],
+      "expected_signals": [
+        "4:15"
+      ],
+      "evaluation_criteria": "3:20 + 55 min = 4:15 PM.",
+      "constraint": {},
+      "seed": 1023
+    },
+    {
+      "id": "p35_en_ctx_1",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: The museum opens at 9 AM on weekdays and 10 AM on Saturdays, and stays closed on Mondays. If Priya wants to visit on Monday at 11 AM, can she enter?"
+        }
+      ],
+      "formatted_prompt": "U: Context: The museum opens at 9 AM on weekdays and 10 AM on Saturdays, and stays closed on Mondays. If Priya wants to visit on Monday at 11 AM, can she enter?\nA: ",
+      "expected_answers": [
+        "no",
+        "closed"
+      ],
+      "expected_signals": [
+        "closed",
+        "monday"
+      ],
+      "evaluation_criteria": "Must answer No because the museum is closed on Mondays.",
+      "constraint": {},
+      "seed": 1024
+    },
+    {
+      "id": "p35_en_ctx_2",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Three boats docked in the bay: Harbor Gull (white hull), Sea Breeze (blue hull), and Coral Star (red hull). Which boat has the red hull?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Three boats docked in the bay: Harbor Gull (white hull), Sea Breeze (blue hull), and Coral Star (red hull). Which boat has the red hull?\nA: ",
+      "expected_answers": [
+        "coral star"
+      ],
+      "expected_signals": [
+        "coral",
+        "star",
+        "red"
+      ],
+      "evaluation_criteria": "Must extract Coral Star.",
+      "constraint": {},
+      "seed": 1025
+    },
+    {
+      "id": "p35_en_ctx_3",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Tom packed apples and walnuts, whereas Lina packed sandwiches and tea. Who brought a warm drink?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Tom packed apples and walnuts, whereas Lina packed sandwiches and tea. Who brought a warm drink?\nA: ",
+      "expected_answers": [
+        "lina"
+      ],
+      "expected_signals": [
+        "lina",
+        "tea"
+      ],
+      "evaluation_criteria": "Must identify Lina (tea).",
+      "constraint": {},
+      "seed": 1026
+    },
+    {
+      "id": "p35_en_ctx_4",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Every shelf in the greenhouse holds only cactus plants. Arjun placed one pot on the middle shelf. What kind of plant is in Arjun's pot?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Every shelf in the greenhouse holds only cactus plants. Arjun placed one pot on the middle shelf. What kind of plant is in Arjun's pot?\nA: ",
+      "expected_answers": [
+        "cactus"
+      ],
+      "expected_signals": [
+        "cactus"
+      ],
+      "evaluation_criteria": "Deductive extraction: cactus.",
+      "constraint": {},
+      "seed": 1027
+    },
+    {
+      "id": "p35_en_ctx_5",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Yesterday all ferry rides stopped at noon because of thick fog across the harbor. Why did the afternoon ferries not sail?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Yesterday all ferry rides stopped at noon because of thick fog across the harbor. Why did the afternoon ferries not sail?\nA: ",
+      "expected_answers": [
+        "fog",
+        "thick fog"
+      ],
+      "expected_signals": [
+        "fog",
+        "visibility",
+        "harbor"
+      ],
+      "evaluation_criteria": "Must state thick fog.",
+      "constraint": {},
+      "seed": 1028
+    },
+    {
+      "id": "p35_en_ctx_6",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Box A contains 12 red marbles, Box B contains 18 blue marbles, and Box C contains 9 green marbles. Which box holds the fewest marbles?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Box A contains 12 red marbles, Box B contains 18 blue marbles, and Box C contains 9 green marbles. Which box holds the fewest marbles?\nA: ",
+      "expected_answers": [
+        "box c",
+        "c"
+      ],
+      "expected_signals": [
+        "9",
+        "green",
+        "box c"
+      ],
+      "evaluation_criteria": "Must identify Box C (9 marbles).",
+      "constraint": {},
+      "seed": 1029
+    },
+    {
+      "id": "p35_en_ctx_7",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Before leaving home, Sam turned off every fan, locked the front door, and left the house keys with his sister. Who holds the house keys now?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Before leaving home, Sam turned off every fan, locked the front door, and left the house keys with his sister. Who holds the house keys now?\nA: ",
+      "expected_answers": [
+        "sister",
+        "sam's sister"
+      ],
+      "expected_signals": [
+        "sister"
+      ],
+      "evaluation_criteria": "Must state Sam's sister.",
+      "constraint": {},
+      "seed": 1030
+    },
+    {
+      "id": "p35_en_ctx_8",
+      "language": "en",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Context: Copper conducts heat far better than wood, so pan handles are covered in wood while pan bases are copper. Why do cooks avoid holding a bare copper handle on a hot stove?"
+        }
+      ],
+      "formatted_prompt": "U: Context: Copper conducts heat far better than wood, so pan handles are covered in wood while pan bases are copper. Why do cooks avoid holding a bare copper handle on a hot stove?\nA: ",
+      "expected_answers": [
+        "conducts heat",
+        "hot",
+        "burn"
+      ],
+      "expected_signals": [
+        "heat",
+        "hot",
+        "copper"
+      ],
+      "evaluation_criteria": "Must link copper conducting heat / getting hot.",
+      "constraint": {},
+      "seed": 1031
+    },
+    {
+      "id": "p35_en_conv_1",
+      "language": "en",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Good morning! Can you tell me one interesting fact about honeybees?"
+        }
+      ],
+      "formatted_prompt": "U: Good morning! Can you tell me one interesting fact about honeybees?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "honey",
+        "pollen",
+        "nectar",
+        "hive",
+        "dance",
+        "flowers",
+        "queen"
+      ],
+      "evaluation_criteria": "Friendly factual response about honeybees.",
+      "constraint": {},
+      "seed": 1032
+    },
+    {
+      "id": "p35_en_conv_2",
+      "language": "en",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I feel sleepy before studying in the evening. What is a healthy habit that helps?"
+        }
+      ],
+      "formatted_prompt": "U: I feel sleepy before studying in the evening. What is a healthy habit that helps?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "water",
+        "walk",
+        "break",
+        "light",
+        "sleep",
+        "rest",
+        "stretch"
+      ],
+      "evaluation_criteria": "Supportive practical study-energy suggestion.",
+      "constraint": {},
+      "seed": 1033
+    },
+    {
+      "id": "p35_en_conv_3",
+      "language": "en",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Thanks for helping me organize my weekend reading list!"
+        }
+      ],
+      "formatted_prompt": "U: Thanks for helping me organize my weekend reading list!\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "welcome",
+        "glad",
+        "enjoy",
+        "happy",
+        "reading"
+      ],
+      "evaluation_criteria": "Polite conversational acknowledgment without repetition loop.",
+      "constraint": {},
+      "seed": 1034
+    },
+    {
+      "id": "p35_en_conv_4",
+      "language": "en",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "If I want to start growing herbs on a small balcony, which easy plant should I try first?"
+        }
+      ],
+      "formatted_prompt": "U: If I want to start growing herbs on a small balcony, which easy plant should I try first?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "mint",
+        "basil",
+        "coriander",
+        "parsley",
+        "cilantro",
+        "chives",
+        "thyme"
+      ],
+      "evaluation_criteria": "Helpful recommendation of an easy culinary balcony herb.",
+      "constraint": {},
+      "seed": 1035
+    },
+    {
+      "id": "p35_en_mt_1",
+      "language": "en",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I am packing snacks for a school picnic: 14 bananas and 9 oranges."
+        },
+        {
+          "role": "assistant",
+          "content": "That sounds great! You have 23 pieces of fruit packed so far."
+        },
+        {
+          "role": "user",
+          "content": "Wait, I added 5 pears to the basket. How many fruits do I have now?"
+        }
+      ],
+      "formatted_prompt": "U: I am packing snacks for a school picnic: 14 bananas and 9 oranges.\nA: That sounds great! You have 23 pieces of fruit packed so far.<|eos|>\nU: Wait, I added 5 pears to the basket. How many fruits do I have now?\nA: ",
+      "expected_answers": [
+        "28"
+      ],
+      "expected_signals": [
+        "28",
+        "pears",
+        "total"
+      ],
+      "evaluation_criteria": "Must recall 23 from history + 5 = 28 fruits.",
+      "constraint": {},
+      "seed": 1036
+    },
+    {
+      "id": "p35_en_mt_2",
+      "language": "en",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My sister Nina loves painting landscapes with watercolors."
+        },
+        {
+          "role": "assistant",
+          "content": "Watercolors are wonderful for painting skies, hills, and lakes."
+        },
+        {
+          "role": "user",
+          "content": "What supplies should I buy for her birthday that match what she paints with?"
+        }
+      ],
+      "formatted_prompt": "U: My sister Nina loves painting landscapes with watercolors.\nA: Watercolors are wonderful for painting skies, hills, and lakes.<|eos|>\nU: What supplies should I buy for her birthday that match what she paints with?\nA: ",
+      "expected_answers": [
+        "watercolor",
+        "paint",
+        "brush",
+        "paper"
+      ],
+      "expected_signals": [
+        "watercolor",
+        "brush",
+        "paper",
+        "palette"
+      ],
+      "evaluation_criteria": "Must retain context that Nina uses watercolors for landscapes.",
+      "constraint": {},
+      "seed": 1037
+    },
+    {
+      "id": "p35_en_mt_3",
+      "language": "en",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Our train platform changed from track 2 to track 5."
+        },
+        {
+          "role": "assistant",
+          "content": "Please walk to track 5 well before the departure bell rings."
+        },
+        {
+          "role": "user",
+          "content": "Wait, which track number should we go to now?"
+        }
+      ],
+      "formatted_prompt": "U: Our train platform changed from track 2 to track 5.\nA: Please walk to track 5 well before the departure bell rings.<|eos|>\nU: Wait, which track number should we go to now?\nA: ",
+      "expected_answers": [
+        "5",
+        "five",
+        "track 5"
+      ],
+      "expected_signals": [
+        "5",
+        "track"
+      ],
+      "evaluation_criteria": "Must recall track 5 cleanly.",
+      "constraint": {},
+      "seed": 1038
+    },
+    {
+      "id": "p35_en_mt_4",
+      "language": "en",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Can a penguin fly high in the sky like an eagle?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, penguins cannot fly in the air; their wings act like flippers."
+        },
+        {
+          "role": "user",
+          "content": "So what are those flippers best used for?"
+        }
+      ],
+      "formatted_prompt": "U: Can a penguin fly high in the sky like an eagle?\nA: No, penguins cannot fly in the air; their wings act like flippers.<|eos|>\nU: So what are those flippers best used for?\nA: ",
+      "expected_answers": [
+        "swim",
+        "swimming",
+        "water",
+        "ocean",
+        "dive"
+      ],
+      "expected_signals": [
+        "swim",
+        "water",
+        "ocean"
+      ],
+      "evaluation_criteria": "Must state swimming/diving in water.",
+      "constraint": {},
+      "seed": 1039
+    },
+    {
+      "id": "p35_hi_fact_1",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "भारतीय राष्ट्रीय ध्वज के बीच में बने अशोक चक्र में कितनी तीलियाँ होती हैं?"
+        }
+      ],
+      "formatted_prompt": "U: भारतीय राष्ट्रीय ध्वज के बीच में बने अशोक चक्र में कितनी तीलियाँ होती हैं?\nA: ",
+      "expected_answers": [
+        "24",
+        "चौबीस"
+      ],
+      "expected_signals": [
+        "24",
+        "चौबीस",
+        "अशोक चक्र"
+      ],
+      "evaluation_criteria": "Must answer 24.",
+      "constraint": {},
+      "seed": 1040
+    },
+    {
+      "id": "p35_hi_fact_2",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "एक वयस्क मनुष्य के मुँह में सामान्यतः कुल कितने स्थायी दाँत होते हैं?"
+        }
+      ],
+      "formatted_prompt": "U: एक वयस्क मनुष्य के मुँह में सामान्यतः कुल कितने स्थायी दाँत होते हैं?\nA: ",
+      "expected_answers": [
+        "32",
+        "बत्तीस"
+      ],
+      "expected_signals": [
+        "32",
+        "बत्तीस"
+      ],
+      "evaluation_criteria": "Must answer 32.",
+      "constraint": {},
+      "seed": 1041
+    },
+    {
+      "id": "p35_hi_fact_3",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "नर्मदा और ताप्ती नदियाँ भारत में किस दिशा के समुद्र में जाकर गिरती हैं?"
+        }
+      ],
+      "formatted_prompt": "U: नर्मदा और ताप्ती नदियाँ भारत में किस दिशा के समुद्र में जाकर गिरती हैं?\nA: ",
+      "expected_answers": [
+        "अरब सागर",
+        "पश्चिम"
+      ],
+      "expected_signals": [
+        "अरब",
+        "पश्चिम"
+      ],
+      "evaluation_criteria": "Must name Arabian Sea / west coast.",
+      "constraint": {},
+      "seed": 1042
+    },
+    {
+      "id": "p35_hi_fact_4",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "प्रकाश के त्योहार दीपावली पर घरों में मुख्य रूप से मिट्टी के क्या जलाए जाते हैं?"
+        }
+      ],
+      "formatted_prompt": "U: प्रकाश के त्योहार दीपावली पर घरों में मुख्य रूप से मिट्टी के क्या जलाए जाते हैं?\nA: ",
+      "expected_answers": [
+        "दीये",
+        "दीपक",
+        "दिया"
+      ],
+      "expected_signals": [
+        "दीये",
+        "दीपक",
+        "रोशनी"
+      ],
+      "evaluation_criteria": "Must name clay lamps (दीये / दीपक).",
+      "constraint": {},
+      "seed": 1043
+    },
+    {
+      "id": "p35_hi_fact_5",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मनुष्य के शरीर में लाल रक्त कोशिकाएँ मुख्य रूप से फेफड़ों से शरीर में क्या पहुँचाती हैं?"
+        }
+      ],
+      "formatted_prompt": "U: मनुष्य के शरीर में लाल रक्त कोशिकाएँ मुख्य रूप से फेफड़ों से शरीर में क्या पहुँचाती हैं?\nA: ",
+      "expected_answers": [
+        "ऑक्सीजन",
+        "ऑक्सिजन"
+      ],
+      "expected_signals": [
+        "ऑक्सीजन",
+        "रक्त"
+      ],
+      "evaluation_criteria": "Must answer oxygen.",
+      "constraint": {},
+      "seed": 1044
+    },
+    {
+      "id": "p35_hi_fact_6",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "धान की कटाई किस मुख्य मौसम के बाद शरद ऋतु में की जाती है?"
+        }
+      ],
+      "formatted_prompt": "U: धान की कटाई किस मुख्य मौसम के बाद शरद ऋतु में की जाती है?\nA: ",
+      "expected_answers": [
+        "मानसून",
+        "वर्षा",
+        "खरीफ"
+      ],
+      "expected_signals": [
+        "मानसून",
+        "वर्षा",
+        "खरीफ"
+      ],
+      "evaluation_criteria": "Must mention monsoon / kharif season.",
+      "constraint": {},
+      "seed": 1045
+    },
+    {
+      "id": "p35_hi_fact_7",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "शतरंज के बोर्ड पर कुल कितने चौकोर खाने होते हैं?"
+        }
+      ],
+      "formatted_prompt": "U: शतरंज के बोर्ड पर कुल कितने चौकोर खाने होते हैं?\nA: ",
+      "expected_answers": [
+        "64",
+        "चौंसठ"
+      ],
+      "expected_signals": [
+        "64",
+        "चौंसठ"
+      ],
+      "evaluation_criteria": "Must answer 64.",
+      "constraint": {},
+      "seed": 1046
+    },
+    {
+      "id": "p35_hi_fact_8",
+      "language": "hi",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "चंद्रमा रात में आकाश में क्यों चमकता हुआ दिखाई देता है?"
+        }
+      ],
+      "formatted_prompt": "U: चंद्रमा रात में आकाश में क्यों चमकता हुआ दिखाई देता है?\nA: ",
+      "expected_answers": [
+        "सूर्य",
+        "सूरज"
+      ],
+      "expected_signals": [
+        "सूर्य",
+        "सूरज",
+        "प्रकाश",
+        "परावर्तन"
+      ],
+      "evaluation_criteria": "Moonlight comes from reflecting sunlight.",
+      "constraint": {},
+      "seed": 1047
+    },
+    {
+      "id": "p35_hi_inst_1",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "भारत के दो प्रसिद्ध पर्वतीय स्थलों के नाम बताइए।"
+        }
+      ],
+      "formatted_prompt": "U: भारत के दो प्रसिद्ध पर्वतीय स्थलों के नाम बताइए।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "शिमला",
+        "मनाली",
+        "दार्जिलिंग",
+        "मसूरी",
+        "नैनीताल",
+        "ऊटी",
+        "लेह",
+        "गुलमर्ग",
+        "माउंट आबू"
+      ],
+      "evaluation_criteria": "Must name two Indian hill stations cleanly without Delhi boilerplate.",
+      "constraint": {
+        "type": "count_items",
+        "n": 2
+      },
+      "seed": 1048
+    },
+    {
+      "id": "p35_hi_inst_2",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "सड़क पर साइकिल चलाते समय ध्यान रखने योग्य दो नियम लिखिए।"
+        }
+      ],
+      "formatted_prompt": "U: सड़क पर साइकिल चलाते समय ध्यान रखने योग्य दो नियम लिखिए।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "हेलमेट",
+        "बाएँ",
+        "संकेत",
+        "ट्रैफिक",
+        "ब्रेक",
+        "घंटी"
+      ],
+      "evaluation_criteria": "Must provide two cycling safety tips in Hindi.",
+      "constraint": {},
+      "seed": 1049
+    },
+    {
+      "id": "p35_hi_inst_3",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "डाकघर आम लोगों को कौन-सी सेवा देता है? एक पंक्ति में उत्तर दें।"
+        }
+      ],
+      "formatted_prompt": "U: डाकघर आम लोगों को कौन-सी सेवा देता है? एक पंक्ति में उत्तर दें।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "पत्र",
+        "चिट्ठी",
+        "पार्सल",
+        "मनीऑर्डर",
+        "बचत",
+        "डाक"
+      ],
+      "evaluation_criteria": "One clean Hindi sentence describing post office services.",
+      "constraint": {
+        "type": "max_sentences",
+        "n": 2
+      },
+      "seed": 1050
+    },
+    {
+      "id": "p35_hi_inst_4",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "गर्मी के मौसम में खाए जाने वाले तीन फलों के नाम लिखिए।"
+        }
+      ],
+      "formatted_prompt": "U: गर्मी के मौसम में खाए जाने वाले तीन फलों के नाम लिखिए।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "आम",
+        "तरबूज",
+        "खरबूजा",
+        "लीची",
+        "अंगूर",
+        "जामुन",
+        "पपीता"
+      ],
+      "evaluation_criteria": "Must list three summer fruits in Hindi.",
+      "constraint": {},
+      "seed": 1051
+    },
+    {
+      "id": "p35_hi_inst_5",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "नीचे दिए गए वाक्य को शुद्ध करके लिखिए: बच्चा मैदान में खुशी से खेल रही है।"
+        }
+      ],
+      "formatted_prompt": "U: नीचे दिए गए वाक्य को शुद्ध करके लिखिए: बच्चा मैदान में खुशी से खेल रही है।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "खेल रहा है",
+        "बच्चा मैदान में"
+      ],
+      "evaluation_criteria": "Must correct gender agreement to 'खेल रहा है'.",
+      "constraint": {},
+      "seed": 1052
+    },
+    {
+      "id": "p35_hi_inst_6",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "शब्द 'सफलता' का विलोम शब्द बताइए।"
+        }
+      ],
+      "formatted_prompt": "U: शब्द 'सफलता' का विलोम शब्द बताइए।\nA: ",
+      "expected_answers": [
+        "असफलता",
+        "विफलता",
+        "नाकामी"
+      ],
+      "expected_signals": [
+        "असफलता",
+        "विफलता"
+      ],
+      "evaluation_criteria": "Must state असफलता or विफलता.",
+      "constraint": {},
+      "seed": 1053
+    },
+    {
+      "id": "p35_hi_inst_7",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "पढ़ाई के लिए समय सारणी बनाने के दो लाभ बताइए।"
+        }
+      ],
+      "formatted_prompt": "U: पढ़ाई के लिए समय सारणी बनाने के दो लाभ बताइए।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "समय",
+        "नियमित",
+        "लक्ष्य",
+        "अनुशासन",
+        "तनाव"
+      ],
+      "evaluation_criteria": "Two clear Hindi points on study timetables.",
+      "constraint": {},
+      "seed": 1054
+    },
+    {
+      "id": "p35_hi_inst_8",
+      "language": "hi",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "एक अच्छे मित्र के तीन गुण सरल हिंदी में लिखिए।"
+        }
+      ],
+      "formatted_prompt": "U: एक अच्छे मित्र के तीन गुण सरल हिंदी में लिखिए।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "ईमानदार",
+        "सच्चा",
+        "मदद",
+        "विश्वास",
+        "सहयोग",
+        "दयालु"
+      ],
+      "evaluation_criteria": "Must describe three traits of a good friend in Hindi.",
+      "constraint": {},
+      "seed": 1055
+    },
+    {
+      "id": "p35_hi_arith_1",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "84 में से 39 घटाने पर कितना बचेगा?"
+        }
+      ],
+      "formatted_prompt": "U: 84 में से 39 घटाने पर कितना बचेगा?\nA: ",
+      "expected_answers": [
+        "45"
+      ],
+      "expected_signals": [
+        "45"
+      ],
+      "evaluation_criteria": "Must compute 84 - 39 = 45.",
+      "constraint": {},
+      "seed": 1056
+    },
+    {
+      "id": "p35_hi_arith_2",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "एक टोकरी में 7 संतरों की 6 कतारें हैं। टोकरी में कुल कितने संतरे हैं?"
+        }
+      ],
+      "formatted_prompt": "U: एक टोकरी में 7 संतरों की 6 कतारें हैं। टोकरी में कुल कितने संतरे हैं?\nA: ",
+      "expected_answers": [
+        "42"
+      ],
+      "expected_signals": [
+        "42"
+      ],
+      "evaluation_criteria": "Must compute 7 * 6 = 42.",
+      "constraint": {},
+      "seed": 1057
+    },
+    {
+      "id": "p35_hi_arith_3",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "रमेश ने सुबह 18 किलोमीटर और शाम को 12 किलोमीटर साइकिल चलाई। उसने कुल कितने किलोमीटर दूरी तय की?"
+        }
+      ],
+      "formatted_prompt": "U: रमेश ने सुबह 18 किलोमीटर और शाम को 12 किलोमीटर साइकिल चलाई। उसने कुल कितने किलोमीटर दूरी तय की?\nA: ",
+      "expected_answers": [
+        "30"
+      ],
+      "expected_signals": [
+        "30"
+      ],
+      "evaluation_criteria": "18 + 12 = 30 km.",
+      "constraint": {},
+      "seed": 1058
+    },
+    {
+      "id": "p35_hi_arith_4",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "अगर 72 मिठाइयाँ 9 बच्चों में बराबर बाँटी जाएँ, तो प्रत्येक बच्चे को कितनी मिठाइयाँ मिलेंगी?"
+        }
+      ],
+      "formatted_prompt": "U: अगर 72 मिठाइयाँ 9 बच्चों में बराबर बाँटी जाएँ, तो प्रत्येक बच्चे को कितनी मिठाइयाँ मिलेंगी?\nA: ",
+      "expected_answers": [
+        "8"
+      ],
+      "expected_signals": [
+        "8"
+      ],
+      "evaluation_criteria": "72 / 9 = 8.",
+      "constraint": {},
+      "seed": 1059
+    },
+    {
+      "id": "p35_hi_arith_5",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "इन तीनों में सबसे बड़ी संख्या कौन-सी है: 409, 490, 419?"
+        }
+      ],
+      "formatted_prompt": "U: इन तीनों में सबसे बड़ी संख्या कौन-सी है: 409, 490, 419?\nA: ",
+      "expected_answers": [
+        "490"
+      ],
+      "expected_signals": [
+        "490"
+      ],
+      "evaluation_criteria": "Must select 490.",
+      "constraint": {},
+      "seed": 1060
+    },
+    {
+      "id": "p35_hi_arith_6",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "एक किलो चावल की कीमत 65 रुपये है। 3 किलो चावल खरीदने में कितने रुपये लगेंगे?"
+        }
+      ],
+      "formatted_prompt": "U: एक किलो चावल की कीमत 65 रुपये है। 3 किलो चावल खरीदने में कितने रुपये लगेंगे?\nA: ",
+      "expected_answers": [
+        "195"
+      ],
+      "expected_signals": [
+        "195"
+      ],
+      "evaluation_criteria": "65 * 3 = 195.",
+      "constraint": {},
+      "seed": 1061
+    },
+    {
+      "id": "p35_hi_arith_7",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मोहित की उम्र 14 वर्ष है और उसकी बहन कविता की उम्र उससे 5 वर्ष कम है। कविता की उम्र क्या है?"
+        }
+      ],
+      "formatted_prompt": "U: मोहित की उम्र 14 वर्ष है और उसकी बहन कविता की उम्र उससे 5 वर्ष कम है। कविता की उम्र क्या है?\nA: ",
+      "expected_answers": [
+        "9",
+        "नौ"
+      ],
+      "expected_signals": [
+        "9",
+        "नौ"
+      ],
+      "evaluation_criteria": "14 - 5 = 9 years.",
+      "constraint": {},
+      "seed": 1062
+    },
+    {
+      "id": "p35_hi_arith_8",
+      "language": "hi",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "यदि कोई रेलगाड़ी सुबह 7:20 बजे चलकर 3 घंटे 15 मिनट यात्रा करती है, तो वह किस समय स्टेशन पहुँचेगी?"
+        }
+      ],
+      "formatted_prompt": "U: यदि कोई रेलगाड़ी सुबह 7:20 बजे चलकर 3 घंटे 15 मिनट यात्रा करती है, तो वह किस समय स्टेशन पहुँचेगी?\nA: ",
+      "expected_answers": [
+        "10:35"
+      ],
+      "expected_signals": [
+        "10:35"
+      ],
+      "evaluation_criteria": "7:20 + 3h 15m = 10:35 AM.",
+      "constraint": {},
+      "seed": 1063
+    },
+    {
+      "id": "p35_hi_ctx_1",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: स्टेशनरी की दुकान में नीले रंग की कापियाँ ऊपर वाली अलमारी में और लाल रंग की कापियाँ नीचे वाली अलमारी में रखी हैं। यदि मीना को नीली कापी चाहिए, तो उसे किस अलमारी में देखना चाहिए?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: स्टेशनरी की दुकान में नीले रंग की कापियाँ ऊपर वाली अलमारी में और लाल रंग की कापियाँ नीचे वाली अलमारी में रखी हैं। यदि मीना को नीली कापी चाहिए, तो उसे किस अलमारी में देखना चाहिए?\nA: ",
+      "expected_answers": [
+        "ऊपर",
+        "ऊपर वाली"
+      ],
+      "expected_signals": [
+        "ऊपर",
+        "नील"
+      ],
+      "evaluation_criteria": "Must identify top shelf (ऊपर वाली अलमारी).",
+      "constraint": {},
+      "seed": 1064
+    },
+    {
+      "id": "p35_hi_ctx_2",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: रविवार को शहर का पुस्तकालय बंद रहता है और मंगलवार को देर शाम तक खुला रहता है। क्या सीमा रविवार की दोपहर पुस्तकालय से किताब ला सकती है?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: रविवार को शहर का पुस्तकालय बंद रहता है और मंगलवार को देर शाम तक खुला रहता है। क्या सीमा रविवार की दोपहर पुस्तकालय से किताब ला सकती है?\nA: ",
+      "expected_answers": [
+        "नहीं",
+        "बंद"
+      ],
+      "expected_signals": [
+        "नहीं",
+        "बंद",
+        "रविवार"
+      ],
+      "evaluation_criteria": "Must answer No because library is closed on Sundays.",
+      "constraint": {},
+      "seed": 1065
+    },
+    {
+      "id": "p35_hi_ctx_3",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: खेत में गेहूँ की फसल पकने के बाद किसान ट्रैक्टर से कटाई करवाते हैं। इस खेत में कौन-सी फसल उगाई गई थी?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: खेत में गेहूँ की फसल पकने के बाद किसान ट्रैक्टर से कटाई करवाते हैं। इस खेत में कौन-सी फसल उगाई गई थी?\nA: ",
+      "expected_answers": [
+        "गेहूँ",
+        "गेहूं"
+      ],
+      "expected_signals": [
+        "गेहूँ",
+        "गेहूं"
+      ],
+      "evaluation_criteria": "Must extract गेहूँ.",
+      "constraint": {},
+      "seed": 1066
+    },
+    {
+      "id": "p35_hi_ctx_4",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: तीन छात्रों ने दौड़ लगाई: पंकज सबसे आगे रहा, दीपक बीच में दौड़ा और हरीश सबसे पीछे रहा। इस दौड़ में दूसरा स्थान किसने पाया?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: तीन छात्रों ने दौड़ लगाई: पंकज सबसे आगे रहा, दीपक बीच में दौड़ा और हरीश सबसे पीछे रहा। इस दौड़ में दूसरा स्थान किसने पाया?\nA: ",
+      "expected_answers": [
+        "दीपक"
+      ],
+      "expected_signals": [
+        "दीपक"
+      ],
+      "evaluation_criteria": "Must identify दीपक (2nd/middle position).",
+      "constraint": {},
+      "seed": 1067
+    },
+    {
+      "id": "p35_hi_ctx_5",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: तेज धूप के कारण तालाब का पानी धीरे-धीरे कम होने लगा, लेकिन बारिश आने पर तालाब फिर से भर गया। तालाब दोबारा किस कारण भरा?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: तेज धूप के कारण तालाब का पानी धीरे-धीरे कम होने लगा, लेकिन बारिश आने पर तालाब फिर से भर गया। तालाब दोबारा किस कारण भरा?\nA: ",
+      "expected_answers": [
+        "बारिश",
+        "वर्षा"
+      ],
+      "expected_signals": [
+        "बारिश",
+        "वर्षा"
+      ],
+      "evaluation_criteria": "Must identify बारिश.",
+      "constraint": {},
+      "seed": 1068
+    },
+    {
+      "id": "p35_hi_ctx_6",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: सुमन ने चाय बनाने के लिए गैस पर पतीला रखा, पानी उबाला और फिर चायपत्ती व अदरक डाली। सुमन ने पहले पानी में क्या डाला?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: सुमन ने चाय बनाने के लिए गैस पर पतीला रखा, पानी उबाला और फिर चायपत्ती व अदरक डाली। सुमन ने पहले पानी में क्या डाला?\nA: ",
+      "expected_answers": [
+        "चायपत्ती",
+        "अदरक"
+      ],
+      "expected_signals": [
+        "चायपत्ती",
+        "अदरक"
+      ],
+      "evaluation_criteria": "Must state चायपत्ती / अदरक.",
+      "constraint": {},
+      "seed": 1069
+    },
+    {
+      "id": "p35_hi_ctx_7",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: गाँव के पुराने पुल की मरम्मत चलने के कारण आज केवल पैदल चलने वालों को अनुमति है, बसों को रोका गया है। क्या स्कूल बस आज इस पुल से गुजर सकती है?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: गाँव के पुराने पुल की मरम्मत चलने के कारण आज केवल पैदल चलने वालों को अनुमति है, बसों को रोका गया है। क्या स्कूल बस आज इस पुल से गुजर सकती है?\nA: ",
+      "expected_answers": [
+        "नहीं"
+      ],
+      "expected_signals": [
+        "नहीं",
+        "रोक",
+        "मरम्मत"
+      ],
+      "evaluation_criteria": "Must answer No because buses are stopped.",
+      "constraint": {},
+      "seed": 1070
+    },
+    {
+      "id": "p35_hi_ctx_8",
+      "language": "hi",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "संदर्भ: मेज़ पर तीन डिब्बे हैं: पहले डिब्बे में चाबियाँ हैं, दूसरे में सिक्के हैं और तीसरे में बटन रखे हैं। बटन किस डिब्बे में हैं?"
+        }
+      ],
+      "formatted_prompt": "U: संदर्भ: मेज़ पर तीन डिब्बे हैं: पहले डिब्बे में चाबियाँ हैं, दूसरे में सिक्के हैं और तीसरे में बटन रखे हैं। बटन किस डिब्बे में हैं?\nA: ",
+      "expected_answers": [
+        "तीसरे",
+        "तीसरा"
+      ],
+      "expected_signals": [
+        "तीसरे",
+        "बटन"
+      ],
+      "evaluation_criteria": "Must answer third box (तीसरे डिब्बे में).",
+      "constraint": {},
+      "seed": 1071
+    },
+    {
+      "id": "p35_hi_conv_1",
+      "language": "hi",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "नमस्ते! आज मैं अपने बगीचे में गुलाब का पौधा लगाने की सोच रहा हूँ, क्या कोई सलाह देंगे?"
+        }
+      ],
+      "formatted_prompt": "U: नमस्ते! आज मैं अपने बगीचे में गुलाब का पौधा लगाने की सोच रहा हूँ, क्या कोई सलाह देंगे?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "धूप",
+        "पानी",
+        "मिट्टी",
+        "खाद",
+        "गमले",
+        "पौधे"
+      ],
+      "evaluation_criteria": "Warm, natural Hindi gardening tip without irrelevant Delhi/boilerplate text.",
+      "constraint": {},
+      "seed": 1072
+    },
+    {
+      "id": "p35_hi_conv_2",
+      "language": "hi",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "गर्मियों में शरीर को ठंडा रखने के लिए आप कौन-सा देसी पेय पीने की सलाह देंगे?"
+        }
+      ],
+      "formatted_prompt": "U: गर्मियों में शरीर को ठंडा रखने के लिए आप कौन-सा देसी पेय पीने की सलाह देंगे?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "लस्सी",
+        "नींबू",
+        "छाछ",
+        "जलजीरा",
+        "बेल",
+        "नारियल",
+        "सत्तू",
+        "आम पन्ना"
+      ],
+      "evaluation_criteria": "Natural Hindi beverage advice.",
+      "constraint": {},
+      "seed": 1073
+    },
+    {
+      "id": "p35_hi_conv_3",
+      "language": "hi",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "परीक्षा की तैयारी करते समय घबराहट हो तो क्या करना चाहिए?"
+        }
+      ],
+      "formatted_prompt": "U: परीक्षा की तैयारी करते समय घबराहट हो तो क्या करना चाहिए?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "साँस",
+        "आराम",
+        "योजना",
+        "शांत",
+        "पानी",
+        "विश्वास",
+        "नींद"
+      ],
+      "evaluation_criteria": "Supportive Hindi study reassurance.",
+      "constraint": {},
+      "seed": 1074
+    },
+    {
+      "id": "p35_hi_conv_4",
+      "language": "hi",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "धन्यवाद! आपकी जानकारी मेरे बहुत काम आई।"
+        }
+      ],
+      "formatted_prompt": "U: धन्यवाद! आपकी जानकारी मेरे बहुत काम आई।\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "स्वागत",
+        "धन्यवाद",
+        "खुशी",
+        "मदद",
+        "शुभकामना"
+      ],
+      "evaluation_criteria": "Natural polite Hindi closing.",
+      "constraint": {},
+      "seed": 1075
+    },
+    {
+      "id": "p35_hi_mt_1",
+      "language": "hi",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरे पास गुल्लक में 120 रुपये हैं।"
+        },
+        {
+          "role": "assistant",
+          "content": "यह अच्छी बचत है! 120 रुपये से आप अपनी जरूरत का कोई छोटा सामान ले सकते हैं।"
+        },
+        {
+          "role": "user",
+          "content": "अगर दादाजी मुझे 45 रुपये और दे दें, तो गुल्लक में कुल कितने रुपये हो जाएंगे?"
+        }
+      ],
+      "formatted_prompt": "U: मेरे पास गुल्लक में 120 रुपये हैं।\nA: यह अच्छी बचत है! 120 रुपये से आप अपनी जरूरत का कोई छोटा सामान ले सकते हैं।<|eos|>\nU: अगर दादाजी मुझे 45 रुपये और दे दें, तो गुल्लक में कुल कितने रुपये हो जाएंगे?\nA: ",
+      "expected_answers": [
+        "165"
+      ],
+      "expected_signals": [
+        "165",
+        "रुपये"
+      ],
+      "evaluation_criteria": "120 + 45 = 165 rupees from Turn 1 memory.",
+      "constraint": {},
+      "seed": 1076
+    },
+    {
+      "id": "p35_hi_mt_2",
+      "language": "hi",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरी छोटी बहन रिया को सितारे और अंतरिक्ष की किताबें पढ़ना बहुत पसंद है।"
+        },
+        {
+          "role": "assistant",
+          "content": "अंतरिक्ष विज्ञान बहुत रोचक विषय है और इससे बच्चों की जिज्ञासा बढ़ती है।"
+        },
+        {
+          "role": "user",
+          "content": "उसकी रुचि के अनुसार मुझे जन्मदिन पर क्या उपहार देना चाहिए?"
+        }
+      ],
+      "formatted_prompt": "U: मेरी छोटी बहन रिया को सितारे और अंतरिक्ष की किताबें पढ़ना बहुत पसंद है।\nA: अंतरिक्ष विज्ञान बहुत रोचक विषय है और इससे बच्चों की जिज्ञासा बढ़ती है।<|eos|>\nU: उसकी रुचि के अनुसार मुझे जन्मदिन पर क्या उपहार देना चाहिए?\nA: ",
+      "expected_answers": [
+        "अंतरिक्ष",
+        "किताब",
+        "तारों",
+        "दूरबीन",
+        "ग्रह"
+      ],
+      "expected_signals": [
+        "अंतरिक्ष",
+        "किताब",
+        "ग्रह",
+        "सितार",
+        "दूरबीन"
+      ],
+      "evaluation_criteria": "Must suggest space/stars book or telescope tailored to Riya's Turn 1 interest.",
+      "constraint": {},
+      "seed": 1077
+    },
+    {
+      "id": "p35_hi_mt_3",
+      "language": "hi",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "आज शाम 5 बजे मुझे संगीत के अभ्यास के लिए जाना है।"
+        },
+        {
+          "role": "assistant",
+          "content": "समय से पहुँचने के लिए थोड़ा पहले तैयार हो जाना अच्छा रहेगा।"
+        },
+        {
+          "role": "user",
+          "content": "यदि मुझे घर से निकलकर पहुँचने में 25 मिनट लगते हैं, तो मुझे किस समय घर से निकलना चाहिए?"
+        }
+      ],
+      "formatted_prompt": "U: आज शाम 5 बजे मुझे संगीत के अभ्यास के लिए जाना है।\nA: समय से पहुँचने के लिए थोड़ा पहले तैयार हो जाना अच्छा रहेगा।<|eos|>\nU: यदि मुझे घर से निकलकर पहुँचने में 25 मिनट लगते हैं, तो मुझे किस समय घर से निकलना चाहिए?\nA: ",
+      "expected_answers": [
+        "4:35"
+      ],
+      "expected_signals": [
+        "4:35",
+        "साढ़े चार"
+      ],
+      "evaluation_criteria": "5:00 - 25 min = 4:35 PM from Turn 1 recall.",
+      "constraint": {},
+      "seed": 1078
+    },
+    {
+      "id": "p35_hi_mt_4",
+      "language": "hi",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "पौधों की जड़ें मिट्टी के नीचे किस काम आती हैं?"
+        },
+        {
+          "role": "assistant",
+          "content": "जड़ें मिट्टी से पानी और खनिज सोखती हैं तथा पौधे को मजबूती से खड़ा रखती हैं।"
+        },
+        {
+          "role": "user",
+          "content": "यदि किसी पौधे की जड़ें सूखकर खराब हो जाएँ, तो ऊपर पत्तियों पर क्या असर होगा?"
+        }
+      ],
+      "formatted_prompt": "U: पौधों की जड़ें मिट्टी के नीचे किस काम आती हैं?\nA: जड़ें मिट्टी से पानी और खनिज सोखती हैं तथा पौधे को मजबूती से खड़ा रखती हैं।<|eos|>\nU: यदि किसी पौधे की जड़ें सूखकर खराब हो जाएँ, तो ऊपर पत्तियों पर क्या असर होगा?\nA: ",
+      "expected_answers": [
+        "मुरझा",
+        "सूख",
+        "पानी नहीं"
+      ],
+      "expected_signals": [
+        "पानी",
+        "मुरझा",
+        "सूख",
+        "खनिज"
+      ],
+      "evaluation_criteria": "Must infer leaves will wilt/dry because roots cannot supply water.",
+      "constraint": {},
+      "seed": 1079
+    },
+    {
+      "id": "p35_te_fact_1",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఇంద్రధనస్సులో మొత్తం ఎన్ని రంగులు ఉంటాయి?"
+        }
+      ],
+      "formatted_prompt": "U: ఇంద్రధనస్సులో మొత్తం ఎన్ని రంగులు ఉంటాయి?\nA: ",
+      "expected_answers": [
+        "7",
+        "ఏడు"
+      ],
+      "expected_signals": [
+        "7",
+        "ఏడు",
+        "రంగు"
+      ],
+      "evaluation_criteria": "Must answer 7.",
+      "constraint": {},
+      "seed": 1080
+    },
+    {
+      "id": "p35_te_fact_2",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "భారతదేశంలో జాతీయ పండుగలలో ఒకటైన సంక్రాంతిని ప్రధానంగా ఏ నెలలో జరుపుకుంటారు?"
+        }
+      ],
+      "formatted_prompt": "U: భారతదేశంలో జాతీయ పండుగలలో ఒకటైన సంక్రాంతిని ప్రధానంగా ఏ నెలలో జరుపుకుంటారు?\nA: ",
+      "expected_answers": [
+        "జనవరి"
+      ],
+      "expected_signals": [
+        "జనవరి",
+        "పంట",
+        "సంక్రాంతి"
+      ],
+      "evaluation_criteria": "Must answer January (జనవరి).",
+      "constraint": {},
+      "seed": 1081
+    },
+    {
+      "id": "p35_te_fact_3",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "భూమి తన చుట్టూ తాను ఒకసారి తిరగడానికి సుమారు ఎంత సమయం పడుతుంది?"
+        }
+      ],
+      "formatted_prompt": "U: భూమి తన చుట్టూ తాను ఒకసారి తిరగడానికి సుమారు ఎంత సమయం పడుతుంది?\nA: ",
+      "expected_answers": [
+        "24",
+        "ఒక రోజు",
+        "ఇరవై నాలుగు"
+      ],
+      "expected_signals": [
+        "24",
+        "రోజు",
+        "గంట"
+      ],
+      "evaluation_criteria": "Must answer 24 hours / 1 day.",
+      "constraint": {},
+      "seed": 1082
+    },
+    {
+      "id": "p35_te_fact_4",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "విద్యుత్ బల్బులో వెలుతురు ఇచ్చే సన్నని లోహపు తీగ ఏ లోహంతో తయారవుతుంది?"
+        }
+      ],
+      "formatted_prompt": "U: విద్యుత్ బల్బులో వెలుతురు ఇచ్చే సన్నని లోహపు తీగ ఏ లోహంతో తయారవుతుంది?\nA: ",
+      "expected_answers": [
+        "టంగ్‌స్టన్",
+        "టంగ్స్టన్"
+      ],
+      "expected_signals": [
+        "టంగ్",
+        "బల్బు"
+      ],
+      "evaluation_criteria": "Must name Tungsten.",
+      "constraint": {},
+      "seed": 1083
+    },
+    {
+      "id": "p35_te_fact_5",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "కంప్యూటర్‌లో సమాచారాన్ని టైప్ చేయడానికి ఎక్కువగా ఉపయోగించే పరికరం ఏది?"
+        }
+      ],
+      "formatted_prompt": "U: కంప్యూటర్‌లో సమాచారాన్ని టైప్ చేయడానికి ఎక్కువగా ఉపయోగించే పరికరం ఏది?\nA: ",
+      "expected_answers": [
+        "కీబోర్డు",
+        "కీబోర్డ్"
+      ],
+      "expected_signals": [
+        "కీబోర్డు",
+        "కీబోర్డ్",
+        "టైప్"
+      ],
+      "evaluation_criteria": "Must answer Keyboard.",
+      "constraint": {},
+      "seed": 1084
+    },
+    {
+      "id": "p35_te_fact_6",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "తేనెటీగలు పువ్వుల నుండి మకరందాన్ని సేకరించి దేనిని తయారు చేస్తాయి?"
+        }
+      ],
+      "formatted_prompt": "U: తేనెటీగలు పువ్వుల నుండి మకరందాన్ని సేకరించి దేనిని తయారు చేస్తాయి?\nA: ",
+      "expected_answers": [
+        "తేనె"
+      ],
+      "expected_signals": [
+        "తేనె",
+        "మకరందం"
+      ],
+      "evaluation_criteria": "Must answer honey (తేనె).",
+      "constraint": {},
+      "seed": 1085
+    },
+    {
+      "id": "p35_te_fact_7",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "వేసవి కాలంలో ఎక్కువగా దొరికే, 'పండ్ల రాజు' అని పిలువబడే పండు ఏది?"
+        }
+      ],
+      "formatted_prompt": "U: వేసవి కాలంలో ఎక్కువగా దొరికే, 'పండ్ల రాజు' అని పిలువబడే పండు ఏది?\nA: ",
+      "expected_answers": [
+        "మామిడి"
+      ],
+      "expected_signals": [
+        "మామిడి",
+        "పండు"
+      ],
+      "evaluation_criteria": "Must answer mango (మామిడి).",
+      "constraint": {},
+      "seed": 1086
+    },
+    {
+      "id": "p35_te_fact_8",
+      "language": "te",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఆకుపచ్చని ఆకులు రాలే ఆకురాలు కాలం సాధారణంగా ఏ కాలం తర్వాత వస్తుంది?"
+        }
+      ],
+      "formatted_prompt": "U: ఆకుపచ్చని ఆకులు రాలే ఆకురాలు కాలం సాధారణంగా ఏ కాలం తర్వాత వస్తుంది?\nA: ",
+      "expected_answers": [
+        "వర్షాకాలం",
+        "శీతాకాలం",
+        "శరదృతువు"
+      ],
+      "expected_signals": [
+        "కాలం",
+        "ఆకు"
+      ],
+      "evaluation_criteria": "Must note autumn/after rainy/winter cycle sensibly in Telugu.",
+      "constraint": {},
+      "seed": 1087
+    },
+    {
+      "id": "p35_te_inst_1",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఇంట్లో తాగునీటిని వృథా చేయకుండా ఆదా చేసే రెండు మార్గాలు చెప్పండి."
+        }
+      ],
+      "formatted_prompt": "U: ఇంట్లో తాగునీటిని వృథా చేయకుండా ఆదా చేసే రెండు మార్గాలు చెప్పండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "కుళాయి",
+        "నీరు",
+        "వృథా",
+        "బకెట్",
+        "లీకు",
+        "ఆదా"
+      ],
+      "evaluation_criteria": "Two clear water-saving actions in Telugu.",
+      "constraint": {},
+      "seed": 1088
+    },
+    {
+      "id": "p35_te_inst_2",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక్క చిన్న వాక్యంలో రైతు మన సమాజానికి చేసే సహాయం వివరించండి."
+        }
+      ],
+      "formatted_prompt": "U: ఒక్క చిన్న వాక్యంలో రైతు మన సమాజానికి చేసే సహాయం వివరించండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "పంట",
+        "ఆహారం",
+        "ధాన్యం",
+        "రైతు",
+        "కష్ట"
+      ],
+      "evaluation_criteria": "One concise Telugu sentence praising farmers producing food.",
+      "constraint": {
+        "type": "max_sentences",
+        "n": 2
+      },
+      "seed": 1089
+    },
+    {
+      "id": "p35_te_inst_3",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఆరోగ్యంగా ఉండటానికి ఉదయం పూట చేయదగిన మూడు మంచి అలవాట్లు రాయండి."
+        }
+      ],
+      "formatted_prompt": "U: ఆరోగ్యంగా ఉండటానికి ఉదయం పూట చేయదగిన మూడు మంచి అలవాట్లు రాయండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "వ్యాయామం",
+        "నడక",
+        "యోగ",
+        "నీరు",
+        "బ్రష్",
+        "అల్పాహారం",
+        "త్వరగా"
+      ],
+      "evaluation_criteria": "Three morning healthy habits in Telugu.",
+      "constraint": {},
+      "seed": 1090
+    },
+    {
+      "id": "p35_te_inst_4",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "విద్యార్థులు పరీక్షల సమయంలో గుర్తుంచుకోవాల్సిన రెండు ముఖ్య సూచనలు ఇవ్వండి."
+        }
+      ],
+      "formatted_prompt": "U: విద్యార్థులు పరీక్షల సమయంలో గుర్తుంచుకోవాల్సిన రెండు ముఖ్య సూచనలు ఇవ్వండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "ప్రణాళిక",
+        "నిద్ర",
+        "చదవ",
+        "రివిజన్",
+        "ప్రశ్న",
+        "శాంత"
+      ],
+      "evaluation_criteria": "Two study/exam tips in Telugu.",
+      "constraint": {},
+      "seed": 1091
+    },
+    {
+      "id": "p35_te_inst_5",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "'చీకటి' అనే పదానికి వ్యతిరేక పదం చెప్పండి."
+        }
+      ],
+      "formatted_prompt": "U: 'చీకటి' అనే పదానికి వ్యతిరేక పదం చెప్పండి.\nA: ",
+      "expected_answers": [
+        "వెలుతురు",
+        "వెలుగు",
+        "ప్రకాశం"
+      ],
+      "expected_signals": [
+        "వెలుతురు",
+        "వెలుగు"
+      ],
+      "evaluation_criteria": "Antonym of darkness in Telugu (వెలుతురు / వెలుగు).",
+      "constraint": {},
+      "seed": 1092
+    },
+    {
+      "id": "p35_te_inst_6",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఈ వాక్యాన్ని సరైన వ్యాకరణంతో తిరిగి రాయండి: పిల్లలు తోటలో సంతోషంగా ఆడుకుంటున్నాడు."
+        }
+      ],
+      "formatted_prompt": "U: ఈ వాక్యాన్ని సరైన వ్యాకరణంతో తిరిగి రాయండి: పిల్లలు తోటలో సంతోషంగా ఆడుకుంటున్నాడు.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "ఆడుకుంటున్నారు",
+        "పిల్లలు తోటలో"
+      ],
+      "evaluation_criteria": "Plural agreement correction -> ఆడుకుంటున్నారు.",
+      "constraint": {},
+      "seed": 1093
+    },
+    {
+      "id": "p35_te_inst_7",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "పుస్తకాలు చదవడం వల్ల కలిగే రెండు లాభాలను సరళ తెలుగులో చెప్పండి."
+        }
+      ],
+      "formatted_prompt": "U: పుస్తకాలు చదవడం వల్ల కలిగే రెండు లాభాలను సరళ తెలుగులో చెప్పండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "జ్ఞానం",
+        "పదజాలం",
+        "ఆలోచన",
+        "మెదడు",
+        "నేర్చు"
+      ],
+      "evaluation_criteria": "Two clear benefits of reading books in Telugu.",
+      "constraint": {},
+      "seed": 1094
+    },
+    {
+      "id": "p35_te_inst_8",
+      "language": "te",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "తెలుగు రాష్ట్రాల్లో తయారుచేసే రెండు ప్రసిద్ధ సంప్రదాయ వంటకాల పేర్లు తెలపండి."
+        }
+      ],
+      "formatted_prompt": "U: తెలుగు రాష్ట్రాల్లో తయారుచేసే రెండు ప్రసిద్ధ సంప్రదాయ వంటకాల పేర్లు తెలపండి.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "పులిహోర",
+        "పెసరట్టు",
+        "బొబ్బట్లు",
+        "ఆవకాయ",
+        "ఇడ్లీ",
+        "దోసె",
+        "ఉప్మా",
+        "పాయసం",
+        "బిర్యానీ",
+        "గారెలు"
+      ],
+      "evaluation_criteria": "Must name two Telugu traditional dishes cleanly.",
+      "constraint": {},
+      "seed": 1095
+    },
+    {
+      "id": "p35_te_arith_1",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "67 నుండి 29 తీసివేస్తే ఎంత వస్తుంది?"
+        }
+      ],
+      "formatted_prompt": "U: 67 నుండి 29 తీసివేస్తే ఎంత వస్తుంది?\nA: ",
+      "expected_answers": [
+        "38"
+      ],
+      "expected_signals": [
+        "38"
+      ],
+      "evaluation_criteria": "67 - 29 = 38.",
+      "constraint": {},
+      "seed": 1096
+    },
+    {
+      "id": "p35_te_arith_2",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక పెట్టెలో 8 లడ్డూలు ఉన్నాయి. అలాంటి 7 పెట్టెలలో మొత్తం ఎన్ని లడ్డూలు ఉంటాయి?"
+        }
+      ],
+      "formatted_prompt": "U: ఒక పెట్టెలో 8 లడ్డూలు ఉన్నాయి. అలాంటి 7 పెట్టెలలో మొత్తం ఎన్ని లడ్డూలు ఉంటాయి?\nA: ",
+      "expected_answers": [
+        "56"
+      ],
+      "expected_signals": [
+        "56"
+      ],
+      "evaluation_criteria": "8 * 7 = 56.",
+      "constraint": {},
+      "seed": 1097
+    },
+    {
+      "id": "p35_te_arith_3",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సీత వద్ద 45 రూపాయలు, గీత వద్ద 35 రూపాయలు ఉన్నాయి. ఇద్దరి దగ్గర కలిపి మొత్తం ఎంత డబ్బు ఉంది?"
+        }
+      ],
+      "formatted_prompt": "U: సీత వద్ద 45 రూపాయలు, గీత వద్ద 35 రూపాయలు ఉన్నాయి. ఇద్దరి దగ్గర కలిపి మొత్తం ఎంత డబ్బు ఉంది?\nA: ",
+      "expected_answers": [
+        "80"
+      ],
+      "expected_signals": [
+        "80"
+      ],
+      "evaluation_criteria": "45 + 35 = 80.",
+      "constraint": {},
+      "seed": 1098
+    },
+    {
+      "id": "p35_te_arith_4",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "64 చాక్లెట్లను 8 మంది పిల్లలకు సమానంగా పంచితే ఒక్కొక్కరికి ఎన్ని చాక్లెట్లు వస్తాయి?"
+        }
+      ],
+      "formatted_prompt": "U: 64 చాక్లెట్లను 8 మంది పిల్లలకు సమానంగా పంచితే ఒక్కొక్కరికి ఎన్ని చాక్లెట్లు వస్తాయి?\nA: ",
+      "expected_answers": [
+        "8"
+      ],
+      "expected_signals": [
+        "8"
+      ],
+      "evaluation_criteria": "64 / 8 = 8.",
+      "constraint": {},
+      "seed": 1099
+    },
+    {
+      "id": "p35_te_arith_5",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఈ మూడింటిలో ఏ సంఖ్య చిన్నది: 712, 698, 705?"
+        }
+      ],
+      "formatted_prompt": "U: ఈ మూడింటిలో ఏ సంఖ్య చిన్నది: 712, 698, 705?\nA: ",
+      "expected_answers": [
+        "698"
+      ],
+      "expected_signals": [
+        "698"
+      ],
+      "evaluation_criteria": "Smallest is 698.",
+      "constraint": {},
+      "seed": 1100
+    },
+    {
+      "id": "p35_te_arith_6",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక కిలో టమాటాలు 24 రూపాయలు అయితే, 4 కిలోల టమాటాల ధర ఎంత?"
+        }
+      ],
+      "formatted_prompt": "U: ఒక కిలో టమాటాలు 24 రూపాయలు అయితే, 4 కిలోల టమాటాల ధర ఎంత?\nA: ",
+      "expected_answers": [
+        "96"
+      ],
+      "expected_signals": [
+        "96"
+      ],
+      "evaluation_criteria": "24 * 4 = 96.",
+      "constraint": {},
+      "seed": 1101
+    },
+    {
+      "id": "p35_te_arith_7",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఒక దీర్ఘచతురస్రం పొడవు 10 సెంటీమీటర్లు, వెడల్పు 5 సెంటీమీటర్లు అయితే దాని చుట్టుకొలత ఎంత?"
+        }
+      ],
+      "formatted_prompt": "U: ఒక దీర్ఘచతురస్రం పొడవు 10 సెంటీమీటర్లు, వెడల్పు 5 సెంటీమీటర్లు అయితే దాని చుట్టుకొలత ఎంత?\nA: ",
+      "expected_answers": [
+        "30"
+      ],
+      "expected_signals": [
+        "30"
+      ],
+      "evaluation_criteria": "2 * (10 + 5) = 30.",
+      "constraint": {},
+      "seed": 1102
+    },
+    {
+      "id": "p35_te_arith_8",
+      "language": "te",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఉదయం 9:00 గంటలకు ప్రారంభమైన సభ 1 గంట 40 నిమిషాల తర్వాత ముగిసింది. సభ ఏ సమయానికి ముగిసింది?"
+        }
+      ],
+      "formatted_prompt": "U: ఉదయం 9:00 గంటలకు ప్రారంభమైన సభ 1 గంట 40 నిమిషాల తర్వాత ముగిసింది. సభ ఏ సమయానికి ముగిసింది?\nA: ",
+      "expected_answers": [
+        "10:40"
+      ],
+      "expected_signals": [
+        "10:40"
+      ],
+      "evaluation_criteria": "Ends at 10:40.",
+      "constraint": {},
+      "seed": 1103
+    },
+    {
+      "id": "p35_te_ctx_1",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: బడి గంట ఉదయం 8:45కి మోగుతుంది. రాజు బడికి 9:10కి చేరుకున్నాడు. రాజు బడికి సమయానికి వచ్చాడా లేక ఆలస్యంగా వచ్చాడా?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: బడి గంట ఉదయం 8:45కి మోగుతుంది. రాజు బడికి 9:10కి చేరుకున్నాడు. రాజు బడికి సమయానికి వచ్చాడా లేక ఆలస్యంగా వచ్చాడా?\nA: ",
+      "expected_answers": [
+        "ఆలస్యం",
+        "ఆలస్యంగా"
+      ],
+      "expected_signals": [
+        "ఆలస్యం",
+        "9:10"
+      ],
+      "evaluation_criteria": "Must identify he arrived late (ఆలస్యంగా).",
+      "constraint": {},
+      "seed": 1104
+    },
+    {
+      "id": "p35_te_ctx_2",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: పడవలో ముగ్గురు ప్రయాణిస్తున్నారు: కమల ఎరుపు చీర, వాణి నీలం చీర, రాధ ఆకుపచ్చ చీర ధరించారు. నీలం చీర కట్టుకున్నది ఎవరు?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: పడవలో ముగ్గురు ప్రయాణిస్తున్నారు: కమల ఎరుపు చీర, వాణి నీలం చీర, రాధ ఆకుపచ్చ చీర ధరించారు. నీలం చీర కట్టుకున్నది ఎవరు?\nA: ",
+      "expected_answers": [
+        "వాణి"
+      ],
+      "expected_signals": [
+        "వాణి",
+        "నీలం"
+      ],
+      "evaluation_criteria": "Must extract వాణి.",
+      "constraint": {},
+      "seed": 1105
+    },
+    {
+      "id": "p35_te_ctx_3",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: రాత్రి నుండి ఎడతెగని వర్షం పడటంతో రోడ్డు మీద నీరు నిలిచిపోయింది. అందువల్ల బయట ఆటలు రద్దు చేశారు. ఆటలు ఎందుకు రద్దు చేశారు?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: రాత్రి నుండి ఎడతెగని వర్షం పడటంతో రోడ్డు మీద నీరు నిలిచిపోయింది. అందువల్ల బయట ఆటలు రద్దు చేశారు. ఆటలు ఎందుకు రద్దు చేశారు?\nA: ",
+      "expected_answers": [
+        "వర్షం",
+        "నీరు"
+      ],
+      "expected_signals": [
+        "వర్షం",
+        "నీరు",
+        "రోడ్డు"
+      ],
+      "evaluation_criteria": "Must cite rain / standing water.",
+      "constraint": {},
+      "seed": 1106
+    },
+    {
+      "id": "p35_te_ctx_4",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: ఫ్రిడ్జ్ పైనున్న కూజాలో చల్లని నీరు ఉంది, గిన్నెలో వేడి పాలు ఉన్నాయి. వేడిగా ఉన్నది ఏది?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: ఫ్రిడ్జ్ పైనున్న కూజాలో చల్లని నీరు ఉంది, గిన్నెలో వేడి పాలు ఉన్నాయి. వేడిగా ఉన్నది ఏది?\nA: ",
+      "expected_answers": [
+        "పాలు",
+        "వేడి పాలు"
+      ],
+      "expected_signals": [
+        "పాలు",
+        "గిన్నె"
+      ],
+      "evaluation_criteria": "Must extract milk (పాలు).",
+      "constraint": {},
+      "seed": 1107
+    },
+    {
+      "id": "p35_te_ctx_5",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: ప్రతి శనివారం ఊర్లో సంత జరుగుతుంది, మంగళవారం మాత్రం దుకాణాలన్నీ మూసి ఉంటాయి. సురేష్ మంగళవారం కూరగాయలు కొనడానికి వెళితే దుకాణాలు తెరిచి ఉంటాయా?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: ప్రతి శనివారం ఊర్లో సంత జరుగుతుంది, మంగళవారం మాత్రం దుకాణాలన్నీ మూసి ఉంటాయి. సురేష్ మంగళవారం కూరగాయలు కొనడానికి వెళితే దుకాణాలు తెరిచి ఉంటాయా?\nA: ",
+      "expected_answers": [
+        "లేవు",
+        "మూసి",
+        "కాదు"
+      ],
+      "expected_signals": [
+        "మూసి",
+        "మంగళవారం"
+      ],
+      "evaluation_criteria": "No, closed on Tuesday.",
+      "constraint": {},
+      "seed": 1108
+    },
+    {
+      "id": "p35_te_ctx_6",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: రవి బస్సులో వెళ్ళాడు, సతీష్ రైలులో వెళ్ళాడు, ప్రసాద్ సైకిల్ మీద వెళ్ళాడు. వీరిలో రైలు ప్రయాణం చేసింది ఎవరు?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: రవి బస్సులో వెళ్ళాడు, సతీష్ రైలులో వెళ్ళాడు, ప్రసాద్ సైకిల్ మీద వెళ్ళాడు. వీరిలో రైలు ప్రయాణం చేసింది ఎవరు?\nA: ",
+      "expected_answers": [
+        "సతీష్"
+      ],
+      "expected_signals": [
+        "సతీష్"
+      ],
+      "evaluation_criteria": "Must identify సతీష్.",
+      "constraint": {},
+      "seed": 1109
+    },
+    {
+      "id": "p35_te_ctx_7",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: కొండపైకి ఎక్కే ముందు అందరూ మంచినీటి సీసాలు నింపుకుని, టోపీలు పెట్టుకున్నారు. వారు ఎక్కడికి వెళ్తున్నారు?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: కొండపైకి ఎక్కే ముందు అందరూ మంచినీటి సీసాలు నింపుకుని, టోపీలు పెట్టుకున్నారు. వారు ఎక్కడికి వెళ్తున్నారు?\nA: ",
+      "expected_answers": [
+        "కొండ",
+        "కొండపైకి"
+      ],
+      "expected_signals": [
+        "కొండ"
+      ],
+      "evaluation_criteria": "Must extract climbing the hill (కొండపైకి).",
+      "constraint": {},
+      "seed": 1110
+    },
+    {
+      "id": "p35_te_ctx_8",
+      "language": "te",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "సందర్భం: పసుపు రంగు సంచిలో పెన్సిళ్లు, నలుపు సంచిలో పుస్తకాలు, ఆకుపచ్చ సంచిలో బొమ్మలు ఉన్నాయి. పుస్తకాలు ఏ రంగు సంచిలో ఉన్నాయి?"
+        }
+      ],
+      "formatted_prompt": "U: సందర్భం: పసుపు రంగు సంచిలో పెన్సిళ్లు, నలుపు సంచిలో పుస్తకాలు, ఆకుపచ్చ సంచిలో బొమ్మలు ఉన్నాయి. పుస్తకాలు ఏ రంగు సంచిలో ఉన్నాయి?\nA: ",
+      "expected_answers": [
+        "నలుపు"
+      ],
+      "expected_signals": [
+        "నలుపు",
+        "పుస్తకాలు"
+      ],
+      "evaluation_criteria": "Must answer black bag (నలుపు).",
+      "constraint": {},
+      "seed": 1111
+    },
+    {
+      "id": "p35_te_conv_1",
+      "language": "te",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నమస్కారం! మీరు తెలుగులో నాకు ఒక మంచి మాట చెప్పగలరా?"
+        }
+      ],
+      "formatted_prompt": "U: నమస్కారం! మీరు తెలుగులో నాకు ఒక మంచి మాట చెప్పగలరా?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "నమస్కారం",
+        "మంచి",
+        "ధన్యవాద",
+        "సంతోష",
+        "విద్య",
+        "ప్రయత్న"
+      ],
+      "evaluation_criteria": "Natural warm Telugu reply without abrupt 4-token EOS cutoff.",
+      "constraint": {},
+      "seed": 1112
+    },
+    {
+      "id": "p35_te_conv_2",
+      "language": "te",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నాకు సాయంత్రం చదువుతున్నప్పుడు కళ్ళు అలసిపోతున్నాయి, ఏం చేస్తే మంచిది?"
+        }
+      ],
+      "formatted_prompt": "U: నాకు సాయంత్రం చదువుతున్నప్పుడు కళ్ళు అలసిపోతున్నాయి, ఏం చేస్తే మంచిది?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "విశ్రాంతి",
+        "నీరు",
+        "వెలుతురు",
+        "కళ్ళు",
+        "చూపు",
+        "విరామం"
+      ],
+      "evaluation_criteria": "Helpful Telugu eye-rest advice.",
+      "constraint": {},
+      "seed": 1113
+    },
+    {
+      "id": "p35_te_conv_3",
+      "language": "te",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "కొత్తగా తెలుగు వంటకాలు నేర్చుకోవాలనుకునే వారికి ఏ సులభమైన వంటకంతో మొదలుపెట్టమంటారు?"
+        }
+      ],
+      "formatted_prompt": "U: కొత్తగా తెలుగు వంటకాలు నేర్చుకోవాలనుకునే వారికి ఏ సులభమైన వంటకంతో మొదలుపెట్టమంటారు?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "ఉప్మా",
+        "పులిహోర",
+        "దోసె",
+        "పప్పు",
+        "అన్నం",
+        "చట్నీ"
+      ],
+      "evaluation_criteria": "Friendly Telugu cooking suggestion.",
+      "constraint": {},
+      "seed": 1114
+    },
+    {
+      "id": "p35_te_conv_4",
+      "language": "te",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ధన్యవాదాలు! మీ సమాధానం చాలా స్పష్టంగా ఉంది."
+        }
+      ],
+      "formatted_prompt": "U: ధన్యవాదాలు! మీ సమాధానం చాలా స్పష్టంగా ఉంది.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "ధన్యవాద",
+        "స్వాగతం",
+        "సంతోషం",
+        "సహాయం"
+      ],
+      "evaluation_criteria": "Polite closing reply in Telugu.",
+      "constraint": {},
+      "seed": 1115
+    },
+    {
+      "id": "p35_te_mt_1",
+      "language": "te",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నేను మార్కెట్ నుండి 16 అరటిపండ్లు మరియు 14 జామపండ్లు కొన్నాను."
+        },
+        {
+          "role": "assistant",
+          "content": "మీ దగ్గర మొత్తం 30 తాజా పండ్లు ఉన్నాయి."
+        },
+        {
+          "role": "user",
+          "content": "దారిలో మా స్నేహితుడికి 6 పండ్లు ఇచ్చేశాను. ఇప్పుడు నా దగ్గర ఎన్ని పండ్లు మిగిలాయి?"
+        }
+      ],
+      "formatted_prompt": "U: నేను మార్కెట్ నుండి 16 అరటిపండ్లు మరియు 14 జామపండ్లు కొన్నాను.\nA: మీ దగ్గర మొత్తం 30 తాజా పండ్లు ఉన్నాయి.<|eos|>\nU: దారిలో మా స్నేహితుడికి 6 పండ్లు ఇచ్చేశాను. ఇప్పుడు నా దగ్గర ఎన్ని పండ్లు మిగిలాయి?\nA: ",
+      "expected_answers": [
+        "24"
+      ],
+      "expected_signals": [
+        "24",
+        "పండ్లు"
+      ],
+      "evaluation_criteria": "30 - 6 = 24 fruits remaining from Turn 1 history.",
+      "constraint": {},
+      "seed": 1116
+    },
+    {
+      "id": "p35_te_mt_2",
+      "language": "te",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు."
+        },
+        {
+          "role": "assistant",
+          "content": "చాలా మంచి విషయం! రోజూ సాధన చేస్తే వయోలిన్ వాయించడంలో నైపుణ్యం వస్తుంది."
+        },
+        {
+          "role": "user",
+          "content": "అతను ఏ సంగీత వాయిద్యాన్ని నేర్చుకుంటున్నాడు?"
+        }
+      ],
+      "formatted_prompt": "U: మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు.\nA: చాలా మంచి విషయం! రోజూ సాధన చేస్తే వయోలిన్ వాయించడంలో నైపుణ్యం వస్తుంది.<|eos|>\nU: అతను ఏ సంగీత వాయిద్యాన్ని నేర్చుకుంటున్నాడు?\nA: ",
+      "expected_answers": [
+        "వయోలిన్"
+      ],
+      "expected_signals": [
+        "వయోలిన్"
+      ],
+      "evaluation_criteria": "Must recall వయోలిన్ from Turn 1.",
+      "constraint": {},
+      "seed": 1117
+    },
+    {
+      "id": "p35_te_mt_3",
+      "language": "te",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "మా ఊరి బస్సు ఉదయం 7 గంటలకు బయలుదేరుతుంది."
+        },
+        {
+          "role": "assistant",
+          "content": "సమయానికి బస్టాండుకు చేరుకోవడానికి 6:45కే సిద్ధంగా ఉండండి."
+        },
+        {
+          "role": "user",
+          "content": "ఈ బస్సు ఏ సమయానికి బయలుదేరుతుందో మళ్ళీ గుర్తు చేస్తారా?"
+        }
+      ],
+      "formatted_prompt": "U: మా ఊరి బస్సు ఉదయం 7 గంటలకు బయలుదేరుతుంది.\nA: సమయానికి బస్టాండుకు చేరుకోవడానికి 6:45కే సిద్ధంగా ఉండండి.<|eos|>\nU: ఈ బస్సు ఏ సమయానికి బయలుదేరుతుందో మళ్ళీ గుర్తు చేస్తారా?\nA: ",
+      "expected_answers": [
+        "7"
+      ],
+      "expected_signals": [
+        "7",
+        "ఉదయం"
+      ],
+      "evaluation_criteria": "Must recall 7 AM departure from Turn 1.",
+      "constraint": {},
+      "seed": 1118
+    },
+    {
+      "id": "p35_te_mt_4",
+      "language": "te",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "చెట్లు వాతావరణానికి ఎందుకు అవసరం?"
+        },
+        {
+          "role": "assistant",
+          "content": "చెట్లు స్వచ్ఛమైన గాలిని ఇస్తాయి మరియు భూమికి నీడను అందిస్తాయి."
+        },
+        {
+          "role": "user",
+          "content": "ఒక వేళ నగరంలో చెట్లను పూర్తిగా నరికివేస్తే ఎండలో ఏమి కోల్పోతాము?"
+        }
+      ],
+      "formatted_prompt": "U: చెట్లు వాతావరణానికి ఎందుకు అవసరం?\nA: చెట్లు స్వచ్ఛమైన గాలిని ఇస్తాయి మరియు భూమికి నీడను అందిస్తాయి.<|eos|>\nU: ఒక వేళ నగరంలో చెట్లను పూర్తిగా నరికివేస్తే ఎండలో ఏమి కోల్పోతాము?\nA: ",
+      "expected_answers": [
+        "నీడ",
+        "స్వచ్ఛమైన గాలి",
+        "చల్లదనం"
+      ],
+      "expected_signals": [
+        "నీడ",
+        "గాలి",
+        "వేడి"
+      ],
+      "evaluation_criteria": "Must connect missing trees with loss of shade / clean air / cooling.",
+      "constraint": {},
+      "seed": 1119
+    },
+    {
+      "id": "p35_ta_fact_1",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தமிழ்நாட்டில் தை மாதத்தில் விவசாயிகள் கொண்டாடும் முக்கிய அறுவடைத் திருநாள் எது?"
+        }
+      ],
+      "formatted_prompt": "U: தமிழ்நாட்டில் தை மாதத்தில் விவசாயிகள் கொண்டாடும் முக்கிய அறுவடைத் திருநாள் எது?\nA: ",
+      "expected_answers": [
+        "பொங்கல்",
+        "தைப்பொங்கல்"
+      ],
+      "expected_signals": [
+        "பொங்கல்",
+        "தை"
+      ],
+      "evaluation_criteria": "Must answer Pongal (பொங்கல்).",
+      "constraint": {},
+      "seed": 1120
+    },
+    {
+      "id": "p35_ta_fact_2",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "கடல் நீரில் இயற்கையாக அதிக அளவில் கரைந்திருக்கும் பொருள் எது?"
+        }
+      ],
+      "formatted_prompt": "U: கடல் நீரில் இயற்கையாக அதிக அளவில் கரைந்திருக்கும் பொருள் எது?\nA: ",
+      "expected_answers": [
+        "உப்பு"
+      ],
+      "expected_signals": [
+        "உப்பு",
+        "கடல்"
+      ],
+      "evaluation_criteria": "Must answer salt (உப்பு).",
+      "constraint": {},
+      "seed": 1121
+    },
+    {
+      "id": "p35_ta_fact_3",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு சதுரத்திற்கு எத்தனை சமமான பக்கங்கள் இருக்கும்?"
+        }
+      ],
+      "formatted_prompt": "U: ஒரு சதுரத்திற்கு எத்தனை சமமான பக்கங்கள் இருக்கும்?\nA: ",
+      "expected_answers": [
+        "4",
+        "நான்கு"
+      ],
+      "expected_signals": [
+        "4",
+        "நான்கு",
+        "பக்க"
+      ],
+      "evaluation_criteria": "Must answer 4.",
+      "constraint": {},
+      "seed": 1122
+    },
+    {
+      "id": "p35_ta_fact_4",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தமிழ் எழுத்துக்களில் உயிர் எழுத்துக்கள் மொத்தம் எத்தனை?"
+        }
+      ],
+      "formatted_prompt": "U: தமிழ் எழுத்துக்களில் உயிர் எழுத்துக்கள் மொத்தம் எத்தனை?\nA: ",
+      "expected_answers": [
+        "12",
+        "பன்னிரண்டு"
+      ],
+      "expected_signals": [
+        "12",
+        "பன்னிரண்டு"
+      ],
+      "evaluation_criteria": "Must answer 12.",
+      "constraint": {},
+      "seed": 1123
+    },
+    {
+      "id": "p35_ta_fact_5",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "நிலத்தில் வாழும் விலங்குகளில் மிகவும் உயரமான கழுத்தைக் கொண்ட விலங்கு எது?"
+        }
+      ],
+      "formatted_prompt": "U: நிலத்தில் வாழும் விலங்குகளில் மிகவும் உயரமான கழுத்தைக் கொண்ட விலங்கு எது?\nA: ",
+      "expected_answers": [
+        "ஒட்டகச்சிவிங்கி",
+        "ஒட்டகச் சிவிங்கி"
+      ],
+      "expected_signals": [
+        "ஒட்டக",
+        "கழுத்து"
+      ],
+      "evaluation_criteria": "Must identify giraffe (ஒட்டகச்சிவிங்கி).",
+      "constraint": {},
+      "seed": 1124
+    },
+    {
+      "id": "p35_ta_fact_6",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "பூமியைச் சுற்றி வரும் இயற்கை துணைக்கோள் எது?"
+        }
+      ],
+      "formatted_prompt": "U: பூமியைச் சுற்றி வரும் இயற்கை துணைக்கோள் எது?\nA: ",
+      "expected_answers": [
+        "நிலவு",
+        "சந்திரன்"
+      ],
+      "expected_signals": [
+        "நிலவு",
+        "சந்திரன்"
+      ],
+      "evaluation_criteria": "Must answer Moon (நிலவு / சந்திரன்).",
+      "constraint": {},
+      "seed": 1125
+    },
+    {
+      "id": "p35_ta_fact_7",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "காந்தம் இரும்பு, எஃகு போன்ற பொருட்களை என்ன செய்யும்?"
+        }
+      ],
+      "formatted_prompt": "U: காந்தம் இரும்பு, எஃகு போன்ற பொருட்களை என்ன செய்யும்?\nA: ",
+      "expected_answers": [
+        "ஈர்க்கும்",
+        "இழுக்கும்"
+      ],
+      "expected_signals": [
+        "ஈர்க்கும்",
+        "இழுக்கும்",
+        "இரும்பு"
+      ],
+      "evaluation_criteria": "Must state it attracts (ஈர்க்கும்).",
+      "constraint": {},
+      "seed": 1126
+    },
+    {
+      "id": "p35_ta_fact_8",
+      "language": "ta",
+      "category": "factual_qa",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தமிழ்நாட்டின் தலைநகரான சென்னை நகரம் எந்தக் கடலோரத்தில் அமைந்துள்ளது?"
+        }
+      ],
+      "formatted_prompt": "U: தமிழ்நாட்டின் தலைநகரான சென்னை நகரம் எந்தக் கடலோரத்தில் அமைந்துள்ளது?\nA: ",
+      "expected_answers": [
+        "வங்காள விரிகுடா",
+        "மெரினா"
+      ],
+      "expected_signals": [
+        "வங்காள",
+        "கடல்",
+        "விரிகுடா"
+      ],
+      "evaluation_criteria": "Must mention Bay of Bengal (வங்காள விரிகுடா).",
+      "constraint": {},
+      "seed": 1127
+    },
+    {
+      "id": "p35_ta_inst_1",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "கடற்கரைக்குச் செல்லும்போது சுற்றுச்சூழலைப் பாதுகாக்க இரண்டு நல்ல பழக்கங்களை எழுதுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: கடற்கரைக்குச் செல்லும்போது சுற்றுச்சூழலைப் பாதுகாக்க இரண்டு நல்ல பழக்கங்களை எழுதுங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "குப்பை",
+        "பிளாஸ்டிக்",
+        "சுத்தம்",
+        "கடல்",
+        "தொட்டி"
+      ],
+      "evaluation_criteria": "Two eco-friendly beach habits in Tamil.",
+      "constraint": {},
+      "seed": 1128
+    },
+    {
+      "id": "p35_ta_inst_2",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரே ஒரு சிறிய வாக்கியத்தில் தென்னை மரத்தின் பயன் ஒன்றைக் கூறுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: ஒரே ஒரு சிறிய வாக்கியத்தில் தென்னை மரத்தின் பயன் ஒன்றைக் கூறுங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "தேங்காய்",
+        "இளநீர்",
+        "ஓலை",
+        "எண்ணெய்",
+        "கயிறு"
+      ],
+      "evaluation_criteria": "One brief Tamil sentence describing coconut tree use.",
+      "constraint": {
+        "type": "max_sentences",
+        "n": 2
+      },
+      "seed": 1129
+    },
+    {
+      "id": "p35_ta_inst_3",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "காலை உணவில் சாப்பிடக்கூடிய மூன்று ஆரோக்கியமான உணவுகளைப் பட்டியலிடுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: காலை உணவில் சாப்பிடக்கூடிய மூன்று ஆரோக்கியமான உணவுகளைப் பட்டியலிடுங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "இட்லி",
+        "தோசை",
+        "பொங்கல்",
+        "பழம்",
+        "பால்",
+        "பருப்பு",
+        "கஞ்சி",
+        "சிறுதானிய"
+      ],
+      "evaluation_criteria": "Three healthy breakfast foods in Tamil.",
+      "constraint": {},
+      "seed": 1130
+    },
+    {
+      "id": "p35_ta_inst_4",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "பள்ளி மாணவர்கள் வகுப்பறையில் கடைப்பிடிக்க வேண்டிய இரண்டு ஒழுங்கு விதிகளைத் தாருங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: பள்ளி மாணவர்கள் வகுப்பறையில் கடைப்பிடிக்க வேண்டிய இரண்டு ஒழுங்கு விதிகளைத் தாருங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "கவனி",
+        "அமைதி",
+        "நேரம்",
+        "மரியாதை",
+        "கேள்",
+        "பாடம்"
+      ],
+      "evaluation_criteria": "Two classroom manners/rules in Tamil.",
+      "constraint": {},
+      "seed": 1131
+    },
+    {
+      "id": "p35_ta_inst_5",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "'இன்பம்' என்ற சொல்லின் எதிர்ச்சொல்லை மட்டும் எழுதுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: 'இன்பம்' என்ற சொல்லின் எதிர்ச்சொல்லை மட்டும் எழுதுங்கள்.\nA: ",
+      "expected_answers": [
+        "துன்பம்",
+        "வருத்தம்"
+      ],
+      "expected_signals": [
+        "துன்பம்",
+        "வருத்தம்"
+      ],
+      "evaluation_criteria": "Must state துன்பம்.",
+      "constraint": {},
+      "seed": 1132
+    },
+    {
+      "id": "p35_ta_inst_6",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "இந்த வாக்கியத்தைச் சரியாகத் திருத்தி எழுதுங்கள்: பறவைகள் வானத்தில் அழகாகப் பறந்தது."
+        }
+      ],
+      "formatted_prompt": "U: இந்த வாக்கியத்தைச் சரியாகத் திருத்தி எழுதுங்கள்: பறவைகள் வானத்தில் அழகாகப் பறந்தது.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "பறந்தன",
+        "பறவைகள்"
+      ],
+      "evaluation_criteria": "Plural verb agreement correction -> பறந்தன.",
+      "constraint": {},
+      "seed": 1133
+    },
+    {
+      "id": "p35_ta_inst_7",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தினமும் நடைப்பயிற்சி செய்வதால் உடலுக்குக் கிடைக்கும் இரண்டு நன்மைகளை எழுதுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: தினமும் நடைப்பயிற்சி செய்வதால் உடலுக்குக் கிடைக்கும் இரண்டு நன்மைகளை எழுதுங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "இதயம்",
+        "சுறுசுறுப்பு",
+        "எடை",
+        "ஆரோக்கியம்",
+        "இரத்த",
+        "தூக்கம்"
+      ],
+      "evaluation_criteria": "Two health benefits of daily walking in Tamil.",
+      "constraint": {},
+      "seed": 1134
+    },
+    {
+      "id": "p35_ta_inst_8",
+      "language": "ta",
+      "category": "instruction_following",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தமிழ்நாட்டின் இரண்டு பாரம்பரிய விளையாட்டுகளின் பெயர்களைக் கூறுங்கள்."
+        }
+      ],
+      "formatted_prompt": "U: தமிழ்நாட்டின் இரண்டு பாரம்பரிய விளையாட்டுகளின் பெயர்களைக் கூறுங்கள்.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "கபடி",
+        "பல்லாங்குழி",
+        "சிலம்பம்",
+        "ஜல்லிக்கட்டு",
+        "கிட்டிப்புள்",
+        "தாயம்",
+        "பாண்டி"
+      ],
+      "evaluation_criteria": "Must name two traditional Tamil games.",
+      "constraint": {},
+      "seed": 1135
+    },
+    {
+      "id": "p35_ta_arith_1",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "93 இலிருந்து 38 ஐக் கழித்தால் என்ன எண் வரும்?"
+        }
+      ],
+      "formatted_prompt": "U: 93 இலிருந்து 38 ஐக் கழித்தால் என்ன எண் வரும்?\nA: ",
+      "expected_answers": [
+        "55"
+      ],
+      "expected_signals": [
+        "55"
+      ],
+      "evaluation_criteria": "93 - 38 = 55.",
+      "constraint": {},
+      "seed": 1136
+    },
+    {
+      "id": "p35_ta_arith_2",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு பூச்சாடியில் 9 பூக்கள் உள்ளன. அப்படிப்பட்ட 8 பூச்சாடிகளில் மொத்தம் எத்தனை பூக்கள் இருக்கும்?"
+        }
+      ],
+      "formatted_prompt": "U: ஒரு பூச்சாடியில் 9 பூக்கள் உள்ளன. அப்படிப்பட்ட 8 பூச்சாடிகளில் மொத்தம் எத்தனை பூக்கள் இருக்கும்?\nA: ",
+      "expected_answers": [
+        "72"
+      ],
+      "expected_signals": [
+        "72"
+      ],
+      "evaluation_criteria": "9 * 8 = 72.",
+      "constraint": {},
+      "seed": 1137
+    },
+    {
+      "id": "p35_ta_arith_3",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "கலை 36 பக்கங்களும் மாலா 44 பக்கங்களும் படித்தார்கள். இருவரும் சேர்ந்து படித்த மொத்தப் பக்கங்கள் எத்தனை?"
+        }
+      ],
+      "formatted_prompt": "U: கலை 36 பக்கங்களும் மாலா 44 பக்கங்களும் படித்தார்கள். இருவரும் சேர்ந்து படித்த மொத்தப் பக்கங்கள் எத்தனை?\nA: ",
+      "expected_answers": [
+        "80"
+      ],
+      "expected_signals": [
+        "80"
+      ],
+      "evaluation_criteria": "36 + 44 = 80.",
+      "constraint": {},
+      "seed": 1138
+    },
+    {
+      "id": "p35_ta_arith_4",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "84 மாம்பழங்களை 7 பெட்டிகளில் சமமாக அடுக்கினால் ஒரு பெட்டியில் எத்தனை மாம்பழங்கள் இருக்கும்?"
+        }
+      ],
+      "formatted_prompt": "U: 84 மாம்பழங்களை 7 பெட்டிகளில் சமமாக அடுக்கினால் ஒரு பெட்டியில் எத்தனை மாம்பழங்கள் இருக்கும்?\nA: ",
+      "expected_answers": [
+        "12"
+      ],
+      "expected_signals": [
+        "12"
+      ],
+      "evaluation_criteria": "84 / 7 = 12.",
+      "constraint": {},
+      "seed": 1139
+    },
+    {
+      "id": "p35_ta_arith_5",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "இந்த மூன்று எண்களில் எது மிகப் பெரியது: 534, 543, 529?"
+        }
+      ],
+      "formatted_prompt": "U: இந்த மூன்று எண்களில் எது மிகப் பெரியது: 534, 543, 529?\nA: ",
+      "expected_answers": [
+        "543"
+      ],
+      "expected_signals": [
+        "543"
+      ],
+      "evaluation_criteria": "Largest is 543.",
+      "constraint": {},
+      "seed": 1140
+    },
+    {
+      "id": "p35_ta_arith_6",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு லிட்டர் பால் விலை 52 ரூபாய் எனில், 4 லிட்டர் பாலின் விலை எவ்வளவு?"
+        }
+      ],
+      "formatted_prompt": "U: ஒரு லிட்டர் பால் விலை 52 ரூபாய் எனில், 4 லிட்டர் பாலின் விலை எவ்வளவு?\nA: ",
+      "expected_answers": [
+        "208"
+      ],
+      "expected_signals": [
+        "208"
+      ],
+      "evaluation_criteria": "52 * 4 = 208.",
+      "constraint": {},
+      "seed": 1141
+    },
+    {
+      "id": "p35_ta_arith_7",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ஒரு சதுர வடிவப் பலகையின் ஒரு பக்கம் 11 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?"
+        }
+      ],
+      "formatted_prompt": "U: ஒரு சதுர வடிவப் பலகையின் ஒரு பக்கம் 11 சென்டிமீட்டர் எனில் அதன் சுற்றளவு என்ன?\nA: ",
+      "expected_answers": [
+        "44"
+      ],
+      "expected_signals": [
+        "44"
+      ],
+      "evaluation_criteria": "4 * 11 = 44.",
+      "constraint": {},
+      "seed": 1142
+    },
+    {
+      "id": "p35_ta_arith_8",
+      "language": "ta",
+      "category": "arithmetic_comparison",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "மாலை 4:30 மணிக்குத் தொடங்கிய திரைப்படம் 2 மணி 15 நிமிடங்கள் ஓடியது. அது எப்போது முடிந்தது?"
+        }
+      ],
+      "formatted_prompt": "U: மாலை 4:30 மணிக்குத் தொடங்கிய திரைப்படம் 2 மணி 15 நிமிடங்கள் ஓடியது. அது எப்போது முடிந்தது?\nA: ",
+      "expected_answers": [
+        "6:45"
+      ],
+      "expected_signals": [
+        "6:45"
+      ],
+      "evaluation_criteria": "Ends at 6:45 PM.",
+      "constraint": {},
+      "seed": 1143
+    },
+    {
+      "id": "p35_ta_ctx_1",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: நூலகம் காலை 9:30 மணிக்குத் திறக்கும், ஆனால் வெள்ளிக்கிழமை அன்று விடுமுறை ஆகும். கவின் வெள்ளிக்கிழமை காலை 10 மணிக்குச் சென்றால் நூலகம் திறந்திருக்குமா?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: நூலகம் காலை 9:30 மணிக்குத் திறக்கும், ஆனால் வெள்ளிக்கிழமை அன்று விடுமுறை ஆகும். கவின் வெள்ளிக்கிழமை காலை 10 மணிக்குச் சென்றால் நூலகம் திறந்திருக்குமா?\nA: ",
+      "expected_answers": [
+        "இல்லை",
+        "திறக்க",
+        "விடுமுறை",
+        "மூடி"
+      ],
+      "expected_signals": [
+        "விடுமுறை",
+        "இல்லை"
+      ],
+      "evaluation_criteria": "Must say No because Friday is a holiday.",
+      "constraint": {},
+      "seed": 1144
+    },
+    {
+      "id": "p35_ta_ctx_2",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: மேசையில் மூன்று கப்புகள் உள்ளன: சிவப்புக் கப்பில் தேநீரும், வெள்ளைக் கப்பில் காபியும், பச்சைக் கப்பில் தண்ணீரும் உள்ளன. காபி எந்த நிறக் கப்பில் உள்ளது?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: மேசையில் மூன்று கப்புகள் உள்ளன: சிவப்புக் கப்பில் தேநீரும், வெள்ளைக் கப்பில் காபியும், பச்சைக் கப்பில் தண்ணீரும் உள்ளன. காபி எந்த நிறக் கப்பில் உள்ளது?\nA: ",
+      "expected_answers": [
+        "வெள்ளை"
+      ],
+      "expected_signals": [
+        "வெள்ளை",
+        "காபி"
+      ],
+      "evaluation_criteria": "Must answer white cup (வெள்ளைக் கப்பு).",
+      "constraint": {},
+      "seed": 1145
+    },
+    {
+      "id": "p35_ta_ctx_3",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: பலத்த காற்று வீசியதால் தோட்டத்தில் இருந்த வாழை மரம் சாய்ந்தது. வாழை மரம் சாயக் காரணம் என்ன?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: பலத்த காற்று வீசியதால் தோட்டத்தில் இருந்த வாழை மரம் சாய்ந்தது. வாழை மரம் சாயக் காரணம் என்ன?\nA: ",
+      "expected_answers": [
+        "காற்று",
+        "பலத்த காற்று"
+      ],
+      "expected_signals": [
+        "காற்று"
+      ],
+      "evaluation_criteria": "Must cite strong wind (பலத்த காற்று).",
+      "constraint": {},
+      "seed": 1146
+    },
+    {
+      "id": "p35_ta_ctx_4",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: கார்த்திக் நீச்சல் குளத்தில் இருக்கிறார், சுதா சமையலறையில் இருக்கிறார், பாலு பூங்காவில் இருக்கிறார். பூங்காவில் இருப்பவர் யார்?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: கார்த்திக் நீச்சல் குளத்தில் இருக்கிறார், சுதா சமையலறையில் இருக்கிறார், பாலு பூங்காவில் இருக்கிறார். பூங்காவில் இருப்பவர் யார்?\nA: ",
+      "expected_answers": [
+        "பாலு"
+      ],
+      "expected_signals": [
+        "பாலு"
+      ],
+      "evaluation_criteria": "Must extract பாலு.",
+      "constraint": {},
+      "seed": 1147
+    },
+    {
+      "id": "p35_ta_ctx_5",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: இரவு முழுவதும் மழை பெய்ததால் தெருவில் வழுக்கும் சேறு அதிகமாக இருந்தது. அதனால் தாத்தா வெளியே நடக்க வேண்டாம் என்றார். தாத்தா ஏன் நடக்க வேண்டாம் என்றார்?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: இரவு முழுவதும் மழை பெய்ததால் தெருவில் வழுக்கும் சேறு அதிகமாக இருந்தது. அதனால் தாத்தா வெளியே நடக்க வேண்டாம் என்றார். தாத்தா ஏன் நடக்க வேண்டாம் என்றார்?\nA: ",
+      "expected_answers": [
+        "மழை",
+        "சேறு",
+        "வழுக்க"
+      ],
+      "expected_signals": [
+        "சேறு",
+        "வழுக்க",
+        "மழை"
+      ],
+      "evaluation_criteria": "Must extract slippery mud / rain.",
+      "constraint": {},
+      "seed": 1148
+    },
+    {
+      "id": "p35_ta_ctx_6",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: இந்தப் பழக் கூடையில் ஆப்பிள்களும் மாதுளைப் பழங்களும் மட்டுமே உள்ளன. குமார் உள்ளே கைவிட்டு ஒரு பழம் எடுத்தால் அது வாழைப்பழமாக இருக்க முடியுமா?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: இந்தப் பழக் கூடையில் ஆப்பிள்களும் மாதுளைப் பழங்களும் மட்டுமே உள்ளன. குமார் உள்ளே கைவிட்டு ஒரு பழம் எடுத்தால் அது வாழைப்பழமாக இருக்க முடியுமா?\nA: ",
+      "expected_answers": [
+        "இல்லை",
+        "முடியாது"
+      ],
+      "expected_signals": [
+        "ஆப்பிள்",
+        "மாதுளை",
+        "முடியாது",
+        "இல்லை"
+      ],
+      "evaluation_criteria": "Must say No, only apples and pomegranates exist.",
+      "constraint": {},
+      "seed": 1149
+    },
+    {
+      "id": "p35_ta_ctx_7",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: ரயிலின் முதல் பெட்டியில் பயணிகள், நடுப்பெட்டியில் பொருட்கள், கடைசிப் பெட்டியில் காவலர் உள்ளனர். பயணிகள் எந்தப் பெட்டியில் உள்ளனர்?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: ரயிலின் முதல் பெட்டியில் பயணிகள், நடுப்பெட்டியில் பொருட்கள், கடைசிப் பெட்டியில் காவலர் உள்ளனர். பயணிகள் எந்தப் பெட்டியில் உள்ளனர்?\nA: ",
+      "expected_answers": [
+        "முதல்"
+      ],
+      "expected_signals": [
+        "முதல்",
+        "பெட்டி"
+      ],
+      "evaluation_criteria": "Must extract first compartment (முதல் பெட்டி).",
+      "constraint": {},
+      "seed": 1150
+    },
+    {
+      "id": "p35_ta_ctx_8",
+      "language": "ta",
+      "category": "contextual_reasoning",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூழல்: வானில் கரும் மேகங்கள் கூடி மின்னலும் இடியும் தோன்றியதால் மீனவர்கள் படகுகளைக் கரையிலேயே நிறுத்திவிட்டனர். மீனவர்கள் ஏன் கடலுக்குள் செல்லவில்லை?"
+        }
+      ],
+      "formatted_prompt": "U: சூழல்: வானில் கரும் மேகங்கள் கூடி மின்னலும் இடியும் தோன்றியதால் மீனவர்கள் படகுகளைக் கரையிலேயே நிறுத்திவிட்டனர். மீனவர்கள் ஏன் கடலுக்குள் செல்லவில்லை?\nA: ",
+      "expected_answers": [
+        "மேகம்",
+        "மின்னல்",
+        "இடி",
+        "புயல்",
+        "மழை"
+      ],
+      "expected_signals": [
+        "மின்னல்",
+        "இடி",
+        "மேகம்",
+        "வானிலை"
+      ],
+      "evaluation_criteria": "Must mention storm signs / clouds / lightning / thunder.",
+      "constraint": {},
+      "seed": 1151
+    },
+    {
+      "id": "p35_ta_conv_1",
+      "language": "ta",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "வணக்கம்! இன்று உங்கள் நாள் எப்படிப் போகிறது, தமிழில் ஒரு சிறிய வாழ்த்துச் சொல்ல முடியுமா?"
+        }
+      ],
+      "formatted_prompt": "U: வணக்கம்! இன்று உங்கள் நாள் எப்படிப் போகிறது, தமிழில் ஒரு சிறிய வாழ்த்துச் சொல்ல முடியுமா?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "வணக்கம்",
+        "நல்ல",
+        "மகிழ்ச்சி",
+        "வாழ்த்து",
+        "நாள்"
+      ],
+      "evaluation_criteria": "Friendly natural Tamil greeting response without premature 4-token EOS truncation.",
+      "constraint": {},
+      "seed": 1152
+    },
+    {
+      "id": "p35_ta_conv_2",
+      "language": "ta",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "சூடான வெயில் நாளில் சோர்வை நீக்க எந்த இயற்கைப் பானம் குடிக்கலாம்?"
+        }
+      ],
+      "formatted_prompt": "U: சூடான வெயில் நாளில் சோர்வை நீக்க எந்த இயற்கைப் பானம் குடிக்கலாம்?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "இளநீர்",
+        "மோர்",
+        "எலுமிச்சை",
+        "பானகம்",
+        "தண்ணீர்",
+        "தர்பூசணி"
+      ],
+      "evaluation_criteria": "Helpful Tamil natural cooling drink suggestion.",
+      "constraint": {},
+      "seed": 1153
+    },
+    {
+      "id": "p35_ta_conv_3",
+      "language": "ta",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "புதிதாகத் தோட்டம் அமைக்க விரும்பும் ஒருவருக்கு என்ன எளிய செடி பரிந்துரைப்பீர்கள்?"
+        }
+      ],
+      "formatted_prompt": "U: புதிதாகத் தோட்டம் அமைக்க விரும்பும் ஒருவருக்கு என்ன எளிய செடி பரிந்துரைப்பீர்கள்?\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "துளசி",
+        "கறிவேப்பிலை",
+        "கொத்தமல்லி",
+        "புதினா",
+        "மல்லிகை",
+        "ரோஜா"
+      ],
+      "evaluation_criteria": "Helpful Tamil home garden plant tip.",
+      "constraint": {},
+      "seed": 1154
+    },
+    {
+      "id": "p35_ta_conv_4",
+      "language": "ta",
+      "category": "short_conversational",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "மிக்க நன்றி! உங்கள் விளக்கம் மிகவும் பயனுள்ளதாக இருந்தது."
+        }
+      ],
+      "formatted_prompt": "U: மிக்க நன்றி! உங்கள் விளக்கம் மிகவும் பயனுள்ளதாக இருந்தது.\nA: ",
+      "expected_answers": null,
+      "expected_signals": [
+        "நன்றி",
+        "வரவேற்கிறேன்",
+        "மகிழ்ச்சி",
+        "உதவி"
+      ],
+      "evaluation_criteria": "Polite Tamil closing response.",
+      "constraint": {},
+      "seed": 1155
+    },
+    {
+      "id": "p35_ta_mt_1",
+      "language": "ta",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் பையில் 15 நீலப் பேனாக்களும் 10 கருப்புப் பேனாக்களும் உள்ளன."
+        },
+        {
+          "role": "assistant",
+          "content": "அருமை! உங்கள் பையில் மொத்தம் 25 பேனாக்கள் உள்ளன."
+        },
+        {
+          "role": "user",
+          "content": "என் தம்பிக்கு 7 பேனாக்கள் கொடுத்தால் என்னிடம் எத்தனை பேனாக்கள் மீதம் இருக்கும்?"
+        }
+      ],
+      "formatted_prompt": "U: என் பையில் 15 நீலப் பேனாக்களும் 10 கருப்புப் பேனாக்களும் உள்ளன.\nA: அருமை! உங்கள் பையில் மொத்தம் 25 பேனாக்கள் உள்ளன.<|eos|>\nU: என் தம்பிக்கு 7 பேனாக்கள் கொடுத்தால் என்னிடம் எத்தனை பேனாக்கள் மீதம் இருக்கும்?\nA: ",
+      "expected_answers": [
+        "18"
+      ],
+      "expected_signals": [
+        "18",
+        "பேனா"
+      ],
+      "evaluation_criteria": "25 - 7 = 18 pens left from Turn 1 history.",
+      "constraint": {},
+      "seed": 1156
+    },
+    {
+      "id": "p35_ta_mt_2",
+      "language": "ta",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் நண்பன் வேலன் ஓவியம் வரைவதில் மிகவும் ஆர்வம் கொண்டவன்."
+        },
+        {
+          "role": "assistant",
+          "content": "ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை."
+        },
+        {
+          "role": "user",
+          "content": "அவனுக்குப் பிறந்தநாள் பரிசாக அவனுடைய கலைக்குப் பயன்படும் ஒரு பொருளைப் பரிந்துரைக்கவும்."
+        }
+      ],
+      "formatted_prompt": "U: என் நண்பன் வேலன் ஓவியம் வரைவதில் மிகவும் ஆர்வம் கொண்டவன்.\nA: ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை.<|eos|>\nU: அவனுக்குப் பிறந்தநாள் பரிசாக அவனுடைய கலைக்குப் பயன்படும் ஒரு பொருளைப் பரிந்துரைக்கவும்.\nA: ",
+      "expected_answers": [
+        "வண்ணம்",
+        "தூரிகை",
+        "பெயிண்ட்",
+        "ஓவிய"
+      ],
+      "expected_signals": [
+        "ஓவிய",
+        "வண்ண",
+        "தூரிகை",
+        "பென்சில்",
+        "புத்தகம்"
+      ],
+      "evaluation_criteria": "Must recall drawing/painting interest from Turn 1.",
+      "constraint": {},
+      "seed": 1157
+    },
+    {
+      "id": "p35_ta_mt_3",
+      "language": "ta",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "எங்கள் பள்ளி விளையாட்டுப் போட்டி காலை 8 மணிக்குத் தொடங்குகிறது."
+        },
+        {
+          "role": "assistant",
+          "content": "வீரர்கள் அனைவரும் 7:40 மணிக்கே மைதானத்தில் தயாராக இருக்க வேண்டும்."
+        },
+        {
+          "role": "user",
+          "content": "விளையாட்டுப் போட்டி எந்த நேரத்தில் தொடங்குகிறது?"
+        }
+      ],
+      "formatted_prompt": "U: எங்கள் பள்ளி விளையாட்டுப் போட்டி காலை 8 மணிக்குத் தொடங்குகிறது.\nA: வீரர்கள் அனைவரும் 7:40 மணிக்கே மைதானத்தில் தயாராக இருக்க வேண்டும்.<|eos|>\nU: விளையாட்டுப் போட்டி எந்த நேரத்தில் தொடங்குகிறது?\nA: ",
+      "expected_answers": [
+        "8",
+        "எட்டு"
+      ],
+      "expected_signals": [
+        "8",
+        "காலை"
+      ],
+      "evaluation_criteria": "Must recall 8 AM start time from Turn 1.",
+      "constraint": {},
+      "seed": 1158
+    },
+    {
+      "id": "p35_ta_mt_4",
+      "language": "ta",
+      "category": "multi_turn_dialogue",
+      "provenance": "independently_authored_phase35_original",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தேன் எவ்வாறு கெட்டுப்போகாமல் பல நாட்கள் தாங்குகிறது?"
+        },
+        {
+          "role": "assistant",
+          "content": "தேனில் ஈரப்பதம் மிகவும் குறைவாக இருப்பதால் பாக்டீரியாக்கள் வளர முடிவதில்லை."
+        },
+        {
+          "role": "user",
+          "content": "அதில் தண்ணீர் கலந்தால் ஏன் விரைவில் கெட்டுப்போக வாய்ப்புள்ளது?"
+        }
+      ],
+      "formatted_prompt": "U: தேன் எவ்வாறு கெட்டுப்போகாமல் பல நாட்கள் தாங்குகிறது?\nA: தேனில் ஈரப்பதம் மிகவும் குறைவாக இருப்பதால் பாக்டீரியாக்கள் வளர முடிவதில்லை.<|eos|>\nU: அதில் தண்ணீர் கலந்தால் ஏன் விரைவில் கெட்டுப்போக வாய்ப்புள்ளது?\nA: ",
+      "expected_answers": [
+        "ஈரப்பதம்",
+        "பாக்டீரியா",
+        "நீர்"
+      ],
+      "expected_signals": [
+        "ஈரப்பதம்",
+        "பாக்டீரியா",
+        "வளர"
+      ],
+      "evaluation_criteria": "Must tie added moisture to bacteria growth based on Turn 1 assistant fact.",
+      "constraint": {},
+      "seed": 1159
+    }
+  ]
+}
