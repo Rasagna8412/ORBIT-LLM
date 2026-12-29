@@ -1,0 +1,38 @@
+{
+  "phase": "phase36_protected_asset_verification",
+  "total_snapshot_files_verified": 371,
+  "missing_count": 0,
+  "mismatch_count": 0,
+  "missing_files": [],
+  "mismatched_files": [],
+  "checkpoints": {
+    "pretrained_v0_2": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "expected": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "actual": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "match": true
+    },
+    "sft_v1": {
+      "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "expected": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "actual": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "match": true
+    },
+    "sft_v2_1": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "expected": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "actual": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "match": true
+    }
+  },
+  "benchmark_160": {
+    "path": "C:\\orbit_runs\\sft_v2_1\\phase35_evaluation\\benchmarks\\phase35_new_benchmark_160.json",
+    "expected_sha256": "af051dd5a47ac889ce50317f3f54b715e94853641a0afe33a02f40bad51b13ff",
+    "actual_sha256": "af051dd5a47ac889ce50317f3f54b715e94853641a0afe33a02f40bad51b13ff",
+    "match": true
+  },
+  "orbit_llm_git_head": "138d2e05dfc1d5b813f8365b8303f600bd0b0309",
+  "orbit_llm_git_clean": true,
+  "git_status_short": "",
+  "all_protections_passed": true
+}
