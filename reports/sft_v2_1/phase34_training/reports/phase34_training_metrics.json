@@ -1,0 +1,173 @@
+{
+  "phase": "phase34_controlled_sft_v2_1",
+  "steps_completed": 1461,
+  "epochs_completed": 3,
+  "wall_clock_seconds": 512.37,
+  "stopped_early": false,
+  "stop_reason": null,
+  "interrupted": false,
+  "first_step": {
+    "step": 1,
+    "epoch": 1,
+    "train_loss": 3.629293,
+    "train_perplexity": 37.6862,
+    "learning_rate": 4.1095890410958903e-07,
+    "grad_norm": 3.138042,
+    "tokens_per_second": 6878.52,
+    "val_loss": null,
+    "val_perplexity": null,
+    "gpu_memory_allocated_mb": 206.99,
+    "gpu_memory_peak_mb": 736.62,
+    "timestamp": 1798515211.2924151
+  },
+  "last_step": {
+    "step": 1461,
+    "epoch": 3,
+    "train_loss": 2.795053,
+    "train_perplexity": 16.3635,
+    "learning_rate": 3e-06,
+    "grad_norm": 3.417623,
+    "tokens_per_second": 5250.31,
+    "val_loss": 2.961441,
+    "val_perplexity": 19.3258,
+    "gpu_memory_allocated_mb": 191.04,
+    "gpu_memory_peak_mb": 863.23,
+    "timestamp": 1798515722.6472092
+  },
+  "train_loss_min": 2.74279,
+  "train_loss_max": 3.629293,
+  "train_loss_mean": 3.1434,
+  "baseline_step_0_val_loss_bf16": 3.351767,
+  "baseline_step_0_val_ppl_bf16": 28.5531,
+  "best_val_loss_bf16": 2.961367,
+  "best_val_ppl_bf16": 19.3244,
+  "final_val_loss_bf16": 2.961441,
+  "final_val_ppl_bf16": 19.3258,
+  "grad_norm_min": 1.832379,
+  "grad_norm_max": 3.417623,
+  "grad_norm_mean": 2.2504,
+  "tps_mean": 9300.44,
+  "tps_min": 2926.64,
+  "tps_max": 14530.98,
+  "non_finite_loss_steps": [],
+  "non_finite_grad_steps": [],
+  "eval_points": [
+    {
+      "step": 162,
+      "epoch": 1,
+      "lr_post_step": 2.99901385881434e-05,
+      "train_loss": 3.118725,
+      "val_loss": 3.099827,
+      "val_ppl": 22.1941
+    },
+    {
+      "step": 324,
+      "epoch": 1,
+      "lr_post_step": 2.8797632019179754e-05,
+      "train_loss": 3.210391,
+      "val_loss": 3.044344,
+      "val_ppl": 20.9963
+    },
+    {
+      "step": 486,
+      "epoch": 1,
+      "lr_post_step": 2.5785961021173198e-05,
+      "train_loss": 3.087374,
+      "val_loss": 3.016407,
+      "val_ppl": 20.4178
+    },
+    {
+      "step": 648,
+      "epoch": 2,
+      "lr_post_step": 2.1400636139813245e-05,
+      "train_loss": 3.033981,
+      "val_loss": 2.997514,
+      "val_ppl": 20.0357
+    },
+    {
+      "step": 810,
+      "epoch": 2,
+      "lr_post_step": 1.6290369828157907e-05,
+      "train_loss": 2.940816,
+      "val_loss": 2.985009,
+      "val_ppl": 19.7867
+    },
+    {
+      "step": 972,
+      "epoch": 2,
+      "lr_post_step": 1.121111369401273e-05,
+      "train_loss": 3.069428,
+      "val_loss": 2.973382,
+      "val_ppl": 19.558
+    },
+    {
+      "step": 1134,
+      "epoch": 3,
+      "lr_post_step": 6.914232070838314e-06,
+      "train_loss": 3.049994,
+      "val_loss": 2.968404,
+      "val_ppl": 19.4608
+    },
+    {
+      "step": 1296,
+      "epoch": 3,
+      "lr_post_step": 4.035354175096493e-06,
+      "train_loss": 2.983682,
+      "val_loss": 2.96441,
+      "val_ppl": 19.3833
+    },
+    {
+      "step": 1458,
+      "epoch": 3,
+      "lr_post_step": 3.0003467309926623e-06,
+      "train_loss": 2.770673,
+      "val_loss": 2.961367,
+      "val_ppl": 19.3244
+    },
+    {
+      "step": 1461,
+      "epoch": 3,
+      "lr_post_step": 3e-06,
+      "train_loss": 2.795053,
+      "val_loss": 2.961441,
+      "val_ppl": 19.3258
+    }
+  ],
+  "phase29_comparison": {
+    "phase29_wall_clock_seconds": 809.37,
+    "phase29_steps_completed": 2025,
+    "phase29_best_val_loss_bf16": 2.8926964247791633,
+    "phase29_final_val_loss_bf16": 2.8926964247791633,
+    "phase29_first_step": {
+      "step": 1,
+      "epoch": 1,
+      "train_loss": 3.572738,
+      "train_perplexity": 35.614,
+      "learning_rate": 4.0000000000000003e-07,
+      "grad_norm": 3.453493,
+      "tokens_per_second": 3362.33,
+      "val_loss": null,
+      "val_perplexity": null,
+      "gpu_memory_allocated_mb": 203.68,
+      "gpu_memory_peak_mb": 747.74,
+      "timestamp": 1798446913.2316334
+    },
+    "phase29_last_step": {
+      "step": 2025,
+      "epoch": 3,
+      "train_loss": 2.80546,
+      "train_perplexity": 16.5347,
+      "learning_rate": 3e-06,
+      "grad_norm": 2.489233,
+      "tokens_per_second": 5260.25,
+      "val_loss": 2.892696,
+      "val_perplexity": 18.0419,
+      "gpu_memory_allocated_mb": 209.43,
+      "gpu_memory_peak_mb": 865.13,
+      "timestamp": 1798447721.3622684
+    },
+    "phase29_grad_norm_mean": 2.5864,
+    "phase29_tps_mean": 5904.5,
+    "comparability_note": "Phase 29 trained on 21,600 sft_v1/processed_v2 examples and evaluated on processed_v2/val.jsonl; Phase 34 trained on 15,564 deduplicated zero-leakage sft_v2_1 examples and evaluated on sft_v2_1/val.jsonl."
+  }
+}

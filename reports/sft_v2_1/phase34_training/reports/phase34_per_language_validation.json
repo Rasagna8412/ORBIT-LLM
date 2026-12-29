@@ -1,0 +1,476 @@
+{
+  "validation_split": "C:\\orbit_runs\\sft_v2_1\\processed\\val.jsonl",
+  "test_split_untouched": true,
+  "best_checkpoint": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+  "best_step": 1458,
+  "latest_step": 1461,
+  "per_language_pre_vs_post": {
+    "overall": {
+      "examples": 864,
+      "supervised_tokens": 74594,
+      "pre_sft_loss": 3.351641,
+      "post_sft_v2_1_loss": 2.961425,
+      "delta_loss": -0.390216,
+      "pre_sft_ppl": 28.5495,
+      "post_sft_v2_1_ppl": 19.3255,
+      "delta_ppl": -9.224,
+      "ppl_reduction_pct": 32.31
+    },
+    "en": {
+      "examples": 218,
+      "supervised_tokens": 17616,
+      "pre_sft_loss": 3.458472,
+      "post_sft_v2_1_loss": 3.084598,
+      "delta_loss": -0.373874,
+      "pre_sft_ppl": 31.7684,
+      "post_sft_v2_1_ppl": 21.8587,
+      "delta_ppl": -9.9097,
+      "ppl_reduction_pct": 31.19
+    },
+    "hi": {
+      "examples": 219,
+      "supervised_tokens": 18254,
+      "pre_sft_loss": 3.153371,
+      "post_sft_v2_1_loss": 2.775755,
+      "delta_loss": -0.377616,
+      "pre_sft_ppl": 23.4149,
+      "post_sft_v2_1_ppl": 16.0507,
+      "delta_ppl": -7.3642,
+      "ppl_reduction_pct": 31.45
+    },
+    "ta": {
+      "examples": 214,
+      "supervised_tokens": 18787,
+      "pre_sft_loss": 3.278549,
+      "post_sft_v2_1_loss": 2.945301,
+      "delta_loss": -0.333248,
+      "pre_sft_ppl": 26.5372,
+      "post_sft_v2_1_ppl": 19.0164,
+      "delta_ppl": -7.5208,
+      "ppl_reduction_pct": 28.34
+    },
+    "te": {
+      "examples": 213,
+      "supervised_tokens": 19937,
+      "pre_sft_loss": 3.507656,
+      "post_sft_v2_1_loss": 3.037782,
+      "delta_loss": -0.469874,
+      "pre_sft_ppl": 33.37,
+      "post_sft_v2_1_ppl": 20.8589,
+      "delta_ppl": -12.5111,
+      "ppl_reduction_pct": 37.49
+    }
+  },
+  "epoch_per_language_trajectory_fp32": [
+    {
+      "label": "baseline_v0_2_best",
+      "step": 0,
+      "epoch": 0,
+      "fp32_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 3.351641,
+          "perplexity": 28.5495
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.458472,
+            "perplexity": 31.7684
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 3.153371,
+            "perplexity": 23.4149
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 3.278549,
+            "perplexity": 26.5372
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.507656,
+            "perplexity": 33.37
+          }
+        }
+      }
+    },
+    {
+      "label": "epoch_1_end",
+      "step": 487,
+      "epoch": 1,
+      "fp32_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 3.01663,
+          "perplexity": 20.4223
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.128962,
+            "perplexity": 22.8502
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.824495,
+            "perplexity": 16.8524
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.998911,
+            "perplexity": 20.0637
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.109987,
+            "perplexity": 22.4208
+          }
+        }
+      }
+    },
+    {
+      "label": "epoch_2_end",
+      "step": 974,
+      "epoch": 2,
+      "fp32_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.973403,
+          "perplexity": 19.5584
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.09412,
+            "perplexity": 22.0678
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.787812,
+            "perplexity": 16.2454
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.95547,
+            "perplexity": 19.2108
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.05356,
+            "perplexity": 21.1907
+          }
+        }
+      }
+    },
+    {
+      "label": "epoch_3_best",
+      "step": 1458,
+      "epoch": 3,
+      "fp32_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961425,
+          "perplexity": 19.3255
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084598,
+            "perplexity": 21.8587
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775755,
+            "perplexity": 16.0507
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945301,
+            "perplexity": 19.0164
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.037782,
+            "perplexity": 20.8589
+          }
+        }
+      }
+    },
+    {
+      "label": "epoch_3_final_latest",
+      "step": 1461,
+      "epoch": 3,
+      "fp32_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961416,
+          "perplexity": 19.3253
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084669,
+            "perplexity": 21.8602
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775794,
+            "perplexity": 16.0514
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945305,
+            "perplexity": 19.0165
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.037644,
+            "perplexity": 20.856
+          }
+        }
+      }
+    }
+  ],
+  "post_evaluations": {
+    "baseline_step_0": {
+      "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "checkpoint_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "step": 0,
+      "trainer_amp_eval": {
+        "val_loss": 3.351767,
+        "val_perplexity": 28.5531,
+        "is_full_eval": true
+      },
+      "fp32_per_language_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 3.351641,
+          "perplexity": 28.5495
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.458472,
+            "perplexity": 31.7684
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 3.153371,
+            "perplexity": 23.4149
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 3.278549,
+            "perplexity": 26.5372
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.507656,
+            "perplexity": 33.37
+          }
+        }
+      }
+    },
+    "sft_v2_1_best": {
+      "checkpoint": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "checkpoint_sha256": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "global_step": 1458,
+      "epoch": 2,
+      "parameter_count": 13817856,
+      "nan_count": 0,
+      "inf_count": 0,
+      "trainer_amp_eval": {
+        "val_loss": 2.961367,
+        "val_perplexity": 19.3244,
+        "is_full_eval": true
+      },
+      "fp32_per_language_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961425,
+          "perplexity": 19.3255
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084598,
+            "perplexity": 21.8587
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775755,
+            "perplexity": 16.0507
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945301,
+            "perplexity": 19.0164
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.037782,
+            "perplexity": 20.8589
+          }
+        }
+      }
+    },
+    "sft_v2_1_latest": {
+      "checkpoint": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_latest.pt",
+      "checkpoint_sha256": "223b9fac6a64d0d3c99442ea68e450593ebf7f9e84caeba89957f48ba0752c0f",
+      "global_step": 1461,
+      "epoch": 2,
+      "parameter_count": 13817856,
+      "nan_count": 0,
+      "inf_count": 0,
+      "trainer_amp_eval": {
+        "val_loss": 2.961441,
+        "val_perplexity": 19.3258,
+        "is_full_eval": true
+      },
+      "fp32_per_language_eval": {
+        "overall": {
+          "examples": 864,
+          "supervised_tokens": 74594,
+          "loss": 2.961416,
+          "perplexity": 19.3253
+        },
+        "by_language": {
+          "en": {
+            "examples": 218,
+            "supervised_tokens": 17616,
+            "loss": 3.084669,
+            "perplexity": 21.8602
+          },
+          "hi": {
+            "examples": 219,
+            "supervised_tokens": 18254,
+            "loss": 2.775794,
+            "perplexity": 16.0514
+          },
+          "ta": {
+            "examples": 214,
+            "supervised_tokens": 18787,
+            "loss": 2.945305,
+            "perplexity": 19.0165
+          },
+          "te": {
+            "examples": 213,
+            "supervised_tokens": 19937,
+            "loss": 3.037644,
+            "perplexity": 20.856
+          }
+        }
+      }
+    }
+  },
+  "phase29_reference_comparison": {
+    "evaluation_split": "C:\\orbit_runs\\sft_v1\\processed_v2\\val.jsonl",
+    "test_split_untouched": true,
+    "baseline_checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+    "baseline_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+    "sft_best_checkpoint": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+    "sft_best_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+    "bf16_trainer_val": {
+      "step_0_loss": 3.370651,
+      "step_0_ppl": 29.0975,
+      "step_2025_best_loss": 2.892696,
+      "step_2025_best_ppl": 18.0419,
+      "delta_loss": -0.477955,
+      "delta_ppl": -11.0556
+    },
+    "fp32_per_language_val": {
+      "overall": {
+        "examples": 1200,
+        "supervised_tokens": 79428,
+        "pre_sft_loss": 3.370517,
+        "pre_sft_ppl": 29.0936,
+        "post_sft_loss": 2.892633,
+        "post_sft_ppl": 18.0408,
+        "delta_loss": -0.477884,
+        "delta_ppl": -11.0528,
+        "ppl_reduction_pct": 37.99
+      },
+      "en": {
+        "examples": 300,
+        "supervised_tokens": 21873,
+        "pre_sft_loss": 3.439988,
+        "pre_sft_ppl": 31.1866,
+        "post_sft_loss": 3.086494,
+        "post_sft_ppl": 21.9002,
+        "delta_loss": -0.353494,
+        "delta_ppl": -9.2864,
+        "ppl_reduction_pct": 29.78
+      },
+      "hi": {
+        "examples": 300,
+        "supervised_tokens": 25361,
+        "pre_sft_loss": 3.154331,
+        "pre_sft_ppl": 23.4373,
+        "post_sft_loss": 2.791103,
+        "post_sft_ppl": 16.299,
+        "delta_loss": -0.363228,
+        "delta_ppl": -7.1383,
+        "ppl_reduction_pct": 30.46
+      },
+      "ta": {
+        "examples": 300,
+        "supervised_tokens": 15677,
+        "pre_sft_loss": 3.595554,
+        "pre_sft_ppl": 36.4359,
+        "post_sft_loss": 2.786016,
+        "post_sft_ppl": 16.2163,
+        "delta_loss": -0.809538,
+        "delta_ppl": -20.2196,
+        "ppl_reduction_pct": 55.49
+      },
+      "te": {
+        "examples": 300,
+        "supervised_tokens": 16517,
+        "pre_sft_loss": 3.396867,
+        "pre_sft_ppl": 29.8704,
+        "post_sft_loss": 2.893001,
+        "post_sft_ppl": 18.0474,
+        "delta_loss": -0.503866,
+        "delta_ppl": -11.823,
+        "ppl_reduction_pct": 39.58
+      }
+    }
+  }
+}
