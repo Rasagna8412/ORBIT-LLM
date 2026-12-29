@@ -244,6 +244,8 @@ def create_app(
                     repetition_penalty=req.repetition_penalty,
                     no_repeat_ngram_size=req.no_repeat_ngram_size,
                     penalize_prompt_tokens=req.penalize_prompt_tokens,
+                    protect_utf8_bytes=req.protect_utf8_bytes,
+                    ngram_soft_guard_threshold=req.ngram_soft_guard_threshold,
                 )
             except ValueError as exc:
                 raise HTTPException(status_code=400, detail=str(exc)) from exc

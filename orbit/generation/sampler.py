@@ -38,6 +38,21 @@ def _validate_no_repeat_ngram_size(no_repeat_ngram_size: int) -> int:
     return no_repeat_ngram_size
 
 
+def _validate_soft_guard_threshold(threshold: Optional[float]) -> Optional[float]:
+    if threshold is None:
+        return None
+    if isinstance(threshold, bool) or not isinstance(threshold, (int, float)):
+        raise ValueError(
+            f"high_conf_soft_threshold must be None or in (0.0, 1.0], got {threshold!r}"
+        )
+    val = float(threshold)
+    if not math.isfinite(val) or not (0.0 < val <= 1.0):
+        raise ValueError(
+            f"high_conf_soft_threshold must be None or in (0.0, 1.0], got {threshold!r}"
+        )
+    return val
+
+
 def _extract_batch_histories(
     token_ids: Optional[TokenHistoryInput],
     batch_size: int,
@@ -96,6 +111,7 @@ def apply_repetition_penalty(
     logits: torch.Tensor,
     token_ids: Optional[TokenHistoryInput],
     repetition_penalty: float = 1.0,
+    exempt_token_ids: Optional[Set[int]] = None,
 ) -> torch.Tensor:
     """Apply CTRL-style repetition penalty across positive and negative logits."""
     if logits.ndim != 2:
@@ -114,7 +130,10 @@ def apply_repetition_penalty(
     for b, row_toks in enumerate(rows):
         if not row_toks:
             continue
-        unique_ids = sorted(set(row_toks))
+        unique_set = set(row_toks) - exempt_token_ids if exempt_token_ids else set(row_toks)
+        if not unique_set:
+            continue
+        unique_ids = sorted(unique_set)
         idx_t = torch.tensor(unique_ids, dtype=torch.long, device=logits.device)
         sel = out[b, idx_t]
         out[b, idx_t] = torch.where(sel > 0, sel / penalty, sel * penalty)
@@ -158,12 +177,17 @@ def apply_no_repeat_ngram_blocking(
     logits: torch.Tensor,
     token_history: Optional[TokenHistoryInput],
     no_repeat_ngram_size: int = 0,
+    exempt_token_ids: Optional[Set[int]] = None,
+    high_conf_soft_threshold: Optional[float] = None,
+    min_remaining_prob: float = 0.005,
+    soft_penalty: float = 6.0,
 ) -> torch.Tensor:
-    """Mask logits to ``-inf`` for tokens that would repeat an existing n-gram, with safe fallback."""
+    """Mask logits to ``-inf`` for tokens that would repeat an existing n-gram, with byte/tail safety."""
     if logits.ndim != 2:
         raise ValueError(f"Expected 2D logits (batch, vocab), got {tuple(logits.shape)}")
 
     ngram_n = _validate_no_repeat_ngram_size(no_repeat_ngram_size)
+    th = _validate_soft_guard_threshold(high_conf_soft_threshold)
     if ngram_n == 0 or token_history is None:
         return logits
 
@@ -175,14 +199,27 @@ def apply_no_repeat_ngram_blocking(
     out = logits.clone()
     for b, row_hist in enumerate(rows):
         blocked = compute_blocked_ngram_tokens(row_hist, no_repeat_ngram_size=ngram_n)
+        if exempt_token_ids:
+            blocked = blocked - exempt_token_ids
         if not blocked:
             continue
         idx_t = torch.tensor(sorted(blocked), dtype=torch.long, device=logits.device)
         candidate_row = out[b].clone()
         candidate_row[idx_t] = float("-inf")
         # Safe fallback: never leave a row with zero finite candidates.
-        if bool(torch.isfinite(candidate_row).any().item()):
-            out[b] = candidate_row
+        if not bool(torch.isfinite(candidate_row).any().item()):
+            continue
+        # High-confidence tail protection: if blocking a near-certain subword leaves only <0.5%
+        # noise candidates, apply a bounded penalty instead of -inf to avoid cross-script tail spikes.
+        if th is not None:
+            pre_probs = F.softmax(out[b].float(), dim=-1)
+            blocked_mass = float(pre_probs[idx_t].sum().item())
+            if blocked_mass >= th:
+                rem_probs = torch.where(torch.isfinite(candidate_row), pre_probs, torch.zeros_like(pre_probs))
+                if float(rem_probs.max().item()) < min_remaining_prob:
+                    candidate_row = out[b].clone()
+                    candidate_row[idx_t] = candidate_row[idx_t] - soft_penalty
+        out[b] = candidate_row
     return out
 
 
@@ -228,6 +265,10 @@ def sample_next_token(
     no_repeat_ngram_size: int = 0,
     ngram_history: Optional[TokenHistoryInput] = None,
     generator: Optional[torch.Generator] = None,
+    exempt_token_ids: Optional[Set[int]] = None,
+    ngram_soft_guard_threshold: Optional[float] = None,
+    ngram_min_remaining_prob: float = 0.005,
+    ngram_soft_penalty: float = 6.0,
 ) -> torch.Tensor:
     """Select next token IDs of shape ``(batch_size, 1)`` from logits ``(batch_size, vocab_size)``."""
     if logits.ndim != 2:
@@ -239,6 +280,7 @@ def sample_next_token(
 
     _validate_repetition_penalty(repetition_penalty)
     _validate_no_repeat_ngram_size(no_repeat_ngram_size)
+    _validate_soft_guard_threshold(ngram_soft_guard_threshold)
 
     working_logits = logits.float()
     if repetition_penalty > 1.0 and penalty_history is not None:
@@ -246,12 +288,17 @@ def sample_next_token(
             working_logits,
             token_ids=penalty_history,
             repetition_penalty=repetition_penalty,
+            exempt_token_ids=exempt_token_ids,
         )
     if no_repeat_ngram_size > 0 and ngram_history is not None:
         working_logits = apply_no_repeat_ngram_blocking(
             working_logits,
             token_history=ngram_history,
             no_repeat_ngram_size=no_repeat_ngram_size,
+            exempt_token_ids=exempt_token_ids,
+            high_conf_soft_threshold=ngram_soft_guard_threshold,
+            min_remaining_prob=ngram_min_remaining_prob,
+            soft_penalty=ngram_soft_penalty,
         )
 
     if strat == "greedy":

@@ -5,12 +5,51 @@ from __future__ import annotations
 import math
 import time
 from dataclasses import asdict, dataclass
-from typing import Any, Dict, List, Optional
+from typing import Any, Dict, List, Optional, Sequence, Set, Tuple
 
 import torch
 
-from orbit.generation.sampler import VALID_STRATEGIES, sample_next_token
+from orbit.generation.sampler import VALID_STRATEGIES, _validate_soft_guard_threshold, sample_next_token
 from orbit.model.orbit_model import ORBITModel
+
+
+def _collect_utf8_byte_token_ids(tokenizer: Any) -> Tuple[Set[int], Dict[int, bytes]]:
+    """Identify partial UTF-8 byte tokens from an ORBITTokenizer to prevent mid-character corruption."""
+    raw_map = getattr(tokenizer, "_id_to_raw_bytes", None)
+    if not isinstance(raw_map, dict):
+        return set(), {}
+    partial_ids: Set[int] = set()
+    clean_map: Dict[int, bytes] = {}
+    for tid, raw_b in raw_map.items():
+        if not isinstance(raw_b, (bytes, bytearray)) or not raw_b:
+            continue
+        rb = bytes(raw_b)
+        clean_map[int(tid)] = rb
+        try:
+            rb.decode("utf-8", errors="strict")
+        except UnicodeDecodeError:
+            partial_ids.add(int(tid))
+    return partial_ids, clean_map
+
+
+def _ends_with_incomplete_utf8(token_ids: Sequence[int], raw_byte_map: Dict[int, bytes]) -> bool:
+    """Return True if trailing tokens end inside an unclosed multi-byte UTF-8 character."""
+    if not raw_byte_map or not token_ids:
+        return False
+    tail_buf = bytearray()
+    for tid in token_ids[-4:]:
+        rb = raw_byte_map.get(int(tid))
+        if rb is not None:
+            tail_buf.extend(rb)
+        else:
+            tail_buf.clear()
+    if not tail_buf:
+        return False
+    try:
+        tail_buf.decode("utf-8", errors="strict")
+        return False
+    except UnicodeDecodeError as exc:
+        return "unexpected end of data" in str(exc)
 
 
 @dataclass
@@ -28,6 +67,10 @@ class GenerationConfig:
     repetition_penalty: float = 1.0
     no_repeat_ngram_size: int = 0
     penalize_prompt_tokens: bool = False
+    protect_utf8_bytes: bool = True
+    ngram_soft_guard_threshold: Optional[float] = None
+    ngram_min_remaining_prob: float = 0.005
+    ngram_soft_penalty: float = 6.0
 
     def __post_init__(self) -> None:
         if self.max_new_tokens <= 0:
@@ -66,6 +109,11 @@ class GenerationConfig:
             raise ValueError(
                 f"penalize_prompt_tokens must be a bool, got {self.penalize_prompt_tokens!r}"
             )
+        if not isinstance(self.protect_utf8_bytes, bool):
+            raise ValueError(
+                f"protect_utf8_bytes must be a bool, got {self.protect_utf8_bytes!r}"
+            )
+        _validate_soft_guard_threshold(self.ngram_soft_guard_threshold)
 
     def to_dict(self) -> Dict[str, Any]:
         return asdict(self)
@@ -87,8 +135,12 @@ class GenerationResult:
 class AutoregressiveGenerator:
     """Runs step-by-step autoregressive next-token generation on ORBITModel."""
 
-    def __init__(self, model: ORBITModel) -> None:
+    def __init__(self, model: ORBITModel, tokenizer: Optional[Any] = None) -> None:
         self.model = model
+        self.tokenizer = tokenizer
+        self._partial_utf8_ids, self._raw_byte_map = (
+            _collect_utf8_byte_token_ids(tokenizer) if tokenizer is not None else (set(), {})
+        )
 
     @torch.no_grad()
     def generate(
@@ -149,6 +201,14 @@ class AutoregressiveGenerator:
                 logits = self.model(model_input).logits[:, -1, :]
 
                 active_history = seq[0].tolist() if cfg.penalize_prompt_tokens else generated
+                in_utf8_char = (
+                    cfg.protect_utf8_bytes
+                    and bool(self._raw_byte_map)
+                    and _ends_with_incomplete_utf8(seq[0].tolist(), self._raw_byte_map)
+                )
+                step_rep_pen = 1.0 if in_utf8_char else cfg.repetition_penalty
+                step_ngram = 0 if in_utf8_char else cfg.no_repeat_ngram_size
+                exempt_ids = self._partial_utf8_ids if (cfg.protect_utf8_bytes and self._partial_utf8_ids) else None
 
                 next_tok_tensor = sample_next_token(
                     logits=logits,
@@ -156,11 +216,15 @@ class AutoregressiveGenerator:
                     temperature=cfg.temperature,
                     top_k=cfg.top_k,
                     top_p=cfg.top_p,
-                    repetition_penalty=cfg.repetition_penalty,
+                    repetition_penalty=step_rep_pen,
                     penalty_history=active_history,
-                    no_repeat_ngram_size=cfg.no_repeat_ngram_size,
+                    no_repeat_ngram_size=step_ngram,
                     ngram_history=active_history,
                     generator=rng,
+                    exempt_token_ids=exempt_ids,
+                    ngram_soft_guard_threshold=cfg.ngram_soft_guard_threshold,
+                    ngram_min_remaining_prob=cfg.ngram_min_remaining_prob,
+                    ngram_soft_penalty=cfg.ngram_soft_penalty,
                 )
                 next_tok = int(next_tok_tensor.item())
                 seq = torch.cat([seq, next_tok_tensor], dim=1)

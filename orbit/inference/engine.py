@@ -3,13 +3,18 @@
 from __future__ import annotations
 
 from dataclasses import asdict, dataclass
-from typing import Any, Dict, Optional, overload
+from typing import Any, Dict, List, Optional, Sequence, overload
 
 import torch
 
 from orbit.generation import AutoregressiveGenerator, GenerationConfig
 from orbit.model import ORBITModel
 from orbit.tokenizer import ORBITTokenizer
+from orbit.training.sft_dataset import (
+    COMPACT_ROLE_FORMAT,
+    SFTChatFormat,
+    encode_inference_turns,
+)
 from orbit.utilities.device import get_memory_stats
 from orbit.utilities.logging import get_logger
 
@@ -57,7 +62,7 @@ class ORBITInference:
         self.tokenizer = tokenizer
         self.training_stage = training_stage
         self.checkpoint_name = checkpoint_name
-        self.generator = AutoregressiveGenerator(model)
+        self.generator = AutoregressiveGenerator(model, tokenizer=tokenizer)
         self.logger = get_logger("orbit.inference")
         self.model.eval()
 
@@ -107,6 +112,83 @@ class ORBITInference:
             "warning": self.warning_message,
         }
 
+    @staticmethod
+    def format_conversation_prompt(
+        turns: Sequence[Dict[str, str]],
+        chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
+    ) -> str:
+        """Render turns using the canonical conversation serialization template."""
+        return chat_format.format_prompt_for_inference(turns)
+
+    def encode_conversation_prompt(
+        self,
+        turns: Sequence[Dict[str, str]],
+        chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
+        truncate_prompt: bool = True,
+    ) -> List[int]:
+        """Encode single-turn or multi-turn conversation prefixes identically to SFT training."""
+        return encode_inference_turns(
+            tokenizer=self.tokenizer,
+            turns=turns,
+            chat_format=chat_format,
+            context_length=self.model.config.context_length,
+            truncate_prompt=truncate_prompt,
+        )
+
+    def _run_generation_from_ids(
+        self,
+        prompt_text: str,
+        prompt_ids: List[int],
+        max_tokens: int,
+        strategy: str,
+        temperature: float,
+        top_k: int,
+        top_p: float,
+        seed: Optional[int],
+        stop_on_eos: bool,
+        truncate_prompt: bool,
+        repetition_penalty: float,
+        no_repeat_ngram_size: int,
+        penalize_prompt_tokens: bool,
+        protect_utf8_bytes: bool,
+        ngram_soft_guard_threshold: Optional[float],
+    ) -> InferenceResponse:
+        gen_cfg = GenerationConfig(
+            max_new_tokens=max_tokens,
+            strategy=strategy,
+            temperature=temperature,
+            top_k=top_k,
+            top_p=top_p,
+            seed=seed,
+            stop_on_eos=stop_on_eos,
+            truncate_prompt=truncate_prompt,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
+            penalize_prompt_tokens=penalize_prompt_tokens,
+            protect_utf8_bytes=protect_utf8_bytes,
+            ngram_soft_guard_threshold=ngram_soft_guard_threshold,
+        )
+        result = self.generator.generate(prompt_ids, config=gen_cfg)
+        generated_text = self.tokenizer.decode(result.generated_ids, skip_special_tokens=True)
+        full_text = prompt_text + generated_text
+        mem = get_memory_stats(self.device)
+
+        return InferenceResponse(
+            prompt=prompt_text,
+            generated_text=generated_text,
+            full_text=full_text,
+            prompt_tokens=result.prompt_length,
+            tokens_generated=result.tokens_generated,
+            stopped_on_eos=result.stopped_on_eos,
+            elapsed_seconds=round(result.elapsed_seconds, 4),
+            tokens_per_second=round(result.tokens_per_second, 2),
+            device=str(self.device),
+            training_stage=self.training_stage,
+            is_trained=self.is_trained,
+            warning=self.warning_message,
+            memory_stats=mem,
+        )
+
     def generate_with_metrics(
         self,
         prompt: str,
@@ -121,6 +203,8 @@ class ORBITInference:
         repetition_penalty: float = 1.0,
         no_repeat_ngram_size: int = 0,
         penalize_prompt_tokens: bool = False,
+        protect_utf8_bytes: bool = True,
+        ngram_soft_guard_threshold: Optional[float] = None,
     ) -> InferenceResponse:
         if not isinstance(prompt, str):
             raise TypeError(f"prompt must be str, got {type(prompt).__name__}")
@@ -130,8 +214,10 @@ class ORBITInference:
             bos = self.tokenizer.bos_token_id if self.tokenizer.bos_token_id is not None else 0
             prompt_ids = [bos]
 
-        gen_cfg = GenerationConfig(
-            max_new_tokens=max_tokens,
+        return self._run_generation_from_ids(
+            prompt_text=prompt,
+            prompt_ids=prompt_ids,
+            max_tokens=max_tokens,
             strategy=strategy,
             temperature=temperature,
             top_k=top_k,
@@ -142,27 +228,88 @@ class ORBITInference:
             repetition_penalty=repetition_penalty,
             no_repeat_ngram_size=no_repeat_ngram_size,
             penalize_prompt_tokens=penalize_prompt_tokens,
+            protect_utf8_bytes=protect_utf8_bytes,
+            ngram_soft_guard_threshold=ngram_soft_guard_threshold,
         )
-        result = self.generator.generate(prompt_ids, config=gen_cfg)
-        generated_text = self.tokenizer.decode(result.generated_ids, skip_special_tokens=True)
-        full_text = prompt + generated_text
-        mem = get_memory_stats(self.device)
 
-        return InferenceResponse(
-            prompt=prompt,
-            generated_text=generated_text,
-            full_text=full_text,
-            prompt_tokens=result.prompt_length,
-            tokens_generated=result.tokens_generated,
-            stopped_on_eos=result.stopped_on_eos,
-            elapsed_seconds=round(result.elapsed_seconds, 4),
-            tokens_per_second=round(result.tokens_per_second, 2),
-            device=str(self.device),
-            training_stage=self.training_stage,
-            is_trained=self.is_trained,
-            warning=self.warning_message,
-            memory_stats=mem,
+    def generate_from_turns_with_metrics(
+        self,
+        turns: Sequence[Dict[str, str]],
+        max_tokens: int = 64,
+        strategy: str = "top_p",
+        temperature: float = 0.8,
+        top_k: int = 40,
+        top_p: float = 0.9,
+        seed: Optional[int] = None,
+        stop_on_eos: bool = True,
+        truncate_prompt: bool = True,
+        repetition_penalty: float = 1.0,
+        no_repeat_ngram_size: int = 0,
+        penalize_prompt_tokens: bool = False,
+        protect_utf8_bytes: bool = True,
+        ngram_soft_guard_threshold: Optional[float] = None,
+        chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
+    ) -> InferenceResponse:
+        """Run conversation inference using the exact canonical SFT turn serializer."""
+        prompt_text = self.format_conversation_prompt(turns, chat_format=chat_format)
+        prompt_ids = self.encode_conversation_prompt(
+            turns, chat_format=chat_format, truncate_prompt=truncate_prompt
         )
+        return self._run_generation_from_ids(
+            prompt_text=prompt_text,
+            prompt_ids=prompt_ids,
+            max_tokens=max_tokens,
+            strategy=strategy,
+            temperature=temperature,
+            top_k=top_k,
+            top_p=top_p,
+            seed=seed,
+            stop_on_eos=stop_on_eos,
+            truncate_prompt=truncate_prompt,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
+            penalize_prompt_tokens=penalize_prompt_tokens,
+            protect_utf8_bytes=protect_utf8_bytes,
+            ngram_soft_guard_threshold=ngram_soft_guard_threshold,
+        )
+
+    def generate_from_turns(
+        self,
+        turns: Sequence[Dict[str, str]],
+        max_tokens: int = 64,
+        strategy: str = "top_p",
+        temperature: float = 0.8,
+        top_k: int = 40,
+        top_p: float = 0.9,
+        seed: Optional[int] = None,
+        stop_on_eos: bool = True,
+        truncate_prompt: bool = True,
+        return_details: bool = False,
+        repetition_penalty: float = 1.0,
+        no_repeat_ngram_size: int = 0,
+        penalize_prompt_tokens: bool = False,
+        protect_utf8_bytes: bool = True,
+        ngram_soft_guard_threshold: Optional[float] = None,
+        chat_format: SFTChatFormat = COMPACT_ROLE_FORMAT,
+    ) -> str | InferenceResponse:
+        resp = self.generate_from_turns_with_metrics(
+            turns=turns,
+            max_tokens=max_tokens,
+            strategy=strategy,
+            temperature=temperature,
+            top_k=top_k,
+            top_p=top_p,
+            seed=seed,
+            stop_on_eos=stop_on_eos,
+            truncate_prompt=truncate_prompt,
+            repetition_penalty=repetition_penalty,
+            no_repeat_ngram_size=no_repeat_ngram_size,
+            penalize_prompt_tokens=penalize_prompt_tokens,
+            protect_utf8_bytes=protect_utf8_bytes,
+            ngram_soft_guard_threshold=ngram_soft_guard_threshold,
+            chat_format=chat_format,
+        )
+        return resp if return_details else resp.generated_text
 
     @overload
     def generate(
@@ -180,6 +327,8 @@ class ORBITInference:
         repetition_penalty: float = 1.0,
         no_repeat_ngram_size: int = 0,
         penalize_prompt_tokens: bool = False,
+        protect_utf8_bytes: bool = True,
+        ngram_soft_guard_threshold: Optional[float] = None,
     ) -> str: ...
 
     def generate(
@@ -197,6 +346,8 @@ class ORBITInference:
         repetition_penalty: float = 1.0,
         no_repeat_ngram_size: int = 0,
         penalize_prompt_tokens: bool = False,
+        protect_utf8_bytes: bool = True,
+        ngram_soft_guard_threshold: Optional[float] = None,
     ) -> str | InferenceResponse:
         resp = self.generate_with_metrics(
             prompt=prompt,
@@ -211,5 +362,7 @@ class ORBITInference:
             repetition_penalty=repetition_penalty,
             no_repeat_ngram_size=no_repeat_ngram_size,
             penalize_prompt_tokens=penalize_prompt_tokens,
+            protect_utf8_bytes=protect_utf8_bytes,
+            ngram_soft_guard_threshold=ngram_soft_guard_threshold,
         )
         return resp if return_details else resp.generated_text

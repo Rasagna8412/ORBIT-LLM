@@ -61,6 +61,8 @@ class GenerateRequest(BaseModel):
     repetition_penalty: float = Field(default=1.0, ge=1.0, le=5.0, allow_inf_nan=False)
     no_repeat_ngram_size: int = Field(default=0, ge=0, le=20)
     penalize_prompt_tokens: bool = False
+    protect_utf8_bytes: bool = True
+    ngram_soft_guard_threshold: Optional[float] = Field(default=None, gt=0.0, le=1.0, allow_inf_nan=False)
     seed: Optional[int] = Field(default=None, ge=0)
     stop_on_eos: bool = True
 
