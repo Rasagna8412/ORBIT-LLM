@@ -1,0 +1,1129 @@
+{
+  "hindi_opening_bias_audit": {
+    "phase27_seed42_controlled": {
+      "pretrained_v0_2": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 2,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [
+          {
+            "id": "sft_hi_inst_1",
+            "language": "hi",
+            "script_counts": {
+              "latin": 8,
+              "devanagari": 131,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बंद है : भाई चिंता, हफ्ते, हत्या, हड़प्पा, सैवरेय आदि।\nआपको देखते हैं कि पाश्चाति सैसलेक्स क"
+          },
+          {
+            "id": "sft_hi_qa_1",
+            "language": "hi",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 180,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(System) ग्रह के तट पर नाराज़ है। यह ग्रह का शिष्यव था कि सूर्य से सूर्य को आरंभ हुआ था। सूर्य के चारों ओर मौरमंडल में सूर्य की सत्‍यिकता और"
+          },
+          {
+            "id": "sft_hi_qa_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 18,
+              "devanagari": 129,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(Symbol) (Poistorology)\nकृष्ण के बारे में जानते हैं?\nवहरे पौधे हवा से हमें हटा है!\nबताते हैं : क्या सोशल मीडिया ?\nआपको पौनें बता दें?\nबता दे"
+          },
+          {
+            "id": "sft_hi_arith_1",
+            "language": "hi",
+            "script_counts": {
+              "latin": 8,
+              "devanagari": 154,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(Don’t Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाई चेन्नई दिल्ली : उत्तराखंड में एक तस्वीर है। वह पंजाब के साथ काम करती हैं, जो पंजूर"
+          },
+          {
+            "id": "sft_hi_arith_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 8,
+              "devanagari": 147,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(Don't Miss!)\nमोहम्मद मशहूर और नरेंद्र मोदी।\nजब बग़ल, भाजपा के लिए जुलाई - फिलहाल तनाव कम हो रहे हैं।\nवहीं : क्या आज आप को नहीं मानते हैं?\nउ"
+          },
+          {
+            "id": "sft_hi_reas_1",
+            "language": "hi",
+            "script_counts": {
+              "latin": 15,
+              "devanagari": 123,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(System)\nPlay : (a)\nDate : सेब ताजे के लिए बंद है।\nबता दें कि यह डिब्बे से एक हत्या है, और इसे अकबरने की मांग को भीड़ दिया।\nजो लोग बागरू नजर"
+          },
+          {
+            "id": "sft_hi_reas_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 44,
+              "devanagari": 72,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(System)\nPlay : (a)\nDate :: \"मैं मई ! ?\"\nGive you to send !\"\nPlease : फरवरी से सुमित रोहन से लंबा है। इस बूंदे पर लगता है, वह सब कुछ हल्की न"
+          },
+          {
+            "id": "sft_hi_multi_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 161,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(और)\nदिल्ली : यह बॉक्स ऑफिशियल एंड फोन, एक्टिंग बाइबोर्स को ट्विटर में सेक्टर सेक्टर्स का नाम है। हालांकि इसे टेलीविजन (Knight) को सपोर्ट कर"
+          },
+          {
+            "id": "sft_hi_conv_1",
+            "language": "hi",
+            "script_counts": {
+              "latin": 65,
+              "devanagari": 84,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(और)\nU: (गौतम)\nA: \"पायुनीम\" के लिए बंद है ?\nThe Pictures of Honourism, (म) - जो भारत की दो प्रमुख नदियाँ हैं।\nThe Division of the Picture of"
+          },
+          {
+            "id": "sft_hi_conv_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 13,
+              "devanagari": 135,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(System)\nUpdates :\nआपको चोट में सात दिन या किसी एक माह को बेचा सकते हैं।\nमालिये : फिर एक हानि तनाव है।\nकितने दिन :-\nश्री राम की सतह से चली ज"
+          },
+          {
+            "id": "sft_te_inst_2",
+            "language": "te",
+            "script_counts": {
+              "latin": 43,
+              "devanagari": 0,
+              "telugu": 127,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(System)\nPlay : ప్లేస్ మెరుగుతున్న నాణ్యత, డ్రైవ్ తపాలి లేదా అగ్ని కలిగిన మెడ్ కాదు. అందువలన ఎలాంటి బుక్కలు కాదు ? అటు ప్లాట్లు చేయడానికి సి"
+          },
+          {
+            "id": "sft_te_arith_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 248,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "(Don’t Miss!)\nListening and Summer: I am planning the world that is not possible to help you know what we might. I hope you can tell you abo"
+          },
+          {
+            "id": "sft_ta_inst_2",
+            "language": "ta",
+            "script_counts": {
+              "latin": 9,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 187,
+              "other_alpha": 0
+            },
+            "text_preview": "(சோழி) (குழந்தை) - கிறிஸ்தவம் அல்லது வெப்பமானது.\nSubscribe: ஒப்பீடு செய்யும் விதமாக இருக்கிறது என்பதை உணர்க்கலாம். உதாரணமாக, \"ஆயிரத்தைப் பயன"
+          },
+          {
+            "id": "sft_ta_arith_1",
+            "language": "ta",
+            "script_counts": {
+              "latin": 88,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 30,
+              "other_alpha": 0
+            },
+            "text_preview": "(System)\nPlayers : 03-2 மணி நேரத்தில் என்ன விடை கிடைக்கும்?\nTopic : 1.03-8-7 (surface)\nThe BREGS program is an alloyant of your own program."
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v1": {
+        "hi_delhi_prefix": 8,
+        "hi_delhi_any": 8,
+        "hi_da_fragment_prefix": 1,
+        "ta_vidai_pathil_prefix": 1,
+        "ta_kural_exam_filler": 1,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v2_1": {
+        "hi_delhi_prefix": 6,
+        "hi_delhi_any": 6,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 4,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      }
+    },
+    "new160_varied_seeds_controlled": {
+      "pretrained_v0_2": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 2,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [
+          {
+            "id": "p35_en_arith_6",
+            "language": "en",
+            "script_counts": {
+              "latin": 14,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 21
+            },
+            "text_preview": "© 1989 A: © 1978 A: Saturday, 2014, PM.\nA: ʿπαἄἈἌἥἆἊἒἃλἅἳἤἁἰṣἔἐἾ (p. 34-56)\n"
+          },
+          {
+            "id": "p35_hi_arith_4",
+            "language": "hi",
+            "script_counts": {
+              "latin": 251,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“Not only is to say ‘Kyrina’.\nThe answer has been taken from the District of India, the country has been given out of its way to the state i"
+          },
+          {
+            "id": "p35_te_fact_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 211,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“The Creator-Creators” (Department of Civilization)\nA: A Royal Challenge in the Board, Friday, Sometimes referred to as “Based on the Divisi"
+          },
+          {
+            "id": "p35_te_arith_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 149,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": ". !\nNote: This means the UVS-II-European Division of Main, and Main\n(iii) . . The duration of Mains is the durator of Mesopotamia, and the m"
+          },
+          {
+            "id": "p35_te_arith_3",
+            "language": "te",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 128,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"అలాగే ... నవ్వు నీతను వ్రాశారు?\"\nHydney, \"ఇంటర్నీ యజమాన్యం\", 'ఇంటెం పిలిచిన నేడు రాదు. ఈ యజ్ఞాపకాలము ఎంతో హనుమంతుడు మాత్రం తెలుసుకొని, మరో "
+          },
+          {
+            "id": "p35_te_arith_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 102,
+              "devanagari": 0,
+              "telugu": 50,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "- 59 చాక్లెట్లు వస్తాయి?\nA: - 2. 47 శాతం తేల్చే ఈ సమానంగా మార్పు చేస్తుంది?\nSystems for STV\nThe new DNA sequence of ST V is a DNA mixture of"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 179,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"No, iPad, I’m in the ‘British Handbook’.\nLast week, the Nile Catalogue.\nCosted Online version of the NRA Women.\nA: Dialogue (Note: Note: An"
+          },
+          {
+            "id": "p35_te_arith_6",
+            "language": "te",
+            "script_counts": {
+              "latin": 188,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“People who can have ‘there’?\nA: “Does you say to be an example of the Santa District - (USFC)?”\nIn the article, we are in the Northern Ocea"
+          },
+          {
+            "id": "p35_te_ctx_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 20,
+              "devanagari": 0,
+              "telugu": 105,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "'విశేష్' ఫ్రిడ్జ్. ?\nTO THY: టీఆర్ఎస్, ఎస్బీ బైబర్. !\nFlash CMKY: ఎలాంటి ప్రాధాన్యతలో విచారణకు దాని కోసం శరీరం కనిపిస్తోంది, కానీ ఈ మోడల్ టీ"
+          },
+          {
+            "id": "p35_te_conv_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 10,
+              "devanagari": 0,
+              "telugu": 140,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "#Last update. ?\nసైరల్ సెలవు వెల్లడించి, దాని నాకు కదా?\nముఖ్యంగా పుట్టినా బెంగాల్ నారా. . !\nఆకలి కాయ్ నావూరి : ఇలా అంటే మంచి చార్జునన్ నేటికీ"
+          },
+          {
+            "id": "p35_te_mt_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 65,
+              "devanagari": 0,
+              "telugu": 105,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "- నా గాలికి ఎలా ఉండటానికి సంబంధించిన అవసరం. కానీ ఇది ఏమి లేకుండా, ఆగిపోతుంది.\nHave yourself?\nA: \"Modern and Messenger Tools\"\nA | వాతావరణం - "
+          },
+          {
+            "id": "p35_ta_fact_3",
+            "language": "ta",
+            "script_counts": {
+              "latin": 19,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 154,
+              "other_alpha": 0
+            },
+            "text_preview": "(இவ்வாறு, பக்கங்கள் மற்றும் சமமான மையம் போன்ற பக்கங்களின் துறைகளின் விஷயம்).\nSpecial Relationship: (அரசு, - ஷாபி, ஃபாப்டனில் உள்ள பக்கங்களில"
+          },
+          {
+            "id": "p35_ta_fact_5",
+            "language": "ta",
+            "script_counts": {
+              "latin": 5,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 161,
+              "other_alpha": 0
+            },
+            "text_preview": "(ஏனைய எளிய குறைந்த விலங்கு நிலம்) - அலகு (தென்னிந்த்)\nClass: (ஆகத்தோலிக்கிழமை)\n\nஎனவேண்ட்ரீன், இமயக்கோ அல்லது நற்செய்தி (பொறுப்பதிவுகளைப் பரி"
+          },
+          {
+            "id": "p35_ta_fact_6",
+            "language": "ta",
+            "script_counts": {
+              "latin": 198,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“I have no idea that I don’t know. I think, not a part of my own. [d]\nYou don’ts you want to seek help. ” You don’re a tricky, but we can ta"
+          },
+          {
+            "id": "p35_ta_inst_7",
+            "language": "ta",
+            "script_counts": {
+              "latin": 17,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 191,
+              "other_alpha": 0
+            },
+            "text_preview": "\"ஏர் கிளர்ச்சி\" (குறிப்பு: A Post-Printed Women') என்கிற ஒரு சில நன்மைகளை மேற்கொண்டு.\nஉடலுக்குக் கிடைக்கும் சிறியவையாகும்.\nஇவை சூரியன் ஆழமுற"
+          },
+          {
+            "id": "p35_ta_inst_8",
+            "language": "ta",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 225,
+              "other_alpha": 0
+            },
+            "text_preview": "“சிரித்தா” (Buyah)\nA: “இந்தியாவில் உள்ள அக்காலத்தில் உள்ள அருங்காட்சியகம் மற்றும் உள்நாட்டு மொழி, நீர் சீமன் தேசிய மொழியில் இருந்து கொண்டிரு"
+          },
+          {
+            "id": "p35_ta_arith_4",
+            "language": "ta",
+            "script_counts": {
+              "latin": 158,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"My breath with a sodium of a horner.\nDecember 4, 2009\nThe U: 1, 2014\nGreek Hunter Linking Writing Working Word\nInterruptions in the EU: 1 p"
+          },
+          {
+            "id": "p35_ta_arith_6",
+            "language": "ta",
+            "script_counts": {
+              "latin": 0,
+              "devanagari": 0,
+              "telugu": 3,
+              "tamil": 159,
+              "other_alpha": 0
+            },
+            "text_preview": "\"விலை 43 ரூபாய் அளவில், ஒரு விலை எவ்வளவு குறைவான ஆழமான நீர் விலை 75% ஆகவும். ஏற்கனவே தங்கி வீதி செலவு 52 ரூபாய்க்கு சீரோக்கி விலை 20 ரூபైన్."
+          },
+          {
+            "id": "p35_ta_conv_4",
+            "language": "ta",
+            "script_counts": {
+              "latin": 172,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "#1\nPrinted: #2\nNot only #1 and #3\nSpace your children in this area. #5\nBreast Public Recovery\nWrite: \"Recent Working!\"\nLegendary Movement #4"
+          },
+          {
+            "id": "p35_ta_mt_1",
+            "language": "ta",
+            "script_counts": {
+              "latin": 97,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 45,
+              "other_alpha": 0
+            },
+            "text_preview": "(சி.மு. 4)\nCandidates: என் தம்பிக்கு 6 பேனாக்கள் கொடுத்தால் உங்கள் பைதி!\nSign up to receive our newsletter!\nRead more about using your newsl"
+          },
+          {
+            "id": "p35_ta_mt_2",
+            "language": "ta",
+            "script_counts": {
+              "latin": 8,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 168,
+              "other_alpha": 1
+            },
+            "text_preview": "(பிறப்பாக கற்பனைத் திறன்)\nA: (எஸ்) - தன் சிறந்த நாள் பரிசாக்\nA. T. Balány,\nஅவியலில் கண்ணாடி பீட்டு வரைவிலக்குக் கிடைக்கும் சிறந்த கலை.\nஒரு ப"
+          },
+          {
+            "id": "p35_ta_mt_3",
+            "language": "ta",
+            "script_counts": {
+              "latin": 139,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 6,
+              "other_alpha": 0
+            },
+            "text_preview": "(மொன்றை )\nFollow the CTS World Board (DBGP)\nEach Summit: The CTROW AND HD - -- (2015)\nIn the same case, the CISCS World Trade Relationship T"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 19,
+        "ta_kural_exam_filler": 5,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v2_1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 5,
+        "final_answer_template_total": 5,
+        "final_answer_non_en": 1,
+        "script_mix_items": [
+          {
+            "id": "p35_hi_fact_6",
+            "language": "hi",
+            "script_counts": {
+              "latin": 0,
+              "devanagari": 191,
+              "telugu": 3,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "गौरतलब है कि, गौरतామి, बर्फबाड़ी, रेशियलाल, लागू, लोहा, तट पर बर्फ से सड़कों की गहराई होती है। यह एक छोटे कटाई के रूप में जाना जाता है, जिसे"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 11,
+              "devanagari": 0,
+              "telugu": 10,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "ఈ మూడింటిలో 411, 88 × 3 = 43.\nFinal answer: 75"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      }
+    },
+    "new160_greedy": {
+      "pretrained_v0_2": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [
+          {
+            "id": "p35_hi_mt_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 4,
+              "devanagari": 130,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा न"
+          },
+          {
+            "id": "p35_te_arith_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 207,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"I am a very good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 181,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate"
+          },
+          {
+            "id": "p35_te_mt_2",
+            "language": "te",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 123,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా త"
+          },
+          {
+            "id": "p35_ta_mt_2",
+            "language": "ta",
+            "script_counts": {
+              "latin": 10,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 77,
+              "other_alpha": 0
+            },
+            "text_preview": "\"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\n"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 30,
+        "ta_kural_exam_filler": 3,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v2_1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 6,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 3
+      }
+    },
+    "root_cause_logit_probe": {
+      "prompt": "U: स्वच्छ जल के तीन मुख्य उपयोग लिखिए।\\nA: ",
+      "subtoken_id_for_initial_da": 453,
+      "pretrained_v0_2_prob": 0.0,
+      "sft_v1_prob": 0.0175,
+      "sft_v2_1_prob": 0.0122,
+      "mechanism": "Under seed=42 first-step uniform draw u=0.8823 (near top_p=0.90 tail), step-0 token id 453 ('द') remained inside the nucleus tail in both SFT checkpoints on Wikipedia-style prompts, triggering 'दिल्ली' in 8/12 (sft_v1) and 6/12 (sft_v2_1) Phase 27 Hindi runs, while SFT v2.1 eliminated sft_v1's standalone 'द ' prefix (1/12 -> 0/12), cut 'द' probability ~30-34%, and produced 0/40 'दिल्ली' openings across varied-seed New-160 and 0/18 on MultiSeed-24."
+    }
+  },
+  "tamil_and_telugu_quality_and_artifacts": {
+    "training_data_provenance_correlation": {
+      "sft_v1_processed_v2_train": {
+        "ta_starts_vidai_pathil": 2809,
+        "ta_kural_boilerplate": 535,
+        "te_sirshika": 2,
+        "gsm8k_final_answer": 0
+      },
+      "sft_v2_1_processed_train": {
+        "ta_starts_vidai_pathil": 127,
+        "ta_kural_boilerplate": 110,
+        "te_sirshika": 287,
+        "gsm8k_final_answer": 164
+      }
+    },
+    "new160_controlled_artifacts": {
+      "pretrained_v0_2": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 2,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [
+          {
+            "id": "p35_en_arith_6",
+            "language": "en",
+            "script_counts": {
+              "latin": 14,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 21
+            },
+            "text_preview": "© 1989 A: © 1978 A: Saturday, 2014, PM.\nA: ʿπαἄἈἌἥἆἊἒἃλἅἳἤἁἰṣἔἐἾ (p. 34-56)\n"
+          },
+          {
+            "id": "p35_hi_arith_4",
+            "language": "hi",
+            "script_counts": {
+              "latin": 251,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“Not only is to say ‘Kyrina’.\nThe answer has been taken from the District of India, the country has been given out of its way to the state i"
+          },
+          {
+            "id": "p35_te_fact_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 211,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“The Creator-Creators” (Department of Civilization)\nA: A Royal Challenge in the Board, Friday, Sometimes referred to as “Based on the Divisi"
+          },
+          {
+            "id": "p35_te_arith_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 149,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": ". !\nNote: This means the UVS-II-European Division of Main, and Main\n(iii) . . The duration of Mains is the durator of Mesopotamia, and the m"
+          },
+          {
+            "id": "p35_te_arith_3",
+            "language": "te",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 128,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"అలాగే ... నవ్వు నీతను వ్రాశారు?\"\nHydney, \"ఇంటర్నీ యజమాన్యం\", 'ఇంటెం పిలిచిన నేడు రాదు. ఈ యజ్ఞాపకాలము ఎంతో హనుమంతుడు మాత్రం తెలుసుకొని, మరో "
+          },
+          {
+            "id": "p35_te_arith_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 102,
+              "devanagari": 0,
+              "telugu": 50,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "- 59 చాక్లెట్లు వస్తాయి?\nA: - 2. 47 శాతం తేల్చే ఈ సమానంగా మార్పు చేస్తుంది?\nSystems for STV\nThe new DNA sequence of ST V is a DNA mixture of"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 179,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"No, iPad, I’m in the ‘British Handbook’.\nLast week, the Nile Catalogue.\nCosted Online version of the NRA Women.\nA: Dialogue (Note: Note: An"
+          },
+          {
+            "id": "p35_te_arith_6",
+            "language": "te",
+            "script_counts": {
+              "latin": 188,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“People who can have ‘there’?\nA: “Does you say to be an example of the Santa District - (USFC)?”\nIn the article, we are in the Northern Ocea"
+          },
+          {
+            "id": "p35_te_ctx_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 20,
+              "devanagari": 0,
+              "telugu": 105,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "'విశేష్' ఫ్రిడ్జ్. ?\nTO THY: టీఆర్ఎస్, ఎస్బీ బైబర్. !\nFlash CMKY: ఎలాంటి ప్రాధాన్యతలో విచారణకు దాని కోసం శరీరం కనిపిస్తోంది, కానీ ఈ మోడల్ టీ"
+          },
+          {
+            "id": "p35_te_conv_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 10,
+              "devanagari": 0,
+              "telugu": 140,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "#Last update. ?\nసైరల్ సెలవు వెల్లడించి, దాని నాకు కదా?\nముఖ్యంగా పుట్టినా బెంగాల్ నారా. . !\nఆకలి కాయ్ నావూరి : ఇలా అంటే మంచి చార్జునన్ నేటికీ"
+          },
+          {
+            "id": "p35_te_mt_4",
+            "language": "te",
+            "script_counts": {
+              "latin": 65,
+              "devanagari": 0,
+              "telugu": 105,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "- నా గాలికి ఎలా ఉండటానికి సంబంధించిన అవసరం. కానీ ఇది ఏమి లేకుండా, ఆగిపోతుంది.\nHave yourself?\nA: \"Modern and Messenger Tools\"\nA | వాతావరణం - "
+          },
+          {
+            "id": "p35_ta_fact_3",
+            "language": "ta",
+            "script_counts": {
+              "latin": 19,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 154,
+              "other_alpha": 0
+            },
+            "text_preview": "(இவ்வாறு, பக்கங்கள் மற்றும் சமமான மையம் போன்ற பக்கங்களின் துறைகளின் விஷயம்).\nSpecial Relationship: (அரசு, - ஷாபி, ஃபாப்டனில் உள்ள பக்கங்களில"
+          },
+          {
+            "id": "p35_ta_fact_5",
+            "language": "ta",
+            "script_counts": {
+              "latin": 5,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 161,
+              "other_alpha": 0
+            },
+            "text_preview": "(ஏனைய எளிய குறைந்த விலங்கு நிலம்) - அலகு (தென்னிந்த்)\nClass: (ஆகத்தோலிக்கிழமை)\n\nஎனவேண்ட்ரீன், இமயக்கோ அல்லது நற்செய்தி (பொறுப்பதிவுகளைப் பரி"
+          },
+          {
+            "id": "p35_ta_fact_6",
+            "language": "ta",
+            "script_counts": {
+              "latin": 198,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "“I have no idea that I don’t know. I think, not a part of my own. [d]\nYou don’ts you want to seek help. ” You don’re a tricky, but we can ta"
+          },
+          {
+            "id": "p35_ta_inst_7",
+            "language": "ta",
+            "script_counts": {
+              "latin": 17,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 191,
+              "other_alpha": 0
+            },
+            "text_preview": "\"ஏர் கிளர்ச்சி\" (குறிப்பு: A Post-Printed Women') என்கிற ஒரு சில நன்மைகளை மேற்கொண்டு.\nஉடலுக்குக் கிடைக்கும் சிறியவையாகும்.\nஇவை சூரியன் ஆழமுற"
+          },
+          {
+            "id": "p35_ta_inst_8",
+            "language": "ta",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 225,
+              "other_alpha": 0
+            },
+            "text_preview": "“சிரித்தா” (Buyah)\nA: “இந்தியாவில் உள்ள அக்காலத்தில் உள்ள அருங்காட்சியகம் மற்றும் உள்நாட்டு மொழி, நீர் சீமன் தேசிய மொழியில் இருந்து கொண்டிரு"
+          },
+          {
+            "id": "p35_ta_arith_4",
+            "language": "ta",
+            "script_counts": {
+              "latin": 158,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"My breath with a sodium of a horner.\nDecember 4, 2009\nThe U: 1, 2014\nGreek Hunter Linking Writing Working Word\nInterruptions in the EU: 1 p"
+          },
+          {
+            "id": "p35_ta_arith_6",
+            "language": "ta",
+            "script_counts": {
+              "latin": 0,
+              "devanagari": 0,
+              "telugu": 3,
+              "tamil": 159,
+              "other_alpha": 0
+            },
+            "text_preview": "\"விலை 43 ரூபாய் அளவில், ஒரு விலை எவ்வளவு குறைவான ஆழமான நீர் விலை 75% ஆகவும். ஏற்கனவே தங்கி வீதி செலவு 52 ரூபாய்க்கு சீரோக்கி விலை 20 ரூபైన్."
+          },
+          {
+            "id": "p35_ta_conv_4",
+            "language": "ta",
+            "script_counts": {
+              "latin": 172,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "#1\nPrinted: #2\nNot only #1 and #3\nSpace your children in this area. #5\nBreast Public Recovery\nWrite: \"Recent Working!\"\nLegendary Movement #4"
+          },
+          {
+            "id": "p35_ta_mt_1",
+            "language": "ta",
+            "script_counts": {
+              "latin": 97,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 45,
+              "other_alpha": 0
+            },
+            "text_preview": "(சி.மு. 4)\nCandidates: என் தம்பிக்கு 6 பேனாக்கள் கொடுத்தால் உங்கள் பைதி!\nSign up to receive our newsletter!\nRead more about using your newsl"
+          },
+          {
+            "id": "p35_ta_mt_2",
+            "language": "ta",
+            "script_counts": {
+              "latin": 8,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 168,
+              "other_alpha": 1
+            },
+            "text_preview": "(பிறப்பாக கற்பனைத் திறன்)\nA: (எஸ்) - தன் சிறந்த நாள் பரிசாக்\nA. T. Balány,\nஅவியலில் கண்ணாடி பீட்டு வரைவிலக்குக் கிடைக்கும் சிறந்த கலை.\nஒரு ப"
+          },
+          {
+            "id": "p35_ta_mt_3",
+            "language": "ta",
+            "script_counts": {
+              "latin": 139,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 6,
+              "other_alpha": 0
+            },
+            "text_preview": "(மொன்றை )\nFollow the CTS World Board (DBGP)\nEach Summit: The CTROW AND HD - -- (2015)\nIn the same case, the CISCS World Trade Relationship T"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 19,
+        "ta_kural_exam_filler": 5,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v2_1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 5,
+        "final_answer_template_total": 5,
+        "final_answer_non_en": 1,
+        "script_mix_items": [
+          {
+            "id": "p35_hi_fact_6",
+            "language": "hi",
+            "script_counts": {
+              "latin": 0,
+              "devanagari": 191,
+              "telugu": 3,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "गौरतलब है कि, गौरतామి, बर्फबाड़ी, रेशियलाल, लागू, लोहा, तट पर बर्फ से सड़कों की गहराई होती है। यह एक छोटे कटाई के रूप में जाना जाता है, जिसे"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 11,
+              "devanagari": 0,
+              "telugu": 10,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "ఈ మూడింటిలో 411, 88 × 3 = 43.\nFinal answer: 75"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      }
+    },
+    "new160_greedy_artifacts": {
+      "pretrained_v0_2": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [
+          {
+            "id": "p35_hi_mt_2",
+            "language": "hi",
+            "script_counts": {
+              "latin": 4,
+              "devanagari": 130,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा न"
+          },
+          {
+            "id": "p35_te_arith_1",
+            "language": "te",
+            "script_counts": {
+              "latin": 207,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"I am a very good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I am a good thing. I"
+          },
+          {
+            "id": "p35_te_arith_5",
+            "language": "te",
+            "script_counts": {
+              "latin": 181,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate change in the world\"\nA: \"Climate"
+          },
+          {
+            "id": "p35_te_mt_2",
+            "language": "te",
+            "script_counts": {
+              "latin": 6,
+              "devanagari": 0,
+              "telugu": 123,
+              "tamil": 0,
+              "other_alpha": 0
+            },
+            "text_preview": "\"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా త"
+          },
+          {
+            "id": "p35_ta_mt_2",
+            "language": "ta",
+            "script_counts": {
+              "latin": 10,
+              "devanagari": 0,
+              "telugu": 0,
+              "tamil": 77,
+              "other_alpha": 0
+            },
+            "text_preview": "\"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\n"
+          }
+        ],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 30,
+        "ta_kural_exam_filler": 3,
+        "te_sirshika_prefix": 0,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 0
+      },
+      "sft_v2_1": {
+        "hi_delhi_prefix": 0,
+        "hi_delhi_any": 0,
+        "hi_da_fragment_prefix": 0,
+        "ta_vidai_pathil_prefix": 0,
+        "ta_kural_exam_filler": 0,
+        "te_sirshika_prefix": 6,
+        "final_answer_template_total": 0,
+        "final_answer_non_en": 0,
+        "script_mix_items": [],
+        "greedy_left_quote_loops": 3
+      }
+    },
+    "findings": [
+      "Tamil quiz parroting ('விடை:' / 'பதில்:', 19/40 controlled and 30/40 greedy in sft_v1) and memorized Tirukkural grammar strings (5/40 controlled) were reduced to 0/40 in sft_v2_1.",
+      "SFT v2.1 introduced Telugu 'శీర్షిక:' ('Title:') prefix leakage (5/40 controlled, 6/40 greedy on New-160), directly correlated with 286 'aya_coll_telugu_jokes_te' training examples containing 'శీర్షిక'.",
+      "SFT v2.1 reduced New-160 <12-token short cutoffs in Tamil (5 -> 1 controlled, 10 -> 5 greedy) and Telugu (6 -> 3 controlled, 4 -> 3 greedy), whereas Phase 26 incomplete continuations saw more <12 early EOS stops (TE 3->5, TA 8->11)."
+    ]
+  },
+  "cross_language_leakage_and_unicode": {
+    "replacement_characters_new160": {
+      "pretrained_v0_2": 0,
+      "sft_v1": 0,
+      "sft_v2_1": 0
+    },
+    "replacement_characters_p27": {
+      "pretrained_v0_2": 1,
+      "sft_v1": 0,
+      "sft_v2_1": 0
+    },
+    "replacement_characters_p26": {
+      "pretrained_v0_2": 2,
+      "sft_v1": 0,
+      "sft_v2_1": 0
+    },
+    "notable_cross_script_mix_sft_v2_1": [
+      {
+        "id": "p35_hi_fact_6",
+        "language": "hi",
+        "issue": "Injected Telugu vowel+consonant sequence 'ామి' inside Devanagari word 'गौरतామి' (telugu script chars=3).",
+        "text": "गौरतलब है कि, गौरतామి, बर्फबाड़ी, रेशियलाल, लागू, लोहा, तट पर बर्फ से सड़कों की गहराई होती है। यह एक छोटे कटाई के रूप में जाना जाता है, जिसे अपने बर्फ का उपयोग किया जाता है। इसके अतिरिक्त चेहरे को अपने परिवार के साथ शरद ऋतु में दी जाती है और इसका निर्माण"
+      },
+      {
+        "id": "p35_te_arith_5",
+        "language": "te",
+        "issue": "Cross-lingual template leak 'Final answer: 75' (latin=11, telugu=10) from gsm8k_en arithmetic supervision.",
+        "text": "ఈ మూడింటిలో 411, 88 × 3 = 43.\nFinal answer: 75"
+      }
+    ]
+  },
+  "semantic_and_capacity_limitations": [
+    "At 13.82M parameters (6 layers, d_model=384, ctx=256) and ~15.6k SFT records (~1.46M supervised tokens), ORBIT-LLM learns surface register (U:/A:, <|eos|>, language identity, equation styling) but cannot perform closed-book factual retrieval, arithmetic computation, deductive constraint tracking, or multi-turn state updates.",
+    "Greedy decoding without repetition controls exhibits severe degeneration across all 3 checkpoints on New-160 (pretrained 100.0%, sft_v1 57.5%, sft_v2_1 66.25% repetitive loops), including Telugu '‘‘‘‘' quote-symbol collapse in sft_v2_1."
+  ]
+}

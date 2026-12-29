@@ -1,0 +1,18 @@
+{
+  "total_immutable_baseline_files_checked": 347,
+  "missing_count": 0,
+  "mismatch_count": 0,
+  "missing_files": [],
+  "mismatched_files": [],
+  "checkpoints_verified": {
+    "pretrained_v0_2": true,
+    "sft_v1": true,
+    "sft_v2_1": true
+  },
+  "new_benchmark_160_sha256_expected": "af051dd5a47ac889ce50317f3f54b715e94853641a0afe33a02f40bad51b13ff",
+  "new_benchmark_160_sha256_actual": "af051dd5a47ac889ce50317f3f54b715e94853641a0afe33a02f40bad51b13ff",
+  "new_benchmark_160_intact": true,
+  "orbit_llm_git_status_clean": true,
+  "orbit_llm_git_status_output": "",
+  "all_protections_passed": true
+}

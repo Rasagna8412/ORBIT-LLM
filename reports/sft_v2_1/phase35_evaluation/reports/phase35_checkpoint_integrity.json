@@ -1,0 +1,70 @@
+{
+  "stage": "post_eval_verified",
+  "tokenizer_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+  "tokenizer_vocab_size": 8000,
+  "special_token_ids": {
+    "pad": 0,
+    "bos": 1,
+    "eos": 2,
+    "unk": 3
+  },
+  "checkpoints": {
+    "pretrained_v0_2": {
+      "label": "Original Pretrained v0.2 (best)",
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "bytes": 165948549,
+      "sha256_expected": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "sha256_actual": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "sha_matches": true,
+      "step": 22314,
+      "step_matches": true,
+      "epoch": 2,
+      "training_stage": "pretraining",
+      "params": 13817856,
+      "vocab_size": 8000,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nans": 0,
+      "infs": 0,
+      "all_checks_passed": true
+    },
+    "sft_v1": {
+      "label": "Phase 29 SFT v1 (best)",
+      "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "bytes": 165951327,
+      "sha256_expected": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "sha256_actual": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "sha_matches": true,
+      "step": 2025,
+      "step_matches": true,
+      "epoch": 2,
+      "training_stage": "instruction_tuning",
+      "params": 13817856,
+      "vocab_size": 8000,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nans": 0,
+      "infs": 0,
+      "all_checks_passed": true
+    },
+    "sft_v2_1": {
+      "label": "Phase 34 SFT v2.1 (best)",
+      "path": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "bytes": 165947523,
+      "sha256_expected": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "sha256_actual": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "sha_matches": true,
+      "step": 1458,
+      "step_matches": true,
+      "epoch": 2,
+      "training_stage": "instruction_tuning",
+      "params": 13817856,
+      "vocab_size": 8000,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "nans": 0,
+      "infs": 0,
+      "all_checks_passed": true
+    }
+  }
+}

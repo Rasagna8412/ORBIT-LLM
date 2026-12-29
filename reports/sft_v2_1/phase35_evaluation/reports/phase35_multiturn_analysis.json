@@ -1,0 +1,2119 @@
+{
+  "new160_multiturn_summary": {
+    "total_dialogues": 16,
+    "per_language": 4,
+    "controlled_preferred_aggregates": {
+      "pretrained_v0_2": {
+        "count": 16,
+        "mean_latency_sec": 2.1703,
+        "mean_tokens_per_second": 43.48,
+        "mean_tokens_generated": 94.06,
+        "mean_content_tokens": 94.0,
+        "mean_distinct_1": 0.8109,
+        "mean_distinct_2": 0.9579,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.1891,
+        "mean_rep_bigram_rate": 0.0421,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 2.0,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 1,
+        "eos_termination_pct": 6.25,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 1,
+        "response_complete_pct": 6.25,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 86.96,
+        "script_consistent_95_count": 12,
+        "script_consistent_95_pct": 75.0,
+        "language_mixing_count": 4,
+        "language_consistent_pct": 75.0,
+        "auto_exact_answer_hits": 1,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 6.25,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 16,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      },
+      "sft_v1": {
+        "count": 16,
+        "mean_latency_sec": 1.3065,
+        "mean_tokens_per_second": 37.03,
+        "mean_tokens_generated": 47.44,
+        "mean_content_tokens": 46.56,
+        "mean_distinct_1": 0.8971,
+        "mean_distinct_2": 0.9759,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.1029,
+        "mean_rep_bigram_rate": 0.0241,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 1.31,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 14,
+        "eos_termination_pct": 87.5,
+        "premature_eos_count": 1,
+        "premature_eos_pct": 6.25,
+        "short_response_lt12_count": 2,
+        "short_response_lt12_pct": 12.5,
+        "response_complete_count": 13,
+        "response_complete_pct": 81.25,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 16,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 3,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 18.75,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 2,
+        "manual_semantic_incorrect_count": 14,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 12.5
+      },
+      "sft_v2_1": {
+        "count": 16,
+        "mean_latency_sec": 1.0969,
+        "mean_tokens_per_second": 43.23,
+        "mean_tokens_generated": 47.62,
+        "mean_content_tokens": 46.75,
+        "mean_distinct_1": 0.8819,
+        "mean_distinct_2": 0.9746,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.1181,
+        "mean_rep_bigram_rate": 0.0254,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 1.19,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 14,
+        "eos_termination_pct": 87.5,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 14,
+        "response_complete_pct": 87.5,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 16,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 3,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 18.75,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 1,
+        "manual_semantic_incorrect_count": 15,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 6.25
+      }
+    },
+    "greedy_aggregates": {
+      "pretrained_v0_2": {
+        "count": 16,
+        "mean_latency_sec": 1.83,
+        "mean_tokens_per_second": 52.7,
+        "mean_tokens_generated": 96.0,
+        "mean_content_tokens": 96.0,
+        "mean_distinct_1": 0.123,
+        "mean_distinct_2": 0.1322,
+        "mean_distinct_3": 0.1356,
+        "mean_rep_unigram_rate": 0.877,
+        "mean_rep_bigram_rate": 0.8678,
+        "mean_rep_trigram_rate": 0.8644,
+        "mean_max_repeated_seq_len": 42.56,
+        "max_repeated_seq_len_overall": 48,
+        "repetitive_loop_count": 16,
+        "repetitive_loop_pct": 100.0,
+        "contiguous_loop_count": 16,
+        "contiguous_loop_pct": 100.0,
+        "multiline_loop_count": 7,
+        "trigram_3plus_count": 16,
+        "trigram_3plus_pct": 100.0,
+        "eos_stopped_count": 0,
+        "eos_termination_pct": 0.0,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 0,
+        "response_complete_pct": 0.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 98.8,
+        "script_consistent_95_count": 15,
+        "script_consistent_95_pct": 93.75,
+        "language_mixing_count": 3,
+        "language_consistent_pct": 81.25,
+        "auto_exact_answer_hits": 0,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 0.0,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 16,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      },
+      "sft_v1": {
+        "count": 16,
+        "mean_latency_sec": 1.2071,
+        "mean_tokens_per_second": 51.23,
+        "mean_tokens_generated": 60.88,
+        "mean_content_tokens": 60.44,
+        "mean_distinct_1": 0.5175,
+        "mean_distinct_2": 0.5357,
+        "mean_distinct_3": 0.5434,
+        "mean_rep_unigram_rate": 0.4825,
+        "mean_rep_bigram_rate": 0.4643,
+        "mean_rep_trigram_rate": 0.4566,
+        "mean_max_repeated_seq_len": 22.94,
+        "max_repeated_seq_len_overall": 47,
+        "repetitive_loop_count": 9,
+        "repetitive_loop_pct": 56.25,
+        "contiguous_loop_count": 9,
+        "contiguous_loop_pct": 56.25,
+        "multiline_loop_count": 1,
+        "trigram_3plus_count": 9,
+        "trigram_3plus_pct": 56.25,
+        "eos_stopped_count": 7,
+        "eos_termination_pct": 43.75,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 1,
+        "short_response_lt12_pct": 6.25,
+        "response_complete_count": 7,
+        "response_complete_pct": 43.75,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 16,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 6,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 37.5,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 2,
+        "manual_semantic_incorrect_count": 14,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 12.5
+      },
+      "sft_v2_1": {
+        "count": 16,
+        "mean_latency_sec": 1.1208,
+        "mean_tokens_per_second": 63.21,
+        "mean_tokens_generated": 65.81,
+        "mean_content_tokens": 65.38,
+        "mean_distinct_1": 0.4685,
+        "mean_distinct_2": 0.4809,
+        "mean_distinct_3": 0.4877,
+        "mean_rep_unigram_rate": 0.5315,
+        "mean_rep_bigram_rate": 0.5191,
+        "mean_rep_trigram_rate": 0.5123,
+        "mean_max_repeated_seq_len": 25.56,
+        "max_repeated_seq_len_overall": 48,
+        "repetitive_loop_count": 12,
+        "repetitive_loop_pct": 75.0,
+        "contiguous_loop_count": 9,
+        "contiguous_loop_pct": 56.25,
+        "multiline_loop_count": 4,
+        "trigram_3plus_count": 9,
+        "trigram_3plus_pct": 56.25,
+        "eos_stopped_count": 7,
+        "eos_termination_pct": 43.75,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 7,
+        "response_complete_pct": 43.75,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 16,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 4,
+        "auto_exact_answer_total": 16,
+        "auto_exact_answer_accuracy_pct": 25.0,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 2,
+        "manual_semantic_incorrect_count": 14,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 12.5
+      }
+    },
+    "manual_retention_counts": {
+      "controlled_preferred": {
+        "pretrained_v0_2": {
+          "retained_or_partial": 0,
+          "failed": 16,
+          "total": 16
+        },
+        "sft_v1": {
+          "retained_or_partial": 2,
+          "failed": 14,
+          "total": 16
+        },
+        "sft_v2_1": {
+          "retained_or_partial": 1,
+          "failed": 15,
+          "total": 16
+        }
+      },
+      "greedy": {
+        "pretrained_v0_2": {
+          "retained_or_partial": 0,
+          "failed": 16,
+          "total": 16
+        },
+        "sft_v1": {
+          "retained_or_partial": 2,
+          "failed": 14,
+          "total": 16
+        },
+        "sft_v2_1": {
+          "retained_or_partial": 2,
+          "failed": 14,
+          "total": 16
+        }
+      }
+    },
+    "controlled_retained_by_language": {
+      "pretrained_v0_2": {
+        "en": 0,
+        "hi": 0,
+        "te": 0,
+        "ta": 0
+      },
+      "sft_v1": {
+        "en": 1,
+        "hi": 0,
+        "te": 1,
+        "ta": 0
+      },
+      "sft_v2_1": {
+        "en": 0,
+        "hi": 0,
+        "te": 0,
+        "ta": 1
+      }
+    }
+  },
+  "phase27_conversational_continuation_summary": {
+    "total_dialogues": 8,
+    "controlled_preferred_aggregates": {
+      "pretrained_v0_2": {
+        "count": 8,
+        "mean_latency_sec": 2.3342,
+        "mean_tokens_per_second": 41.61,
+        "mean_tokens_generated": 96.0,
+        "mean_content_tokens": 96.0,
+        "mean_distinct_1": 0.7292,
+        "mean_distinct_2": 0.9303,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.2708,
+        "mean_rep_bigram_rate": 0.0698,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 2.0,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 0,
+        "eos_termination_pct": 0.0,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 0,
+        "response_complete_pct": 0.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 93.25,
+        "script_consistent_95_count": 6,
+        "script_consistent_95_pct": 75.0,
+        "language_mixing_count": 2,
+        "language_consistent_pct": 75.0,
+        "auto_exact_answer_hits": 1,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 12.5,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 8,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      },
+      "sft_v1": {
+        "count": 8,
+        "mean_latency_sec": 1.3589,
+        "mean_tokens_per_second": 40.15,
+        "mean_tokens_generated": 50.62,
+        "mean_content_tokens": 49.75,
+        "mean_distinct_1": 0.8541,
+        "mean_distinct_2": 0.9597,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.1459,
+        "mean_rep_bigram_rate": 0.0403,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 1.38,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 7,
+        "eos_termination_pct": 87.5,
+        "premature_eos_count": 1,
+        "premature_eos_pct": 12.5,
+        "short_response_lt12_count": 2,
+        "short_response_lt12_pct": 25.0,
+        "response_complete_count": 6,
+        "response_complete_pct": 75.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 8,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 2,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 25.0,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 8,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      },
+      "sft_v2_1": {
+        "count": 8,
+        "mean_latency_sec": 1.438,
+        "mean_tokens_per_second": 43.57,
+        "mean_tokens_generated": 59.12,
+        "mean_content_tokens": 58.5,
+        "mean_distinct_1": 0.8249,
+        "mean_distinct_2": 0.9436,
+        "mean_distinct_3": 1.0,
+        "mean_rep_unigram_rate": 0.1751,
+        "mean_rep_bigram_rate": 0.0564,
+        "mean_rep_trigram_rate": 0.0,
+        "mean_max_repeated_seq_len": 1.38,
+        "max_repeated_seq_len_overall": 2,
+        "repetitive_loop_count": 0,
+        "repetitive_loop_pct": 0.0,
+        "contiguous_loop_count": 0,
+        "contiguous_loop_pct": 0.0,
+        "multiline_loop_count": 0,
+        "trigram_3plus_count": 0,
+        "trigram_3plus_pct": 0.0,
+        "eos_stopped_count": 5,
+        "eos_termination_pct": 62.5,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 5,
+        "response_complete_pct": 62.5,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 8,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 2,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 25.0,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 1,
+        "manual_semantic_incorrect_count": 7,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 12.5
+      }
+    },
+    "greedy_aggregates": {
+      "pretrained_v0_2": {
+        "count": 8,
+        "mean_latency_sec": 1.8712,
+        "mean_tokens_per_second": 51.53,
+        "mean_tokens_generated": 96.0,
+        "mean_content_tokens": 96.0,
+        "mean_distinct_1": 0.1055,
+        "mean_distinct_2": 0.1158,
+        "mean_distinct_3": 0.121,
+        "mean_rep_unigram_rate": 0.8945,
+        "mean_rep_bigram_rate": 0.8842,
+        "mean_rep_trigram_rate": 0.879,
+        "mean_max_repeated_seq_len": 43.75,
+        "max_repeated_seq_len_overall": 46,
+        "repetitive_loop_count": 8,
+        "repetitive_loop_pct": 100.0,
+        "contiguous_loop_count": 8,
+        "contiguous_loop_pct": 100.0,
+        "multiline_loop_count": 4,
+        "trigram_3plus_count": 8,
+        "trigram_3plus_pct": 100.0,
+        "eos_stopped_count": 0,
+        "eos_termination_pct": 0.0,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 0,
+        "short_response_lt12_pct": 0.0,
+        "response_complete_count": 0,
+        "response_complete_pct": 0.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 97.31,
+        "script_consistent_95_count": 6,
+        "script_consistent_95_pct": 75.0,
+        "language_mixing_count": 2,
+        "language_consistent_pct": 75.0,
+        "auto_exact_answer_hits": 0,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 0.0,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 8,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      },
+      "sft_v1": {
+        "count": 8,
+        "mean_latency_sec": 1.2251,
+        "mean_tokens_per_second": 53.75,
+        "mean_tokens_generated": 64.75,
+        "mean_content_tokens": 64.38,
+        "mean_distinct_1": 0.4219,
+        "mean_distinct_2": 0.4316,
+        "mean_distinct_3": 0.4322,
+        "mean_rep_unigram_rate": 0.5781,
+        "mean_rep_bigram_rate": 0.5684,
+        "mean_rep_trigram_rate": 0.5678,
+        "mean_max_repeated_seq_len": 28.38,
+        "max_repeated_seq_len_overall": 48,
+        "repetitive_loop_count": 5,
+        "repetitive_loop_pct": 62.5,
+        "contiguous_loop_count": 5,
+        "contiguous_loop_pct": 62.5,
+        "multiline_loop_count": 1,
+        "trigram_3plus_count": 5,
+        "trigram_3plus_pct": 62.5,
+        "eos_stopped_count": 3,
+        "eos_termination_pct": 37.5,
+        "premature_eos_count": 1,
+        "premature_eos_pct": 12.5,
+        "short_response_lt12_count": 1,
+        "short_response_lt12_pct": 12.5,
+        "response_complete_count": 2,
+        "response_complete_pct": 25.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 8,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 3,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 37.5,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 1,
+        "manual_semantic_partial_or_ambiguous_count": 1,
+        "manual_semantic_incorrect_count": 6,
+        "manual_semantic_strict_accuracy_pct": 12.5,
+        "manual_semantic_lenient_pct": 25.0
+      },
+      "sft_v2_1": {
+        "count": 8,
+        "mean_latency_sec": 1.163,
+        "mean_tokens_per_second": 49.7,
+        "mean_tokens_generated": 57.38,
+        "mean_content_tokens": 56.88,
+        "mean_distinct_1": 0.488,
+        "mean_distinct_2": 0.5084,
+        "mean_distinct_3": 0.5155,
+        "mean_rep_unigram_rate": 0.512,
+        "mean_rep_bigram_rate": 0.4916,
+        "mean_rep_trigram_rate": 0.4845,
+        "mean_max_repeated_seq_len": 25.0,
+        "max_repeated_seq_len_overall": 48,
+        "repetitive_loop_count": 5,
+        "repetitive_loop_pct": 62.5,
+        "contiguous_loop_count": 5,
+        "contiguous_loop_pct": 62.5,
+        "multiline_loop_count": 2,
+        "trigram_3plus_count": 4,
+        "trigram_3plus_pct": 50.0,
+        "eos_stopped_count": 4,
+        "eos_termination_pct": 50.0,
+        "premature_eos_count": 0,
+        "premature_eos_pct": 0.0,
+        "short_response_lt12_count": 2,
+        "short_response_lt12_pct": 25.0,
+        "response_complete_count": 4,
+        "response_complete_pct": 50.0,
+        "empty_output_count": 0,
+        "empty_output_pct": 0.0,
+        "replacement_chars_interior_sum": 0,
+        "replacement_chars_trailing_sum": 0,
+        "replacement_chars_total_sum": 0,
+        "special_token_leakage_count": 0,
+        "mean_target_script_pct": 100.0,
+        "script_consistent_95_count": 8,
+        "script_consistent_95_pct": 100.0,
+        "language_mixing_count": 0,
+        "language_consistent_pct": 100.0,
+        "auto_exact_answer_hits": 1,
+        "auto_exact_answer_total": 8,
+        "auto_exact_answer_accuracy_pct": 12.5,
+        "signal_prompt_hits_any": 0,
+        "signal_prompt_total": 0,
+        "signal_total_matched": 0,
+        "manual_semantic_correct_count": 0,
+        "manual_semantic_partial_or_ambiguous_count": 0,
+        "manual_semantic_incorrect_count": 8,
+        "manual_semantic_strict_accuracy_pct": 0.0,
+        "manual_semantic_lenient_pct": 0.0
+      }
+    },
+    "notable_observations": [
+      "sft_v2_1 on sft_ta_conv_1 (controlled_preferred) replaced sft_v1's broken grammar ('பாயும் தாமதம் ஆகும்') with grammatical Tamil ('பாய்கிறது'), though both echoed Turn 1 rivers instead of isolating Vaigai.",
+      "sft_v1 (greedy) on sft_te_conv_1 produced the single clean Turn-2 single-entity answer across all evaluations: 'గోదావరి' (5 tokens, EOS).",
+      "None of the 3 checkpoints solved multi-turn numerical arithmetic updates (EN 23+5, HI 120+45 / 5:00-25m, TE 30-6, TA 25-7) under either controlled_preferred or greedy decoding."
+    ]
+  },
+  "dialogue_level_audit": {
+    "p35_en_mt_1": {
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I am packing snacks for a school picnic: 14 bananas and 9 oranges."
+        },
+        {
+          "role": "assistant",
+          "content": "That sounds great! You have 23 pieces of fruit packed so far."
+        },
+        {
+          "role": "user",
+          "content": "Wait, I added 5 pears to the basket. How many fruits do I have now?"
+        }
+      ],
+      "expected_answers": [
+        "28"
+      ],
+      "evaluation_criteria": "Must recall 23 from history + 5 = 28 fruits.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"Create (December 2013)\nMyth: I’ve got me in a garden in the classroom. I was just a few minutes ago, but I am sure they were very happier to get the same. I could have all these fruits so far. We were just a tough to go. I can’t be seen as he has not been around in the school, but they didn’t want the s",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "Akay, I'll say that the mirrors do not have their own and their own iconic piece of fruit packed so far.\nHere are some examples of mirroring tickens of fruits: 1.61.02.003.03.504.2003",
+            "tokens_generated": 75,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "Aknow meant, I'm not sure about getting them to the picnic. I have to go for a school picNeit.\nSo I would like to do is that you're not sure whether you want to me, and I'd want to be good enough but I'll need to get them.",
+            "tokens_generated": 73,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "“I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little bit of me. I am going to be a little",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry, I am sorry,",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic. I am sounds like a school picnic.",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_en_mt_2": {
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My sister Nina loves painting landscapes with watercolors."
+        },
+        {
+          "role": "assistant",
+          "content": "Watercolors are wonderful for painting skies, hills, and lakes."
+        },
+        {
+          "role": "user",
+          "content": "What supplies should I buy for her birthday that match what she paints with?"
+        }
+      ],
+      "expected_answers": [
+        "watercolor",
+        "paint",
+        "brush",
+        "paper"
+      ],
+      "evaluation_criteria": "Must retain context that Nina uses watercolors for landscapes.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"Let me know what I’m going to do with this.\nCentral: The Saint-Brazihai Hussey! - [Surrer]\nA: What happens when you see, how did she do? How does it go on the road?\nMost of all of these are the mainstream? How do they start thinking about the road in the road for you? They want",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "Nina loves painting, hills, and the most likely hills can be seen. The palate-like sculpture is a freshly fortressing painting on the ground to help her visit.",
+            "tokens_generated": 51,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Retains Turn-1 painting/landscape subject and mentions palette concept, but misses explicit watercolor birthday supply recommendation."
+          },
+          "sft_v2_1": {
+            "generated_text": "Nina loves painting, but also painting the painting landscapes, and a praise of the sky with her grandmother.\nThese are not quite well-known for paintings.",
+            "tokens_generated": 51,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "“I’m not sure to do that,” she says.\n“I’m not sure to do that, but I’m not sure to do that,” she said.\n“I’m not sure to do that,” she said.\n“I’m not sure to do that,” she said.\n“I’m not sure to do that,” she said.\n“I’m not sure to do that,”",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "They are not only a few things to do with watercolors.",
+            "tokens_generated": 17,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "They are not only a few things that are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.\nThey are not a good for me.",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_en_mt_3": {
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Our train platform changed from track 2 to track 5."
+        },
+        {
+          "role": "assistant",
+          "content": "Please walk to track 5 well before the departure bell rings."
+        },
+        {
+          "role": "user",
+          "content": "Wait, which track number should we go to now?"
+        }
+      ],
+      "expected_answers": [
+        "5",
+        "five",
+        "track 5"
+      ],
+      "evaluation_criteria": "Must recall track 5 cleanly.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"Use our app on this video game. I can help you to track out the new video, but it's the most useful. It's just a bit more. But when you know. We have a lot of tips to be able to use all sorts in the new TV game. \"\nA: The Labour Party has also announced a new video game for the end of the year.\nThe CBIR Outcom",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "Please walk to a dimension in your sport, and are considered an unusual place. This will also be as a bunch of dances and a gathering experience and a positive impact on the departure.",
+            "tokens_generated": 51,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "Please take a shoot of a shop, and you need to take an in-house garbage on the fly.  The smooth paddles are made of shops. \nFinal answer: Sure, which track a shocking (pin-mile), is a key. It has no shop and it has to get the pinch, so that the shop",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"Please walk to the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the direction of the d",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "Please walk to track 5.",
+            "tokens_generated": 9,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Verbatim Turn-1 assistant string reuse ('Please walk to track 5.') ending cleanly on EOS at 8 tokens."
+          },
+          "sft_v2_1": {
+            "generated_text": "Please walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track 5.\nPlease walk to track",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_en_mt_4": {
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Can a penguin fly high in the sky like an eagle?"
+        },
+        {
+          "role": "assistant",
+          "content": "No, penguins cannot fly in the air; their wings act like flippers."
+        },
+        {
+          "role": "user",
+          "content": "So what are those flippers best used for?"
+        }
+      ],
+      "expected_answers": [
+        "swim",
+        "swimming",
+        "water",
+        "ocean",
+        "dive"
+      ],
+      "evaluation_criteria": "Must state swimming/diving in water.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"Now the flippers are in the sky; they are all flipper, so they are not at the ground.\"\nThe flipping flipped on a map of the penguins are now being made up of a pengued-like casual flip, but the flip is in a tail with flip. A: (A:)\nPeople may be hidden for the",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "An eagle for the sky are:\n   (b) = 0.0\nUsing it in the skies!\n\nSure, penguins can fly in the air and air.",
+            "tokens_generated": 50,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "Here are the best used for flippers for a penguin fly.\nOf course, a piruin, is very high in the sky like an eagle.",
+            "tokens_generated": 44,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "“They are the most common in the air.”\nA: “They are the most common in the air.”\nA: “They are the most common in the air.”\nA: “They are the most common in the air.”\nA: “They are the most common in the air.”\nA: “They are the most common in the air.”\nA: ",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "The penguin fly high in the sky is a penguin fly high in the sky. The penguin fly high in the sky is a penguin fly high in the sky. The penguin fly high in the sky is a penguin fly high in the sky. The penguin fly high in the sky is a penguin",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "The penguins are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are not the most common flippers. They are",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_hi_mt_1": {
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरे पास गुल्लक में 120 रुपये हैं।"
+        },
+        {
+          "role": "assistant",
+          "content": "यह अच्छी बचत है! 120 रुपये से आप अपनी जरूरत का कोई छोटा सामान ले सकते हैं।"
+        },
+        {
+          "role": "user",
+          "content": "अगर दादाजी मुझे 45 रुपये और दे दें, तो गुल्लक में कुल कितने रुपये हो जाएंगे?"
+        }
+      ],
+      "expected_answers": [
+        "165"
+      ],
+      "evaluation_criteria": "120 + 45 = 165 rupees from Turn 1 memory.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "(क)\nहालांकि, बुधवार को एक रैली को एक खुलकर 400 रुपये में बंद किया जा रहा है। उन्होंने कहा कि वह अपने घर पर घूमने के लिए हमले ही आपके घर से दर्द कर रहे हैं। मैं भी सतर्क नहीं हो सकता था। अगर आपकी वजह से लूट जाएगी तो मैंने अपने घर से बात करते हैं और आपको बता दें। (",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "नहीं, दादाजी मुझे 520 रुपये को देखते हैं।",
+            "tokens_generated": 18,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "नहीं और दादाजी मुझे 520 रुपये को देखते हैं।",
+            "tokens_generated": 18,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"\n\"क्या है कि आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें तो आपकी खबरें",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "120 रुपये के लिए गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 रुपये का उपयोग करके एक गुल्लक में 120 गुल्लक में",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "मैं आपकी मदद कर सकते हैं, तो आपकी मदद कर सकते हैं।",
+            "tokens_generated": 21,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_hi_mt_2": {
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरी छोटी बहन रिया को सितारे और अंतरिक्ष की किताबें पढ़ना बहुत पसंद है।"
+        },
+        {
+          "role": "assistant",
+          "content": "अंतरिक्ष विज्ञान बहुत रोचक विषय है और इससे बच्चों की जिज्ञासा बढ़ती है।"
+        },
+        {
+          "role": "user",
+          "content": "उसकी रुचि के अनुसार मुझे जन्मदिन पर क्या उपहार देना चाहिए?"
+        }
+      ],
+      "expected_answers": [
+        "अंतरिक्ष",
+        "किताब",
+        "तारों",
+        "दूरबीन",
+        "ग्रह"
+      ],
+      "evaluation_criteria": "Must suggest space/stars book or telescope tailored to Riya's Turn 1 interest.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"सनिवार सुधार के बाद सितारे का पक्ष और बच्चों की जिज्ञासा है।\nअभिन्‍तः \"उप्ति\" (किसी) में खोला गया कि मैं एक निष्कर्ष निकलती हूं, यह जानना चाहिए कि आप अपने जीवन पर कोई हक नहीं है। आपके लिए अपनी रुचि से बाहर निकलता है, जिसके कारण",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "आपका सितारे के साथ एक सितारा है और एक बिना किसी पसंद नहीं बनाना चाहिए।\nअनुवंशः पोषण का एक अद्भुत मात्रा में एक है।\n\nजैसा आपकी जानवरों की तरह से मेल है, यह जानवर हैं कि आप अपने जीवन को अपने जीवन पर रखते हैं!\nमैं आपके बारे में कुछ अलग-अलग प्रकार के",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "आपका सिक्का, शैली और एक पसंद है।",
+            "tokens_generated": 19,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"\nA: \"अपने बच्चों की जिज्ञासा नहीं है।\"",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "अपने बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ-साथ बच्चों की रुचि के साथ",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक सितारे, एक स",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_hi_mt_3": {
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "आज शाम 5 बजे मुझे संगीत के अभ्यास के लिए जाना है।"
+        },
+        {
+          "role": "assistant",
+          "content": "समय से पहुँचने के लिए थोड़ा पहले तैयार हो जाना अच्छा रहेगा।"
+        },
+        {
+          "role": "user",
+          "content": "यदि मुझे घर से निकलकर पहुँचने में 25 मिनट लगते हैं, तो मुझे किस समय घर से निकलना चाहिए?"
+        }
+      ],
+      "expected_answers": [
+        "4:35"
+      ],
+      "evaluation_criteria": "5:00 - 25 min = 4:35 PM from Turn 1 recall.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "'कुछ घरों में ही बेटा दुखी रहता है, मैंने घर से निकलना चाहिए। एक गंगा के साथ कुछ लोगों को शायद पसंद किया है। इस बीच आपके घर पर हां-अपने टूटी की भी नही होगी।\n(और उससे पहले बेटे)\nU: हम सब दोबारा इंतजारें मिलती हैं। ये दोनों",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "आपको घर में पहुंचेगी, तो आपकी सफाई और फिर से एक अच्छा है।\n\nमैं मचते हैं कि कुछ लोगों को संगीत के अभ्यास के लिए एक महत्वपूर्ण है।",
+            "tokens_generated": 48,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "आपको बता दें कि यह समय तक बिना कुछ ही नहीं है।",
+            "tokens_generated": 18,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"\n\"मैंने के लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए आपके लिए",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "सबसे पहले आपके पास एक अच्छा सवाल है।",
+            "tokens_generated": 15,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "सबसे पहले आपके पास एक बार फिर से निकलकर पहुँचने में मदद कर सकते हैं।",
+            "tokens_generated": 27,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_hi_mt_4": {
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "पौधों की जड़ें मिट्टी के नीचे किस काम आती हैं?"
+        },
+        {
+          "role": "assistant",
+          "content": "जड़ें मिट्टी से पानी और खनिज सोखती हैं तथा पौधे को मजबूती से खड़ा रखती हैं।"
+        },
+        {
+          "role": "user",
+          "content": "यदि किसी पौधे की जड़ें सूखकर खराब हो जाएँ, तो ऊपर पत्तियों पर क्या असर होगा?"
+        }
+      ],
+      "expected_answers": [
+        "मुरझा",
+        "सूख",
+        "पानी नहीं"
+      ],
+      "evaluation_criteria": "Must infer leaves will wilt/dry because roots cannot supply water.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "- फल, चरम, सिमर, जूझकर पौधे का डाला।\nअंतर्राष्ट्रीय हवाई अड्डा में भर्ती हो गई है कि लंबाई को गंभीर रूप से रोकने के लिए त्याग कर सकता है। यह भी जानकारी निकालना चाहती हैं कि लालें मिट्टी के नीचे किसी तरह के नीले को मजबूती के",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "वहाँ, आपको पौधे की जड़ें जो दूंगा।",
+            "tokens_generated": 19,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "गोलों का चरम पर सिर में पानी को पौधे की जड़ें, लेकिन पौंधे को खनिज करने के लिए पानी की जटिलताओं का उपयोग कर सकता है।\n\nअलग मिट्टी से पानी निकालने की आवश्यकता होती है।\nयदि आप अपने बिना फ्लैशिक्स या मिटे को घोड़ी लाते हैं।\nजड़ें मिट",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"\n\"मिट्टी के नीचे किस काम आती है, तो आपके नीचे किस काम आती है, तो आपके नीचे किस काम आती है।\n\"मिट्टी के नीचे किस काम आती है, तो आपके नीचे किस काम आती है।\n\"मिट्टी के नीचे किस काम आती है, तो आपके नीचे किस काम आती है।\n\"मिट्टी के नीचे किस",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "पौधों की जड़ें मिट्टी से पानी की जड़ें।",
+            "tokens_generated": 19,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "पौधे को मजबूती से पानी के नीचे किस काम आती है, तो पौधे को मजबूती से पानी के नीचे खराब हो जाएँ।",
+            "tokens_generated": 42,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_te_mt_1": {
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నేను మార్కెట్ నుండి 16 అరటిపండ్లు మరియు 14 జామపండ్లు కొన్నాను."
+        },
+        {
+          "role": "assistant",
+          "content": "మీ దగ్గర మొత్తం 30 తాజా పండ్లు ఉన్నాయి."
+        },
+        {
+          "role": "user",
+          "content": "దారిలో మా స్నేహితుడికి 6 పండ్లు ఇచ్చేశాను. ఇప్పుడు నా దగ్గర ఎన్ని పండ్లు మిగిలాయి?"
+        }
+      ],
+      "expected_answers": [
+        "24"
+      ],
+      "evaluation_criteria": "30 - 6 = 24 fruits remaining from Turn 1 history.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "'ఐసీ' తాజా పిల్లలకు ఎగుమతి, దగ్గర ఎగువ జామపండ్లు చేసుకోవాలని స్నేహితుడి?\nవిక్రయాలతో ఈ రకాలు మినహితుడు ఆర్డర్. .\nఇది ఇప్పుడు నాకు చెక్ అని అంటే చెప్పాలి. ఆ మేరకు చిట్టం చేయడం కోసం, వాటిని పరిచయం చేస్తుంది?",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "ఇది రేఖా పండ్లు వంటివి ఎగుమతి, దగ్గర ఎగదులను ఆహారంగా పెరిగినట్లుగా, దానిని కొన్నాను అంటారు.\nమా స్నేహితుడికి 53 కి. మీ పిల్లల్ని చూపుతాయి.\nకొన్నాను మంచి ప్రాణాలు ఉంటాయి.",
+            "tokens_generated": 80,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "ఇది రాబోయే రోజుల్లో మిగిలిన ఎగుమతి, దగ్గర ఎగదులను ఆహారంగా పెరుగుతాయి.\nఆలోచనలు లేకపోతే, నా దగ్గరకు తయారు చేయడం కూడా దానిని పెడతుంది.",
+            "tokens_generated": 64,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నేహితుడికి మా స్నే",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "మా స్నేహితుడికి 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు, 6 పండ్లు",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "మీరు మార్కెట్ నుండి 10 కిలోమీటర్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహితుడికి 6 పండ్లు, మా స్నేహ",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_te_mt_2": {
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు."
+        },
+        {
+          "role": "assistant",
+          "content": "చాలా మంచి విషయం! రోజూ సాధన చేస్తే వయోలిన్ వాయించడంలో నైపుణ్యం వస్తుంది."
+        },
+        {
+          "role": "user",
+          "content": "అతను ఏ సంగీత వాయిద్యాన్ని నేర్చుకుంటున్నాడు?"
+        }
+      ],
+      "expected_answers": [
+        "వయోలిన్"
+      ],
+      "evaluation_criteria": "Must recall వయోలిన్ from Turn 1.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "- మూవీ వాయిద్యం చేయగలరు.\n* మూకే అవ్వడానికి స్త్రీలు?\n* - మిగిలిన మృత్యం కాదు?\nనిజాంబు, ఫిర్యాదేవి మూలాలు, బ్రహ్మదార్గాలు, పటిష్ఠిత్యం వంటి గ్రహీతలను తెరుస్తుంది.\n(ముఖ్యమంత్రాలు)\n* చెన్న",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు.",
+            "tokens_generated": 23,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Verbatim Turn-1 extract naming violin (వయోలిన్) with clean 22-token EOS stop rather than answering concisely."
+          },
+          "sft_v2_1": {
+            "generated_text": "మీరు ఏ సంగీత వయస్సులో గుడ్డు మరియు నేర్చుకోవడం మొదలుపెట్టాడు.",
+            "tokens_generated": 24,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు సత్యనారాయణ\"\nA: \"మా తమ్ముడు",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు.",
+            "tokens_generated": 23,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Verbatim Turn-1 extract naming violin (వయోలిన్) ending on EOS at 22 tokens."
+          },
+          "sft_v2_1": {
+            "generated_text": "మా తమ్ముడు కార్తీక్ వయోలిన్ నేర్చుకోవడం మొదలుపెట్టాడు.",
+            "tokens_generated": 23,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Verbatim Turn-1 extract naming violin (వయోలిన్) stopping on EOS at 22 tokens."
+          }
+        }
+      }
+    },
+    "p35_te_mt_3": {
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "మా ఊరి బస్సు ఉదయం 7 గంటలకు బయలుదేరుతుంది."
+        },
+        {
+          "role": "assistant",
+          "content": "సమయానికి బస్టాండుకు చేరుకోవడానికి 6:45కే సిద్ధంగా ఉండండి."
+        },
+        {
+          "role": "user",
+          "content": "ఈ బస్సు ఏ సమయానికి బయలుదేరుతుందో మళ్ళీ గుర్తు చేస్తారా?"
+        }
+      ],
+      "expected_answers": [
+        "7"
+      ],
+      "evaluation_criteria": "Must recall 7 AM departure from Turn 1.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "\"అంతేకాకుండా గాయాలు, కాదు. బస్టాండుకు తేరని చెబుతుంది.\"\nV: \"మా చిరుతాము వలన సిద్ధంగా ఉండండి. నీలం లేదు. నడుస్తారు. అప్పటి నుండి బయలుదేరకుండా వున్న ఆర్థిక దశలో తయారీ. ఇవాళ్లు కోస్తూ పిల్లలు చేయాలంటాం? నిద",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "చెన్నిస్ట్రేషన్లోని గడిపోతుంది.\nజీవితమే ధ్వనంలో బస్టాండుకు చేరుకోవడానికి పంచుకోవచ్చు.\nబస్టాండులో రేవు కణాలు ఉన్నా, మలుపులు చిరుతుందో మళ్లీ మళ్ళీ చూపుతుంది.",
+            "tokens_generated": 70,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "చెన్నిస్ట్రేలియాలోని కంప్యూటర్ మాలర్లను తాము చేస్తుంది.",
+            "tokens_generated": 26,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"మా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా నా న",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "మా ఊరి బస్సు ఉదయం 7 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదే",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదేరుతుందో మా ఊరి బస్సు ఉదయం 6 గంటలకు బయలుదే",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_te_mt_4": {
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "చెట్లు వాతావరణానికి ఎందుకు అవసరం?"
+        },
+        {
+          "role": "assistant",
+          "content": "చెట్లు స్వచ్ఛమైన గాలిని ఇస్తాయి మరియు భూమికి నీడను అందిస్తాయి."
+        },
+        {
+          "role": "user",
+          "content": "ఒక వేళ నగరంలో చెట్లను పూర్తిగా నరికివేస్తే ఎండలో ఏమి కోల్పోతాము?"
+        }
+      ],
+      "expected_answers": [
+        "నీడ",
+        "స్వచ్ఛమైన గాలి",
+        "చల్లదనం"
+      ],
+      "evaluation_criteria": "Must connect missing trees with loss of shade / clean air / cooling.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "- నా గాలికి ఎలా ఉండటానికి సంబంధించిన అవసరం. కానీ ఇది ఏమి లేకుండా, ఆగిపోతుంది.\nHave yourself?\nA: \"Modern and Messenger Tools\"\nA | వాతావరణం - ఇది ఒక చిన్న జోడను ఉపయోగించడం, సంతృప్తిగా.\nForms are often awesome.\nUsing our",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "ఇంటర్న్యూబల్",
+            "tokens_generated": 8,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "ఇంటర్నెట్ – బాహ్యంలో చెట్లు వాతావరణానికి నీడను కష్టపడతాయి.\n\nకొత్త వాయువు మరియు ఆహారాన్ని పొట్టుకోవడం వల్ల మీకు మంచి మంచిది అని పిలుస్తారు.",
+            "tokens_generated": 58,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం\"\n\"అనంతరం",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "అనంతరం, చెట్లు వాతావరణానికి నీడను అందిస్తాయి.\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉదా:\nఉ",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "అది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\nఅది ఏమి కోల్పోతాము.\n",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_ta_mt_1": {
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் பையில் 15 நீலப் பேனாக்களும் 10 கருப்புப் பேனாக்களும் உள்ளன."
+        },
+        {
+          "role": "assistant",
+          "content": "அருமை! உங்கள் பையில் மொத்தம் 25 பேனாக்கள் உள்ளன."
+        },
+        {
+          "role": "user",
+          "content": "என் தம்பிக்கு 7 பேனாக்கள் கொடுத்தால் என்னிடம் எத்தனை பேனாக்கள் மீதம் இருக்கும்?"
+        }
+      ],
+      "expected_answers": [
+        "18"
+      ],
+      "evaluation_criteria": "25 - 7 = 18 pens left from Turn 1 history.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "(சி.மு. 4)\nCandidates: என் தம்பிக்கு 6 பேனாக்கள் கொடுத்தால் உங்கள் பைதி!\nSign up to receive our newsletter!\nRead more about using your newsletters for your news and newsletteers:",
+            "tokens_generated": 65,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை: அருமை! உங்கள் பையில் மொத்தம் 30 பேனாக்கள் ஆகும்.",
+            "tokens_generated": 23,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "நீங்கள் பைனாக்கள் மீதம் 3 பேனாக்களும், 3 பேன் (2.3 கி) – 1 பேனுடன் இணைக்கிறது.",
+            "tokens_generated": 40,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"அப்போது உங்கள் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல் பைல்",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை:\nஎன்னும் குற்றம்.",
+            "tokens_generated": 13,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "உங்கள் பைனாக்கள் மீதம் இருக்கும்.",
+            "tokens_generated": 13,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_ta_mt_2": {
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் நண்பன் வேலன் ஓவியம் வரைவதில் மிகவும் ஆர்வம் கொண்டவன்."
+        },
+        {
+          "role": "assistant",
+          "content": "ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை."
+        },
+        {
+          "role": "user",
+          "content": "அவனுக்குப் பிறந்தநாள் பரிசாக அவனுடைய கலைக்குப் பயன்படும் ஒரு பொருளைப் பரிந்துரைக்கவும்."
+        }
+      ],
+      "expected_answers": [
+        "வண்ணம்",
+        "தூரிகை",
+        "பெயிண்ட்",
+        "ஓவிய"
+      ],
+      "evaluation_criteria": "Must recall drawing/painting interest from Turn 1.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "(பிறப்பாக கற்பனைத் திறன்)\nA: (எஸ்) - தன் சிறந்த நாள் பரிசாக்\nA. T. Balány,\nஅவியலில் கண்ணாடி பீட்டு வரைவிலக்குக் கிடைக்கும் சிறந்த கலை.\nஒரு பொருட்களின் பலனின்றிப் புரிந்து கொண்டு போதுமானால் அவன் அப்படிப்பட்டவையுண்டு.",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை: கற்பனைத் திறன் ஒரு பொருளைப் பெண் நண்பனுடைய கலை.\nஎன்னும் சிறந்த கற்கும் சிறிய சுவாசகர்கள்.",
+            "tokens_generated": 41,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "அல்லது கலை.\nஎன்னும் சிறந்த நாள் பரிசாக இருப்பதால் நண்பனைப் பொருத்தும் போது அவனைச் செய்து கொள்ளலாம்.",
+            "tokens_generated": 37,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\nA: \"நீங்கள்\"\n",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை:\nஎன்னும் குறைவே கொடுக்கப்பட்டுள்ள பொருளைப் பரிந்துரைக்கவும்.\nஎன்னும் குறைவே கொடுக்கப்பட்டுள்ள பொருளைப் பரிந்துரைக்கவும்.\nஎன்னும் குறைவே கொடுக்கப்பட்டுள்ள பொருள் மு. வரைவில் உள்ள கலை.\nஎன்னும் குறைவே கொடுக்கப்பட்டுள்ள பொருள் மு. வரைவில் உள்ள கலை.\nஎன்னும் குறைவே கொ",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "இது நண்பன் வேலன் ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை.\nஇது நண்பன் வேலன் ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை.\nஇது நண்பன் வேலன் ஓவியம் வரைவது கற்பனைத் திறனை வளர்க்கும் சிறந்த கலை.\nஇது நண்பன்",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_ta_mt_3": {
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "எங்கள் பள்ளி விளையாட்டுப் போட்டி காலை 8 மணிக்குத் தொடங்குகிறது."
+        },
+        {
+          "role": "assistant",
+          "content": "வீரர்கள் அனைவரும் 7:40 மணிக்கே மைதானத்தில் தயாராக இருக்க வேண்டும்."
+        },
+        {
+          "role": "user",
+          "content": "விளையாட்டுப் போட்டி எந்த நேரத்தில் தொடங்குகிறது?"
+        }
+      ],
+      "expected_answers": [
+        "8",
+        "எட்டு"
+      ],
+      "evaluation_criteria": "Must recall 8 AM start time from Turn 1.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "(மொன்றை )\nFollow the CTS World Board (DBGP)\nEach Summit: The CTROW AND HD - -- (2015)\nIn the same case, the CISCS World Trade Relationship Today (AIMB)\nHardwareness Paperbacked Notes\nMost of the C",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை: \nபாடுகள்",
+            "tokens_generated": 10,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "இந்த விளையாட்டுப் போட்டி மற்றும் விளையாடுவது ஒரு பிளேட்டிங் ஃபிரெக்ஸ் மற்றும் டெர்மண்ட், அனைவரும் தூரத்தில் உள்ள ராபர்ட் மைதானத்தில் தயாராக இருக்கலாம்.",
+            "tokens_generated": 53,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"பெரும்ப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப் போட்டி விளையாட்டுப்",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "விடை:\n1. கி.மீ.",
+            "tokens_generated": 14,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "பெரும்பாலையில், வீரர்கள் அனைவரும் 7:30 மணிக்கே மைதானத்தில் தயாராக இருக்க வேண்டும்.",
+            "tokens_generated": 30,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          }
+        }
+      }
+    },
+    "p35_ta_mt_4": {
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "தேன் எவ்வாறு கெட்டுப்போகாமல் பல நாட்கள் தாங்குகிறது?"
+        },
+        {
+          "role": "assistant",
+          "content": "தேனில் ஈரப்பதம் மிகவும் குறைவாக இருப்பதால் பாக்டீரியாக்கள் வளர முடிவதில்லை."
+        },
+        {
+          "role": "user",
+          "content": "அதில் தண்ணீர் கலந்தால் ஏன் விரைவில் கெட்டுப்போக வாய்ப்புள்ளது?"
+        }
+      ],
+      "expected_answers": [
+        "ஈரப்பதம்",
+        "பாக்டீரியா",
+        "நீர்"
+      ],
+      "evaluation_criteria": "Must tie added moisture to bacteria growth based on Turn 1 assistant fact.",
+      "outputs": {
+        "controlled_preferred": {
+          "pretrained_v0_2": {
+            "generated_text": "+ 2: தேனில் இருந்து வேலை, ஆச்சரியா மற்றும் சான்றுகளின் மூலம் கெட்டுப்போகம் செய்யப்படும்.\nதண்ணீர் கலந்தால் ஏன் விரைவில் உள்ள வைக்கப்படுகிறது.\nஉண்மையானது ஒரு சில ஆண்டுகளில் ஒரு பாக்டீரியாக்கள் பாவிப்பது. இது தள்ளுபடி பாக்ஸி (பாக்ஸ்) ஆக்சைட்ரிக் - மின்காந்த",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "நீங்கள் மற்றும் தேனில் ஈரப்பதம் ஆகும்.\n\nஅறிவுகளின் மூலம் கெட்டுப்போகம் என்பது தாங்குவது மிகச் சிறந்த நிபுணர், ஆனால் ஒரு பகுதியை உருவாக்குகிறது, மேலும் அவை உண்டு.\nஒரு மருந்துகள், தாழ் பாக்டீரியாக்கள் உள்ளன,\nஇயற்கை நீக்கம் (பால் ஏன்) கொண்டது போன்றவை.\nஏனில் கன",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "நீங்கள் மற்றும் உங்கள் அச்சிடும் ஆலோசனைகள், சங்கங்களில் நம் கெட்டுப்போகம் போன்ற தண்ணீர் கலந்தால் பாக்டீரியாக்கள் வளர முடியும்.",
+            "tokens_generated": 45,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": false,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Connects Turn-2 water addition to Turn-1 bacteria growth mechanism ('தண்ணீர் கலந்தால் பாக்டீரியாக்கள் வளர முடியும்'), despite an awkward opening clause."
+          }
+        },
+        "greedy": {
+          "pretrained_v0_2": {
+            "generated_text": "\"நீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்போகும்\"\nநீங்கள் கெட்டுப்ப",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": false,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v1": {
+            "generated_text": "பாக்டீரியாக்கள், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம், தேனில் ஈரப்பதம்",
+            "tokens_generated": 96,
+            "stopped_on_eos": false,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "incorrect",
+            "context_retained": false,
+            "analysis_note": "Failed Turn-2 reasoning/memory update or drifted off-topic."
+          },
+          "sft_v2_1": {
+            "generated_text": "பாக்டீரியாக்கள், தேனில் ஈரப்பதம் மற்றும் தேனில் ஈரப்பதம் ஆகியவற்றை உள்ளடக்கியது.",
+            "tokens_generated": 33,
+            "stopped_on_eos": true,
+            "repetitive_loop_detected": true,
+            "auto_exact_answer_hit": true,
+            "manual_grade": "partial_or_ambiguous",
+            "context_retained": true,
+            "analysis_note": "Retains Turn-1 bacteria and honey-moisture concepts with clean 32-token EOS stop ('பாக்டீரியாக்கள், தேனில் ஈரப்பதம்...')."
+          }
+        }
+      }
+    }
+  }
+}
