@@ -308,3 +308,85 @@ def test_repetition_controls_cpu_and_cuda_parity(gen_model: ORBITModel, device_n
     assert r1.tokens_generated == 16
     trigrams = [tuple(r1.generated_ids[i : i + 3]) for i in range(len(r1.generated_ids) - 2)]
     assert len(trigrams) == len(set(trigrams))
+
+
+def test_utf8_byte_protection_and_high_conf_soft_guard() -> None:
+    """Verify UTF-8 partial-byte exemption prevents symbol corruption and soft guard stops tail noise."""
+    # Case 1: Exempt partial UTF-8 token IDs (e.g. lead=10, cont=11) from n-gram blocking & rep penalty
+    logits = torch.tensor([[0.1] * 20])
+    logits[0, 11] = 8.0
+    logits[0, 12] = 2.0
+    hist = [5, 10, 11, 5, 10]  # (5, 10, 11) already in history!
+    blocked_default = apply_no_repeat_ngram_blocking(logits, hist, no_repeat_ngram_size=3)
+    assert torch.isneginf(blocked_default[0, 11])
+
+    blocked_safe = apply_no_repeat_ngram_blocking(
+        logits, hist, no_repeat_ngram_size=3, exempt_token_ids={10, 11}
+    )
+    assert torch.isfinite(blocked_safe[0, 11]) and float(blocked_safe[0, 11]) == pytest.approx(8.0)
+
+    # Case 2: High-confidence soft guard prevents P=0.99998 blocking from amplifying 1e-6 tail token
+    logits_spike = torch.full((1, 20), -10.0)
+    logits_spike[0, 15] = 6.0  # softmax > 0.9999
+    logits_spike[0, 9] = -5.0  # unrelated noise tail (< 0.005)
+    hist_spike = [4, 7, 15, 4, 7]
+    hard_blocked = apply_no_repeat_ngram_blocking(logits_spike, hist_spike, no_repeat_ngram_size=3)
+    assert int(torch.argmax(hard_blocked, dim=-1).item()) == 9
+
+    soft_guarded = apply_no_repeat_ngram_blocking(
+        logits_spike,
+        hist_spike,
+        no_repeat_ngram_size=3,
+        high_conf_soft_threshold=0.95,
+        min_remaining_prob=0.005,
+        soft_penalty=6.0,
+    )
+    assert torch.isfinite(soft_guarded[0, 15])
+    assert float(soft_guarded[0, 15]) == pytest.approx(0.0)  # 6.0 - 6.0 > -5.0 tail noise
+
+    # Invalid configuration validation
+    with pytest.raises(ValueError):
+        GenerationConfig(protect_utf8_bytes="yes")  # type: ignore[arg-type]
+    with pytest.raises(ValueError):
+        GenerationConfig(ngram_soft_guard_threshold=0.0)
+    with pytest.raises(ValueError):
+        GenerationConfig(ngram_soft_guard_threshold=1.5)
+
+
+def test_generator_protects_incomplete_utf8_mid_character() -> None:
+    """Verify AutoregressiveGenerator pauses n-gram/rep controls mid-UTF-8 byte sequence."""
+    from pathlib import Path
+    from orbit.tokenizer import ORBITTokenizer
+
+    tok = ORBITTokenizer.load(Path(__file__).resolve().parents[1] / "checkpoints" / "tokenizer_production_v1")
+    mult_ids = tok.encode("×", add_bos=False, add_eos=False)  # [199, 155]
+    assert len(mult_ids) == 2
+    lead_id, cont_id = mult_ids
+
+    cfg = ORBITConfig(vocab_size=tok.vocab_size, n_layers=1, n_heads=2, d_model=16, context_length=32, d_ff=32, dropout=0.0)
+    m = ORBITModel(cfg)
+    with torch.no_grad():
+        m.lm_head.weight.zero_()
+        m.final_norm.weight.fill_(1.0)
+        if getattr(m.final_norm, "bias", None) is not None:
+            m.final_norm.bias.fill_(1.0)
+        m.lm_head.weight[cont_id].fill_(10.0)
+        m.lm_head.weight[50].fill_(5.0)
+
+    gen_safe = AutoregressiveGenerator(m, tokenizer=tok)
+    # Prompt already contains [36, lead_id, cont_id, ..., 36, lead_id] -> next token MUST complete cont_id cleanly!
+    space_id = tok.encode(" ", add_bos=False, add_eos=False)[0]
+    prompt_ids = [tok.bos_token_id, space_id, lead_id, cont_id, 50, space_id, lead_id]
+    res = gen_safe.generate(
+        prompt_ids,
+        GenerationConfig(
+            max_new_tokens=1,
+            strategy="greedy",
+            repetition_penalty=1.15,
+            no_repeat_ngram_size=3,
+            penalize_prompt_tokens=True,
+            protect_utf8_bytes=True,
+            stop_on_eos=False,
+        ),
+    )
+    assert res.generated_ids == [cont_id]

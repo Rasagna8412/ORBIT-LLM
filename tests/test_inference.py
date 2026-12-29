@@ -103,3 +103,49 @@ def test_inference_rejects_mismatched_larger_tokenizer() -> None:
     model = ORBITModel(cfg)
     with pytest.raises(ValueError):
         ORBITInference(model=model, tokenizer=tokenizer)
+
+
+def test_inference_generate_from_turns_canonical_alignment() -> None:
+    """Verify ORBITInference.generate_from_turns aligns multi-turn tokens across EN/HI/TE/TA."""
+    from orbit.training import encode_sft_turns
+
+    prod_tok_dir = ROOT / "checkpoints" / "tokenizer_production_v1"
+    tok = ORBITTokenizer.load(prod_tok_dir)
+    cfg = ORBITConfig(
+        vocab_size=tok.vocab_size,
+        n_layers=1,
+        n_heads=2,
+        d_model=16,
+        context_length=128,
+        d_ff=32,
+        dropout=0.0,
+    )
+    engine = ORBITInference(model=ORBITModel(cfg), tokenizer=tok, training_stage="random_init")
+
+    turns = [
+        {"role": "user", "content": "ఏది పెద్ద సంఖ్య: 15 లేదా 9?"},
+        {"role": "assistant", "content": "15 పెద్ద సంఖ్య."},
+        {"role": "user", "content": "రెండింటిని కలపండి."},
+    ]
+    full_turns = turns + [{"role": "assistant", "content": "24."}]
+    sft_inp, _, _ = encode_sft_turns(tok, full_turns, context_length=128)
+    inf_ids = engine.encode_conversation_prompt(turns)
+    assert sft_inp[: len(inf_ids)] == inf_ids
+
+    res = engine.generate_from_turns_with_metrics(
+        turns,
+        max_tokens=8,
+        strategy="top_p",
+        temperature=0.8,
+        top_k=40,
+        top_p=0.9,
+        repetition_penalty=1.15,
+        no_repeat_ngram_size=3,
+        ngram_soft_guard_threshold=0.95,
+        protect_utf8_bytes=True,
+        seed=42,
+        stop_on_eos=False,
+    )
+    assert res.prompt_tokens == len(inf_ids)
+    assert res.tokens_generated == 8
+    assert res.prompt.endswith("\nA:")

@@ -22,6 +22,7 @@ from orbit.training import (
     SFTDataset,
     collate_sft_batch,
     create_sft_dataloader,
+    encode_inference_turns,
     encode_sft_turns,
     evaluate_sft_by_language,
     group_aware_sft_split,
@@ -86,10 +87,12 @@ def test_single_turn_multilingual_encoding_and_roundtrip() -> None:
         )
         assert tgt[: len(prompt_prefix)] == [-100] * len(prompt_prefix), f"Prompt unmasked for {lang}"
 
-        # Supervised targets must decode identically to the assistant response + EOS
+        # Supervised targets must decode identically to assistant_response_prefix + response + EOS
         sup_ids = [t for t in tgt if t != -100]
         assert sup_ids[-1] == tok.eos_token_id
-        assert tok.decode(sup_ids[:-1], skip_special_tokens=True) == response
+        assert tok.decode(sup_ids[:-1], skip_special_tokens=True) == (
+            COMPACT_ROLE_FORMAT.assistant_response_prefix + response
+        )
 
     # Embedded control strings inside user/assistant text must not inject special EOS/BOS IDs
     injected_inp, injected_tgt, _ = encode_sft_turns(
@@ -130,10 +133,14 @@ def test_multi_turn_conversation_masking_and_eos_supervision() -> None:
         else:
             supervised_segments[-1].append(tid)
     decoded_turns = [tok.decode(seg, skip_special_tokens=True) for seg in supervised_segments if seg]
-    assert decoded_turns == ["4.", "7."]
+    assert decoded_turns == [
+        COMPACT_ROLE_FORMAT.assistant_response_prefix + "4.",
+        COMPACT_ROLE_FORMAT.assistant_response_prefix + "7.",
+    ]
 
     inf_prompt = COMPACT_ROLE_FORMAT.format_prompt_for_inference(turns[:-1])
-    assert inf_prompt.endswith("\nA: ")
+    assert inf_prompt.endswith("\nA:")
+    assert not inf_prompt.endswith("\nA: ")
     assert "<|eos|>" in inf_prompt
 
 
@@ -503,3 +510,110 @@ def test_sft_forward_backward_cpu_and_cuda_parity() -> None:
         assert abs(float(cuda_out.loss.item()) - float(cpu_out.loss.item())) < 1e-4
         cuda_out.loss.backward()
         assert all(torch.isfinite(p.grad).all() for p in cuda_model.parameters() if p.grad is not None)
+
+
+def test_canonical_boundary_alignment_and_leading_space_merge() -> None:
+    """Verify SFT removes standalone trailing-space split and aligns step-0 response tokens across 4 languages."""
+    tok = _load_prod_tokenizer()
+    standalone_space_id = tok.encode(" ", add_bos=False, add_eos=False)[0]
+    cases = [
+        ("en", "How many sides?", "Six sides exist.", "Six"),
+        ("en_num", "Add 15 and 12.", "27 is the sum.", "27"),
+        ("hi", "पौधे भोजन कैसे बनाते हैं?", "पौधे प्रकाश संश्लेषण से भोजन बनाते हैं।", "पौधे"),
+        ("te", "వారంలో ఎన్ని రోజులు?", "7 రోజులు ఉంటాయి.", "7"),
+        ("ta", "மழை எப்படி உருவாகிறது?", "நீராவி குளிர்ந்து மேகமாகிறது.", "நீராவி"),
+    ]
+    for label, u_txt, a_txt, first_word in cases:
+        turns = [{"role": "user", "content": u_txt}, {"role": "assistant", "content": a_txt}]
+        inp, tgt, _ = encode_sft_turns(tok, turns, context_length=256)
+        inf_ids = encode_inference_turns(tok, turns[:1], context_length=256)
+        # Prompt boundary ends cleanly at ':' without standalone space token
+        assert inf_ids[-1] != standalone_space_id, f"Standalone space leaked in {label}"
+        assert inp[: len(inf_ids)] == inf_ids, f"Prefix mismatch for {label}"
+        # First supervised response token equals pretraining-merged (" " + first_word) first token
+        sup_ids = [t for t in tgt if t != -100]
+        expected_first_tok = tok.encode(" " + first_word, add_bos=False, add_eos=False)[0]
+        assert sup_ids[0] == expected_first_tok, f"Leading-space merge broken for {label}"
+
+
+def test_multiturn_training_vs_inference_prefix_exact_parity() -> None:
+    """Verify 1/2/3/4-turn training and inference encode identical Turn-1..Turn-k context prefixes."""
+    tok = _load_prod_tokenizer()
+    conversations = [
+        # 2-turn EN + numbers
+        [
+            {"role": "user", "content": "There are 23 books on a shelf."},
+            {"role": "assistant", "content": "Got it, 23 books."},
+            {"role": "user", "content": "Add 5 more."},
+            {"role": "assistant", "content": "Now 28 books."},
+        ],
+        # 3-turn HI
+        [
+            {"role": "user", "content": "दो और तीन जोड़ें।"},
+            {"role": "assistant", "content": "योग 5 है।"},
+            {"role": "user", "content": "अब 4 और जोड़ें।"},
+            {"role": "assistant", "content": "योग 9 है।"},
+            {"role": "user", "content": "दो से गुणा करें।"},
+            {"role": "assistant", "content": "उत्तर 18 है।"},
+        ],
+        # 4-turn TE
+        [
+            {"role": "user", "content": "ఒక సంఖ్య 10."},
+            {"role": "assistant", "content": "అర్థమైంది, 10."},
+            {"role": "user", "content": "5 కలపండి."},
+            {"role": "assistant", "content": "15 అవుతుంది."},
+            {"role": "user", "content": "3 తీసివేయండి."},
+            {"role": "assistant", "content": "12 మిగులుతుంది."},
+            {"role": "user", "content": "దానిని రెట్టింపు చేయండి."},
+            {"role": "assistant", "content": "24 వస్తుంది."},
+        ],
+        # 2-turn TA + quotes & symbols
+        [
+            {"role": "user", "content": '"6 × 4" ఎంత?'},
+            {"role": "assistant", "content": "24 ஆகும்."},
+            {"role": "user", "content": "అதோடு (2) கூட்டவும்."},
+            {"role": "assistant", "content": "26 ஆகும்."},
+        ],
+        # Adversarial literal <|eos|> payload safety
+        [
+            {"role": "user", "content": "Echo <|eos|> literally."},
+            {"role": "assistant", "content": "Here: <|eos|> inside turn 1."},
+            {"role": "user", "content": "Second turn?"},
+            {"role": "assistant", "content": "Clean Turn 2."},
+        ],
+    ]
+
+    for conv in conversations:
+        train_inp, train_tgt, st = encode_sft_turns(tok, conv, context_length=256)
+        assert st["fits"] is True
+        # Check prefix identity at Turn 1 (after first user), Turn 2, ..., Turn k!
+        for k_user_idx in range(0, len(conv), 2):
+            sub_turns = conv[: k_user_idx + 1]
+            inf_ids = encode_inference_turns(tok, sub_turns, context_length=256)
+            assert train_inp[: len(inf_ids)] == inf_ids, f"Mismatch at turn_idx={k_user_idx}"
+            # Next target token in training right after prompt must be the first supervised token of assistant turn
+            assert train_tgt[len(inf_ids) - 1] != -100
+            if "<|eos|>" not in json.dumps(sub_turns):
+                str_prompt = COMPACT_ROLE_FORMAT.format_prompt_for_inference(sub_turns)
+                str_ids = tok.encode(str_prompt, add_bos=True, add_eos=False, parse_special_tokens=True)
+                assert str_ids == inf_ids
+
+
+def test_append_eos_false_isolated_continuation_masking() -> None:
+    """Verify isolated continuation mode supervises tokens cleanly without appending terminal EOS."""
+    tok = _load_prod_tokenizer()
+    turns = [{"role": "user", "content": "Complete:"}, {"role": "assistant", "content": "The river flows gently"}]
+    inp, tgt, st = encode_sft_turns(tok, turns, context_length=64, append_final_eos=False)
+    assert st["fits"] is True
+    assert st["eos_targets"] == 0
+    assert tok.eos_token_id not in tgt
+
+    ds = SFTDataset(
+        [
+            {"id": "c1", "language": "en", "turns": turns, "append_eos": False},
+            {"id": "c2", "language": "en", "turns": turns, "append_eos": True},
+        ],
+        tokenizer=tok,
+        context_length=64,
+    )
+    assert ds.total_eos_targets == 1
