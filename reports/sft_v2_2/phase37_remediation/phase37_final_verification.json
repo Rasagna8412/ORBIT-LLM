@@ -1,0 +1,85 @@
+{
+  "phase": "phase37_final_verification",
+  "training_executed": false,
+  "optimizer_step_executed": false,
+  "overall_phase37_passed": true,
+  "gates": {
+    "p0_boundary_alignment": true,
+    "p1_multiturn_prefix_parity": true,
+    "p3_eos_non_eos_isolated_support": true,
+    "p4_p5_dataset_hygiene_and_zero_leakage": true,
+    "p6_pytest_and_smoke_passed": true,
+    "p6_cuda_fwd_bwd_zero_drift": true,
+    "all_7_checkpoints_intact": true,
+    "all_412_immutable_protected_files_intact": true,
+    "all_12_deliverables_present": true
+  },
+  "deliverables_verified": {
+    "phase37_remediation_report.md": {
+      "exists": true,
+      "bytes": 14916,
+      "valid_syntax": true,
+      "sha256": "7731a3386011029e5154d454091540e375c5e7450f3c191d93d57f0f8d0cdba4"
+    },
+    "phase37_tokenization_alignment.json": {
+      "exists": true,
+      "bytes": 17086,
+      "valid_syntax": true,
+      "sha256": "41bae22c3023d80ef87ff14dce493a19cba0e59be34de0bb23e4608e3456412f"
+    },
+    "phase37_multiturn_alignment.json": {
+      "exists": true,
+      "bytes": 10949,
+      "valid_syntax": true,
+      "sha256": "0c8d021574f12fcc8b31accc489c0a63e0090005dd35a9293e52a10201334490"
+    },
+    "phase37_decoding_comparison.json": {
+      "exists": true,
+      "bytes": 26975,
+      "valid_syntax": true,
+      "sha256": "8100b5a945cbc016cda8155278413fcfa343ff21e91f3f29064d93dee546ac29"
+    },
+    "phase37_eos_supervision_audit.json": {
+      "exists": true,
+      "bytes": 9135,
+      "valid_syntax": true,
+      "sha256": "48999b411f0493724de121d5c767105643b05119858a6eefd786a14e72e4f204"
+    },
+    "phase37_dataset_provenance.json": {
+      "exists": true,
+      "bytes": 13643,
+      "valid_syntax": true,
+      "sha256": "79dde2f5266b56d55ebcde6aaa735e39b62bee354d73e7a9840e72f901f518b1"
+    },
+    "phase37_sft_v2_2_dataset_audit.json": {
+      "exists": true,
+      "bytes": 3123,
+      "valid_syntax": true,
+      "sha256": "7983833f3d73d90f3dea0d4e4235343d21412d8c0196864be3c77c5beebd949d"
+    },
+    "phase37_regression_tests.json": {
+      "exists": true,
+      "bytes": 15462,
+      "valid_syntax": true,
+      "sha256": "9c8c1260fd7a8830d1e76992abe76acec305c6feb1826fc8b9954e9d9420595d"
+    },
+    "phase37_checkpoint_integrity.json": {
+      "exists": true,
+      "bytes": 4335,
+      "valid_syntax": true,
+      "sha256": "bd9256b36e43eccb8aeb5ec65bbe9114fa89d041dd87c4cba8243c00e0f6364c"
+    },
+    "phase37_protected_asset_verification.json": {
+      "exists": true,
+      "bytes": 3567,
+      "valid_syntax": true,
+      "sha256": "35e9bee9dbb6bead22d8228b8c2798883f64067a20faa1eaeb9bf6425ed65146"
+    },
+    "phase37_recommendations.md": {
+      "exists": true,
+      "bytes": 4590,
+      "valid_syntax": true,
+      "sha256": "16f23dff64d4008c7632244c8bcb1a39b69122544fa864c0216364e6141d93b5"
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "phase": "phase37_protected_asset_verification",
+  "snapshot_source": "C:\\orbit_runs\\sft_v2_2\\phase37_remediation\\baseline_protected_snapshot.json",
+  "total_snapshotted_files": 420,
+  "immutable_protected_files_expected": 412,
+  "immutable_protected_files_verified_unchanged": 412,
+  "authorized_phase37_remediation_source_files_changed": 8,
+  "authorized_changed_files_detail": [
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\api\\schemas.py",
+      "expected_sha256": "3b100295efa333c45d58668c5d2a302ea7bcc4cad30b50536e4179330620a7ae",
+      "live_sha256": "94f41dda674e65fda762f895206a651dfffd6b5160feec7201c0fd1957c7c695",
+      "expected_bytes": 3638,
+      "live_bytes": 3781
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\api\\server.py",
+      "expected_sha256": "bebbab632cd06249d2bb046f71d586cce35370261078a7a36a8aa8f73c51e923",
+      "live_sha256": "cc15422c8632e16385b5449a9beb611dc5b16ba826a737fc3d88460c1d7d219e",
+      "expected_bytes": 13032,
+      "live_bytes": 13174
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\generation\\generator.py",
+      "expected_sha256": "90063b54b14203bcc0c48ab51cb59066ddc22fc93c06a48e49c3173b2de8d044",
+      "live_sha256": "0f2a03028195c95865670dfcfcd05a018e66a530449a38d2e914b78cb1777376",
+      "expected_bytes": 7307,
+      "live_bytes": 10173
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\generation\\sampler.py",
+      "expected_sha256": "0d64ccf1cc54417688f1fcd2b76dc75daad3b510d1d017a42b51f7c1fd157577",
+      "live_sha256": "162f8dac51f466eb15aa8ab3fe0ec73cc472844e8d7f24973878deeb3fffae2f",
+      "expected_bytes": 10994,
+      "live_bytes": 13287
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\inference\\engine.py",
+      "expected_sha256": "9b3d7e0a2359d6e47697b40a27233f521fc8d2748557fb8f566468f5ae42588c",
+      "live_sha256": "b50e1a853e81ec81e7aa612e9f0e54cccfb3709ddc733f5e7d6ad681cb755440",
+      "expected_bytes": 7573,
+      "live_bytes": 13429
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\training\\__init__.py",
+      "expected_sha256": "aa868fee6373b585162cab95443253ff0e741f523971fa979716b45c35156db6",
+      "live_sha256": "948870c52b8344c936757083142783f6fda869b7e01fbddc68adb951d4ee4bc4",
+      "expected_bytes": 1885,
+      "live_bytes": 1943
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\orbit\\training\\sft_dataset.py",
+      "expected_sha256": "c49506a040d3f831fc872d6397a9676ede840f71eabfc0bf88f320d23d6320bb",
+      "live_sha256": "ad70c06358968a489002769258e8113a87343e11c4477eec9c6549f1f67206a9",
+      "expected_bytes": 17561,
+      "live_bytes": 23228
+    },
+    {
+      "path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\scripts\\sft.py",
+      "expected_sha256": "b371b6fe39d0bdec68e9202fae551f7612f32821d36f940911d83a55149591d8",
+      "live_sha256": "a337040e26ab10b67b16fc45a3d69c6493ed5016fb423d5701332b5d39b13c7d",
+      "expected_bytes": 18981,
+      "live_bytes": 19244
+    }
+  ],
+  "unexpected_mismatches": [],
+  "missing_files": [],
+  "checkpoints_all_unchanged": true,
+  "tokenizer_verification": {
+    "vocab_size": 8000,
+    "pad_id": 0,
+    "bos_id": 1,
+    "eos_id": 2,
+    "unk_id": 3,
+    "matches_8k": true
+  },
+  "all_immutable_protected_assets_intact": true
+}
