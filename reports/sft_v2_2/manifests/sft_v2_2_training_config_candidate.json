@@ -1,0 +1,40 @@
+{
+  "note": "Isolated Phase 37 candidate training config for future Phase 38 SFT v2.2 run. Not executed in Phase 37.",
+  "init_from_checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+  "train_jsonl": "C:\\orbit_runs\\sft_v2_2\\processed\\train.jsonl",
+  "val_jsonl": "C:\\orbit_runs\\sft_v2_2\\processed\\val.jsonl",
+  "test_jsonl_locked": "C:\\orbit_runs\\sft_v2_2\\processed\\test.jsonl",
+  "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+  "model_config_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+  "chat_format": {
+    "name": "compact_role",
+    "user_prefix": "U: ",
+    "assistant_prefix": "\nA:",
+    "assistant_response_prefix": " ",
+    "turn_separator": "\n"
+  },
+  "training_stage": "instruction_tuning",
+  "context_length": 256,
+  "batch_size": 4,
+  "gradient_accumulation_steps": 8,
+  "effective_batch_size": 32,
+  "epochs": 3,
+  "learning_rate": 4e-05,
+  "min_learning_rate": 4e-06,
+  "warmup_steps": 60,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "use_amp": true,
+  "amp_dtype": "bfloat16",
+  "early_stopping_patience": 3,
+  "recommended_decoding_preset": {
+    "strategy": "top_p",
+    "temperature": 0.8,
+    "top_k": 40,
+    "top_p": 0.9,
+    "repetition_penalty": 1.15,
+    "no_repeat_ngram_size": 3,
+    "protect_utf8_bytes": true,
+    "ngram_soft_guard_threshold": 0.95
+  }
+}

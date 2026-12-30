@@ -1,0 +1,454 @@
+{
+  "phase": "phase37_dataset_provenance",
+  "dataset_root": "C:\\orbit_runs\\sft_v2_2",
+  "split_files": {
+    "train": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\train.jsonl",
+      "records": 14400,
+      "bytes": 23773033,
+      "sha256": "0778f0a4a2d392a0e4a1fd545340ac86dfaa1f254845992fbddeccc5dde615a4"
+    },
+    "val": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\val.jsonl",
+      "records": 800,
+      "bytes": 1334845,
+      "sha256": "87fe007998882da72b323ad14b1465d8c0bac800049377bceb373f4330679204"
+    },
+    "test": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\test.jsonl",
+      "records": 800,
+      "bytes": 1307255,
+      "sha256": "198a6d5c152265aaf5dee894850657f2832f57f41c4902f06f6c73be8338b44b"
+    }
+  },
+  "strict_classification_policy": "Programmatic synthetic items are explicitly tagged is_synthetic=True, is_human_written=False, provenance_category='programmatic_synthetic' and NEVER counted as native human.",
+  "per_split": {
+    "train": {
+      "total_records": 14400,
+      "languages": {
+        "en": 3600,
+        "ta": 3600,
+        "te": 3600,
+        "hi": 3600
+      },
+      "provenance_by_language": {
+        "en": {
+          "native_human_authored": 2817,
+          "programmatic_synthetic": 449,
+          "native_human_edited": 334
+        },
+        "hi": {
+          "native_human_edited": 162,
+          "native_human_authored": 397,
+          "machine_translated_human_origin": 2590,
+          "programmatic_synthetic": 451
+        },
+        "te": {
+          "native_human_authored": 1917,
+          "native_human_edited": 461,
+          "machine_translated_human_origin": 774,
+          "programmatic_synthetic": 448
+        },
+        "ta": {
+          "native_human_edited": 773,
+          "native_human_authored": 966,
+          "programmatic_synthetic": 451,
+          "machine_translated_human_origin": 1410
+        }
+      },
+      "sources_by_language": {
+        "en": {
+          "aya_dataset_en": 977,
+          "databricks_dolly_15k_en": 941,
+          "orbit_programmatic_v2_2_en": 449,
+          "indic_align_oasst_en": 697,
+          "oasst1_en": 480,
+          "tydiqa_en": 53,
+          "xquad_en": 3
+        },
+        "hi": {
+          "aya_dataset_hi": 557,
+          "indic_instruct_oasst1_hi": 830,
+          "indic_instruct_dolly_hi": 1085,
+          "indic_align_oasst_hi": 675,
+          "orbit_programmatic_v2_2_hi": 451,
+          "xquad_hi": 2
+        },
+        "te": {
+          "aya_dataset_te": 2135,
+          "indic_align_dolly_te": 295,
+          "aya_coll_telugu_poems_te": 174,
+          "indic_align_oasst_te": 479,
+          "orbit_programmatic_v2_2_te": 448,
+          "aya_coll_telugu_riddles_te": 66,
+          "tydiqa_te": 3
+        },
+        "ta": {
+          "aya_dataset_ta": 1730,
+          "orbit_programmatic_v2_2_ta": 451,
+          "indic_align_dolly_ta": 748,
+          "indic_align_oasst_ta": 662,
+          "aya_coll_tamil_stories_ta": 9
+        }
+      },
+      "task_categories_by_language": {
+        "en": {
+          "general_instruction": 2366,
+          "multiturn_followup_reasoning": 110,
+          "multi_turn_dialogue": 815,
+          "basic_arithmetic": 108,
+          "simple_numerical_reasoning": 40,
+          "everyday_logic": 65,
+          "comparison_reasoning": 33,
+          "unit_conversion": 37,
+          "arithmetic_word_problem": 26
+        },
+        "hi": {
+          "general_instruction": 2177,
+          "multi_turn_dialogue": 999,
+          "arithmetic_word_problem": 29,
+          "basic_arithmetic": 111,
+          "unit_conversion": 40,
+          "multiturn_followup_reasoning": 107,
+          "comparison_reasoning": 30,
+          "everyday_logic": 64,
+          "simple_numerical_reasoning": 43
+        },
+        "te": {
+          "general_instruction": 2459,
+          "literature_explanation": 174,
+          "multi_turn_dialogue": 479,
+          "arithmetic_word_problem": 28,
+          "everyday_logic": 126,
+          "comparison_reasoning": 32,
+          "basic_arithmetic": 109,
+          "simple_numerical_reasoning": 47,
+          "multiturn_followup_reasoning": 105,
+          "unit_conversion": 41
+        },
+        "ta": {
+          "general_instruction": 2509,
+          "comparison_reasoning": 30,
+          "multiturn_followup_reasoning": 101,
+          "multi_turn_dialogue": 662,
+          "basic_arithmetic": 114,
+          "simple_numerical_reasoning": 45,
+          "creative_writing": 9,
+          "everyday_logic": 60,
+          "arithmetic_word_problem": 30,
+          "unit_conversion": 40
+        }
+      },
+      "licenses": {
+        "apache-2.0": 8813,
+        "cc-by-sa-3.0": 3069,
+        "cc-by-4.0": 2513,
+        "cc-by-sa-4.0": 5
+      },
+      "native_human_count_by_language": {
+        "en": 3151,
+        "hi": 559,
+        "te": 2378,
+        "ta": 1739
+      },
+      "translated_count_by_language": {
+        "en": 0,
+        "hi": 2590,
+        "te": 774,
+        "ta": 1410
+      },
+      "programmatic_synthetic_count_by_language": {
+        "en": 449,
+        "hi": 451,
+        "te": 448,
+        "ta": 451
+      },
+      "multiturn_ge2_exchanges_by_language": {
+        "en": 925,
+        "hi": 1106,
+        "te": 584,
+        "ta": 763
+      }
+    },
+    "val": {
+      "total_records": 800,
+      "languages": {
+        "ta": 200,
+        "hi": 200,
+        "te": 200,
+        "en": 200
+      },
+      "provenance_by_language": {
+        "en": {
+          "native_human_authored": 152,
+          "programmatic_synthetic": 25,
+          "native_human_edited": 23
+        },
+        "hi": {
+          "machine_translated_human_origin": 140,
+          "programmatic_synthetic": 25,
+          "native_human_edited": 10,
+          "native_human_authored": 25
+        },
+        "te": {
+          "native_human_edited": 32,
+          "native_human_authored": 103,
+          "machine_translated_human_origin": 40,
+          "programmatic_synthetic": 25
+        },
+        "ta": {
+          "programmatic_synthetic": 25,
+          "machine_translated_human_origin": 71,
+          "native_human_authored": 53,
+          "native_human_edited": 51
+        }
+      },
+      "sources_by_language": {
+        "en": {
+          "databricks_dolly_15k_en": 57,
+          "orbit_programmatic_v2_2_en": 25,
+          "indic_align_oasst_en": 34,
+          "aya_dataset_en": 59,
+          "oasst1_en": 22,
+          "tydiqa_en": 3
+        },
+        "hi": {
+          "indic_align_oasst_hi": 39,
+          "orbit_programmatic_v2_2_hi": 25,
+          "indic_instruct_dolly_hi": 64,
+          "indic_instruct_oasst1_hi": 37,
+          "aya_dataset_hi": 35
+        },
+        "te": {
+          "aya_coll_telugu_poems_te": 12,
+          "aya_dataset_te": 115,
+          "indic_align_oasst_te": 30,
+          "orbit_programmatic_v2_2_te": 25,
+          "indic_align_dolly_te": 10,
+          "aya_coll_telugu_riddles_te": 8
+        },
+        "ta": {
+          "orbit_programmatic_v2_2_ta": 25,
+          "indic_align_dolly_ta": 37,
+          "aya_dataset_ta": 104,
+          "indic_align_oasst_ta": 34
+        }
+      },
+      "task_categories_by_language": {
+        "en": {
+          "general_instruction": 135,
+          "everyday_logic": 2,
+          "multi_turn_dialogue": 40,
+          "unit_conversion": 4,
+          "basic_arithmetic": 5,
+          "simple_numerical_reasoning": 4,
+          "multiturn_followup_reasoning": 7,
+          "comparison_reasoning": 1,
+          "arithmetic_word_problem": 2
+        },
+        "hi": {
+          "multi_turn_dialogue": 62,
+          "comparison_reasoning": 5,
+          "general_instruction": 115,
+          "everyday_logic": 4,
+          "multiturn_followup_reasoning": 6,
+          "basic_arithmetic": 6,
+          "simple_numerical_reasoning": 2
+        },
+        "te": {
+          "literature_explanation": 12,
+          "general_instruction": 127,
+          "multi_turn_dialogue": 30,
+          "unit_conversion": 4,
+          "everyday_logic": 11,
+          "comparison_reasoning": 1,
+          "basic_arithmetic": 7,
+          "arithmetic_word_problem": 1,
+          "multiturn_followup_reasoning": 6,
+          "simple_numerical_reasoning": 1
+        },
+        "ta": {
+          "multiturn_followup_reasoning": 10,
+          "general_instruction": 141,
+          "multi_turn_dialogue": 34,
+          "basic_arithmetic": 5,
+          "comparison_reasoning": 4,
+          "unit_conversion": 3,
+          "simple_numerical_reasoning": 1,
+          "everyday_logic": 1,
+          "arithmetic_word_problem": 1
+        }
+      },
+      "licenses": {
+        "apache-2.0": 495,
+        "cc-by-sa-3.0": 168,
+        "cc-by-4.0": 137
+      },
+      "native_human_count_by_language": {
+        "en": 175,
+        "hi": 35,
+        "te": 135,
+        "ta": 104
+      },
+      "translated_count_by_language": {
+        "en": 0,
+        "hi": 140,
+        "te": 40,
+        "ta": 71
+      },
+      "programmatic_synthetic_count_by_language": {
+        "en": 25,
+        "hi": 25,
+        "te": 25,
+        "ta": 25
+      },
+      "multiturn_ge2_exchanges_by_language": {
+        "en": 47,
+        "hi": 68,
+        "te": 36,
+        "ta": 44
+      }
+    },
+    "test": {
+      "total_records": 800,
+      "languages": {
+        "hi": 200,
+        "ta": 200,
+        "en": 200,
+        "te": 200
+      },
+      "provenance_by_language": {
+        "en": {
+          "native_human_authored": 165,
+          "programmatic_synthetic": 25,
+          "native_human_edited": 10
+        },
+        "hi": {
+          "machine_translated_human_origin": 142,
+          "native_human_edited": 9,
+          "native_human_authored": 24,
+          "programmatic_synthetic": 25
+        },
+        "te": {
+          "native_human_authored": 133,
+          "native_human_edited": 22,
+          "machine_translated_human_origin": 20,
+          "programmatic_synthetic": 25
+        },
+        "ta": {
+          "native_human_edited": 50,
+          "machine_translated_human_origin": 64,
+          "programmatic_synthetic": 25,
+          "native_human_authored": 61
+        }
+      },
+      "sources_by_language": {
+        "en": {
+          "oasst1_en": 27,
+          "indic_align_oasst_en": 42,
+          "databricks_dolly_15k_en": 64,
+          "aya_dataset_en": 39,
+          "orbit_programmatic_v2_2_en": 25,
+          "tydiqa_en": 2,
+          "xquad_en": 1
+        },
+        "hi": {
+          "indic_instruct_dolly_hi": 64,
+          "indic_instruct_oasst1_hi": 39,
+          "aya_dataset_hi": 33,
+          "indic_align_oasst_hi": 39,
+          "orbit_programmatic_v2_2_hi": 25
+        },
+        "te": {
+          "aya_dataset_te": 143,
+          "indic_align_oasst_te": 20,
+          "orbit_programmatic_v2_2_te": 25,
+          "aya_coll_telugu_poems_te": 8,
+          "aya_coll_telugu_riddles_te": 4
+        },
+        "ta": {
+          "aya_dataset_ta": 110,
+          "indic_align_dolly_ta": 26,
+          "orbit_programmatic_v2_2_ta": 25,
+          "indic_align_oasst_ta": 38,
+          "aya_coll_tamil_stories_ta": 1
+        }
+      },
+      "task_categories_by_language": {
+        "en": {
+          "multi_turn_dialogue": 48,
+          "general_instruction": 128,
+          "arithmetic_word_problem": 3,
+          "simple_numerical_reasoning": 3,
+          "unit_conversion": 3,
+          "basic_arithmetic": 9,
+          "multiturn_followup_reasoning": 3,
+          "comparison_reasoning": 2,
+          "everyday_logic": 1
+        },
+        "hi": {
+          "general_instruction": 123,
+          "multi_turn_dialogue": 54,
+          "basic_arithmetic": 7,
+          "everyday_logic": 1,
+          "multiturn_followup_reasoning": 7,
+          "simple_numerical_reasoning": 1,
+          "arithmetic_word_problem": 2,
+          "unit_conversion": 3,
+          "comparison_reasoning": 2
+        },
+        "te": {
+          "general_instruction": 144,
+          "multi_turn_dialogue": 20,
+          "basic_arithmetic": 8,
+          "multiturn_followup_reasoning": 9,
+          "simple_numerical_reasoning": 1,
+          "literature_explanation": 8,
+          "everyday_logic": 7,
+          "arithmetic_word_problem": 1,
+          "comparison_reasoning": 2
+        },
+        "ta": {
+          "general_instruction": 137,
+          "simple_numerical_reasoning": 1,
+          "everyday_logic": 7,
+          "multi_turn_dialogue": 38,
+          "unit_conversion": 3,
+          "basic_arithmetic": 4,
+          "multiturn_followup_reasoning": 9,
+          "creative_writing": 1
+        }
+      },
+      "licenses": {
+        "cc-by-sa-3.0": 154,
+        "apache-2.0": 506,
+        "cc-by-4.0": 139,
+        "cc-by-sa-4.0": 1
+      },
+      "native_human_count_by_language": {
+        "en": 175,
+        "hi": 33,
+        "te": 155,
+        "ta": 111
+      },
+      "translated_count_by_language": {
+        "en": 0,
+        "hi": 142,
+        "te": 20,
+        "ta": 64
+      },
+      "programmatic_synthetic_count_by_language": {
+        "en": 25,
+        "hi": 25,
+        "te": 25,
+        "ta": 25
+      },
+      "multiturn_ge2_exchanges_by_language": {
+        "en": 51,
+        "hi": 61,
+        "te": 29,
+        "ta": 47
+      }
+    }
+  }
+}
