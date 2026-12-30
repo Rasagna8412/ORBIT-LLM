@@ -1,0 +1,701 @@
+{
+  "phase": "phase37_p0_tokenization_alignment",
+  "standalone_space_token_id": 36,
+  "old_format": {
+    "name": "compact_role",
+    "user_prefix": "U: ",
+    "assistant_prefix": "\nA: ",
+    "assistant_response_prefix": "",
+    "turn_separator": "\n"
+  },
+  "canonical_format": {
+    "name": "compact_role",
+    "user_prefix": "U: ",
+    "assistant_prefix": "\nA:",
+    "assistant_response_prefix": " ",
+    "turn_separator": "\n"
+  },
+  "probe_cases": [
+    {
+      "id": "en_word",
+      "lang": "en",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          7382,
+          6027,
+          392,
+          280
+        ],
+        "assistant_first_4_tokens": [
+          "New",
+          " Delhi",
+          " is",
+          " the"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 7382,
+          "target_token_text": "New",
+          "target_prob": 2.5e-05,
+          "target_nll": 10.5957,
+          "target_rank": 397,
+          "top1_token_id": 927,
+          "top1_token_text": "“",
+          "top1_prob": 0.26817
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          1582,
+          6027,
+          392,
+          280
+        ],
+        "assistant_first_4_tokens": [
+          " New",
+          " Delhi",
+          " is",
+          " the"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 1582,
+          "target_token_text": " New",
+          "target_prob": 0.000757,
+          "target_nll": 7.186,
+          "target_rank": 138,
+          "top1_token_id": 501,
+          "top1_token_text": " The",
+          "top1_prob": 0.148993
+        }
+      }
+    },
+    {
+      "id": "en_digit",
+      "lang": "en",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          4956,
+          392,
+          280,
+          3566
+        ],
+        "assistant_first_4_tokens": [
+          "27",
+          " is",
+          " the",
+          " sum"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 4956,
+          "target_token_text": "27",
+          "target_prob": 2.5e-05,
+          "target_nll": 10.587,
+          "target_rank": 355,
+          "top1_token_id": 47,
+          "top1_token_text": "+",
+          "top1_prob": 0.294189
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          4088,
+          392,
+          280,
+          3566
+        ],
+        "assistant_first_4_tokens": [
+          " 27",
+          " is",
+          " the",
+          " sum"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 4088,
+          "target_token_text": " 27",
+          "target_prob": 9.3e-05,
+          "target_nll": 9.2828,
+          "target_rank": 437,
+          "top1_token_id": 4126,
+          "top1_token_text": " What",
+          "top1_prob": 0.164285
+        }
+      }
+    },
+    {
+      "id": "hi_word",
+      "lang": "hi",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          332,
+          890,
+          4629,
+          1957
+        ],
+        "assistant_first_4_tokens": [
+          "न",
+          "ई",
+          " दिल्ली",
+          " भारत"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 332,
+          "target_token_text": "न",
+          "target_prob": 3e-06,
+          "target_nll": 12.6788,
+          "target_rank": 3421,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.268374
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          431,
+          890,
+          4629,
+          1957
+        ],
+        "assistant_first_4_tokens": [
+          " न",
+          "ई",
+          " दिल्ली",
+          " भारत"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 431,
+          "target_token_text": " न",
+          "target_prob": 0.00219,
+          "target_nll": 6.124,
+          "target_rank": 94,
+          "top1_token_id": 1957,
+          "top1_token_text": " भारत",
+          "top1_prob": 0.021481
+        }
+      }
+    },
+    {
+      "id": "hi_sent",
+      "lang": "hi",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          435,
+          1540,
+          2848,
+          574
+        ],
+        "assistant_first_4_tokens": [
+          "प",
+          "ानी",
+          " पी",
+          "ने"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 435,
+          "target_token_text": "प",
+          "target_prob": 2e-06,
+          "target_nll": 12.9671,
+          "target_rank": 2906,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.38344
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          384,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          384,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          6344,
+          2848,
+          574,
+          576
+        ],
+        "assistant_first_4_tokens": [
+          " पानी",
+          " पी",
+          "ने",
+          " और"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 6344,
+          "target_token_text": " पानी",
+          "target_prob": 0.039869,
+          "target_nll": 3.2222,
+          "target_rank": 1,
+          "top1_token_id": 6344,
+          "top1_token_text": " पानी",
+          "top1_prob": 0.039869
+        }
+      }
+    },
+    {
+      "id": "te_word",
+      "lang": "te",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          457,
+          1239,
+          458,
+          1237
+        ],
+        "assistant_first_4_tokens": [
+          "స",
+          "ూర",
+          "్య",
+          "ుడు"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 457,
+          "target_token_text": "స",
+          "target_prob": 1.8e-05,
+          "target_nll": 10.9233,
+          "target_rank": 750,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.289694
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          444,
+          1239,
+          458,
+          1237
+        ],
+        "assistant_first_4_tokens": [
+          " స",
+          "ూర",
+          "్య",
+          "ుడు"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 444,
+          "target_token_text": " స",
+          "target_prob": 0.059458,
+          "target_nll": 2.8225,
+          "target_rank": 1,
+          "top1_token_id": 444,
+          "top1_token_text": " స",
+          "top1_prob": 0.059458
+        }
+      }
+    },
+    {
+      "id": "te_digit",
+      "lang": "te",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          2409,
+          3160,
+          1396,
+          1739
+        ],
+        "assistant_first_4_tokens": [
+          "12",
+          " మరియు",
+          " 8",
+          " కూడ"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 2409,
+          "target_token_text": "12",
+          "target_prob": 8e-06,
+          "target_nll": 11.7519,
+          "target_rank": 1808,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.260462
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          1807,
+          3160,
+          1396,
+          1739
+        ],
+        "assistant_first_4_tokens": [
+          " 12",
+          " మరియు",
+          " 8",
+          " కూడ"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 1807,
+          "target_token_text": " 12",
+          "target_prob": 0.013711,
+          "target_nll": 4.2896,
+          "target_rank": 17,
+          "top1_token_id": 390,
+          "top1_token_text": " S",
+          "top1_prob": 0.041316
+        }
+      }
+    },
+    {
+      "id": "ta_word",
+      "lang": "ta",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          1310,
+          6803,
+          4186,
+          3485
+        ],
+        "assistant_first_4_tokens": [
+          "ந",
+          "ீர்",
+          " பூ",
+          "ஜ"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 1310,
+          "target_token_text": "ந",
+          "target_prob": 0.000209,
+          "target_nll": 8.4746,
+          "target_rank": 73,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.232825
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          2398,
+          636,
+          4186,
+          3485
+        ],
+        "assistant_first_4_tokens": [
+          " நீ",
+          "ர்",
+          " பூ",
+          "ஜ"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 2398,
+          "target_token_text": " நீ",
+          "target_prob": 0.034735,
+          "target_nll": 3.36,
+          "target_rank": 2,
+          "top1_token_id": 439,
+          "top1_token_text": " வ",
+          "top1_prob": 0.038301
+        }
+      }
+    },
+    {
+      "id": "ta_punct",
+      "lang": "ta",
+      "legacy": {
+        "inference_prompt_tail_ids": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_ends_with_standalone_space": true,
+        "sft_prefix_ids_tail": [
+          14,
+          69,
+          62,
+          36
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          614,
+          2426,
+          6225,
+          405
+        ],
+        "assistant_first_4_tokens": [
+          "ச",
+          "ூர",
+          "ியன்",
+          " க"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 614,
+          "target_token_text": "ச",
+          "target_prob": 6e-05,
+          "target_nll": 9.723,
+          "target_rank": 195,
+          "top1_token_id": 38,
+          "top1_token_text": "\"",
+          "top1_prob": 0.231928
+        }
+      },
+      "canonical": {
+        "inference_prompt_tail_ids": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_ends_with_standalone_space": false,
+        "sft_prefix_ids_tail": [
+          67,
+          14,
+          69,
+          62
+        ],
+        "inference_equals_sft_prefix": true,
+        "assistant_first_4_token_ids": [
+          475,
+          2426,
+          6225,
+          405
+        ],
+        "assistant_first_4_tokens": [
+          " ச",
+          "ூர",
+          "ியன்",
+          " க"
+        ],
+        "pretrained_step0": {
+          "target_token_id": 475,
+          "target_token_text": " ச",
+          "target_prob": 0.121178,
+          "target_nll": 2.1105,
+          "target_rank": 1,
+          "top1_token_id": 475,
+          "top1_token_text": " ச",
+          "top1_prob": 0.121178
+        }
+      }
+    }
+  ],
+  "val_corpus_alignment_400": {
+    "samples_checked": 400,
+    "legacy_inference_sft_prefix_match_pct": 100.0,
+    "canonical_inference_sft_prefix_match_pct": 100.0,
+    "legacy_standalone_space_split_occurrences": 400,
+    "canonical_standalone_space_split_occurrences": 13,
+    "pretrained_v0_2_step0_first_token_by_language": {
+      "en": {
+        "legacy_mean_prob": 0.00391,
+        "canonical_mean_prob": 0.02417,
+        "legacy_mean_nll": 10.4822,
+        "canonical_mean_nll": 4.8108,
+        "legacy_mean_rank": 525.74,
+        "canonical_mean_rank": 56.15
+      },
+      "hi": {
+        "legacy_mean_prob": 0.01297,
+        "canonical_mean_prob": 0.02587,
+        "legacy_mean_nll": 11.2976,
+        "canonical_mean_nll": 5.5162,
+        "legacy_mean_rank": 1223.82,
+        "canonical_mean_rank": 229.55
+      },
+      "te": {
+        "legacy_mean_prob": 0.0403,
+        "canonical_mean_prob": 0.02973,
+        "legacy_mean_nll": 10.5581,
+        "canonical_mean_nll": 5.4738,
+        "legacy_mean_rank": 1107.97,
+        "canonical_mean_rank": 120.73
+      },
+      "ta": {
+        "legacy_mean_prob": 0.01477,
+        "canonical_mean_prob": 0.02551,
+        "legacy_mean_nll": 9.6142,
+        "canonical_mean_nll": 5.5555,
+        "legacy_mean_rank": 479.5,
+        "canonical_mean_rank": 153.48
+      }
+    }
+  }
+}
