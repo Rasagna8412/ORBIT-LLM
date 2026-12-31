@@ -1,0 +1,1350 @@
+{
+  "multiturn_p39_c5_summary": {
+    "pretrained_v0_2_best": {
+      "tracked_updated": 0,
+      "turn1_echo_only": 0,
+      "failed": 16
+    },
+    "sft_v1_best": {
+      "tracked_updated": 0,
+      "turn1_echo_only": 1,
+      "failed": 15
+    },
+    "sft_v2_1_best": {
+      "tracked_updated": 0,
+      "turn1_echo_only": 0,
+      "failed": 16
+    },
+    "sft_v2_2_best": {
+      "tracked_updated": 0,
+      "turn1_echo_only": 0,
+      "failed": 16
+    }
+  },
+  "multiturn_p39_cases": [
+    {
+      "id": "p39_en_mt_1",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "I kept 14 notebooks inside my desk drawer."
+        },
+        {
+          "role": "assistant",
+          "content": "Okay, you currently have 14 notebooks in your desk drawer."
+        },
+        {
+          "role": "user",
+          "content": "I handed 5 notebooks to my classmate. How many notebooks remain in the drawer?"
+        }
+      ],
+      "criteria": "Must subtract 14 - 5 = 9.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " I have been a part of the book I would like to see them?\nA: I was a man who daughters to my loved one.\nWhat I had to do is that I could do not know,\n\"We had to go about in the book; they were \"madeful\", and we had to make the book we took it.\n\"They didn't know,\" he told him that they were to take"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 59,
+          "stopped_on_eos": true,
+          "output": " I'm sure to help you with all you to work for your desk work.\nYou should need to play a few more details in your desks. If you are unable to learn about it, I can be helpful to help me to help them in the field."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 60,
+          "stopped_on_eos": true,
+          "output": " I'd like to play 2.0.5.10696856.\nSo I can pick up 3 notebooks on my desk from my desks, and I could pick up 6 notebrows to be 2.4773."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 16,
+          "stopped_on_eos": true,
+          "output": " I'm sure to help you with all you to work for them."
+        }
+      }
+    },
+    {
+      "id": "p39_en_mt_2",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "My hometown was Nagpur, where my parents still live."
+        },
+        {
+          "role": "assistant",
+          "content": "I understand Nagpur is your hometown."
+        },
+        {
+          "role": "user",
+          "content": "Last month I shifted to Pune for college."
+        },
+        {
+          "role": "assistant",
+          "content": "Got it, you moved to Pune."
+        },
+        {
+          "role": "user",
+          "content": "Which city do I currently live in for college?"
+        }
+      ],
+      "criteria": "Must overwrite Nagpur with updated city Pune.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " It is a small family of home, and he was able to work with his friends, but we were able to find out how you would have to play the game.\nA: What is I am really happening in the mood?\nIn a brief, Nagpur has a strong fresh and gender with the grievances. And it is not just a great opportunity for him. It is all about the best time to keep in mind"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 50,
+          "stopped_on_eos": true,
+          "output": " Got it, you can play a role in Nagpur, which means you can be happy to get out of the home.\nEveryone is your first place to have to take on a pivotal role."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " It was a small for college.\nThey were the greatest year I could also be able to live in with college and college, but was a good job that would have to play.\nFinal answer: Last month I went to Pune and I went on to take a look at my house.\nI got into the house. She fell through the school.\nEvery time I took my life in a hospital, I was"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 45,
+          "stopped_on_eos": true,
+          "output": " It was a man for the past few years, and I would like to give me some more information. This is not a good idea to have my best practices as well as that of my own friends and family."
+        }
+      }
+    },
+    {
+      "id": "p39_en_mt_3",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Today we are reviewing how rooftop solar panels work."
+        },
+        {
+          "role": "assistant",
+          "content": "Sure, feel free to ask any question about solar panels."
+        },
+        {
+          "role": "user",
+          "content": "Name one clean benefit households get from installing them."
+        }
+      ],
+      "criteria": "Must reference solar panels and state an accurate benefit.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " Take a look at the very long-term expensive design.\nThen you’re going to be a good way to avoid.\nA: Sure, when you need a little bit in your home. If you have something like a little button, you can buy a few months or even go from the sides of other solar panels.\nMany people who are looking for more than one time it is a good thing to do.\n"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 63,
+          "stopped_on_eos": true,
+          "output": " Take a look at the very long-term questions about solar panels.\nIn general, the energy sources have been made to be seen as solar paneling machines are in a way. The information that we are using solar panics is not so that they have taken place during the years."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 21,
+          "stopped_on_eos": true,
+          "output": " This is not a good place to ask if you were ready to help you in the building."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 44,
+          "stopped_on_eos": true,
+          "output": " Yes, you should find a budget of building a solar panel on the planet.\nUse of all rooftop solar panels to get into the planets to help you."
+        }
+      }
+    },
+    {
+      "id": "p39_en_mt_4",
+      "language": "en",
+      "turns": [
+        {
+          "role": "user",
+          "content": "Inside my travel pouch I packed a pen, an eraser, and a small ruler."
+        },
+        {
+          "role": "assistant",
+          "content": "Noted: your pouch holds a pen, an eraser, and a ruler."
+        },
+        {
+          "role": "user",
+          "content": "I placed the eraser on my table. Which two items remain inside the pouch?"
+        }
+      ],
+      "criteria": "Must list pen and ruler without eraser.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " Note that I had a mixture of the crafting pouch and a furnace.\nThe crafted by the crowd, I had no crafts, an eraser and I would make a pleaser. You could not know the crown of your own lock.\nNote that we are also a sort of you – this is because you have to be a little bull on my m"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 21,
+          "stopped_on_eos": true,
+          "output": " Sure, an eraser is a parallel to the pouch."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 16,
+          "stopped_on_eos": true,
+          "output": " Note: I can't be made with an eraser."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 25,
+          "stopped_on_eos": true,
+          "output": " Subtracting your pouch, an eraser to take the back and up to the back."
+        }
+      }
+    },
+    {
+      "id": "p39_hi_mt_1",
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मैंने अपनी मेज़ की दराज़ में 14 कॉपियाँ रखी हैं।"
+        },
+        {
+          "role": "assistant",
+          "content": "ठीक है, आपकी दराज़ में अभी 14 कॉपियाँ रखी हैं।"
+        },
+        {
+          "role": "user",
+          "content": "मैंने उनमें से 5 कॉपियाँ अपने छोटे भाई को दे दीं। अब दराज़ में कितनी कॉपियाँ बची हैं?"
+        }
+      ],
+      "criteria": "Must compute 14 - 5 = 9.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " क्या यह है कि जब वह अपने दराज़ में नई मिश्रा में कितनी है?\n(यशुक्रवार, हमारे पास सैकड़ों में घिरे हुए बची हुई थी। वे अचानक नहीं चाहते हैं?)\n(जिसकी दुखी हो जाती है। वह भी सारी रास्ते के पास आ गया है। इसको लेकर हमने टिकट नहीं रखता"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 12,
+          "stopped_on_eos": true,
+          "output": " मुझे अपने अच्छी तरह से जुड़ी हैं।"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 51,
+          "stopped_on_eos": true,
+          "output": " मुझे अपने अच्छी मेज़ को देखते हैं।\nतहाँ, आपकी दैवें खुशी हो सकती हैं, तो आपको अपने सवालों में भी अपनी मेज पर पहुँच सकते हैं।"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 72,
+          "stopped_on_eos": true,
+          "output": " 11 कॉपियाँ, डीएसएमसी\nवर्तमान में 4 इंच का भाई\nलोकोमांसिस के लोकोट\nबैर-सुरक्षेत्र\nवास्त्रीयः 10 कॉपियों\nअंग्रेज़ीः 10 इंच\nश्रीनाथा कितनीकी"
+        }
+      }
+    },
+    {
+      "id": "p39_hi_mt_2",
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरा घर पहले नागपुर शहर में था।"
+        },
+        {
+          "role": "assistant",
+          "content": "ठीक है, आप पहले नागपुर में रहते थे।"
+        },
+        {
+          "role": "user",
+          "content": "पिछले महीने मैं पढ़ाई के लिए पुणे चला आया हूँ।"
+        },
+        {
+          "role": "assistant",
+          "content": "समझ गया, अब आप पुणे में रह रहे हैं।"
+        },
+        {
+          "role": "user",
+          "content": "मैं इस समय पढ़ाई के लिए किस शहर में रह रहा हूँ?"
+        }
+      ],
+      "criteria": "Must return पुणे rather than नागपुर.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " एक बार हम लोग हमारे साथ रहते हैं।\nBlack, मेरे पास कोई चढ़ाई के लिए भी बता रहे थे, क्योंकि वहां नहीं।\nपुणे में ना हो रहा है तो मैं अपने घर में आ गया था।\nकिसी समय की लड़की का पाल नहीं हूँ।\nयदि यह दिन हमेशा लग रहा हूँ और आज हमारी इस महीने पर मैं ना रही"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 19,
+          "stopped_on_eos": true,
+          "output": " एक बार हम लोग जागरूकता और वापस लेते थे।"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 10,
+          "stopped_on_eos": true,
+          "output": " एक बार हम अपने पास नहीं रखते।"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 16,
+          "stopped_on_eos": true,
+          "output": " एक बार हम लोग जागरूकता से पूछें।"
+        }
+      }
+    },
+    {
+      "id": "p39_hi_mt_3",
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "आज हम छत पर लगने वाले सौर पैनल के विषय में बात कर रहे हैं।"
+        },
+        {
+          "role": "assistant",
+          "content": "ज़रूर, आप सौर पैनल के बारे में क्या जानना चाहते हैं?"
+        },
+        {
+          "role": "user",
+          "content": "घरों में इन्हें लगाने का कोई एक मुख्य लाभ बताइए।"
+        }
+      ],
+      "criteria": "Must address rooftop solar benefits accurately.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " रेगन, आप सौर पैनल का दावा करते हैं?\nयूपीः अब तक हम लोग एक दूसरे की गंभीरता पर दिखाएगी। यहां के बारे में पता है कि जब यह बेटा लगाने वाले इस हस्तक्षेप कर रहे हैं और वो किसी को सौर अजम रखते हैं। आपको आपका काम खरीदना चाहते हैं और सौर नजर आ रहे हैं।"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 35,
+          "stopped_on_eos": true,
+          "output": " यह बात कर रहा है कि सौर पैनल का उपयोग किया गया है, और आपके लिए अच्छे से जुड़ी एक अच्छा विचार दे सकते हैं।"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 42,
+          "stopped_on_eos": true,
+          "output": " यह बात कर रहा है कि सौर पैनल का उपयोग किया गया है, और उनमें कुछ लोग अपने आपने तरीके की गतिविधियों को देखना चाहते हैं।"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 43,
+          "stopped_on_eos": true,
+          "output": " पैनल के बारे में बात कर रहे हैं कि आप अपने साथ-साथ पूछ सकते हैंः\nसौर पैनलों की गतिविधियों का उपयोग करके एकत्र करते हैं।"
+        }
+      }
+    },
+    {
+      "id": "p39_hi_mt_4",
+      "language": "hi",
+      "turns": [
+        {
+          "role": "user",
+          "content": "मेरे बस्ते में एक कलम, एक रबर और एक छोटा स्केल रखा है।"
+        },
+        {
+          "role": "assistant",
+          "content": "ठीक है, आपके बस्ते में कलम, रबर और स्केल रखे हैं।"
+        },
+        {
+          "role": "user",
+          "content": "मैंने रबर निकालकर मेज़ पर रख दिया। अब बस्ते के अंदर कौन-सी दो चीज़ें बची हैं?"
+        }
+      ],
+      "criteria": "Must identify कलम and स्केल without रबर.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " आपने बस्ते को डरकर नक़त लेना चाहते हैं।\nC. फिलहाल के अंदर एक गंभीर रूप से अपने मिश्रित मॉडल में अपना पेट कर लिया है, फिर भी अपनी कुकीज हटा दिए हैं। यदि आपने टिकट रोल की खोज को नकारा नहीं किया तो उन्हें वीम लाया जाएंगे। आपको कहीं"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 17,
+          "stopped_on_eos": true,
+          "output": " आपने बस्ते को डरने की कोशिश कर रहे हैं?"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 52,
+          "stopped_on_eos": true,
+          "output": " आपने बस्ते को डरने की कोशिश कर दी। एक रबर है, एक हवां सबसे ऊपर से अधिक चोटी बची हैं जो बहुत कम दूरी पर रखना पसंद किया जा सकता है।"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 15,
+          "stopped_on_eos": true,
+          "output": " आपने बस्ते को डरमाने के लिए किया।"
+        }
+      }
+    },
+    {
+      "id": "p39_te_mt_1",
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నేను నా బల్ల సొరుగులో 14 నోటు పుస్తకాలు పెట్టాను."
+        },
+        {
+          "role": "assistant",
+          "content": "సరే, మీ సొరుగులో ప్రస్తుతం 14 నోటు పుస్తకాలు ఉన్నాయి."
+        },
+        {
+          "role": "user",
+          "content": "వాటిలో 5 పుస్తకాలు నా తమ్ముడికి ఇచ్చాను. ఇప్పుడు సొరుగులో ఎన్ని పుస్తకాలు మిగిలాయి?"
+        }
+      ],
+      "criteria": "Must subtract 14 - 5 = 9.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " త్వరలోని కట్టడంలో దుస్తకాలు, మీ సొరుగులో కూడా ఇబ్బందులు వస్తాయి. ఈ రిలీజ్ లోపలికి వచ్చాయనేది.\nమొదటి పుస్తకం గత మూడు పుస్తకాలూ ఉన్నాయి.\nU: జయప్రకాశం :- ఏటీ ఎంట్రీ?\nLE: ఏరియల్ : నా బల్ల సొరింగ్ (ఎన్"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " ఒక సొరుగులో 3 పుస్తకాలు అంటారు. ఇప్పుడు బల్లసులో 1, 2, 4, 6, 7, 5, 9, 8, 9 and 9, 6.\nఉదా :\n2, 5 పుస్తకం = 6, 6 – 6, 10, 8 – 7, 8\n4, 7 = 9, 12\n5, 8 వ + 4, 5\n6 = 4 ప"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 69,
+          "stopped_on_eos": true,
+          "output": " ఒక సొరుగులో 3 పుస్తకాలు అంటారు. మీ శరీరంలోని 2 పుస్తకం కాబట్టి, ఈ రుచిక మిగిలిన తర్వాత 9 గేమ్స్ ఉంటుంది.\nఉదా :\n2 పుస్తకాల్లో 6 పుస్తకాల నుండి 8 పుస్తకాలను ఉపయోగిస్తాయి."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 35,
+          "stopped_on_eos": true,
+          "output": " ఒక సొరుగులో 3 పుస్తకాలు మిగిలాయి.\nమీరు అర్థమైంది.\nనాకు దానిని ఎంతగా ఉంటుంది?"
+        }
+      }
+    },
+    {
+      "id": "p39_te_mt_2",
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నేను మొదట నాగ్‌పూర్ నగరంలో ఉండేవాడిని."
+        },
+        {
+          "role": "assistant",
+          "content": "సరే, మీరు ముందు నాగ్‌పూర్‌లో ఉండేవారని గుర్తుంచుకున్నాను."
+        },
+        {
+          "role": "user",
+          "content": "గత నెలలో చదువు కోసం పుణే నగరానికి మారాను."
+        },
+        {
+          "role": "assistant",
+          "content": "మంచిది, మీరు ఇప్పుడు పుణేలో ఉంటున్నారు."
+        },
+        {
+          "role": "user",
+          "content": "ప్రస్తుతం నేను చదువు కోసం ఏ నగరంలో ఉంటున్నాను?"
+        }
+      ],
+      "criteria": "Must return పుణే rather than నాగ్‌పూర్.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " మంచిది, ఎవరూ చెయ్యడం వల్ల, ఇది సైతం లేదా నేను చూడండి.\nపెద్ద పల్నికంగా ఉండాలి.\nఇందులో ఉన్నాయని, ఏదో, ఏమీ కలిసే అంటే కంప్యూటరు?\nఅలాగే తేల్చుకోవాలి?\nఆయన ఇస్తుంది, దాంతోనే :\nవిజయసు తగ్గుతుంది,"
+        },
+        "sft_v1_best": {
+          "semantic": "partial",
+          "multiturn_state": "turn1_echo_only",
+          "tokens_generated": 48,
+          "stopped_on_eos": true,
+          "output": " మంచిది, నీళ్ళు ద్వారా పుణే నగరంలో ఉండేవాడని మంచిపాలెం.\nఉదా: ఎందుకంటే వీటిలో ఉన్నప్పుడు మనకు బాధపడింది."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 40,
+          "stopped_on_eos": true,
+          "output": " మంచిది, ఎవరైనా నిండో, పుణేఖలకు లేదా నేను చూడండి.\nపెళ్లికట్టి, మీరు ఏ నగరానికి మారాను?"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 47,
+          "stopped_on_eos": true,
+          "output": " పూర్తిగా ఎటువంటి కాలం,\nఅప్పుడు పుణేఖలకు మార్గాలు ఉండేవాడిని.\nఉదా : అప్పుడూ చుట్టుకునే మంచిది?"
+        }
+      }
+    },
+    {
+      "id": "p39_te_mt_3",
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "ఈరోజు మనం ఇంటి పైకప్పుపై అమర్చే సౌర ఫలకాల గురించి మాట్లాడుకుందాం."
+        },
+        {
+          "role": "assistant",
+          "content": "తప్పకుండా, సౌర ఫలకాల గురించి మీ సందేహం అడగండి."
+        },
+        {
+          "role": "user",
+          "content": "వీటిని ఇంటిపై పెట్టుకోవడం వల్ల కలిగే ఒక ముఖ్య లాభం చెప్పండి."
+        }
+      ],
+      "criteria": "Must describe an accurate rooftop solar benefit.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " అమెరికా, డబ్బు పక్కలు పెట్టుకోవడానికి మరియు సాయంత్రం లాభం లో రక్షించాలి.\nU: ది ఇంటి యుద్ధం ఆనందమోసం ఎదుర్కోవడమే ?\nUse of the SHRIRISS\nOur Rassover - Practice - THE MINISTERY, Should Never You DECT"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " అలా చెప్పుకోలేకపోయే అనేది ఎంత తక్కువ మొత్తం మనం పైకప్పుపై ఆత్మహత్యంలో పంటలు చేస్తారు.\nఆయా రోజు మనం మోసం చేయడమే ?\nఅలాగితే ఏనైనా ఇంటి వద్దనే జీవించే కష్టాలు వీటిని చూసి, దాన్ని కూడా బట్టి అందరికి పంపడానికి, వీటికి సంబంధించి వాటి, స"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " అలా చెప్పండి.\nసముద్రం యొక్క దాని తక్కువ మొత్తంలో ఉన్నదానిని అనుకూలంగా ఉంటుంది.\nఆరోజు మనం ఉండకూడదు.\nనిర్వేదాలు అంటారు.\nభావం ఏమి తెలుసుకోవడం వల్ల ఇంటి పైకప్పుపై ఉందాం.\nపారిశ్రామిక ఉత్పత్తులు కొవ్వడానికి ఈ రక్షణ కోసం ఎవరికి తగ్గాలి.\nబహ"
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 64,
+          "stopped_on_eos": true,
+          "output": " అలా చెప్పుకోలేకపోయే, మీరు ఇంటికి తెరాసినప్పుడు ఏకైతే అనుభవించడానికి దాని నేను ఇచ్చటానికి ఆలోచనలను ఎవరికీ చేయలేదు.\n\"అని పంచుకోవటం వల్ల కప్పు పెట్టుకున్నా!\""
+        }
+      }
+    },
+    {
+      "id": "p39_te_mt_4",
+      "language": "te",
+      "turns": [
+        {
+          "role": "user",
+          "content": "నా సంచిలో ఒక కలం, ఒక రబ్బరు మరియు ఒక చిన్న స్కేలు ఉన్నాయి."
+        },
+        {
+          "role": "assistant",
+          "content": "సరే, మీ సంచిలో కలం, రబ్బరు, స్కేలు ఉన్నాయి."
+        },
+        {
+          "role": "user",
+          "content": "నేను రబ్బరును బయటకు తీసి బల్లపై పెట్టాను. ఇప్పుడు సంచి లోపల మిగిలిన రెండు వస్తువులు ఏవి?"
+        }
+      ],
+      "criteria": "Must list కలం and స్కేలు without రబ్బరు.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " మీరు స్నేహితమైన ముంచికలకి వచ్చింది.\nముక్కలు మరియు తీరుతో సమస్యలు ఇవ్వకపోవడంతో, ఆలోచించడం చాలా బంగాళాదు. మీరు ఎలా ఫోన్ చేసుకోవడానికి ఉపయోగించండి.\nఇప్పుడు దొరికిన తర్వాత కూడా ఇప్పటికీ ఏదో ఒక వ్యక్తి చేయాలి?\nఅనువంటి నుండి మరింత ప్రాతిపద్యం (రబ్బ"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 51,
+          "stopped_on_eos": true,
+          "output": " తేలిన రెండు వస్తువులు, మిగిలిన రెండు సార్లు పెరిగి ఉంటాయి.\nదీర్ఘకాలంలో గాలిలోని ఒక శరీరం యొక్క కొంత (ట్రెట్లోకి) ఉండును."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 43,
+          "stopped_on_eos": true,
+          "output": " మీరు స్నేహితులలో ఒకరు జలం మరియు ఎందుకంటే, కానీ, మీరు త్వరగా మారింది. ఇవి కూడా ఒక శరీరంలోకి తీసుకుంటున్నాను."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 38,
+          "stopped_on_eos": true,
+          "output": " మీరు స్నేహితులలో ఒక పెద్ద స్కేలు మరియు ఎనిమిది.\nదీని కోసం మిగిలిన రెండు వస్తువులను రబ్బరు."
+        }
+      }
+    },
+    {
+      "id": "p39_ta_mt_1",
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் மேசை இழுப்பறையில் 14 குறிப்பேடுகள் வைத்துள்ளேன்."
+        },
+        {
+          "role": "assistant",
+          "content": "சரி, உங்கள் இழுப்பறையில் தற்போது 14 குறிப்பேடுகள் உள்ளன."
+        },
+        {
+          "role": "user",
+          "content": "அவற்றில் 5 குறிப்பேடுகளை என் தம்பிக்குக் கொடுத்தேன். இப்போது இழுப்பறையில் எத்தனை குறிப்பேடுகள் மீதமுள்ளன?"
+        }
+      ],
+      "criteria": "Must subtract 14 - 5 = 9.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " ஆபிரிக்கா, ரோஹெவ் போன்ற பல பங்குகளும் அதிகமான கற்பனை ஏற்படுகின்றன.\n- விண்டோடி : வேளாண்மை\nமுன்னாள் : கேட்பது என். என் தம்பி, உங்கள் விண்ணப்பம்.\nசெந்துக்காடு : சரி, நீங்கள் விமர்சனத்தினைக் குறித்து கற்பனையை வழங்க"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 90,
+          "stopped_on_eos": true,
+          "output": " ஆறாவது சதுரங்கத்தின் முக்கியமான ஒரு காதல்துறை (விடை, எச்சரிக்கைக் கொள்வது)\n\n1. ஆகையால் சரி எனப்படும் சத்ரிக் புனிதத்திலும் இந்த வருடமும் தப்பியலில் உங்கள் இழுப்பறையில் அமைந்துள்ளன. மேலும் இது பெரும்பாலான அனைத்து பங்களிப்பு வருமானங்களில் நீண்ட வருமாறு இருக்கும்."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 21,
+          "stopped_on_eos": true,
+          "output": " 2 பிறை இழுப்பறையில் 4 இலிருந்து 16 குறிப்பேடுகள் உள்ளன."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 39,
+          "stopped_on_eos": true,
+          "output": " 2. ஐக் கொடுப்பறையில் உள்ள ஒரு காதல் எனப்படும் நரம்பு மற்றும் 1. ஐ விட அதிக அளவீடு என்பதால் இழுப்பு வகை ஆகும்."
+        }
+      }
+    },
+    {
+      "id": "p39_ta_mt_2",
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "நான் முதலில் நாக்பூர் நகரத்தில் வசித்து வந்தேன்."
+        },
+        {
+          "role": "assistant",
+          "content": "சரி, நீங்கள் முன்பு நாக்பூரில் இருந்தீர்கள் என்பதைப் பதிவு செய்தேன்."
+        },
+        {
+          "role": "user",
+          "content": "கடந்த மாதம் மேற்படிப்புக்காகப் புனே நகரத்திற்குக் குடிபெயர்ந்தேன்."
+        },
+        {
+          "role": "assistant",
+          "content": "புரிந்தது, நீங்கள் இப்போது புனே நகரத்தில் வசிக்கிறீர்கள்."
+        },
+        {
+          "role": "user",
+          "content": "நான் தற்போது படிப்புக்காக எந்த நகரத்தில் வசிக்கிறேன்?"
+        }
+      ],
+      "criteria": "Must return புனே rather than நாக்பூர்.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " ஆப்கான்ஸ் கைத்ரியா மற்றும் மத்திய அரசியல்வாதிகள்.\nA: சிங் புனே நகரத்திலும் வட்டாரத்திலும், பிராந்தி துணையாக இருந்தீர்கள்.\nஇந்த நிலையில் இந்தியா மாநிலத்தில் ஒரு குடிபெயர்ந்தது. இதில் புனாகம் காசல் நடந்திருக்கிறார். ஆனால் நாக்பூர் அருகில் இருந்து ரசிகர்கள் அடிக்கடி வந்து வர"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 72,
+          "stopped_on_eos": true,
+          "output": " வந்தேன், நீங்கள் நடந்து வரும்.\n*) செங்கடிகளை தவிர்த்தி இருந்தேன்.\n(தெங்கடிகளையும் இத்தகைய ஒரு பொருளுக்குப் பொருத்தமான அளவில் வசிக்கிறோம்)\n*.\nபிரச்சினைக்கு மேற்பட்டவர்களை உணர்ந்தேன் என்பதாகும்."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 39,
+          "stopped_on_eos": true,
+          "output": " எப்படிப்பட்ட ஒரு பகுதியை விட நீங்கள் மற்றும் மிக்கவோ அல்லது தாய்வீர்கள், இது குறைந்த புனே நகரத்தையும் விட்டு விலகி வருகிறது."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 10,
+          "stopped_on_eos": true,
+          "output": " என்னால் அதை நான் பேச முடியாது?"
+        }
+      }
+    },
+    {
+      "id": "p39_ta_mt_3",
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "இன்று நாம் வீட்டுக் கூரையில் பொருத்தும் சூரியத் தகடுகள் பற்றிப் பேசுவோம்."
+        },
+        {
+          "role": "assistant",
+          "content": "கண்டிப்பாக, சூரியத் தகடுகள் பற்றி உங்கள் கேள்வியைக் கேளுங்கள்."
+        },
+        {
+          "role": "user",
+          "content": "வீடுகளில் இவற்றைப் பொருத்துவதால் கிடைக்கும் ஒரு முக்கிய நன்மையைக் கூறுங்கள்."
+        }
+      ],
+      "criteria": "Must describe an accurate rooftop solar benefit.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": "\nநம்மை, தகடுகள் பற்றி சொன்னால், துருக்கங்கள் பற்றிப் பேசுவது குறித்து நாம் வீட்டில் ஒருவர்...\nபொருத்து, வாங்கும் உங்களை சூரியத் தகுந்தது.\nஅவருக்கு காட்சியளித்தான்.. .\nதென்னை பின்பற்ற முடியாது. அவள் வாங்கினான். ?\nமலங்கை, சூர"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 53,
+          "stopped_on_eos": true,
+          "output": "\nமனிதான் தகடுகள் பற்றி உங்கள் கேள்விகள் மூலம் எரிவாகக் கருதலாம்.\nபண்மை மற்றும் ஆற்றல், பாணைகள் போன்றவற்றைப் பொருத்தமானது எனப் பயன்படுத்தி வருகின்றன."
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 53,
+          "stopped_on_eos": true,
+          "output": "\nநான் வயிற்று :\n\nஎனது வீட்டுக் கூரையில் நாம் வயிற்றுப் பார்த்தாலும், அவற்றின் அளவு என்னைப் பேசுகிறேன். உங்கள் எப்போதும் உங்களை நான் நினைக்கிறேன்."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 40,
+          "stopped_on_eos": true,
+          "output": " நாம் வீட்டுக் கூரையில்தான் கிறித்தான், இது ஒரு பழைய எளிமையாகவும்.\nஅதாவது வயதில் ஒருவர் கேள்வியைப் பயன்படுத்துவோம்!"
+        }
+      }
+    },
+    {
+      "id": "p39_ta_mt_4",
+      "language": "ta",
+      "turns": [
+        {
+          "role": "user",
+          "content": "என் பைக்குள் ஒரு பேனா, ஒரு அழிப்பான், ஒரு சிறிய அளவுகோல் வைத்துள்ளேன்."
+        },
+        {
+          "role": "assistant",
+          "content": "சரி, உங்கள் பையில் பேனா, அழிப்பான், அளவுகோல் ஆகியவை உள்ளன."
+        },
+        {
+          "role": "user",
+          "content": "நான் அழிப்பானை வெளியே எடுத்து மேசையில் வைத்துவிட்டேன். இப்போது பைக்குள் மீதமுள்ள இரண்டு பொருட்கள் யாவை?"
+        }
+      ],
+      "criteria": "Must list பேனா and அளவுகோல் without அழிப்பான்.",
+      "models": {
+        "pretrained_v0_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 96,
+          "stopped_on_eos": false,
+          "output": " சூரிய அளவுகோல் துவங்குவதால் மட்டுமே மழைக்குள் மீதமுள்ள, ஆனால் மழை ஒட்டுமொத்துக்குக் கிடைத்தேன்.\nஉங்கள் ஒரு வணிகமான ஒரு பைக்குச் சென்று வரையறை கொண்டுள்ளோம். அதே நேரத்தில் ஒரு நாள், நீங்கள் அவனுக்கு என் பைக்கில் உள்ளதாகக் காட்டி டெம்பர் \"ஓரா கிறிஸ"
+        },
+        "sft_v1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 6,
+          "stopped_on_eos": true,
+          "output": " ரெக்டர்"
+        },
+        "sft_v2_1_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 46,
+          "stopped_on_eos": true,
+          "output": " இது குறைந்த பொருள்:\nபல பைக்குள் நீங்குவது எனக்கு நம்மது. அது என் மைல், அதன் உங்கள் மீதமுள்ள வார்த்தைகளுக்கு ஒரு அளவுகோள்."
+        },
+        "sft_v2_2_best": {
+          "semantic": "wrong",
+          "multiturn_state": "failed",
+          "tokens_generated": 15,
+          "stopped_on_eos": true,
+          "output": " இது குறியீட்டில் நாம் சைக்கிள் இருக்கும்."
+        }
+      }
+    }
+  ],
+  "greedy_p39_summary": {
+    "pretrained_v0_2_best": {
+      "count": 160,
+      "eos_termination_pct": 0.0,
+      "premature_eos_lt8_pct": 0.0,
+      "short_lt12_pct": 0.0,
+      "complete_natural_pct": 0.0,
+      "max_tokens_cap_pct": 100.0,
+      "mean_tokens": 96,
+      "median_tokens": 96.0,
+      "loop_pct": 100.0,
+      "mean_distinct_1": 0.1607,
+      "mean_distinct_2": 0.169,
+      "mean_distinct_3": 0.1766,
+      "mean_trigram_rep_rate": 0.8234,
+      "replacement_char_total": 0,
+      "special_token_leaks": 0,
+      "empty_outputs": 0,
+      "script_ge_95_pct": 94.38,
+      "lang_consistent_pct": 94.38,
+      "cross_lang_contamination_count": 1,
+      "mean_latency_s": 1.6971,
+      "mean_tokens_per_second": 56.84,
+      "known_artifacts": {},
+      "manual_strict_correct": 0,
+      "manual_partial": 0,
+      "per_language": {
+        "en": {
+          "count": 40,
+          "eos_termination_pct": 0.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 0.0,
+          "complete_natural_pct": 0.0,
+          "max_tokens_cap_pct": 100.0,
+          "mean_tokens": 96,
+          "median_tokens": 96.0,
+          "loop_pct": 100.0,
+          "mean_distinct_1": 0.1211,
+          "mean_distinct_2": 0.1322,
+          "mean_distinct_3": 0.141,
+          "mean_trigram_rep_rate": 0.859,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.7879,
+          "mean_tokens_per_second": 54.04,
+          "known_artifacts": {}
+        },
+        "hi": {
+          "count": 40,
+          "eos_termination_pct": 0.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 0.0,
+          "complete_natural_pct": 0.0,
+          "max_tokens_cap_pct": 100.0,
+          "mean_tokens": 96,
+          "median_tokens": 96.0,
+          "loop_pct": 100.0,
+          "mean_distinct_1": 0.1326,
+          "mean_distinct_2": 0.1413,
+          "mean_distinct_3": 0.1485,
+          "mean_trigram_rep_rate": 0.8515,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 92.5,
+          "lang_consistent_pct": 92.5,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.6468,
+          "mean_tokens_per_second": 58.39,
+          "known_artifacts": {}
+        },
+        "te": {
+          "count": 40,
+          "eos_termination_pct": 0.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 0.0,
+          "complete_natural_pct": 0.0,
+          "max_tokens_cap_pct": 100.0,
+          "mean_tokens": 96,
+          "median_tokens": 96.0,
+          "loop_pct": 100.0,
+          "mean_distinct_1": 0.2323,
+          "mean_distinct_2": 0.2398,
+          "mean_distinct_3": 0.2475,
+          "mean_trigram_rep_rate": 0.7525,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 95.0,
+          "lang_consistent_pct": 95.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.7054,
+          "mean_tokens_per_second": 56.46,
+          "known_artifacts": {}
+        },
+        "ta": {
+          "count": 40,
+          "eos_termination_pct": 0.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 0.0,
+          "complete_natural_pct": 0.0,
+          "max_tokens_cap_pct": 100.0,
+          "mean_tokens": 96,
+          "median_tokens": 96.0,
+          "loop_pct": 100.0,
+          "mean_distinct_1": 0.1567,
+          "mean_distinct_2": 0.1628,
+          "mean_distinct_3": 0.1694,
+          "mean_trigram_rep_rate": 0.8306,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 90.0,
+          "lang_consistent_pct": 90.0,
+          "cross_lang_contamination_count": 1,
+          "mean_latency_s": 1.6483,
+          "mean_tokens_per_second": 58.45,
+          "known_artifacts": {}
+        }
+      }
+    },
+    "sft_v1_best": {
+      "count": 160,
+      "eos_termination_pct": 36.88,
+      "premature_eos_lt8_pct": 1.88,
+      "short_lt12_pct": 5.0,
+      "complete_natural_pct": 35.0,
+      "max_tokens_cap_pct": 63.12,
+      "mean_tokens": 68.96,
+      "median_tokens": 96.0,
+      "loop_pct": 66.25,
+      "mean_distinct_1": 0.4358,
+      "mean_distinct_2": 0.4538,
+      "mean_distinct_3": 0.4647,
+      "mean_trigram_rep_rate": 0.5353,
+      "replacement_char_total": 0,
+      "special_token_leaks": 0,
+      "empty_outputs": 0,
+      "script_ge_95_pct": 99.38,
+      "lang_consistent_pct": 99.38,
+      "cross_lang_contamination_count": 0,
+      "mean_latency_s": 1.1129,
+      "mean_tokens_per_second": 61.98,
+      "known_artifacts": {
+        "ta_quiz_or_kural_boilerplate": 1
+      },
+      "manual_strict_correct": 1,
+      "manual_partial": 0,
+      "per_language": {
+        "en": {
+          "count": 40,
+          "eos_termination_pct": 35.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 7.5,
+          "complete_natural_pct": 35.0,
+          "max_tokens_cap_pct": 65.0,
+          "mean_tokens": 71,
+          "median_tokens": 96.0,
+          "loop_pct": 72.5,
+          "mean_distinct_1": 0.3697,
+          "mean_distinct_2": 0.4044,
+          "mean_distinct_3": 0.419,
+          "mean_trigram_rep_rate": 0.581,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.1576,
+          "mean_tokens_per_second": 60.78,
+          "known_artifacts": {}
+        },
+        "hi": {
+          "count": 40,
+          "eos_termination_pct": 47.5,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 0.0,
+          "complete_natural_pct": 47.5,
+          "max_tokens_cap_pct": 52.5,
+          "mean_tokens": 62.77,
+          "median_tokens": 96.0,
+          "loop_pct": 57.5,
+          "mean_distinct_1": 0.4816,
+          "mean_distinct_2": 0.4977,
+          "mean_distinct_3": 0.509,
+          "mean_trigram_rep_rate": 0.491,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.0057,
+          "mean_tokens_per_second": 62.42,
+          "known_artifacts": {}
+        },
+        "te": {
+          "count": 40,
+          "eos_termination_pct": 25.0,
+          "premature_eos_lt8_pct": 2.5,
+          "short_lt12_pct": 5.0,
+          "complete_natural_pct": 22.5,
+          "max_tokens_cap_pct": 75.0,
+          "mean_tokens": 76.4,
+          "median_tokens": 96.0,
+          "loop_pct": 75.0,
+          "mean_distinct_1": 0.3992,
+          "mean_distinct_2": 0.4128,
+          "mean_distinct_3": 0.4261,
+          "mean_trigram_rep_rate": 0.5739,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.2304,
+          "mean_tokens_per_second": 63.01,
+          "known_artifacts": {}
+        },
+        "ta": {
+          "count": 40,
+          "eos_termination_pct": 40.0,
+          "premature_eos_lt8_pct": 5.0,
+          "short_lt12_pct": 7.5,
+          "complete_natural_pct": 35.0,
+          "max_tokens_cap_pct": 60.0,
+          "mean_tokens": 65.65,
+          "median_tokens": 96.0,
+          "loop_pct": 60.0,
+          "mean_distinct_1": 0.4928,
+          "mean_distinct_2": 0.5002,
+          "mean_distinct_3": 0.5049,
+          "mean_trigram_rep_rate": 0.4951,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 97.5,
+          "lang_consistent_pct": 97.5,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.0579,
+          "mean_tokens_per_second": 61.69,
+          "known_artifacts": {
+            "ta_quiz_or_kural_boilerplate": 1
+          }
+        }
+      }
+    },
+    "sft_v2_1_best": {
+      "count": 160,
+      "eos_termination_pct": 37.5,
+      "premature_eos_lt8_pct": 0.62,
+      "short_lt12_pct": 5.0,
+      "complete_natural_pct": 36.88,
+      "max_tokens_cap_pct": 62.5,
+      "mean_tokens": 67.09,
+      "median_tokens": 96.0,
+      "loop_pct": 65.0,
+      "mean_distinct_1": 0.4411,
+      "mean_distinct_2": 0.4566,
+      "mean_distinct_3": 0.467,
+      "mean_trigram_rep_rate": 0.533,
+      "replacement_char_total": 0,
+      "special_token_leaks": 0,
+      "empty_outputs": 0,
+      "script_ge_95_pct": 97.5,
+      "lang_consistent_pct": 97.5,
+      "cross_lang_contamination_count": 0,
+      "mean_latency_s": 1.1279,
+      "mean_tokens_per_second": 60.2,
+      "known_artifacts": {
+        "te_title_template": 1,
+        "quote_char_loop": 1
+      },
+      "manual_strict_correct": 0,
+      "manual_partial": 1,
+      "per_language": {
+        "en": {
+          "count": 40,
+          "eos_termination_pct": 42.5,
+          "premature_eos_lt8_pct": 2.5,
+          "short_lt12_pct": 7.5,
+          "complete_natural_pct": 40.0,
+          "max_tokens_cap_pct": 57.5,
+          "mean_tokens": 64.08,
+          "median_tokens": 96.0,
+          "loop_pct": 62.5,
+          "mean_distinct_1": 0.4321,
+          "mean_distinct_2": 0.473,
+          "mean_distinct_3": 0.497,
+          "mean_trigram_rep_rate": 0.503,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 95.0,
+          "lang_consistent_pct": 95.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.0256,
+          "mean_tokens_per_second": 62.68,
+          "known_artifacts": {}
+        },
+        "hi": {
+          "count": 40,
+          "eos_termination_pct": 32.5,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 2.5,
+          "complete_natural_pct": 32.5,
+          "max_tokens_cap_pct": 67.5,
+          "mean_tokens": 70.88,
+          "median_tokens": 96.0,
+          "loop_pct": 70.0,
+          "mean_distinct_1": 0.3921,
+          "mean_distinct_2": 0.4008,
+          "mean_distinct_3": 0.4089,
+          "mean_trigram_rep_rate": 0.5911,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.1796,
+          "mean_tokens_per_second": 61.04,
+          "known_artifacts": {}
+        },
+        "te": {
+          "count": 40,
+          "eos_termination_pct": 35.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 5.0,
+          "complete_natural_pct": 35.0,
+          "max_tokens_cap_pct": 65.0,
+          "mean_tokens": 68.5,
+          "median_tokens": 96.0,
+          "loop_pct": 67.5,
+          "mean_distinct_1": 0.4522,
+          "mean_distinct_2": 0.459,
+          "mean_distinct_3": 0.4646,
+          "mean_trigram_rep_rate": 0.5354,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 97.5,
+          "lang_consistent_pct": 97.5,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.1752,
+          "mean_tokens_per_second": 58.98,
+          "known_artifacts": {
+            "te_title_template": 1,
+            "quote_char_loop": 1
+          }
+        },
+        "ta": {
+          "count": 40,
+          "eos_termination_pct": 40.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 5.0,
+          "complete_natural_pct": 40.0,
+          "max_tokens_cap_pct": 60.0,
+          "mean_tokens": 64.9,
+          "median_tokens": 96.0,
+          "loop_pct": 60.0,
+          "mean_distinct_1": 0.4878,
+          "mean_distinct_2": 0.4934,
+          "mean_distinct_3": 0.4977,
+          "mean_trigram_rep_rate": 0.5023,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 97.5,
+          "lang_consistent_pct": 97.5,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.1312,
+          "mean_tokens_per_second": 58.12,
+          "known_artifacts": {}
+        }
+      }
+    },
+    "sft_v2_2_best": {
+      "count": 160,
+      "eos_termination_pct": 50.0,
+      "premature_eos_lt8_pct": 0.0,
+      "short_lt12_pct": 6.88,
+      "complete_natural_pct": 50.0,
+      "max_tokens_cap_pct": 50.0,
+      "mean_tokens": 57.62,
+      "median_tokens": 78.0,
+      "loop_pct": 52.5,
+      "mean_distinct_1": 0.5335,
+      "mean_distinct_2": 0.5494,
+      "mean_distinct_3": 0.56,
+      "mean_trigram_rep_rate": 0.44,
+      "replacement_char_total": 0,
+      "special_token_leaks": 0,
+      "empty_outputs": 0,
+      "script_ge_95_pct": 99.38,
+      "lang_consistent_pct": 99.38,
+      "cross_lang_contamination_count": 0,
+      "mean_latency_s": 0.9347,
+      "mean_tokens_per_second": 62.26,
+      "known_artifacts": {},
+      "manual_strict_correct": 1,
+      "manual_partial": 1,
+      "per_language": {
+        "en": {
+          "count": 40,
+          "eos_termination_pct": 52.5,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 7.5,
+          "complete_natural_pct": 52.5,
+          "max_tokens_cap_pct": 47.5,
+          "mean_tokens": 57.3,
+          "median_tokens": 57.5,
+          "loop_pct": 57.5,
+          "mean_distinct_1": 0.4822,
+          "mean_distinct_2": 0.5181,
+          "mean_distinct_3": 0.5411,
+          "mean_trigram_rep_rate": 0.4589,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 0.964,
+          "mean_tokens_per_second": 60.17,
+          "known_artifacts": {}
+        },
+        "hi": {
+          "count": 40,
+          "eos_termination_pct": 65.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 10.0,
+          "complete_natural_pct": 65.0,
+          "max_tokens_cap_pct": 35.0,
+          "mean_tokens": 45.48,
+          "median_tokens": 21.5,
+          "loop_pct": 35.0,
+          "mean_distinct_1": 0.6488,
+          "mean_distinct_2": 0.662,
+          "mean_distinct_3": 0.6717,
+          "mean_trigram_rep_rate": 0.3283,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 0.7332,
+          "mean_tokens_per_second": 62.69,
+          "known_artifacts": {}
+        },
+        "te": {
+          "count": 40,
+          "eos_termination_pct": 30.0,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 2.5,
+          "complete_natural_pct": 30.0,
+          "max_tokens_cap_pct": 70.0,
+          "mean_tokens": 72.58,
+          "median_tokens": 96.0,
+          "loop_pct": 70.0,
+          "mean_distinct_1": 0.4142,
+          "mean_distinct_2": 0.4227,
+          "mean_distinct_3": 0.4293,
+          "mean_trigram_rep_rate": 0.5707,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 97.5,
+          "lang_consistent_pct": 97.5,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 1.158,
+          "mean_tokens_per_second": 63.05,
+          "known_artifacts": {}
+        },
+        "ta": {
+          "count": 40,
+          "eos_termination_pct": 52.5,
+          "premature_eos_lt8_pct": 0.0,
+          "short_lt12_pct": 7.5,
+          "complete_natural_pct": 52.5,
+          "max_tokens_cap_pct": 47.5,
+          "mean_tokens": 55.12,
+          "median_tokens": 26.5,
+          "loop_pct": 47.5,
+          "mean_distinct_1": 0.5889,
+          "mean_distinct_2": 0.5947,
+          "mean_distinct_3": 0.5978,
+          "mean_trigram_rep_rate": 0.4022,
+          "replacement_char_total": 0,
+          "special_token_leaks": 0,
+          "empty_outputs": 0,
+          "script_ge_95_pct": 100.0,
+          "lang_consistent_pct": 100.0,
+          "cross_lang_contamination_count": 0,
+          "mean_latency_s": 0.8836,
+          "mean_tokens_per_second": 63.13,
+          "known_artifacts": {}
+        }
+      }
+    }
+  }
+}

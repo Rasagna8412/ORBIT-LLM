@@ -1,0 +1,151 @@
+{
+  "p39_c5": {
+    "pretrained_v0_2_best": {
+      "max_tokens_truncation_no_eos": 158,
+      "factual_hallucination": 32,
+      "instruction_non_adherence": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "conversational_drift": 16,
+      "multiturn_state_loss": 16,
+      "cross_lang_contamination": 12,
+      "special_or_role_marker_leak": 4,
+      "utf8_replacement_char": 2
+    },
+    "sft_v1_best": {
+      "factual_hallucination": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "max_tokens_truncation_no_eos": 31,
+      "instruction_non_adherence": 31,
+      "conversational_drift": 16,
+      "multiturn_state_loss": 15,
+      "premature_eos_lt8": 8,
+      "semantic_incompleteness": 2,
+      "cross_lang_contamination": 2,
+      "artifact:ta_quiz_or_kural_boilerplate": 2
+    },
+    "sft_v2_1_best": {
+      "factual_hallucination": 32,
+      "instruction_non_adherence": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "max_tokens_truncation_no_eos": 21,
+      "conversational_drift": 16,
+      "multiturn_state_loss": 16,
+      "premature_eos_lt8": 3,
+      "artifact:english_final_answer_cot": 2
+    },
+    "sft_v2_2_best": {
+      "factual_hallucination": 32,
+      "arithmetic_error": 32,
+      "instruction_non_adherence": 31,
+      "contextual_logic_failure": 30,
+      "multiturn_state_loss": 16,
+      "conversational_drift": 15,
+      "max_tokens_truncation_no_eos": 9,
+      "artifact:synthetic_arith_prior_bleed": 3,
+      "semantic_incompleteness": 3,
+      "premature_eos_lt8": 2
+    }
+  },
+  "p27_c5": {
+    "pretrained_v0_2_best": {
+      "max_tokens_truncation_no_eos": 48,
+      "instruction_non_adherence": 8,
+      "factual_hallucination": 8,
+      "arithmetic_error": 8,
+      "contextual_logic_failure": 8,
+      "conversational_drift": 8,
+      "multiturn_state_loss": 8,
+      "cross_lang_contamination": 3,
+      "special_or_role_marker_leak": 2
+    },
+    "sft_v1_best": {
+      "instruction_non_adherence": 8,
+      "arithmetic_error": 8,
+      "contextual_logic_failure": 8,
+      "conversational_drift": 8,
+      "multiturn_state_loss": 8,
+      "factual_hallucination": 7,
+      "premature_eos_lt8": 5,
+      "max_tokens_truncation_no_eos": 4,
+      "semantic_incompleteness": 1
+    },
+    "sft_v2_1_best": {
+      "instruction_non_adherence": 8,
+      "factual_hallucination": 8,
+      "arithmetic_error": 8,
+      "contextual_logic_failure": 8,
+      "conversational_drift": 8,
+      "multiturn_state_loss": 8,
+      "max_tokens_truncation_no_eos": 4,
+      "premature_eos_lt8": 2
+    },
+    "sft_v2_2_best": {
+      "instruction_non_adherence": 8,
+      "factual_hallucination": 8,
+      "arithmetic_error": 8,
+      "contextual_logic_failure": 8,
+      "conversational_drift": 8,
+      "multiturn_state_loss": 8,
+      "max_tokens_truncation_no_eos": 6,
+      "artifact:synthetic_arith_prior_bleed": 4,
+      "premature_eos_lt8": 1
+    }
+  },
+  "p35_c5": {
+    "pretrained_v0_2_best": {
+      "max_tokens_truncation_no_eos": 160,
+      "factual_hallucination": 32,
+      "instruction_non_adherence": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "cross_lang_contamination": 19,
+      "conversational_drift": 16,
+      "multiturn_state_loss": 16,
+      "special_or_role_marker_leak": 1
+    },
+    "sft_v1_best": {
+      "factual_hallucination": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "instruction_non_adherence": 31,
+      "max_tokens_truncation_no_eos": 21,
+      "multiturn_state_loss": 16,
+      "conversational_drift": 15,
+      "premature_eos_lt8": 7,
+      "artifact:ta_quiz_or_kural_boilerplate": 4,
+      "semantic_incompleteness": 2,
+      "artifact:hi_da_or_delhi_bias": 1
+    },
+    "sft_v2_1_best": {
+      "factual_hallucination": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "instruction_non_adherence": 31,
+      "max_tokens_truncation_no_eos": 15,
+      "conversational_drift": 15,
+      "multiturn_state_loss": 15,
+      "semantic_incompleteness": 3,
+      "artifact:english_final_answer_cot": 1,
+      "premature_eos_lt8": 1,
+      "repetition_loop": 1,
+      "utf8_replacement_char": 1,
+      "artifact:ta_quiz_or_kural_boilerplate": 1
+    },
+    "sft_v2_2_best": {
+      "factual_hallucination": 32,
+      "instruction_non_adherence": 32,
+      "arithmetic_error": 32,
+      "contextual_logic_failure": 32,
+      "multiturn_state_loss": 15,
+      "conversational_drift": 14,
+      "max_tokens_truncation_no_eos": 5,
+      "artifact:synthetic_arith_prior_bleed": 4,
+      "semantic_incompleteness": 3,
+      "premature_eos_lt8": 2,
+      "cross_lang_contamination": 1
+    }
+  }
+}

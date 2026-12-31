@@ -1,0 +1,585 @@
+{
+  "p39_c5": {
+    "pretrained_v0_2_best": {
+      "overall_counts": {
+        "wrong": 160
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 32
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 16
+        },
+        "multi_turn_dialogue": {
+          "wrong": 16
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 40
+        },
+        "ta": {
+          "wrong": 40
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 32
+      },
+      "multiturn_state_counts": {
+        "failed": 16
+      }
+    },
+    "sft_v1_best": {
+      "overall_counts": {
+        "wrong": 158,
+        "partial": 2
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 31,
+          "partial": 1
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 16
+        },
+        "multi_turn_dialogue": {
+          "wrong": 15,
+          "partial": 1
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 39,
+          "partial": 1
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 39,
+          "partial": 1
+        },
+        "ta": {
+          "wrong": 40
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 31,
+        "full": 1
+      },
+      "multiturn_state_counts": {
+        "failed": 15,
+        "turn1_echo_only": 1
+      }
+    },
+    "sft_v2_1_best": {
+      "overall_counts": {
+        "wrong": 160
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 32
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 16
+        },
+        "multi_turn_dialogue": {
+          "wrong": 16
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 40
+        },
+        "ta": {
+          "wrong": 40
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 32
+      },
+      "multiturn_state_counts": {
+        "failed": 16
+      }
+    },
+    "sft_v2_2_best": {
+      "overall_counts": {
+        "wrong": 156,
+        "partial": 4
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 31,
+          "partial": 1
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 30,
+          "partial": 2
+        },
+        "short_conversational": {
+          "partial": 1,
+          "wrong": 15
+        },
+        "multi_turn_dialogue": {
+          "wrong": 16
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 37,
+          "partial": 3
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 39,
+          "partial": 1
+        },
+        "ta": {
+          "wrong": 40
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 31,
+        "partial": 1
+      },
+      "multiturn_state_counts": {
+        "failed": 16
+      }
+    }
+  },
+  "p27_c5": {
+    "pretrained_v0_2_best": {
+      "overall_counts": {
+        "wrong": 48
+      },
+      "by_category": {
+        "instruction_following": {
+          "wrong": 8
+        },
+        "question_answering": {
+          "wrong": 8
+        },
+        "basic_arithmetic": {
+          "wrong": 8
+        },
+        "simple_reasoning": {
+          "wrong": 8
+        },
+        "multilingual_response": {
+          "wrong": 8
+        },
+        "conversational_continuation": {
+          "wrong": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 12
+        },
+        "hi": {
+          "wrong": 12
+        },
+        "te": {
+          "wrong": 12
+        },
+        "ta": {
+          "wrong": 12
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 8
+      },
+      "multiturn_state_counts": {
+        "failed": 8
+      }
+    },
+    "sft_v1_best": {
+      "overall_counts": {
+        "wrong": 47,
+        "partial": 1
+      },
+      "by_category": {
+        "instruction_following": {
+          "wrong": 8
+        },
+        "question_answering": {
+          "wrong": 7,
+          "partial": 1
+        },
+        "basic_arithmetic": {
+          "wrong": 8
+        },
+        "simple_reasoning": {
+          "wrong": 8
+        },
+        "multilingual_response": {
+          "wrong": 8
+        },
+        "conversational_continuation": {
+          "wrong": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 11,
+          "partial": 1
+        },
+        "hi": {
+          "wrong": 12
+        },
+        "te": {
+          "wrong": 12
+        },
+        "ta": {
+          "wrong": 12
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 8
+      },
+      "multiturn_state_counts": {
+        "failed": 8
+      }
+    },
+    "sft_v2_1_best": {
+      "overall_counts": {
+        "wrong": 48
+      },
+      "by_category": {
+        "instruction_following": {
+          "wrong": 8
+        },
+        "question_answering": {
+          "wrong": 8
+        },
+        "basic_arithmetic": {
+          "wrong": 8
+        },
+        "simple_reasoning": {
+          "wrong": 8
+        },
+        "multilingual_response": {
+          "wrong": 8
+        },
+        "conversational_continuation": {
+          "wrong": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 12
+        },
+        "hi": {
+          "wrong": 12
+        },
+        "te": {
+          "wrong": 12
+        },
+        "ta": {
+          "wrong": 12
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 8
+      },
+      "multiturn_state_counts": {
+        "failed": 8
+      }
+    },
+    "sft_v2_2_best": {
+      "overall_counts": {
+        "wrong": 48
+      },
+      "by_category": {
+        "instruction_following": {
+          "wrong": 8
+        },
+        "question_answering": {
+          "wrong": 8
+        },
+        "basic_arithmetic": {
+          "wrong": 8
+        },
+        "simple_reasoning": {
+          "wrong": 8
+        },
+        "multilingual_response": {
+          "wrong": 8
+        },
+        "conversational_continuation": {
+          "wrong": 8
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 12
+        },
+        "hi": {
+          "wrong": 12
+        },
+        "te": {
+          "wrong": 12
+        },
+        "ta": {
+          "wrong": 12
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 8
+      },
+      "multiturn_state_counts": {
+        "failed": 8
+      }
+    }
+  },
+  "p35_c5": {
+    "pretrained_v0_2_best": {
+      "overall_counts": {
+        "wrong": 160
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 32
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 16
+        },
+        "multi_turn_dialogue": {
+          "wrong": 16
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 40
+        },
+        "ta": {
+          "wrong": 40
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 32
+      },
+      "multiturn_state_counts": {
+        "failed": 16
+      }
+    },
+    "sft_v1_best": {
+      "overall_counts": {
+        "wrong": 158,
+        "partial": 2
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 31,
+          "partial": 1
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 15,
+          "partial": 1
+        },
+        "multi_turn_dialogue": {
+          "wrong": 16
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 39,
+          "partial": 1
+        },
+        "te": {
+          "wrong": 40
+        },
+        "ta": {
+          "wrong": 39,
+          "partial": 1
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 31,
+        "partial": 1
+      },
+      "multiturn_state_counts": {
+        "failed": 16
+      }
+    },
+    "sft_v2_1_best": {
+      "overall_counts": {
+        "wrong": 157,
+        "partial": 3
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 31,
+          "partial": 1
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 15,
+          "partial": 1
+        },
+        "multi_turn_dialogue": {
+          "wrong": 15,
+          "partial": 1
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 39,
+          "partial": 1
+        },
+        "te": {
+          "wrong": 40
+        },
+        "ta": {
+          "wrong": 38,
+          "partial": 2
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 31,
+        "partial": 1
+      },
+      "multiturn_state_counts": {
+        "failed": 15,
+        "turn1_echo_only": 1
+      }
+    },
+    "sft_v2_2_best": {
+      "overall_counts": {
+        "wrong": 157,
+        "partial": 3
+      },
+      "by_category": {
+        "factual_qa": {
+          "wrong": 32
+        },
+        "instruction_following": {
+          "wrong": 32
+        },
+        "arithmetic_comparison": {
+          "wrong": 32
+        },
+        "contextual_reasoning": {
+          "wrong": 32
+        },
+        "short_conversational": {
+          "wrong": 14,
+          "partial": 2
+        },
+        "multi_turn_dialogue": {
+          "wrong": 15,
+          "partial": 1
+        }
+      },
+      "by_language": {
+        "en": {
+          "wrong": 40
+        },
+        "hi": {
+          "wrong": 40
+        },
+        "te": {
+          "wrong": 38,
+          "partial": 2
+        },
+        "ta": {
+          "wrong": 39,
+          "partial": 1
+        }
+      },
+      "instruction_adherence_counts": {
+        "none": 32
+      },
+      "multiturn_state_counts": {
+        "failed": 15,
+        "turn1_echo_only": 1
+      }
+    }
+  }
+}
