@@ -1,0 +1,86 @@
+{
+  "phase": "phase39_independent_multilingual_evaluation",
+  "verdict": "CONDITIONAL PASS",
+  "training_executed": false,
+  "weights_or_assets_modified": false,
+  "git_head": "cc54c9a18caf59f7fad3cbe932c06b3decd105a8",
+  "git_status_clean": true,
+  "checkpoints_verified": 5,
+  "checkpoints_intact": true,
+  "protected_files_verified": 563,
+  "protected_files_intact": true,
+  "new_benchmark_160": {
+    "path": "C:\\orbit_runs\\sft_v2_2\\phase39_evaluation\\benchmarks\\phase39_new_benchmark_160.json",
+    "sha256": "968baf58a5705b1b1b93dbab2728e22ff91dec5fdeb7b3cfa21b1a60d2b1483d",
+    "total_items": 160,
+    "per_language": 40,
+    "reference_turn_strings_scanned": 217640,
+    "zero_leakage_verified": true
+  },
+  "total_generation_runs_completed": 2432,
+  "held_out_test_ppl_fp32": {
+    "pretrained_v0_2_best": 26.5403,
+    "sft_v1_best": 19.9602,
+    "sft_v2_1_best": 19.612,
+    "sft_v2_2_best": 18.2651
+  },
+  "phase39_c5_highlights": {
+    "pretrained_v0_2_best": {
+      "eos_pct": 1.25,
+      "loop_pct": 0.0,
+      "manual_strict": 0,
+      "manual_partial": 0
+    },
+    "sft_v1_best": {
+      "eos_pct": 80.62,
+      "loop_pct": 0.0,
+      "manual_strict": 0,
+      "manual_partial": 2
+    },
+    "sft_v2_1_best": {
+      "eos_pct": 86.88,
+      "loop_pct": 0.0,
+      "manual_strict": 0,
+      "manual_partial": 0
+    },
+    "sft_v2_2_best": {
+      "eos_pct": 94.38,
+      "loop_pct": 0.0,
+      "manual_strict": 0,
+      "manual_partial": 4
+    }
+  },
+  "phase39_greedy_highlights": {
+    "pretrained_v0_2_best": {
+      "eos_pct": 0.0,
+      "loop_pct": 100.0,
+      "manual_strict": 0,
+      "manual_partial": 0
+    },
+    "sft_v1_best": {
+      "eos_pct": 36.88,
+      "loop_pct": 66.25,
+      "manual_strict": 1,
+      "manual_partial": 0
+    },
+    "sft_v2_1_best": {
+      "eos_pct": 37.5,
+      "loop_pct": 65.0,
+      "manual_strict": 0,
+      "manual_partial": 1
+    },
+    "sft_v2_2_best": {
+      "eos_pct": 50.0,
+      "loop_pct": 52.5,
+      "manual_strict": 1,
+      "manual_partial": 1
+    }
+  },
+  "key_regressions_exposed": [
+    "Phase 26 open-continuation premature EOS (<8 tokens) increased from 18.75% (sft_v2_1) to 23.75% (sft_v2_2; Tamil <12 tokens 60.0%).",
+    "Synthetic arithmetic phrasing prior ('Subtracting...', 'తీసివేస్తే', 'கழித்தால்') leaked into 19/368 C5 chat responses across P27+P35+P39 (vs 3/368 in sft_v2_1).",
+    "One cross-script Telugu-in-Tamil contamination observed on p35_ta_arith_1.",
+    "Semantic reasoning, arithmetic computation, closed-book QA, and multi-turn state tracking remain 0/160 strict under C5 due to the 13.82M parameter capacity limit."
+  ],
+  "next_phase_blocked_by_user_instruction": "Stopped after Phase 39; Phase 40 not started."
+}
