@@ -1,0 +1,32 @@
+{
+  "benchmark_path": "C:\\orbit_runs\\sft_v2_2\\phase39_evaluation\\benchmarks\\phase39_new_benchmark_160.json",
+  "benchmark_sha256": "968baf58a5705b1b1b93dbab2728e22ff91dec5fdeb7b3cfa21b1a60d2b1483d",
+  "benchmark_bytes": 173972,
+  "total_items": 160,
+  "counts_by_language": {
+    "en": 40,
+    "hi": 40,
+    "te": 40,
+    "ta": 40
+  },
+  "counts_by_category": {
+    "factual_qa": 32,
+    "instruction_following": 32,
+    "arithmetic_comparison": 32,
+    "contextual_reasoning": 32,
+    "short_conversational": 16,
+    "multi_turn_dialogue": 16
+  },
+  "max_canonical_prompt_tokens": 114,
+  "leakage_audit": {
+    "reference_turn_strings_scanned": 217640,
+    "unique_flagged_items": 0,
+    "exact_matches": 0,
+    "span6_matches": 0,
+    "high_jaccard_matches_ge_0_45": 0,
+    "exact_details": [],
+    "span6_details": [],
+    "jaccard_details": [],
+    "zero_leakage_verified": true
+  }
+}
