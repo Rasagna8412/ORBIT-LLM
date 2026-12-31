@@ -1,0 +1,734 @@
+{
+  "dataset": "C:\\orbit_runs\\sft_v2_2\\processed",
+  "chat_format": "canonical COMPACT_ROLE_FORMAT (U: ...\\nA: ...)",
+  "models": {
+    "pretrained_v0_2_best": {
+      "val": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.294123,
+            "perplexity": 26.9538,
+            "elapsed_seconds": 2.928
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.481263,
+              "perplexity": 32.5007,
+              "elapsed_seconds": 0.615
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 3.109627,
+              "perplexity": 22.4127,
+              "elapsed_seconds": 0.642
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.324755,
+              "perplexity": 27.7922,
+              "elapsed_seconds": 0.654
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 3.276113,
+              "perplexity": 26.4727,
+              "elapsed_seconds": 0.642
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.294178,
+            "perplexity": 26.9552,
+            "elapsed_seconds": 1.947
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.481376,
+              "perplexity": 32.5044,
+              "elapsed_seconds": 0.44
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 3.109458,
+              "perplexity": 22.4089,
+              "elapsed_seconds": 0.446
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.32505,
+              "perplexity": 27.8004,
+              "elapsed_seconds": 0.464
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 3.276224,
+              "perplexity": 26.4756,
+              "elapsed_seconds": 0.447
+            }
+          }
+        }
+      },
+      "test": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 3.278665,
+            "perplexity": 26.5403,
+            "elapsed_seconds": 2.534
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.415708,
+              "perplexity": 30.4385,
+              "elapsed_seconds": 0.642
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 3.182102,
+              "perplexity": 24.0974,
+              "elapsed_seconds": 0.616
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 3.208577,
+              "perplexity": 24.7438,
+              "elapsed_seconds": 0.619
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 3.314123,
+              "perplexity": 27.4983,
+              "elapsed_seconds": 0.625
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 3.278764,
+            "perplexity": 26.5429,
+            "elapsed_seconds": 1.759
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.415906,
+              "perplexity": 30.4445,
+              "elapsed_seconds": 0.452
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 3.182298,
+              "perplexity": 24.1021,
+              "elapsed_seconds": 0.437
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 3.20873,
+              "perplexity": 24.7476,
+              "elapsed_seconds": 0.441
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 3.314178,
+              "perplexity": 27.4998,
+              "elapsed_seconds": 0.464
+            }
+          }
+        }
+      }
+    },
+    "sft_v1_best": {
+      "val": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.038883,
+            "perplexity": 20.8819,
+            "elapsed_seconds": 2.65
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.217827,
+              "perplexity": 24.9738,
+              "elapsed_seconds": 0.614
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.810403,
+              "perplexity": 16.6166,
+              "elapsed_seconds": 0.643
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.064214,
+              "perplexity": 21.4176,
+              "elapsed_seconds": 0.657
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 3.088931,
+              "perplexity": 21.9536,
+              "elapsed_seconds": 0.642
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.038958,
+            "perplexity": 20.8835,
+            "elapsed_seconds": 1.839
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.217842,
+              "perplexity": 24.9742,
+              "elapsed_seconds": 0.445
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.810649,
+              "perplexity": 16.6207,
+              "elapsed_seconds": 0.482
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.06453,
+              "perplexity": 21.4244,
+              "elapsed_seconds": 0.496
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 3.088855,
+              "perplexity": 21.9519,
+              "elapsed_seconds": 0.461
+            }
+          }
+        }
+      },
+      "test": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.993741,
+            "perplexity": 19.9602,
+            "elapsed_seconds": 2.528
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.146943,
+              "perplexity": 23.2648,
+              "elapsed_seconds": 0.648
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.864687,
+              "perplexity": 17.5436,
+              "elapsed_seconds": 0.616
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.884717,
+              "perplexity": 17.8985,
+              "elapsed_seconds": 0.618
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 3.091085,
+              "perplexity": 22.0009,
+              "elapsed_seconds": 0.627
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.993818,
+            "perplexity": 19.9618,
+            "elapsed_seconds": 1.799
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.146997,
+              "perplexity": 23.2661,
+              "elapsed_seconds": 0.467
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.864858,
+              "perplexity": 17.5466,
+              "elapsed_seconds": 0.445
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.884969,
+              "perplexity": 17.903,
+              "elapsed_seconds": 0.441
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 3.091064,
+              "perplexity": 22.0005,
+              "elapsed_seconds": 0.445
+            }
+          }
+        }
+      }
+    },
+    "sft_v2_1_best": {
+      "val": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.004489,
+            "perplexity": 20.1759,
+            "elapsed_seconds": 2.897
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.218034,
+              "perplexity": 24.979,
+              "elapsed_seconds": 0.61
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.826649,
+              "perplexity": 16.8888,
+              "elapsed_seconds": 0.641
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.007589,
+              "perplexity": 20.2386,
+              "elapsed_seconds": 0.657
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 2.977694,
+              "perplexity": 19.6425,
+              "elapsed_seconds": 0.638
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 3.004558,
+            "perplexity": 20.1773,
+            "elapsed_seconds": 2.204
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.218077,
+              "perplexity": 24.98,
+              "elapsed_seconds": 0.439
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.826792,
+              "perplexity": 16.8912,
+              "elapsed_seconds": 0.447
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 3.007558,
+              "perplexity": 20.2379,
+              "elapsed_seconds": 0.461
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 2.977816,
+              "perplexity": 19.6449,
+              "elapsed_seconds": 0.461
+            }
+          }
+        }
+      },
+      "test": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.976144,
+            "perplexity": 19.612,
+            "elapsed_seconds": 2.523
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.14054,
+              "perplexity": 23.1164,
+              "elapsed_seconds": 0.638
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.890791,
+              "perplexity": 18.0075,
+              "elapsed_seconds": 0.617
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.883446,
+              "perplexity": 17.8758,
+              "elapsed_seconds": 0.618
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 2.99398,
+              "perplexity": 19.965,
+              "elapsed_seconds": 0.63
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.976061,
+            "perplexity": 19.6104,
+            "elapsed_seconds": 1.799
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.140771,
+              "perplexity": 23.1217,
+              "elapsed_seconds": 0.459
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.890678,
+              "perplexity": 18.0055,
+              "elapsed_seconds": 0.435
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.883334,
+              "perplexity": 17.8738,
+              "elapsed_seconds": 0.442
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 2.993933,
+              "perplexity": 19.9641,
+              "elapsed_seconds": 0.441
+            }
+          }
+        }
+      }
+    },
+    "sft_v2_2_best": {
+      "val": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 2.943722,
+            "perplexity": 18.9864,
+            "elapsed_seconds": 3.411
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.183739,
+              "perplexity": 24.1368,
+              "elapsed_seconds": 0.613
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.772912,
+              "perplexity": 16.0052,
+              "elapsed_seconds": 0.647
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 2.904471,
+              "perplexity": 18.2556,
+              "elapsed_seconds": 0.661
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 2.923144,
+              "perplexity": 18.5997,
+              "elapsed_seconds": 0.64
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 70603,
+            "loss": 2.94373,
+            "perplexity": 18.9865,
+            "elapsed_seconds": 2.035
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 18051,
+              "loss": 3.183749,
+              "perplexity": 24.1371,
+              "elapsed_seconds": 0.452
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 19541,
+              "loss": 2.7729,
+              "perplexity": 16.005,
+              "elapsed_seconds": 0.466
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16893,
+              "loss": 2.904545,
+              "perplexity": 18.2569,
+              "elapsed_seconds": 0.45
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16118,
+              "loss": 2.923145,
+              "perplexity": 18.5997,
+              "elapsed_seconds": 0.454
+            }
+          }
+        }
+      },
+      "test": {
+        "fp32": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.904991,
+            "perplexity": 18.2651,
+            "elapsed_seconds": 2.523
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.101853,
+              "perplexity": 22.2391,
+              "elapsed_seconds": 0.638
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.811899,
+              "perplexity": 16.6415,
+              "elapsed_seconds": 0.613
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.794708,
+              "perplexity": 16.3579,
+              "elapsed_seconds": 0.616
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 2.915305,
+              "perplexity": 18.4544,
+              "elapsed_seconds": 0.622
+            }
+          }
+        },
+        "bf16": {
+          "overall": {
+            "examples": 800,
+            "skipped": 0,
+            "supervised_tokens": 66891,
+            "loss": 2.905062,
+            "perplexity": 18.2664,
+            "elapsed_seconds": 1.767
+          },
+          "per_language": {
+            "en": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 16983,
+              "loss": 3.101922,
+              "perplexity": 22.2407,
+              "elapsed_seconds": 0.45
+            },
+            "hi": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17353,
+              "loss": 2.811973,
+              "perplexity": 16.6427,
+              "elapsed_seconds": 0.448
+            },
+            "te": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 17112,
+              "loss": 2.794758,
+              "perplexity": 16.3587,
+              "elapsed_seconds": 0.436
+            },
+            "ta": {
+              "examples": 200,
+              "skipped": 0,
+              "supervised_tokens": 15443,
+              "loss": 2.915243,
+              "perplexity": 18.4533,
+              "elapsed_seconds": 0.441
+            }
+          }
+        }
+      }
+    }
+  }
+}
