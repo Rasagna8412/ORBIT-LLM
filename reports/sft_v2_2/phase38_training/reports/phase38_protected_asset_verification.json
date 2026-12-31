@@ -1,0 +1,74 @@
+{
+  "phase": "phase38_protected_asset_verification",
+  "snapshot_source": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\reports\\protected_hashes_before.json",
+  "orbit_llm_git_head": "cc54c9a18caf59f7fad3cbe932c06b3decd105a8",
+  "orbit_llm_git_head_matches_before": true,
+  "orbit_llm_git_clean": true,
+  "core_expected_assets": {
+    "pretrained_v0_2_best": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "expected_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "live_sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "match": true
+    },
+    "pretrained_v0_2_latest": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_latest.pt",
+      "expected_sha256": "d31cc507d4c57d507df126aac596271d61f887a117d93159f7f55e98fea89a07",
+      "live_sha256": "d31cc507d4c57d507df126aac596271d61f887a117d93159f7f55e98fea89a07",
+      "match": true
+    },
+    "pretrained_v0_1_latest": {
+      "path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+      "expected_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+      "live_sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+      "match": true
+    },
+    "sft_v1_best": {
+      "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "expected_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "live_sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "match": true
+    },
+    "sft_v1_latest": {
+      "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+      "expected_sha256": "a46674739255735c16fffb83a263f2929f5da02f949d173f9b22eb29d5b24737",
+      "live_sha256": "a46674739255735c16fffb83a263f2929f5da02f949d173f9b22eb29d5b24737",
+      "match": true
+    },
+    "sft_v2_1_best": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "expected_sha256": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "live_sha256": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "match": true
+    },
+    "sft_v2_1_latest": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_latest.pt",
+      "expected_sha256": "223b9fac6a64d0d3c99442ea68e450593ebf7f9e84caeba89957f48ba0752c0f",
+      "live_sha256": "223b9fac6a64d0d3c99442ea68e450593ebf7f9e84caeba89957f48ba0752c0f",
+      "match": true
+    },
+    "sft_v2_2_train": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\train.jsonl",
+      "expected_sha256": "0778f0a4a2d392a0e4a1fd545340ac86dfaa1f254845992fbddeccc5dde615a4",
+      "live_sha256": "0778f0a4a2d392a0e4a1fd545340ac86dfaa1f254845992fbddeccc5dde615a4",
+      "match": true
+    },
+    "sft_v2_2_val": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\val.jsonl",
+      "expected_sha256": "87fe007998882da72b323ad14b1465d8c0bac800049377bceb373f4330679204",
+      "live_sha256": "87fe007998882da72b323ad14b1465d8c0bac800049377bceb373f4330679204",
+      "match": true
+    },
+    "sft_v2_2_test_locked": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\processed\\test.jsonl",
+      "expected_sha256": "198a6d5c152265aaf5dee894850657f2832f57f41c4902f06f6c73be8338b44b",
+      "live_sha256": "198a6d5c152265aaf5dee894850657f2832f57f41c4902f06f6c73be8338b44b",
+      "match": true
+    }
+  },
+  "total_snapshotted_files": 546,
+  "verified_unchanged_files": 546,
+  "missing_files": [],
+  "mismatched_files": [],
+  "all_protected_assets_intact": true
+}
