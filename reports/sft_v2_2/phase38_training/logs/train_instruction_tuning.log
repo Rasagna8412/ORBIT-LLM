@@ -1,0 +1,145 @@
+2026-12-31 10:12:49 | INFO     | orbit.trainer | Starting instruction_tuning on cuda (AMP=True, dtype=torch.bfloat16, epochs=3, max_steps=1350)
+2026-12-31 10:12:54 | INFO     | orbit.trainer | step=10 | epoch=1 | loss=3.3188 | lr=0.000007 | grad_norm=2.475 | tok/s=7808.5 | vram_peak=565.3MB
+2026-12-31 10:12:58 | INFO     | orbit.trainer | step=20 | epoch=1 | loss=3.4146 | lr=0.000014 | grad_norm=2.501 | tok/s=7327.5 | vram_peak=565.3MB
+2026-12-31 10:13:02 | INFO     | orbit.trainer | step=30 | epoch=1 | loss=3.2857 | lr=0.000021 | grad_norm=2.352 | tok/s=5205.1 | vram_peak=569.3MB
+2026-12-31 10:13:06 | INFO     | orbit.trainer | step=40 | epoch=1 | loss=3.1677 | lr=0.000027 | grad_norm=2.296 | tok/s=7217.1 | vram_peak=569.3MB
+2026-12-31 10:13:10 | INFO     | orbit.trainer | step=50 | epoch=1 | loss=3.2686 | lr=0.000034 | grad_norm=2.086 | tok/s=6537.3 | vram_peak=569.3MB
+2026-12-31 10:13:15 | INFO     | orbit.trainer | step=60 | epoch=1 | loss=3.1861 | lr=0.000040 | grad_norm=2.099 | tok/s=7296.9 | vram_peak=569.3MB
+2026-12-31 10:13:19 | INFO     | orbit.trainer | step=70 | epoch=1 | loss=3.3443 | lr=0.000040 | grad_norm=2.636 | tok/s=5116.1 | vram_peak=569.3MB
+2026-12-31 10:13:23 | INFO     | orbit.trainer | step=80 | epoch=1 | loss=3.2397 | lr=0.000040 | grad_norm=2.162 | tok/s=8067.9 | vram_peak=569.3MB
+2026-12-31 10:13:27 | INFO     | orbit.trainer | step=90 | epoch=1 | loss=3.3008 | lr=0.000040 | grad_norm=2.179 | tok/s=5059.6 | vram_peak=569.3MB
+2026-12-31 10:13:31 | INFO     | orbit.trainer | step=100 | epoch=1 | loss=3.0250 | lr=0.000040 | grad_norm=2.135 | tok/s=8155.0 | vram_peak=569.3MB
+2026-12-31 10:13:35 | INFO     | orbit.trainer | step=110 | epoch=1 | loss=3.5122 | lr=0.000040 | grad_norm=2.004 | tok/s=8298.3 | vram_peak=569.3MB
+2026-12-31 10:13:39 | INFO     | orbit.trainer | step=120 | epoch=1 | loss=3.1451 | lr=0.000040 | grad_norm=2.259 | tok/s=7378.9 | vram_peak=569.3MB
+2026-12-31 10:13:43 | INFO     | orbit.trainer | step=130 | epoch=1 | loss=3.1749 | lr=0.000040 | grad_norm=2.252 | tok/s=6108.4 | vram_peak=569.3MB
+2026-12-31 10:13:48 | INFO     | orbit.trainer | step=140 | epoch=1 | loss=3.2589 | lr=0.000040 | grad_norm=2.302 | tok/s=6555.8 | vram_peak=569.3MB
+2026-12-31 10:13:56 | INFO     | orbit.trainer | New best validation loss at step=150: 3.0852 (prev=None) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:13:56 | INFO     | orbit.trainer | step=150 | epoch=1 | loss=3.4968 | lr=0.000040 | grad_norm=2.138 | tok/s=7096.0 | val_loss=3.0852 | vram_peak=569.3MB
+2026-12-31 10:14:01 | INFO     | orbit.trainer | step=160 | epoch=1 | loss=3.2962 | lr=0.000039 | grad_norm=2.058 | tok/s=7786.0 | vram_peak=569.3MB
+2026-12-31 10:14:05 | INFO     | orbit.trainer | step=170 | epoch=1 | loss=3.2098 | lr=0.000039 | grad_norm=1.933 | tok/s=7536.5 | vram_peak=569.3MB
+2026-12-31 10:14:09 | INFO     | orbit.trainer | step=180 | epoch=1 | loss=3.1462 | lr=0.000039 | grad_norm=2.126 | tok/s=7056.4 | vram_peak=569.3MB
+2026-12-31 10:14:14 | INFO     | orbit.trainer | step=190 | epoch=1 | loss=3.1797 | lr=0.000039 | grad_norm=1.947 | tok/s=6647.5 | vram_peak=569.3MB
+2026-12-31 10:14:19 | INFO     | orbit.trainer | step=200 | epoch=1 | loss=3.2651 | lr=0.000039 | grad_norm=2.180 | tok/s=5766.4 | vram_peak=569.3MB
+2026-12-31 10:14:24 | INFO     | orbit.trainer | step=210 | epoch=1 | loss=3.0164 | lr=0.000039 | grad_norm=2.164 | tok/s=6120.4 | vram_peak=569.3MB
+2026-12-31 10:14:28 | INFO     | orbit.trainer | step=220 | epoch=1 | loss=3.1262 | lr=0.000039 | grad_norm=2.374 | tok/s=5774.9 | vram_peak=569.3MB
+2026-12-31 10:14:33 | INFO     | orbit.trainer | step=230 | epoch=1 | loss=3.1067 | lr=0.000038 | grad_norm=2.328 | tok/s=5657.5 | vram_peak=569.3MB
+2026-12-31 10:14:37 | INFO     | orbit.trainer | step=240 | epoch=1 | loss=3.1995 | lr=0.000038 | grad_norm=2.022 | tok/s=7208.8 | vram_peak=569.3MB
+2026-12-31 10:14:42 | INFO     | orbit.trainer | step=250 | epoch=1 | loss=3.0863 | lr=0.000038 | grad_norm=2.078 | tok/s=6181.4 | vram_peak=569.3MB
+2026-12-31 10:14:47 | INFO     | orbit.trainer | step=260 | epoch=1 | loss=3.0393 | lr=0.000038 | grad_norm=2.245 | tok/s=5439.8 | vram_peak=569.3MB
+2026-12-31 10:14:51 | INFO     | orbit.trainer | step=270 | epoch=1 | loss=3.1147 | lr=0.000038 | grad_norm=2.397 | tok/s=4361.0 | vram_peak=569.3MB
+2026-12-31 10:14:55 | INFO     | orbit.trainer | step=280 | epoch=1 | loss=3.1443 | lr=0.000037 | grad_norm=2.132 | tok/s=8451.9 | vram_peak=569.3MB
+2026-12-31 10:14:59 | INFO     | orbit.trainer | step=290 | epoch=1 | loss=3.0086 | lr=0.000037 | grad_norm=1.928 | tok/s=7712.1 | vram_peak=569.3MB
+2026-12-31 10:15:07 | INFO     | orbit.trainer | New best validation loss at step=300: 3.0367 (prev=3.0852) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:15:07 | INFO     | orbit.trainer | step=300 | epoch=1 | loss=3.1429 | lr=0.000037 | grad_norm=2.223 | tok/s=8549.3 | val_loss=3.0367 | vram_peak=569.3MB
+2026-12-31 10:15:11 | INFO     | orbit.trainer | step=310 | epoch=1 | loss=3.1090 | lr=0.000037 | grad_norm=2.294 | tok/s=6052.7 | vram_peak=569.3MB
+2026-12-31 10:15:16 | INFO     | orbit.trainer | step=320 | epoch=1 | loss=3.0764 | lr=0.000037 | grad_norm=2.225 | tok/s=6393.8 | vram_peak=569.3MB
+2026-12-31 10:15:20 | INFO     | orbit.trainer | step=330 | epoch=1 | loss=3.1218 | lr=0.000036 | grad_norm=2.430 | tok/s=5146.1 | vram_peak=569.3MB
+2026-12-31 10:15:24 | INFO     | orbit.trainer | step=340 | epoch=1 | loss=3.0931 | lr=0.000036 | grad_norm=2.439 | tok/s=7039.2 | vram_peak=569.3MB
+2026-12-31 10:15:28 | INFO     | orbit.trainer | step=350 | epoch=1 | loss=3.0495 | lr=0.000036 | grad_norm=2.548 | tok/s=5714.1 | vram_peak=569.3MB
+2026-12-31 10:15:33 | INFO     | orbit.trainer | step=360 | epoch=1 | loss=2.9993 | lr=0.000035 | grad_norm=2.161 | tok/s=5402.5 | vram_peak=569.3MB
+2026-12-31 10:15:37 | INFO     | orbit.trainer | step=370 | epoch=1 | loss=3.0947 | lr=0.000035 | grad_norm=2.191 | tok/s=7750.9 | vram_peak=569.3MB
+2026-12-31 10:15:42 | INFO     | orbit.trainer | step=380 | epoch=1 | loss=3.0649 | lr=0.000035 | grad_norm=2.450 | tok/s=4814.9 | vram_peak=569.3MB
+2026-12-31 10:15:46 | INFO     | orbit.trainer | step=390 | epoch=1 | loss=3.1805 | lr=0.000034 | grad_norm=2.235 | tok/s=6095.5 | vram_peak=569.3MB
+2026-12-31 10:15:51 | INFO     | orbit.trainer | step=400 | epoch=1 | loss=3.0076 | lr=0.000034 | grad_norm=2.316 | tok/s=5519.5 | vram_peak=569.3MB
+2026-12-31 10:15:55 | INFO     | orbit.trainer | step=410 | epoch=1 | loss=3.0701 | lr=0.000034 | grad_norm=2.251 | tok/s=5350.0 | vram_peak=569.3MB
+2026-12-31 10:16:00 | INFO     | orbit.trainer | step=420 | epoch=1 | loss=3.1391 | lr=0.000034 | grad_norm=2.324 | tok/s=5092.8 | vram_peak=569.3MB
+2026-12-31 10:16:05 | INFO     | orbit.trainer | step=430 | epoch=1 | loss=3.2404 | lr=0.000033 | grad_norm=2.205 | tok/s=6373.4 | vram_peak=569.3MB
+2026-12-31 10:16:09 | INFO     | orbit.trainer | step=440 | epoch=1 | loss=3.2951 | lr=0.000033 | grad_norm=2.273 | tok/s=5400.8 | vram_peak=569.3MB
+2026-12-31 10:16:18 | INFO     | orbit.trainer | New best validation loss at step=450: 2.9997 (prev=3.0367) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:16:18 | INFO     | orbit.trainer | step=450 | epoch=1 | loss=2.8854 | lr=0.000032 | grad_norm=2.209 | tok/s=5331.4 | val_loss=2.9997 | vram_peak=569.3MB
+2026-12-31 10:16:23 | INFO     | orbit.trainer | step=460 | epoch=2 | loss=2.9982 | lr=0.000032 | grad_norm=2.206 | tok/s=5999.3 | vram_peak=569.3MB
+2026-12-31 10:16:27 | INFO     | orbit.trainer | step=470 | epoch=2 | loss=2.9988 | lr=0.000032 | grad_norm=2.316 | tok/s=5660.1 | vram_peak=569.3MB
+2026-12-31 10:16:33 | INFO     | orbit.trainer | step=480 | epoch=2 | loss=3.0511 | lr=0.000031 | grad_norm=2.077 | tok/s=5649.0 | vram_peak=569.3MB
+2026-12-31 10:16:37 | INFO     | orbit.trainer | step=490 | epoch=2 | loss=2.9475 | lr=0.000031 | grad_norm=2.095 | tok/s=6208.9 | vram_peak=569.6MB
+2026-12-31 10:16:42 | INFO     | orbit.trainer | step=500 | epoch=2 | loss=2.9783 | lr=0.000031 | grad_norm=2.404 | tok/s=4839.0 | vram_peak=569.6MB
+2026-12-31 10:16:47 | INFO     | orbit.trainer | step=510 | epoch=2 | loss=3.0589 | lr=0.000030 | grad_norm=2.104 | tok/s=6525.9 | vram_peak=569.6MB
+2026-12-31 10:16:52 | INFO     | orbit.trainer | step=520 | epoch=2 | loss=3.1509 | lr=0.000030 | grad_norm=2.175 | tok/s=6042.8 | vram_peak=569.6MB
+2026-12-31 10:16:56 | INFO     | orbit.trainer | step=530 | epoch=2 | loss=3.1231 | lr=0.000029 | grad_norm=2.319 | tok/s=6365.8 | vram_peak=569.6MB
+2026-12-31 10:17:00 | INFO     | orbit.trainer | step=540 | epoch=2 | loss=3.0588 | lr=0.000029 | grad_norm=2.232 | tok/s=6945.0 | vram_peak=569.6MB
+2026-12-31 10:17:04 | INFO     | orbit.trainer | step=550 | epoch=2 | loss=2.9564 | lr=0.000029 | grad_norm=2.231 | tok/s=7359.1 | vram_peak=569.6MB
+2026-12-31 10:17:08 | INFO     | orbit.trainer | step=560 | epoch=2 | loss=3.0612 | lr=0.000028 | grad_norm=2.232 | tok/s=5320.6 | vram_peak=569.6MB
+2026-12-31 10:17:12 | INFO     | orbit.trainer | step=570 | epoch=2 | loss=3.1570 | lr=0.000028 | grad_norm=2.174 | tok/s=6703.1 | vram_peak=569.6MB
+2026-12-31 10:17:17 | INFO     | orbit.trainer | step=580 | epoch=2 | loss=2.7809 | lr=0.000027 | grad_norm=2.589 | tok/s=5459.0 | vram_peak=569.6MB
+2026-12-31 10:17:21 | INFO     | orbit.trainer | step=590 | epoch=2 | loss=3.0079 | lr=0.000027 | grad_norm=2.284 | tok/s=6826.2 | vram_peak=569.6MB
+2026-12-31 10:17:28 | INFO     | orbit.trainer | New best validation loss at step=600: 2.9836 (prev=2.9997) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:17:28 | INFO     | orbit.trainer | step=600 | epoch=2 | loss=3.1079 | lr=0.000027 | grad_norm=2.002 | tok/s=7702.6 | val_loss=2.9836 | vram_peak=569.6MB
+2026-12-31 10:17:32 | INFO     | orbit.trainer | step=610 | epoch=2 | loss=3.0071 | lr=0.000026 | grad_norm=2.504 | tok/s=6414.4 | vram_peak=569.6MB
+2026-12-31 10:17:36 | INFO     | orbit.trainer | step=620 | epoch=2 | loss=2.9623 | lr=0.000026 | grad_norm=2.123 | tok/s=6598.1 | vram_peak=569.6MB
+2026-12-31 10:17:40 | INFO     | orbit.trainer | step=630 | epoch=2 | loss=3.0081 | lr=0.000025 | grad_norm=2.275 | tok/s=7302.2 | vram_peak=569.6MB
+2026-12-31 10:17:45 | INFO     | orbit.trainer | step=640 | epoch=2 | loss=3.1242 | lr=0.000025 | grad_norm=2.208 | tok/s=5600.9 | vram_peak=569.6MB
+2026-12-31 10:17:49 | INFO     | orbit.trainer | step=650 | epoch=2 | loss=3.0088 | lr=0.000024 | grad_norm=2.232 | tok/s=6018.5 | vram_peak=569.6MB
+2026-12-31 10:17:53 | INFO     | orbit.trainer | step=660 | epoch=2 | loss=2.9907 | lr=0.000024 | grad_norm=2.392 | tok/s=6351.3 | vram_peak=569.6MB
+2026-12-31 10:17:57 | INFO     | orbit.trainer | step=670 | epoch=2 | loss=2.9069 | lr=0.000024 | grad_norm=2.184 | tok/s=7218.7 | vram_peak=569.6MB
+2026-12-31 10:18:01 | INFO     | orbit.trainer | step=680 | epoch=2 | loss=3.1464 | lr=0.000023 | grad_norm=2.160 | tok/s=7001.8 | vram_peak=569.6MB
+2026-12-31 10:18:05 | INFO     | orbit.trainer | step=690 | epoch=2 | loss=3.0054 | lr=0.000023 | grad_norm=2.227 | tok/s=8345.1 | vram_peak=569.6MB
+2026-12-31 10:18:09 | INFO     | orbit.trainer | step=700 | epoch=2 | loss=2.9345 | lr=0.000022 | grad_norm=2.112 | tok/s=7153.6 | vram_peak=569.6MB
+2026-12-31 10:18:14 | INFO     | orbit.trainer | step=710 | epoch=2 | loss=3.1188 | lr=0.000022 | grad_norm=2.124 | tok/s=6851.2 | vram_peak=569.6MB
+2026-12-31 10:18:18 | INFO     | orbit.trainer | step=720 | epoch=2 | loss=3.0225 | lr=0.000021 | grad_norm=2.279 | tok/s=6480.9 | vram_peak=569.6MB
+2026-12-31 10:18:22 | INFO     | orbit.trainer | step=730 | epoch=2 | loss=2.8661 | lr=0.000021 | grad_norm=2.364 | tok/s=5652.0 | vram_peak=569.6MB
+2026-12-31 10:18:26 | INFO     | orbit.trainer | step=740 | epoch=2 | loss=3.2810 | lr=0.000020 | grad_norm=2.146 | tok/s=9053.8 | vram_peak=569.6MB
+2026-12-31 10:18:35 | INFO     | orbit.trainer | New best validation loss at step=750: 2.9676 (prev=2.9836) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:18:35 | INFO     | orbit.trainer | step=750 | epoch=2 | loss=3.0381 | lr=0.000020 | grad_norm=2.069 | tok/s=7842.7 | val_loss=2.9676 | vram_peak=569.6MB
+2026-12-31 10:18:39 | INFO     | orbit.trainer | step=760 | epoch=2 | loss=3.0206 | lr=0.000020 | grad_norm=2.133 | tok/s=7370.4 | vram_peak=569.6MB
+2026-12-31 10:18:45 | INFO     | orbit.trainer | step=770 | epoch=2 | loss=2.8425 | lr=0.000019 | grad_norm=2.205 | tok/s=5825.9 | vram_peak=569.6MB
+2026-12-31 10:18:49 | INFO     | orbit.trainer | step=780 | epoch=2 | loss=2.9233 | lr=0.000019 | grad_norm=2.182 | tok/s=6597.1 | vram_peak=569.6MB
+2026-12-31 10:18:54 | INFO     | orbit.trainer | step=790 | epoch=2 | loss=2.9022 | lr=0.000018 | grad_norm=2.074 | tok/s=8114.0 | vram_peak=569.6MB
+2026-12-31 10:18:58 | INFO     | orbit.trainer | step=800 | epoch=2 | loss=2.8959 | lr=0.000018 | grad_norm=2.318 | tok/s=5955.8 | vram_peak=569.6MB
+2026-12-31 10:19:02 | INFO     | orbit.trainer | step=810 | epoch=2 | loss=2.9026 | lr=0.000017 | grad_norm=2.208 | tok/s=7802.6 | vram_peak=569.6MB
+2026-12-31 10:19:06 | INFO     | orbit.trainer | step=820 | epoch=2 | loss=3.0831 | lr=0.000017 | grad_norm=2.219 | tok/s=6556.9 | vram_peak=569.6MB
+2026-12-31 10:19:10 | INFO     | orbit.trainer | step=830 | epoch=2 | loss=2.9010 | lr=0.000017 | grad_norm=2.153 | tok/s=7169.2 | vram_peak=569.6MB
+2026-12-31 10:19:14 | INFO     | orbit.trainer | step=840 | epoch=2 | loss=2.9870 | lr=0.000016 | grad_norm=2.455 | tok/s=4474.7 | vram_peak=569.6MB
+2026-12-31 10:19:19 | INFO     | orbit.trainer | step=850 | epoch=2 | loss=2.8510 | lr=0.000016 | grad_norm=2.076 | tok/s=6564.7 | vram_peak=569.8MB
+2026-12-31 10:19:23 | INFO     | orbit.trainer | step=860 | epoch=2 | loss=2.8858 | lr=0.000015 | grad_norm=2.106 | tok/s=6743.6 | vram_peak=569.8MB
+2026-12-31 10:19:27 | INFO     | orbit.trainer | step=870 | epoch=2 | loss=2.8352 | lr=0.000015 | grad_norm=2.381 | tok/s=6681.3 | vram_peak=569.8MB
+2026-12-31 10:19:31 | INFO     | orbit.trainer | step=880 | epoch=2 | loss=2.8591 | lr=0.000015 | grad_norm=2.404 | tok/s=4815.9 | vram_peak=569.8MB
+2026-12-31 10:19:35 | INFO     | orbit.trainer | step=890 | epoch=2 | loss=3.1067 | lr=0.000014 | grad_norm=2.226 | tok/s=7660.2 | vram_peak=569.8MB
+2026-12-31 10:19:45 | INFO     | orbit.trainer | New best validation loss at step=900: 2.9590 (prev=2.9676) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:19:45 | INFO     | orbit.trainer | step=900 | epoch=2 | loss=3.0671 | lr=0.000014 | grad_norm=2.152 | tok/s=6595.7 | val_loss=2.9590 | vram_peak=569.8MB
+2026-12-31 10:19:50 | INFO     | orbit.trainer | step=910 | epoch=3 | loss=2.9749 | lr=0.000013 | grad_norm=2.082 | tok/s=8054.5 | vram_peak=569.8MB
+2026-12-31 10:19:54 | INFO     | orbit.trainer | step=920 | epoch=3 | loss=2.8823 | lr=0.000013 | grad_norm=2.183 | tok/s=7096.3 | vram_peak=569.8MB
+2026-12-31 10:20:00 | INFO     | orbit.trainer | step=930 | epoch=3 | loss=2.9643 | lr=0.000013 | grad_norm=2.052 | tok/s=6708.6 | vram_peak=569.8MB
+2026-12-31 10:20:05 | INFO     | orbit.trainer | step=940 | epoch=3 | loss=3.0980 | lr=0.000012 | grad_norm=2.212 | tok/s=5479.0 | vram_peak=569.8MB
+2026-12-31 10:20:10 | INFO     | orbit.trainer | step=950 | epoch=3 | loss=2.8857 | lr=0.000012 | grad_norm=2.024 | tok/s=5505.4 | vram_peak=569.8MB
+2026-12-31 10:20:15 | INFO     | orbit.trainer | step=960 | epoch=3 | loss=2.9906 | lr=0.000012 | grad_norm=2.218 | tok/s=5378.4 | vram_peak=569.8MB
+2026-12-31 10:20:21 | INFO     | orbit.trainer | step=970 | epoch=3 | loss=2.9544 | lr=0.000011 | grad_norm=2.288 | tok/s=5096.7 | vram_peak=569.8MB
+2026-12-31 10:20:26 | INFO     | orbit.trainer | step=980 | epoch=3 | loss=2.8626 | lr=0.000011 | grad_norm=2.243 | tok/s=5719.5 | vram_peak=569.8MB
+2026-12-31 10:20:31 | INFO     | orbit.trainer | step=990 | epoch=3 | loss=2.9480 | lr=0.000010 | grad_norm=2.226 | tok/s=6487.5 | vram_peak=569.8MB
+2026-12-31 10:20:35 | INFO     | orbit.trainer | step=1000 | epoch=3 | loss=2.9233 | lr=0.000010 | grad_norm=2.047 | tok/s=6197.6 | vram_peak=569.8MB
+2026-12-31 10:20:40 | INFO     | orbit.trainer | step=1010 | epoch=3 | loss=3.0639 | lr=0.000010 | grad_norm=2.257 | tok/s=5513.8 | vram_peak=569.8MB
+2026-12-31 10:20:45 | INFO     | orbit.trainer | step=1020 | epoch=3 | loss=3.0106 | lr=0.000010 | grad_norm=2.159 | tok/s=5775.0 | vram_peak=569.8MB
+2026-12-31 10:20:50 | INFO     | orbit.trainer | step=1030 | epoch=3 | loss=2.9094 | lr=0.000009 | grad_norm=2.078 | tok/s=6446.7 | vram_peak=569.8MB
+2026-12-31 10:20:55 | INFO     | orbit.trainer | step=1040 | epoch=3 | loss=3.1389 | lr=0.000009 | grad_norm=2.168 | tok/s=5936.6 | vram_peak=569.8MB
+2026-12-31 10:21:04 | INFO     | orbit.trainer | New best validation loss at step=1050: 2.9532 (prev=2.9590) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:21:04 | INFO     | orbit.trainer | step=1050 | epoch=3 | loss=3.2040 | lr=0.000009 | grad_norm=2.222 | tok/s=6008.9 | val_loss=2.9532 | vram_peak=569.8MB
+2026-12-31 10:21:09 | INFO     | orbit.trainer | step=1060 | epoch=3 | loss=3.0601 | lr=0.000008 | grad_norm=2.164 | tok/s=5820.5 | vram_peak=569.8MB
+2026-12-31 10:21:14 | INFO     | orbit.trainer | step=1070 | epoch=3 | loss=3.0458 | lr=0.000008 | grad_norm=2.062 | tok/s=6586.0 | vram_peak=569.8MB
+2026-12-31 10:21:19 | INFO     | orbit.trainer | step=1080 | epoch=3 | loss=2.8411 | lr=0.000008 | grad_norm=2.297 | tok/s=5585.5 | vram_peak=569.8MB
+2026-12-31 10:21:23 | INFO     | orbit.trainer | step=1090 | epoch=3 | loss=2.9096 | lr=0.000007 | grad_norm=2.528 | tok/s=4499.6 | vram_peak=569.8MB
+2026-12-31 10:21:27 | INFO     | orbit.trainer | step=1100 | epoch=3 | loss=3.1387 | lr=0.000007 | grad_norm=2.392 | tok/s=6474.9 | vram_peak=569.8MB
+2026-12-31 10:21:32 | INFO     | orbit.trainer | step=1110 | epoch=3 | loss=2.9850 | lr=0.000007 | grad_norm=2.057 | tok/s=6752.6 | vram_peak=569.8MB
+2026-12-31 10:21:36 | INFO     | orbit.trainer | step=1120 | epoch=3 | loss=3.0234 | lr=0.000007 | grad_norm=2.122 | tok/s=7130.5 | vram_peak=569.8MB
+2026-12-31 10:21:41 | INFO     | orbit.trainer | step=1130 | epoch=3 | loss=3.1642 | lr=0.000007 | grad_norm=2.181 | tok/s=6102.1 | vram_peak=569.8MB
+2026-12-31 10:21:45 | INFO     | orbit.trainer | step=1140 | epoch=3 | loss=2.9534 | lr=0.000006 | grad_norm=2.117 | tok/s=5474.2 | vram_peak=569.8MB
+2026-12-31 10:21:50 | INFO     | orbit.trainer | step=1150 | epoch=3 | loss=2.9450 | lr=0.000006 | grad_norm=2.087 | tok/s=7070.6 | vram_peak=569.8MB
+2026-12-31 10:21:55 | INFO     | orbit.trainer | step=1160 | epoch=3 | loss=2.9877 | lr=0.000006 | grad_norm=2.033 | tok/s=7428.7 | vram_peak=569.8MB
+2026-12-31 10:21:59 | INFO     | orbit.trainer | step=1170 | epoch=3 | loss=2.8209 | lr=0.000006 | grad_norm=2.291 | tok/s=6458.9 | vram_peak=569.8MB
+2026-12-31 10:22:03 | INFO     | orbit.trainer | step=1180 | epoch=3 | loss=2.9762 | lr=0.000006 | grad_norm=2.275 | tok/s=6339.5 | vram_peak=569.8MB
+2026-12-31 10:22:07 | INFO     | orbit.trainer | step=1190 | epoch=3 | loss=2.9502 | lr=0.000005 | grad_norm=2.434 | tok/s=5978.5 | vram_peak=569.8MB
+2026-12-31 10:22:16 | INFO     | orbit.trainer | New best validation loss at step=1200: 2.9473 (prev=2.9532) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:22:16 | INFO     | orbit.trainer | step=1200 | epoch=3 | loss=2.8027 | lr=0.000005 | grad_norm=2.214 | tok/s=5879.9 | val_loss=2.9473 | vram_peak=569.8MB
+2026-12-31 10:22:21 | INFO     | orbit.trainer | step=1210 | epoch=3 | loss=2.7476 | lr=0.000005 | grad_norm=2.173 | tok/s=6248.2 | vram_peak=569.8MB
+2026-12-31 10:22:25 | INFO     | orbit.trainer | step=1220 | epoch=3 | loss=2.9681 | lr=0.000005 | grad_norm=2.064 | tok/s=6677.7 | vram_peak=569.8MB
+2026-12-31 10:22:30 | INFO     | orbit.trainer | step=1230 | epoch=3 | loss=2.9568 | lr=0.000005 | grad_norm=2.142 | tok/s=6921.3 | vram_peak=569.8MB
+2026-12-31 10:22:34 | INFO     | orbit.trainer | step=1240 | epoch=3 | loss=2.9580 | lr=0.000005 | grad_norm=2.131 | tok/s=6655.9 | vram_peak=569.8MB
+2026-12-31 10:22:38 | INFO     | orbit.trainer | step=1250 | epoch=3 | loss=2.9230 | lr=0.000005 | grad_norm=2.014 | tok/s=5964.9 | vram_peak=569.8MB
+2026-12-31 10:22:43 | INFO     | orbit.trainer | step=1260 | epoch=3 | loss=2.8612 | lr=0.000004 | grad_norm=2.170 | tok/s=5955.5 | vram_peak=569.8MB
+2026-12-31 10:22:48 | INFO     | orbit.trainer | step=1270 | epoch=3 | loss=3.2253 | lr=0.000004 | grad_norm=2.225 | tok/s=5912.6 | vram_peak=569.8MB
+2026-12-31 10:22:53 | INFO     | orbit.trainer | step=1280 | epoch=3 | loss=2.7249 | lr=0.000004 | grad_norm=2.198 | tok/s=6701.0 | vram_peak=569.8MB
+2026-12-31 10:22:57 | INFO     | orbit.trainer | step=1290 | epoch=3 | loss=2.9969 | lr=0.000004 | grad_norm=2.233 | tok/s=5573.6 | vram_peak=569.8MB
+2026-12-31 10:23:02 | INFO     | orbit.trainer | step=1300 | epoch=3 | loss=3.0294 | lr=0.000004 | grad_norm=2.185 | tok/s=5787.3 | vram_peak=569.8MB
+2026-12-31 10:23:07 | INFO     | orbit.trainer | step=1310 | epoch=3 | loss=3.0342 | lr=0.000004 | grad_norm=2.357 | tok/s=5102.1 | vram_peak=569.8MB
+2026-12-31 10:23:11 | INFO     | orbit.trainer | step=1320 | epoch=3 | loss=3.0928 | lr=0.000004 | grad_norm=2.139 | tok/s=5589.5 | vram_peak=569.8MB
+2026-12-31 10:23:16 | INFO     | orbit.trainer | step=1330 | epoch=3 | loss=2.9427 | lr=0.000004 | grad_norm=2.040 | tok/s=6634.6 | vram_peak=569.8MB
+2026-12-31 10:23:21 | INFO     | orbit.trainer | step=1340 | epoch=3 | loss=2.9655 | lr=0.000004 | grad_norm=2.133 | tok/s=5401.5 | vram_peak=569.8MB
+2026-12-31 10:23:30 | INFO     | orbit.trainer | New best validation loss at step=1350: 2.9438 (prev=2.9473) -> C:\orbit_runs\sft_v2_2\phase38_training\checkpoints\orbit_instruction_tuning_best.pt
+2026-12-31 10:23:30 | INFO     | orbit.trainer | step=1350 | epoch=3 | loss=2.8992 | lr=0.000004 | grad_norm=2.094 | tok/s=6503.3 | val_loss=2.9438 | vram_peak=569.8MB

@@ -1,0 +1,60 @@
+{
+  "status": "completed",
+  "training_stage": "instruction_tuning",
+  "steps_completed": 1350,
+  "epochs_completed": 3,
+  "initial_loss": 3.396552613878672,
+  "final_loss": 2.8991899524550577,
+  "final_val_loss": 2.943784994793558,
+  "best_val_loss": 2.943784994793558,
+  "best_checkpoint_path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+  "last_checkpoint_path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+  "per_language_val": {
+    "overall": {
+      "examples": 800,
+      "supervised_tokens": 70603,
+      "loss": 2.943722,
+      "perplexity": 18.9864
+    },
+    "by_language": {
+      "en": {
+        "examples": 200,
+        "supervised_tokens": 18051,
+        "loss": 3.183739,
+        "perplexity": 24.1368
+      },
+      "hi": {
+        "examples": 200,
+        "supervised_tokens": 19541,
+        "loss": 2.772912,
+        "perplexity": 16.0052
+      },
+      "ta": {
+        "examples": 200,
+        "supervised_tokens": 16118,
+        "loss": 2.923144,
+        "perplexity": 18.5997
+      },
+      "te": {
+        "examples": 200,
+        "supervised_tokens": 16893,
+        "loss": 2.904471,
+        "perplexity": 18.2556
+      }
+    }
+  },
+  "peak_gpu_memory_mb": 569.84,
+  "elapsed_seconds": 641.227,
+  "memory_after": {
+    "system_ram_total_mb": 24260.71,
+    "system_ram_available_mb": 708.1,
+    "system_ram_percent": 97.1,
+    "process_rss_mb": 1924.35,
+    "gpu_allocated_mb": 176.4,
+    "gpu_reserved_mb": 684.0,
+    "gpu_peak_allocated_mb": 569.84,
+    "gpu_peak_reserved_mb": 684.0,
+    "gpu_free_mb": 4431.0,
+    "gpu_total_mb": 6143.5
+  }
+}

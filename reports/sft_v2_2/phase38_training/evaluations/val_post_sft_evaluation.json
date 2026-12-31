@@ -1,0 +1,280 @@
+{
+  "phase": "phase38_per_language_validation",
+  "val_jsonl": "C:\\orbit_runs\\sft_v2_2\\processed\\val.jsonl",
+  "test_jsonl_untouched": true,
+  "best_checkpoint_delta_vs_step0": {
+    "overall": {
+      "pre_loss": 3.294123,
+      "post_loss": 2.943722,
+      "delta_loss": -0.350401,
+      "pre_ppl": 26.9538,
+      "post_ppl": 18.9864,
+      "ppl_reduction_pct": -29.56
+    },
+    "by_language": {
+      "en": {
+        "examples": 200,
+        "supervised_tokens": 18051,
+        "pre_loss": 3.481263,
+        "post_loss": 3.183739,
+        "delta_loss": -0.297524,
+        "pre_ppl": 32.5007,
+        "post_ppl": 24.1368,
+        "ppl_reduction_pct": -25.73
+      },
+      "hi": {
+        "examples": 200,
+        "supervised_tokens": 19541,
+        "pre_loss": 3.109627,
+        "post_loss": 2.772912,
+        "delta_loss": -0.336715,
+        "pre_ppl": 22.4127,
+        "post_ppl": 16.0052,
+        "ppl_reduction_pct": -28.59
+      },
+      "ta": {
+        "examples": 200,
+        "supervised_tokens": 16118,
+        "pre_loss": 3.276113,
+        "post_loss": 2.923144,
+        "delta_loss": -0.352969,
+        "pre_ppl": 26.4727,
+        "post_ppl": 18.5997,
+        "ppl_reduction_pct": -29.74
+      },
+      "te": {
+        "examples": 200,
+        "supervised_tokens": 16893,
+        "pre_loss": 3.324755,
+        "post_loss": 2.904471,
+        "delta_loss": -0.420284,
+        "pre_ppl": 27.7922,
+        "post_ppl": 18.2556,
+        "ppl_reduction_pct": -34.31
+      }
+    }
+  },
+  "stages": {
+    "step_0_v0_2_best": {
+      "step": 0,
+      "checkpoint": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 3.294123,
+        "perplexity": 26.9538
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.481263,
+          "perplexity": 32.5007
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 3.109627,
+          "perplexity": 22.4127
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 3.276113,
+          "perplexity": 26.4727
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 3.324755,
+          "perplexity": 27.7922
+        }
+      }
+    },
+    "orbit_instruction_tuning_best": {
+      "step": 1350,
+      "epoch": 3,
+      "checkpoint": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 2.943722,
+        "perplexity": 18.9864
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.183739,
+          "perplexity": 24.1368
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 2.772912,
+          "perplexity": 16.0052
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 2.923144,
+          "perplexity": 18.5997
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 2.904471,
+          "perplexity": 18.2556
+        }
+      }
+    },
+    "orbit_instruction_tuning_latest": {
+      "step": 1350,
+      "epoch": 3,
+      "checkpoint": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 2.943722,
+        "perplexity": 18.9864
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.183739,
+          "perplexity": 24.1368
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 2.772912,
+          "perplexity": 16.0052
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 2.923144,
+          "perplexity": 18.5997
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 2.904471,
+          "perplexity": 18.2556
+        }
+      }
+    },
+    "orbit_instruction_tuning_step_1350": {
+      "step": 1350,
+      "epoch": 3,
+      "checkpoint": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_step_1350.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 2.943722,
+        "perplexity": 18.9864
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.183739,
+          "perplexity": 24.1368
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 2.772912,
+          "perplexity": 16.0052
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 2.923144,
+          "perplexity": 18.5997
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 2.904471,
+          "perplexity": 18.2556
+        }
+      }
+    },
+    "orbit_instruction_tuning_step_450": {
+      "step": 450,
+      "epoch": 1,
+      "checkpoint": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_step_450.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 2.999632,
+        "perplexity": 20.0781
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.220784,
+          "perplexity": 25.0478
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 2.83256,
+          "perplexity": 16.9889
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 2.978574,
+          "perplexity": 19.6598
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 2.976672,
+          "perplexity": 19.6224
+        }
+      }
+    },
+    "orbit_instruction_tuning_step_900": {
+      "step": 900,
+      "epoch": 2,
+      "checkpoint": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_step_900.pt",
+      "overall": {
+        "examples": 800,
+        "supervised_tokens": 70603,
+        "loss": 2.958942,
+        "perplexity": 19.2776
+      },
+      "by_language": {
+        "en": {
+          "examples": 200,
+          "supervised_tokens": 18051,
+          "loss": 3.193256,
+          "perplexity": 24.3676
+        },
+        "hi": {
+          "examples": 200,
+          "supervised_tokens": 19541,
+          "loss": 2.787515,
+          "perplexity": 16.2406
+        },
+        "ta": {
+          "examples": 200,
+          "supervised_tokens": 16118,
+          "loss": 2.937383,
+          "perplexity": 18.8664
+        },
+        "te": {
+          "examples": 200,
+          "supervised_tokens": 16893,
+          "loss": 2.927436,
+          "perplexity": 18.6797
+        }
+      }
+    }
+  }
+}
