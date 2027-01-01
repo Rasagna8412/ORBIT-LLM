@@ -1,0 +1,73 @@
+{
+  "verified_at": "2027-01-01T21:47:35+0530",
+  "read_only_compliance": true,
+  "phase40_output_root": "C:\\orbit_runs\\sft_v2_2\\phase40_investigation",
+  "before_snapshot_path": "C:\\orbit_runs\\sft_v2_2\\phase40_investigation\\integrity_verification\\phase40_protected_hashes_before.json",
+  "total_protected_files": 946,
+  "verified_unchanged": 946,
+  "missing_files": [],
+  "mismatched_files": [],
+  "all_protected_assets_intact": true,
+  "git_head_before": "165d7d7c9ac2ad1aec8e75c1c7932e5292b110bb",
+  "git_head_after": "165d7d7c9ac2ad1aec8e75c1c7932e5292b110bb",
+  "git_head_unchanged": true,
+  "git_status_after": "",
+  "git_status_clean": true,
+  "key_checkpoints": {
+    "pretrained_v0_1_latest": {
+      "path": "C:\\orbit_runs\\pretraining_v1\\orbit_pretraining_latest.pt",
+      "sha256": "496bcb6deab16d6192bcc7d02a4a03c1c9df7e23caacd4007fcac7941aafc71b",
+      "unchanged": true
+    },
+    "pretrained_v0_2_best": {
+      "path": "C:\\orbit_runs\\pretraining_v2\\orbit_pretraining_best.pt",
+      "sha256": "2cb37978945b46cda2d8aa066934dd24f65633befd089591a134aeb8736859c8",
+      "unchanged": true
+    },
+    "sft_v1_best": {
+      "path": "C:\\orbit_runs\\sft_v1\\phase29_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "sha256": "e717a1dfcdd677cd2cbb51a831c8b668f8f4937bc8a4826a4661bb9550199153",
+      "unchanged": true
+    },
+    "sft_v2_1_best": {
+      "path": "C:\\orbit_runs\\sft_v2_1\\phase34_training\\checkpoints\\orbit_sft_v2_1_best.pt",
+      "sha256": "0c05f0c5505bf7af3f82b93e37627debfbe6e30e983a3fe984d6824ad38e0779",
+      "unchanged": true
+    },
+    "sft_v2_2_best": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+      "sha256": "42403d3608c1725334d1aa2e309383f13852713dd7e8a4407f6ed075bb79654b",
+      "unchanged": true
+    },
+    "sft_v2_2_latest": {
+      "path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_latest.pt",
+      "sha256": "7a4a39bee8219ecf9fdfaecebbf6005a9ba7db3f7ec976e1e1ba479ef2dc3e98",
+      "unchanged": true
+    }
+  },
+  "phase40_deliverable_count": 22,
+  "phase40_deliverables": [
+    "architecture_analysis\\phase40_arch_metrics.json",
+    "architecture_analysis\\phase40_architecture_analysis.md",
+    "dataset_analysis\\phase40_dataset_analysis.md",
+    "dataset_analysis\\phase40_dataset_diagnostics.json",
+    "failure_analysis\\phase40_failure_consolidation.json",
+    "failure_analysis\\phase40_unified_failure_taxonomy.md",
+    "inference_analysis\\phase40_inference_analysis.md",
+    "inference_analysis\\phase40_inference_diagnostics.json",
+    "integrity_verification\\phase40_protected_hashes_before.json",
+    "model_capacity_analysis\\phase40_model_capacity_report.md",
+    "model_capacity_analysis\\phase40_scaling_metrics.json",
+    "phase40_final_report.md",
+    "recommendations\\phase40_architecture_comparison.md",
+    "recommendations\\phase40_final_recommendations.md",
+    "recommendations\\phase40_future_experiment_roadmap.md",
+    "scripts\\analyze_arch_capacity_and_training.py",
+    "scripts\\analyze_datasets_and_failure.py",
+    "scripts\\probe_inference_and_logits.py",
+    "scripts\\snapshot_protected_assets.py",
+    "scripts\\verify_post.py",
+    "training_analysis\\phase40_training_analysis.md",
+    "training_analysis\\phase40_training_metrics.json"
+  ]
+}
