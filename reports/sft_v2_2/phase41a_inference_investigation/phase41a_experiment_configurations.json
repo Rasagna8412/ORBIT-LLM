@@ -1,0 +1,109 @@
+{
+  "phase": "phase41a_controlled_inference_investigation",
+  "checkpoint": {
+    "id": "sft_v2_2_best",
+    "path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+    "expected_sha256": "42403d3608c1725334d1aa2e309383f13852713dd7e8a4407f6ed075bb79654b"
+  },
+  "tokenizer_dir": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\checkpoints\\tokenizer_production_v1",
+  "model_config_path": "C:\\Users\\LOQ\\OneDrive\\Desktop\\LLM_anti\\ORBIT-LLM\\configs\\model_config.json",
+  "api_audit": {
+    "orbit_inference_exposes_ngram_soft_penalty": false,
+    "fastapi_schema_exposes_ngram_soft_penalty": false,
+    "generation_config_exposes_ngram_soft_penalty": true,
+    "sampler_exposes_soft_penalty": true,
+    "ngram_soft_penalty_none_supported": false,
+    "ngram_soft_penalty_none_behavior": "Passing ngram_soft_penalty=None with ngram_soft_guard_threshold=0.95 triggers TypeError at runtime when threshold condition activates (candidate_row[idx_t] - None).",
+    "official_disable_soft_guard_mechanism": "GenerationConfig(ngram_soft_guard_threshold=None) disables soft-guard fallback cleanly and applies hard -inf n-gram blocking while keeping protect_utf8_bytes=True.",
+    "zero_penalty_ablation_note": "Supplementary config C5-P00 (ngram_soft_guard_threshold=0.95, ngram_soft_penalty=0.0) also evaluated across all 448 prompts to compare zero subtraction on triggered steps vs hard -inf blocking."
+  },
+  "locked_common_decoding_params": {
+    "strategy": "top_p",
+    "temperature": 0.8,
+    "top_k": 40,
+    "top_p": 0.9,
+    "repetition_penalty": 1.15,
+    "no_repeat_ngram_size": 3,
+    "penalize_prompt_tokens": false,
+    "protect_utf8_bytes": true,
+    "ngram_min_remaining_prob": 0.005,
+    "stop_on_eos": true,
+    "max_new_tokens": 96,
+    "truncate_prompt": true
+  },
+  "benchmarks": {
+    "phase26": {
+      "source": "C:\\orbit_runs\\pretraining_v2\\reports\\phase26\\evaluation_config.json",
+      "count": 80,
+      "per_language": 20,
+      "serialization": "raw_continuation (tok.encode(prompt, add_bos=True, add_eos=False))",
+      "seed_rule": "fixed 42"
+    },
+    "phase27": {
+      "source": "C:\\orbit_runs\\pretraining_v2\\reports\\phase27\\sft_eval_benchmark.json",
+      "count": 48,
+      "per_language": 12,
+      "serialization": "canonical COMPACT_ROLE_FORMAT (encode_conversation_prompt(turns))",
+      "seed_rule": "fixed 42"
+    },
+    "phase35": {
+      "source": "C:\\orbit_runs\\sft_v2_1\\phase35_evaluation\\benchmarks\\phase35_new_benchmark_160.json",
+      "count": 160,
+      "per_language": 40,
+      "serialization": "canonical COMPACT_ROLE_FORMAT (encode_conversation_prompt(turns))",
+      "seed_rule": "1000 + index (1000..1159)"
+    },
+    "phase39": {
+      "source": "C:\\orbit_runs\\sft_v2_2\\phase39_evaluation\\benchmarks\\phase39_new_benchmark_160.json",
+      "count": 160,
+      "per_language": 40,
+      "serialization": "canonical COMPACT_ROLE_FORMAT (encode_conversation_prompt(turns))",
+      "seed_rule": "2000 + index (2000..2159)"
+    },
+    "total_prompts": 448
+  },
+  "configurations": [
+    {
+      "config_id": "C5",
+      "role": "primary_baseline",
+      "ngram_soft_guard_threshold": 0.95,
+      "ngram_soft_penalty": 6.0,
+      "description": "Production Phase 37/39 C5 baseline (soft penalty 6.0)."
+    },
+    {
+      "config_id": "C5-P45",
+      "role": "primary_candidate",
+      "ngram_soft_guard_threshold": 0.95,
+      "ngram_soft_penalty": 4.5,
+      "description": "Reduced soft penalty 4.5."
+    },
+    {
+      "config_id": "C5-P30",
+      "role": "primary_candidate",
+      "ngram_soft_guard_threshold": 0.95,
+      "ngram_soft_penalty": 3.0,
+      "description": "Phase 40 recommended candidate soft penalty 3.0."
+    },
+    {
+      "config_id": "C5-P20",
+      "role": "primary_candidate",
+      "ngram_soft_guard_threshold": 0.95,
+      "ngram_soft_penalty": 2.0,
+      "description": "Low soft penalty 2.0."
+    },
+    {
+      "config_id": "C5-NONE",
+      "role": "primary_candidate",
+      "ngram_soft_guard_threshold": null,
+      "ngram_soft_penalty": 6.0,
+      "description": "Soft guard disabled via ngram_soft_guard_threshold=None (hard -inf n-gram blocking with protect_utf8_bytes=True)."
+    },
+    {
+      "config_id": "C5-P00",
+      "role": "supplementary_ablation",
+      "ngram_soft_guard_threshold": 0.95,
+      "ngram_soft_penalty": 0.0,
+      "description": "Supplementary ablation keeping threshold=0.95 and setting subtraction penalty to 0.0 (zero penalty when triggered)."
+    }
+  ]
+}
