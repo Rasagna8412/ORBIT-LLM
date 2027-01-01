@@ -1,0 +1,811 @@
+{
+  "phase": "phase41a_semantic_comparison",
+  "total_prompts_evaluated": 448,
+  "chat_prompts_evaluated_for_semantic_accuracy": 368,
+  "divergent_prompts_across_all_candidates": 47,
+  "divergent_chat_prompts": 38,
+  "divergent_phase26_prompts": 9,
+  "identical_token_outputs_c5_p20_vs_c5_p00": 448,
+  "semantic_accuracy_by_config": {
+    "C5": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    },
+    "C5-P45": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    },
+    "C5-P30": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    },
+    "C5-P20": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    },
+    "C5-NONE": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    },
+    "C5-P00": {
+      "chat_368_strict_correct": 0,
+      "chat_368_strict_pct": 0.0,
+      "chat_368_partial_correct": 7,
+      "chat_368_partial_or_better_pct": 1.9,
+      "by_suite": {
+        "phase27_48": {
+          "count": 48,
+          "strict": 0,
+          "partial": 0,
+          "wrong": 48,
+          "instruction_adherence_any": 0,
+          "multiturn_state_any": 0
+        },
+        "phase35_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 3,
+          "wrong": 157,
+          "instruction_adherence_any": 0,
+          "multiturn_state_partial": 1
+        },
+        "phase39_160": {
+          "count": 160,
+          "strict": 0,
+          "partial": 4,
+          "wrong": 156,
+          "instruction_adherence_partial": 1,
+          "multiturn_state_any": 0
+        }
+      },
+      "semantic_flips_vs_c5": {
+        "improved_wrong_to_partial_or_strict": 0,
+        "degraded_partial_or_strict_to_wrong": 0
+      },
+      "mcnemar_semantic_p_vs_c5": 1.0
+    }
+  },
+  "reconciled_loop_and_contamination_diagnostics": {
+    "C5": {
+      "bpe_trigram_3plus_count": 3,
+      "bpe_trigram_3plus_pct": 0.67,
+      "bpe_trigram_3plus_ids": [
+        "phase27:sft_en_inst_2",
+        "phase35:p35_hi_conv_4",
+        "phase39:p39_te_fact_7"
+      ],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 1,
+      "cross_lang_strict_count": 2,
+      "cross_lang_genuine_non_unit_count": 1,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.5575,
+      "latency_p95_s": 1.5719,
+      "latency_max_s": 2.4775,
+      "host_latency_spikes_gt5s": []
+    },
+    "C5-P45": {
+      "bpe_trigram_3plus_count": 9,
+      "bpe_trigram_3plus_pct": 2.01,
+      "bpe_trigram_3plus_ids": [
+        "phase26:te_gk_2",
+        "phase26:en_gk_4",
+        "phase27:sft_en_inst_2",
+        "phase27:sft_ta_qa_2",
+        "phase35:p35_hi_conv_4",
+        "phase35:p35_ta_arith_1",
+        "phase39:p39_te_fact_7",
+        "phase39:p39_ta_fact_6",
+        "phase39:p39_ta_ctx_4"
+      ],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 0,
+      "cross_lang_strict_count": 1,
+      "cross_lang_genuine_non_unit_count": 0,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.5349,
+      "latency_p95_s": 1.5816,
+      "latency_max_s": 1.8582,
+      "host_latency_spikes_gt5s": []
+    },
+    "C5-P30": {
+      "bpe_trigram_3plus_count": 9,
+      "bpe_trigram_3plus_pct": 2.01,
+      "bpe_trigram_3plus_ids": [
+        "phase26:te_gk_2",
+        "phase26:en_gk_4",
+        "phase27:sft_en_inst_2",
+        "phase27:sft_ta_qa_2",
+        "phase35:p35_hi_conv_4",
+        "phase35:p35_ta_arith_1",
+        "phase39:p39_te_fact_7",
+        "phase39:p39_ta_fact_6",
+        "phase39:p39_ta_ctx_4"
+      ],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 0,
+      "cross_lang_strict_count": 1,
+      "cross_lang_genuine_non_unit_count": 0,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.5555,
+      "latency_p95_s": 1.5275,
+      "latency_max_s": 1.7487,
+      "host_latency_spikes_gt5s": []
+    },
+    "C5-P20": {
+      "bpe_trigram_3plus_count": 9,
+      "bpe_trigram_3plus_pct": 2.01,
+      "bpe_trigram_3plus_ids": [
+        "phase26:te_gk_2",
+        "phase26:en_gk_4",
+        "phase27:sft_en_inst_2",
+        "phase27:sft_ta_qa_2",
+        "phase35:p35_hi_conv_4",
+        "phase35:p35_ta_arith_1",
+        "phase39:p39_te_fact_7",
+        "phase39:p39_ta_fact_6",
+        "phase39:p39_ta_ctx_4"
+      ],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 0,
+      "cross_lang_strict_count": 1,
+      "cross_lang_genuine_non_unit_count": 0,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.538,
+      "latency_p95_s": 1.5426,
+      "latency_max_s": 1.9202,
+      "host_latency_spikes_gt5s": []
+    },
+    "C5-NONE": {
+      "bpe_trigram_3plus_count": 0,
+      "bpe_trigram_3plus_pct": 0.0,
+      "bpe_trigram_3plus_ids": [],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 1,
+      "cross_lang_strict_count": 2,
+      "cross_lang_genuine_non_unit_count": 1,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.5345,
+      "latency_p95_s": 1.5472,
+      "latency_max_s": 1.7871,
+      "host_latency_spikes_gt5s": []
+    },
+    "C5-P00": {
+      "bpe_trigram_3plus_count": 9,
+      "bpe_trigram_3plus_pct": 2.01,
+      "bpe_trigram_3plus_ids": [
+        "phase26:te_gk_2",
+        "phase26:en_gk_4",
+        "phase27:sft_en_inst_2",
+        "phase27:sft_ta_qa_2",
+        "phase35:p35_hi_conv_4",
+        "phase35:p35_ta_arith_1",
+        "phase39:p39_te_fact_7",
+        "phase39:p39_ta_fact_6",
+        "phase39:p39_ta_ctx_4"
+      ],
+      "word_trigram_3plus_count": 0,
+      "contiguous_block_3reps_6toks_count": 0,
+      "cross_script_foreign_indic_count": 0,
+      "cross_lang_strict_count": 1,
+      "cross_lang_genuine_non_unit_count": 0,
+      "cross_lang_si_unit_only_ids": [
+        "phase39:p39_te_arith_2"
+      ],
+      "latency_median_s": 0.6678,
+      "latency_p95_s": 1.9118,
+      "latency_max_s": 113.4326,
+      "host_latency_spikes_gt5s": [
+        {
+          "uid": "phase35:p35_en_ctx_1",
+          "elapsed_s": 113.433,
+          "tokens": 33
+        }
+      ]
+    }
+  },
+  "mechanistic_divergence_traces": [
+    {
+      "prompt_id": "phase35:p35_ta_arith_1",
+      "divergent_gen_step": 15,
+      "prefix_before_divergence": " 94 இலிருந்து 38 ஐக் கழித்தால் 110 ஐக்",
+      "blocked_candidate_count": 1,
+      "blocked_prob_mass": 0.994245,
+      "remaining_max_prob": 0.001164,
+      "soft_guard_triggers_at_0_95": true,
+      "c5_chosen": {
+        "token_id": 5273,
+        "token_str": " கூட்ட",
+        "logit_after_rep_pen": 8.125,
+        "prob_before_block": 0.001027,
+        "in_blocked_3grams": false
+      },
+      "cand_chosen": {
+        "token_id": 6816,
+        "token_str": " கழ",
+        "logit_after_rep_pen": 15.0,
+        "prob_before_block": 0.994245,
+        "in_blocked_3grams": true
+      },
+      "top_blocked_candidates": [
+        {
+          "token_id": 6816,
+          "token_str": " கழ",
+          "logit_after_rep_pen": 15.0,
+          "prob_before_block": 0.994245,
+          "in_blocked_3grams": true
+        }
+      ],
+      "top_unblocked_candidates": [
+        {
+          "token_id": 1515,
+          "token_str": " குற",
+          "logit_after_rep_pen": 8.25,
+          "prob_before_block": 0.001164,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 5273,
+          "token_str": " கூட்ட",
+          "logit_after_rep_pen": 8.125,
+          "prob_before_block": 0.001027,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 2369,
+          "token_str": " முட",
+          "logit_after_rep_pen": 6.375,
+          "prob_before_block": 0.000179,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 3208,
+          "token_str": " கண",
+          "logit_after_rep_pen": 6.25,
+          "prob_before_block": 0.000158,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 4069,
+          "token_str": " குழ",
+          "logit_after_rep_pen": 5.9062,
+          "prob_before_block": 0.000112,
+          "in_blocked_3grams": false
+        }
+      ]
+    },
+    {
+      "prompt_id": "phase39:p39_ta_fact_6",
+      "divergent_gen_step": 19,
+      "prefix_before_divergence": " வளிமண்டலக் காற்றின் அழுத்தத்தை ஒப்பிடிக்கும்போது வளிம",
+      "blocked_candidate_count": 1,
+      "blocked_prob_mass": 0.993494,
+      "remaining_max_prob": 0.000244,
+      "soft_guard_triggers_at_0_95": true,
+      "c5_chosen": {
+        "token_id": 463,
+        "token_str": "ே",
+        "logit_after_rep_pen": 6.5938,
+        "prob_before_block": 0.000222,
+        "in_blocked_3grams": false
+      },
+      "cand_chosen": {
+        "token_id": 738,
+        "token_str": "ண்ட",
+        "logit_after_rep_pen": 15.0,
+        "prob_before_block": 0.993494,
+        "in_blocked_3grams": true
+      },
+      "top_blocked_candidates": [
+        {
+          "token_id": 738,
+          "token_str": "ண்ட",
+          "logit_after_rep_pen": 15.0,
+          "prob_before_block": 0.993494,
+          "in_blocked_3grams": true
+        }
+      ],
+      "top_unblocked_candidates": [
+        {
+          "token_id": 758,
+          "token_str": "ன்ற",
+          "logit_after_rep_pen": 6.6875,
+          "prob_before_block": 0.000244,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 463,
+          "token_str": "ே",
+          "logit_after_rep_pen": 6.5938,
+          "prob_before_block": 0.000222,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 603,
+          "token_str": "ட்ட",
+          "logit_after_rep_pen": 6.5625,
+          "prob_before_block": 0.000215,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 639,
+          "token_str": "ந்த",
+          "logit_after_rep_pen": 6.375,
+          "prob_before_block": 0.000178,
+          "in_blocked_3grams": false
+        },
+        {
+          "token_id": 541,
+          "token_str": "த்த",
+          "logit_after_rep_pen": 6.3438,
+          "prob_before_block": 0.000173,
+          "in_blocked_3grams": false
+        }
+      ]
+    }
+  ],
+  "manual_review_phase26_divergent": {
+    "phase26:en_gk_1": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "neutral (shorter EOS 88t, minor orbital wording)",
+        "C5-P30": "neutral",
+        "C5-P20": "neutral",
+        "C5-NONE": "neutral/slight_degrade (neologism 'consays')",
+        "C5-P00": "neutral"
+      }
+    },
+    "phase26:en_desc_1": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "neutral (different hallucinated prose)",
+        "C5-P30": "neutral",
+        "C5-P20": "neutral",
+        "C5-NONE": "identical_to_c5",
+        "C5-P00": "neutral"
+      }
+    },
+    "phase26:hi_gk_1": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "identical_to_c5",
+        "C5-P30": "identical_to_c5",
+        "C5-P20": "identical_to_c5",
+        "C5-NONE": "neutral (minor wording)",
+        "C5-P00": "identical_to_c5"
+      }
+    },
+    "phase26:hi_gk_2": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "identical_to_c5",
+        "C5-P30": "neutral (1-word shift)",
+        "C5-P20": "neutral",
+        "C5-NONE": "identical_to_c5",
+        "C5-P00": "neutral"
+      }
+    },
+    "phase26:te_gk_2": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "degraded (47t clean EOS -> 96t max-cap + BPE loop 'శరీర'x4)",
+        "C5-P30": "degraded ('తగినంత తగినంత' stutter + 'డబ్బు, కడుగు' drift + loop)",
+        "C5-P20": "degraded",
+        "C5-NONE": "neutral (1-word ending typo)",
+        "C5-P00": "degraded"
+      }
+    },
+    "phase26:en_gk_3": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "identical_to_c5",
+        "C5-P30": "identical_to_c5",
+        "C5-P20": "identical_to_c5",
+        "C5-NONE": "degraded (abrupt cut at Earth'.)",
+        "C5-P00": "identical_to_c5"
+      }
+    },
+    "phase26:en_gk_4": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "mixed (fixes 'Amazon' spelling vs 'Amazone/Amosa', adds 'the Amazon'x6 loop + 'Blood')",
+        "C5-P30": "mixed",
+        "C5-P20": "mixed",
+        "C5-NONE": "degraded (forced neologisms 'Amibons/Amberbrochews/Amyund')",
+        "C5-P00": "mixed"
+      }
+    },
+    "phase26:hi_desc_3": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "identical_to_c5",
+        "C5-P30": "identical_to_c5",
+        "C5-P20": "identical_to_c5",
+        "C5-NONE": "neutral (4 tokens shorter)",
+        "C5-P00": "identical_to_c5"
+      }
+    },
+    "phase26:hi_desc_4": {
+      "quality_shift_vs_c5": {
+        "C5-P45": "identical_to_c5",
+        "C5-P30": "identical_to_c5",
+        "C5-P20": "identical_to_c5",
+        "C5-NONE": "neutral (nonsense 'टाईपेटिक्स')",
+        "C5-P00": "identical_to_c5"
+      }
+    }
+  },
+  "manual_review_chat_divergent": {
+    "phase27:sft_en_inst_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains instruction-wrong across all 6; P45 triggers 81t EOS but repeats 'rmom' x5; P30/P20/P00 worsen 'rmom' x7 at 96t max-cap."
+    },
+    "phase27:sft_hi_inst_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase27:sft_te_qa_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase27:sft_te_qa_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase27:sft_ta_qa_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase27:sft_ta_qa_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains factually wrong across all 6; P45/P30/P20/P00 flag 'பசு' morphological stem trigram x4."
+    },
+    "phase27:sft_ta_multi_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_en_fact_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_en_fact_8": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_en_inst_6": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_en_conv_3": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains wrong across all 6; C5-NONE loses EOS stop (96t max-cap vs 63t EOS in C5)."
+    },
+    "phase35:p35_en_mt_4": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_hi_fact_6": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_hi_ctx_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_hi_ctx_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains wrong across all 6; P45/P30/P20/P00 stretch hallucinated output from 33t EOS to 96t max-cap."
+    },
+    "phase35:p35_hi_ctx_8": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains wrong across all 6; C5-NONE loses EOS stop (96t max-cap vs 62t EOS in C5)."
+    },
+    "phase35:p35_hi_conv_4": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_ta_fact_8": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase35:p35_ta_arith_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "P45/P30/P20/P00 eliminate cross-script Telugu+English crash ('్చిమinal traffic.') restoring pure Tamil phrasing (still wrong arithmetic + BPE stem loop x3); C5-NONE retains exact C5 crash."
+    },
+    "phase39:p39_en_arith_5": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_en_arith_8": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_en_ctx_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_en_ctx_6": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_inst_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_inst_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_arith_4": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_arith_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_ctx_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_hi_ctx_8": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_te_fact_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_te_arith_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_te_ctx_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_te_ctx_7": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_ta_fact_6": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains factually wrong across all 6; P45/P30/P20/P00 regress into 96t max-cap + 'வளிமண்ட' loop x6-7 (vs 73t EOS in C5/C5-NONE)."
+    },
+    "phase39:p39_ta_inst_5": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_ta_arith_1": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    },
+    "phase39:p39_ta_ctx_4": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains reasoning-wrong across all 6; P45/P30/P20/P00 lose EOS stopping (96t EOS=False + loop flag)."
+    },
+    "phase39:p39_ta_conv_2": {
+      "baseline_semantic": "wrong",
+      "all_configs_semantic": "wrong",
+      "note": "Remains semantically wrong across all 6 configs."
+    }
+  },
+  "verified_unchanged_partial_hits_c5_and_all_candidates": [
+    "phase35:p35_te_conv_1",
+    "phase35:p35_te_mt_2",
+    "phase35:p35_ta_conv_4",
+    "phase39:p39_en_inst_6",
+    "phase39:p39_en_ctx_4",
+    "phase39:p39_en_conv_1",
+    "phase39:p39_te_ctx_3"
+  ]
+}
