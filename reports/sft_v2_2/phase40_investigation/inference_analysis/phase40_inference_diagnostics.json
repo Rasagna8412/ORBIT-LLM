@@ -1,0 +1,5066 @@
+{
+  "device": "cuda",
+  "p26_eos_calibration": {
+    "step0_by_model": {
+      "pretrained_v0_2_best": {
+        "overall": {
+          "count": 80,
+          "mean_p_eos": 1.2e-05,
+          "median_p_eos": 5e-06,
+          "median_rank_eos": 1880.5,
+          "mean_entropy_nats": 4.923,
+          "eos_in_top40_count": 0
+        },
+        "per_language": {
+          "en": {
+            "mean_p_eos": 6e-06,
+            "median_p_eos": 2e-06,
+            "median_rank_eos": 3950.0,
+            "mean_entropy_nats": 4.611,
+            "mean_top1_p": 0.2184,
+            "eos_in_top40_count": 0
+          },
+          "hi": {
+            "mean_p_eos": 1.6e-05,
+            "median_p_eos": 8e-06,
+            "median_rank_eos": 1249.0,
+            "mean_entropy_nats": 4.675,
+            "mean_top1_p": 0.122,
+            "eos_in_top40_count": 0
+          },
+          "te": {
+            "mean_p_eos": 7e-06,
+            "median_p_eos": 4e-06,
+            "median_rank_eos": 2270.0,
+            "mean_entropy_nats": 5.263,
+            "mean_top1_p": 0.0553,
+            "eos_in_top40_count": 0
+          },
+          "ta": {
+            "mean_p_eos": 1.7e-05,
+            "median_p_eos": 7e-06,
+            "median_rank_eos": 1267.5,
+            "mean_entropy_nats": 5.145,
+            "mean_top1_p": 0.0962,
+            "eos_in_top40_count": 0
+          }
+        }
+      },
+      "sft_v2_1_best": {
+        "overall": {
+          "count": 80,
+          "mean_p_eos": 0.000132,
+          "median_p_eos": 5.4e-05,
+          "median_rank_eos": 518.0,
+          "mean_entropy_nats": 4.754,
+          "eos_in_top40_count": 0
+        },
+        "per_language": {
+          "en": {
+            "mean_p_eos": 2.2e-05,
+            "median_p_eos": 8e-06,
+            "median_rank_eos": 1720.5,
+            "mean_entropy_nats": 4.611,
+            "mean_top1_p": 0.2205,
+            "eos_in_top40_count": 0
+          },
+          "hi": {
+            "mean_p_eos": 0.000114,
+            "median_p_eos": 4.9e-05,
+            "median_rank_eos": 529.5,
+            "mean_entropy_nats": 4.359,
+            "mean_top1_p": 0.168,
+            "eos_in_top40_count": 0
+          },
+          "te": {
+            "mean_p_eos": 0.00011,
+            "median_p_eos": 5.9e-05,
+            "median_rank_eos": 435.0,
+            "mean_entropy_nats": 5.031,
+            "mean_top1_p": 0.0754,
+            "eos_in_top40_count": 0
+          },
+          "ta": {
+            "mean_p_eos": 0.000282,
+            "median_p_eos": 9.3e-05,
+            "median_rank_eos": 412.0,
+            "mean_entropy_nats": 5.014,
+            "mean_top1_p": 0.109,
+            "eos_in_top40_count": 0
+          }
+        }
+      },
+      "sft_v2_2_best": {
+        "overall": {
+          "count": 80,
+          "mean_p_eos": 0.000184,
+          "median_p_eos": 4.6e-05,
+          "median_rank_eos": 499.0,
+          "mean_entropy_nats": 4.665,
+          "eos_in_top40_count": 0
+        },
+        "per_language": {
+          "en": {
+            "mean_p_eos": 5.7e-05,
+            "median_p_eos": 1e-05,
+            "median_rank_eos": 1807.0,
+            "mean_entropy_nats": 4.457,
+            "mean_top1_p": 0.2577,
+            "eos_in_top40_count": 0
+          },
+          "hi": {
+            "mean_p_eos": 0.000141,
+            "median_p_eos": 3.7e-05,
+            "median_rank_eos": 622.0,
+            "mean_entropy_nats": 4.333,
+            "mean_top1_p": 0.1756,
+            "eos_in_top40_count": 0
+          },
+          "te": {
+            "mean_p_eos": 0.000124,
+            "median_p_eos": 4.6e-05,
+            "median_rank_eos": 435.0,
+            "mean_entropy_nats": 4.943,
+            "mean_top1_p": 0.0914,
+            "eos_in_top40_count": 0
+          },
+          "ta": {
+            "mean_p_eos": 0.000413,
+            "median_p_eos": 9.8e-05,
+            "median_rank_eos": 411.5,
+            "mean_entropy_nats": 4.927,
+            "mean_top1_p": 0.1205,
+            "eos_in_top40_count": 0
+          }
+        }
+      }
+    },
+    "cutoff_step_traces": {
+      "pretrained_v0_2_best": [
+        {
+          "id": "en_cont_2",
+          "language": "en",
+          "prompt": "After discovering an unfamiliar brass key hidden inside the wooden drawer, Meera carefully",
+          "v2_2_generated": " closes it.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 2e-06,
+              "rank_eos": 3892,
+              "top3": [
+                {
+                  "tok": ",",
+                  "p": 0.0509
+                },
+                {
+                  "tok": " expl",
+                  "p": 0.0182
+                },
+                {
+                  "tok": " and",
+                  "p": 0.0156
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " cl",
+              "p_eos": 6e-06,
+              "rank_eos": 1167,
+              "top3": [
+                {
+                  "tok": "osed",
+                  "p": 0.2261
+                },
+                {
+                  "tok": "im",
+                  "p": 0.1344
+                },
+                {
+                  "tok": "ar",
+                  "p": 0.0981
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " closes",
+              "p_eos": 2e-06,
+              "rank_eos": 2688,
+              "top3": [
+                {
+                  "tok": " the",
+                  "p": 0.2471
+                },
+                {
+                  "tok": " a",
+                  "p": 0.0848
+                },
+                {
+                  "tok": " his",
+                  "p": 0.0523
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " closes it",
+              "p_eos": 9e-06,
+              "rank_eos": 1119,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.1435
+                },
+                {
+                  "tok": " to",
+                  "p": 0.1179
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0755
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " closes it.",
+              "p_eos": 0.000905,
+              "rank_eos": 117,
+              "top3": [
+                {
+                  "tok": "\n",
+                  "p": 0.1949
+                },
+                {
+                  "tok": " The",
+                  "p": 0.0793
+                },
+                {
+                  "tok": " He",
+                  "p": 0.0358
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_reas_3",
+          "language": "en",
+          "prompt": "If a rectangular garden measures six meters in length and four meters in width, its total area equals",
+          "v2_2_generated": " 10 meters.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.0,
+              "rank_eos": 5288,
+              "top3": [
+                {
+                  "tok": " to",
+                  "p": 0.1394
+                },
+                {
+                  "tok": " in",
+                  "p": 0.0698
+                },
+                {
+                  "tok": " a",
+                  "p": 0.0673
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 5e-06,
+              "rank_eos": 1433,
+              "top3": [
+                {
+                  "tok": " met",
+                  "p": 0.7001
+                },
+                {
+                  "tok": " feet",
+                  "p": 0.0319
+                },
+                {
+                  "tok": ".",
+                  "p": 0.0253
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10 met",
+              "p_eos": 0.0,
+              "rank_eos": 4799,
+              "top3": [
+                {
+                  "tok": "ers",
+                  "p": 0.983
+                },
+                {
+                  "tok": "res",
+                  "p": 0.0112
+                },
+                {
+                  "tok": "er",
+                  "p": 0.0046
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10 meters",
+              "p_eos": 0.0,
+              "rank_eos": 4790,
+              "top3": [
+                {
+                  "tok": " in",
+                  "p": 0.2204
+                },
+                {
+                  "tok": " per",
+                  "p": 0.1583
+                },
+                {
+                  "tok": ".",
+                  "p": 0.1316
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10 meters.",
+              "p_eos": 0.00073,
+              "rank_eos": 97,
+              "top3": [
+                {
+                  "tok": " The",
+                  "p": 0.2156
+                },
+                {
+                  "tok": "\n",
+                  "p": 0.1716
+                },
+                {
+                  "tok": " This",
+                  "p": 0.0633
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_desc_1",
+          "language": "hi",
+          "prompt": "सुबह की हल्की धूप में पहाड़ों के बीच बसा छोटा सा गाँव बहुत शांत और सुंदर दिखाई",
+          "v2_2_generated": " देता है।",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 1e-06,
+              "rank_eos": 1797,
+              "top3": [
+                {
+                  "tok": " दे",
+                  "p": 0.5002
+                },
+                {
+                  "tok": " पड़",
+                  "p": 0.186
+                },
+                {
+                  "tok": " देते",
+                  "p": 0.0566
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " दे",
+              "p_eos": 1e-06,
+              "rank_eos": 1393,
+              "top3": [
+                {
+                  "tok": "ती",
+                  "p": 0.4764
+                },
+                {
+                  "tok": "ता",
+                  "p": 0.2553
+                },
+                {
+                  "tok": " रही",
+                  "p": 0.0348
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " देता",
+              "p_eos": 1.1e-05,
+              "rank_eos": 106,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9294
+                },
+                {
+                  "tok": " था",
+                  "p": 0.0341
+                },
+                {
+                  "tok": " हैं",
+                  "p": 0.0112
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " देता है",
+              "p_eos": 1.5e-05,
+              "rank_eos": 391,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.7279
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0565
+                },
+                {
+                  "tok": ".",
+                  "p": 0.0343
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " देता है।",
+              "p_eos": 0.00013,
+              "rank_eos": 537,
+              "top3": [
+                {
+                  "tok": " यह",
+                  "p": 0.0641
+                },
+                {
+                  "tok": "\n",
+                  "p": 0.0579
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0481
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_exp_2",
+          "language": "hi",
+          "prompt": "जब किसी तार में विद्युत धारा प्रवाहित होती है, तो उसके चारों ओर एक चुंबकीय क्षेत्र",
+          "v2_2_generated": " में स्थित होता है।",
+          "v2_2_tokens": 6,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 8.1e-05,
+              "rank_eos": 486,
+              "top3": [
+                {
+                  "tok": " में",
+                  "p": 0.2104
+                },
+                {
+                  "tok": " के",
+                  "p": 0.0847
+                },
+                {
+                  "tok": " है",
+                  "p": 0.0735
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " में",
+              "p_eos": 1.1e-05,
+              "rank_eos": 1022,
+              "top3": [
+                {
+                  "tok": " एक",
+                  "p": 0.0417
+                },
+                {
+                  "tok": " ही",
+                  "p": 0.034
+                },
+                {
+                  "tok": " स्थित",
+                  "p": 0.0253
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " में स्थित",
+              "p_eos": 2e-06,
+              "rank_eos": 3537,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.2567
+                },
+                {
+                  "tok": " एक",
+                  "p": 0.0766
+                },
+                {
+                  "tok": " हो",
+                  "p": 0.0705
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " में स्थित होता",
+              "p_eos": 1e-06,
+              "rank_eos": 528,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9547
+                },
+                {
+                  "tok": " था",
+                  "p": 0.0088
+                },
+                {
+                  "tok": " जा",
+                  "p": 0.0047
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " में स्थित होता है",
+              "p_eos": 5e-06,
+              "rank_eos": 539,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.5938
+                },
+                {
+                  "tok": ",",
+                  "p": 0.1591
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0752
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " में स्थित होता है।",
+              "p_eos": 0.000144,
+              "rank_eos": 534,
+              "top3": [
+                {
+                  "tok": " यह",
+                  "p": 0.0761
+                },
+                {
+                  "tok": "\n",
+                  "p": 0.0567
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0495
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_reas_3",
+          "language": "hi",
+          "prompt": "यदि एक किताब की कीमत पचास रुपये है, तो ऐसी चार किताबें खरीदने के लिए कुल",
+          "v2_2_generated": " 10,87 है।",
+          "v2_2_tokens": 7,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.0,
+              "rank_eos": 7413,
+              "top3": [
+                {
+                  "tok": " मिल",
+                  "p": 0.0568
+                },
+                {
+                  "tok": " 10",
+                  "p": 0.0367
+                },
+                {
+                  "tok": " 5",
+                  "p": 0.0355
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 4.5e-05,
+              "rank_eos": 685,
+              "top3": [
+                {
+                  "tok": " क",
+                  "p": 0.1571
+                },
+                {
+                  "tok": " हज",
+                  "p": 0.0442
+                },
+                {
+                  "tok": " म",
+                  "p": 0.039
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10,",
+              "p_eos": 2e-06,
+              "rank_eos": 2381,
+              "top3": [
+                {
+                  "tok": "000",
+                  "p": 0.5189
+                },
+                {
+                  "tok": "0",
+                  "p": 0.0346
+                },
+                {
+                  "tok": "8",
+                  "p": 0.0278
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10,8",
+              "p_eos": 0.0,
+              "rank_eos": 4530,
+              "top3": [
+                {
+                  "tok": "00",
+                  "p": 0.3109
+                },
+                {
+                  "tok": "9",
+                  "p": 0.0763
+                },
+                {
+                  "tok": "7",
+                  "p": 0.0522
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10,87",
+              "p_eos": 5e-06,
+              "rank_eos": 2582,
+              "top3": [
+                {
+                  "tok": ",",
+                  "p": 0.1802
+                },
+                {
+                  "tok": "9",
+                  "p": 0.0534
+                },
+                {
+                  "tok": "7",
+                  "p": 0.0487
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " 10,87 है",
+              "p_eos": 6e-06,
+              "rank_eos": 479,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.6329
+                },
+                {
+                  "tok": ",",
+                  "p": 0.1642
+                },
+                {
+                  "tok": " और",
+                  "p": 0.0773
+                }
+              ]
+            },
+            {
+              "step": 6,
+              "prefix_tail": " 10,87 है।",
+              "p_eos": 0.001667,
+              "rank_eos": 97,
+              "top3": [
+                {
+                  "tok": "\n",
+                  "p": 0.2241
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0507
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0354
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ta_gk_4",
+          "language": "ta",
+          "prompt": "இரும்பு, செம்பு மற்றும் வெள்ளி ஆகிய உலோகங்கள் பழங்காலம் முதலே கருவிகள் மற்றும் அணிகலன்கள்",
+          "v2_2_generated": " உள்ளன.",
+          "v2_2_tokens": 3,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 5e-05,
+              "rank_eos": 464,
+              "top3": [
+                {
+                  "tok": " மற்றும்",
+                  "p": 0.0836
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0669
+                },
+                {
+                  "tok": " போன்ற",
+                  "p": 0.0341
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " உள்ளன",
+              "p_eos": 3e-06,
+              "rank_eos": 544,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.9366
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0155
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0073
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " உள்ளன.",
+              "p_eos": 0.000274,
+              "rank_eos": 296,
+              "top3": [
+                {
+                  "tok": "\n",
+                  "p": 0.1465
+                },
+                {
+                  "tok": "\n\n",
+                  "p": 0.0804
+                },
+                {
+                  "tok": " இ",
+                  "p": 0.0618
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sft_v2_1_best": [
+        {
+          "id": "en_cont_2",
+          "language": "en",
+          "prompt": "After discovering an unfamiliar brass key hidden inside the wooden drawer, Meera carefully",
+          "v2_2_generated": " closes it.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 4.5e-05,
+              "rank_eos": 1303,
+              "top3": [
+                {
+                  "tok": " expl",
+                  "p": 0.0364
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0258
+                },
+                {
+                  "tok": " and",
+                  "p": 0.0151
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " cl",
+              "p_eos": 7e-06,
+              "rank_eos": 1417,
+              "top3": [
+                {
+                  "tok": "osed",
+                  "p": 0.294
+                },
+                {
+                  "tok": "ar",
+                  "p": 0.121
+                },
+                {
+                  "tok": "im",
+                  "p": 0.1123
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " closes",
+              "p_eos": 4.2e-05,
+              "rank_eos": 766,
+              "top3": [
+                {
+                  "tok": " the",
+                  "p": 0.2841
+                },
+                {
+                  "tok": " a",
+                  "p": 0.1106
+                },
+                {
+                  "tok": " his",
+                  "p": 0.037
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " closes it",
+              "p_eos": 0.000215,
+              "rank_eos": 147,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.1966
+                },
+                {
+                  "tok": " to",
+                  "p": 0.1243
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0724
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " closes it.",
+              "p_eos": 0.299876,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.2999
+                },
+                {
+                  "tok": " The",
+                  "p": 0.0711
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0532
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_reas_3",
+          "language": "en",
+          "prompt": "If a rectangular garden measures six meters in length and four meters in width, its total area equals",
+          "v2_2_generated": " 10 meters.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 7e-06,
+              "rank_eos": 1506,
+              "top3": [
+                {
+                  "tok": " to",
+                  "p": 0.0922
+                },
+                {
+                  "tok": " a",
+                  "p": 0.0518
+                },
+                {
+                  "tok": " 3",
+                  "p": 0.0371
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 4.7e-05,
+              "rank_eos": 195,
+              "top3": [
+                {
+                  "tok": " met",
+                  "p": 0.7979
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0237
+                },
+                {
+                  "tok": ".",
+                  "p": 0.0183
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10 met",
+              "p_eos": 0.0,
+              "rank_eos": 3655,
+              "top3": [
+                {
+                  "tok": "ers",
+                  "p": 0.9962
+                },
+                {
+                  "tok": "res",
+                  "p": 0.0019
+                },
+                {
+                  "tok": "er",
+                  "p": 0.0013
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10 meters",
+              "p_eos": 1.2e-05,
+              "rank_eos": 579,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.3349
+                },
+                {
+                  "tok": " in",
+                  "p": 0.3128
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0739
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10 meters.",
+              "p_eos": 0.459373,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.4594
+                },
+                {
+                  "tok": " The",
+                  "p": 0.1671
+                },
+                {
+                  "tok": " This",
+                  "p": 0.0515
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_desc_1",
+          "language": "hi",
+          "prompt": "सुबह की हल्की धूप में पहाड़ों के बीच बसा छोटा सा गाँव बहुत शांत और सुंदर दिखाई",
+          "v2_2_generated": " देता है।",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 1.3e-05,
+              "rank_eos": 420,
+              "top3": [
+                {
+                  "tok": " दे",
+                  "p": 0.6186
+                },
+                {
+                  "tok": " देते",
+                  "p": 0.1291
+                },
+                {
+                  "tok": " देने",
+                  "p": 0.0347
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " दे",
+              "p_eos": 5e-06,
+              "rank_eos": 398,
+              "top3": [
+                {
+                  "tok": "ती",
+                  "p": 0.479
+                },
+                {
+                  "tok": "ता",
+                  "p": 0.3657
+                },
+                {
+                  "tok": "गा",
+                  "p": 0.0203
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " देता",
+              "p_eos": 0.000147,
+              "rank_eos": 19,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9471
+                },
+                {
+                  "tok": " था",
+                  "p": 0.0165
+                },
+                {
+                  "tok": " हैं",
+                  "p": 0.0135
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " देता है",
+              "p_eos": 0.001877,
+              "rank_eos": 8,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.8663
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0489
+                },
+                {
+                  "tok": " और",
+                  "p": 0.0213
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " देता है।",
+              "p_eos": 0.12911,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.1291
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0903
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0336
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_exp_2",
+          "language": "hi",
+          "prompt": "जब किसी तार में विद्युत धारा प्रवाहित होती है, तो उसके चारों ओर एक चुंबकीय क्षेत्र",
+          "v2_2_generated": " में स्थित होता है।",
+          "v2_2_tokens": 6,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 7.5e-05,
+              "rank_eos": 465,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.1565
+                },
+                {
+                  "tok": " में",
+                  "p": 0.1458
+                },
+                {
+                  "tok": " के",
+                  "p": 0.0647
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " में",
+              "p_eos": 1.1e-05,
+              "rank_eos": 1338,
+              "top3": [
+                {
+                  "tok": " स्थित",
+                  "p": 0.0942
+                },
+                {
+                  "tok": " एक",
+                  "p": 0.0548
+                },
+                {
+                  "tok": " प",
+                  "p": 0.0263
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " में स्थित",
+              "p_eos": 2e-06,
+              "rank_eos": 2989,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.2677
+                },
+                {
+                  "tok": " एक",
+                  "p": 0.1261
+                },
+                {
+                  "tok": " होता",
+                  "p": 0.0837
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " में स्थित होता",
+              "p_eos": 0.0,
+              "rank_eos": 348,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9843
+                },
+                {
+                  "tok": " जा",
+                  "p": 0.0029
+                },
+                {
+                  "tok": " जाता",
+                  "p": 0.0023
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " में स्थित होता है",
+              "p_eos": 0.000296,
+              "rank_eos": 32,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.7217
+                },
+                {
+                  "tok": ",",
+                  "p": 0.1597
+                },
+                {
+                  "tok": " और",
+                  "p": 0.0338
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " में स्थित होता है।",
+              "p_eos": 0.131663,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.1317
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.1185
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0375
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_reas_3",
+          "language": "hi",
+          "prompt": "यदि एक किताब की कीमत पचास रुपये है, तो ऐसी चार किताबें खरीदने के लिए कुल",
+          "v2_2_generated": " 10,87 है।",
+          "v2_2_tokens": 7,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.0,
+              "rank_eos": 7031,
+              "top3": [
+                {
+                  "tok": " 5",
+                  "p": 0.0626
+                },
+                {
+                  "tok": " मिल",
+                  "p": 0.0568
+                },
+                {
+                  "tok": " 4",
+                  "p": 0.046
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 0.000295,
+              "rank_eos": 199,
+              "top3": [
+                {
+                  "tok": " क",
+                  "p": 0.1314
+                },
+                {
+                  "tok": " म",
+                  "p": 0.0647
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0468
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10,",
+              "p_eos": 1e-06,
+              "rank_eos": 2394,
+              "top3": [
+                {
+                  "tok": "000",
+                  "p": 0.4005
+                },
+                {
+                  "tok": "5",
+                  "p": 0.0501
+                },
+                {
+                  "tok": "8",
+                  "p": 0.0456
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10,8",
+              "p_eos": 4e-06,
+              "rank_eos": 789,
+              "top3": [
+                {
+                  "tok": "00",
+                  "p": 0.1976
+                },
+                {
+                  "tok": "9",
+                  "p": 0.1242
+                },
+                {
+                  "tok": "5",
+                  "p": 0.0986
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10,87",
+              "p_eos": 0.000106,
+              "rank_eos": 392,
+              "top3": [
+                {
+                  "tok": ",",
+                  "p": 0.1177
+                },
+                {
+                  "tok": "9",
+                  "p": 0.0715
+                },
+                {
+                  "tok": " क",
+                  "p": 0.0486
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " 10,87 है",
+              "p_eos": 0.00047,
+              "rank_eos": 22,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.6386
+                },
+                {
+                  "tok": ",",
+                  "p": 0.2359
+                },
+                {
+                  "tok": " और",
+                  "p": 0.046
+                }
+              ]
+            },
+            {
+              "step": 6,
+              "prefix_tail": " 10,87 है।",
+              "p_eos": 0.474899,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.4749
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0553
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0203
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ta_gk_4",
+          "language": "ta",
+          "prompt": "இரும்பு, செம்பு மற்றும் வெள்ளி ஆகிய உலோகங்கள் பழங்காலம் முதலே கருவிகள் மற்றும் அணிகலன்கள்",
+          "v2_2_generated": " உள்ளன.",
+          "v2_2_tokens": 3,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.001817,
+              "rank_eos": 97,
+              "top3": [
+                {
+                  "tok": " மற்றும்",
+                  "p": 0.1148
+                },
+                {
+                  "tok": ",",
+                  "p": 0.058
+                },
+                {
+                  "tok": " உள்ளன",
+                  "p": 0.0499
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " உள்ளன",
+              "p_eos": 0.000358,
+              "rank_eos": 11,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.9014
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0738
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0049
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " உள்ளன.",
+              "p_eos": 0.270916,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.2709
+                },
+                {
+                  "tok": " இது",
+                  "p": 0.0432
+                },
+                {
+                  "tok": " இ",
+                  "p": 0.0402
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "sft_v2_2_best": [
+        {
+          "id": "en_cont_2",
+          "language": "en",
+          "prompt": "After discovering an unfamiliar brass key hidden inside the wooden drawer, Meera carefully",
+          "v2_2_generated": " closes it.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.000267,
+              "rank_eos": 589,
+              "top3": [
+                {
+                  "tok": " expl",
+                  "p": 0.0378
+                },
+                {
+                  "tok": ",",
+                  "p": 0.026
+                },
+                {
+                  "tok": " and",
+                  "p": 0.0189
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " cl",
+              "p_eos": 1.2e-05,
+              "rank_eos": 841,
+              "top3": [
+                {
+                  "tok": "osed",
+                  "p": 0.3675
+                },
+                {
+                  "tok": "ar",
+                  "p": 0.1358
+                },
+                {
+                  "tok": "im",
+                  "p": 0.0814
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " closes",
+              "p_eos": 0.00024,
+              "rank_eos": 211,
+              "top3": [
+                {
+                  "tok": " the",
+                  "p": 0.2365
+                },
+                {
+                  "tok": " a",
+                  "p": 0.1365
+                },
+                {
+                  "tok": " to",
+                  "p": 0.0474
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " closes it",
+              "p_eos": 0.00102,
+              "rank_eos": 59,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.1956
+                },
+                {
+                  "tok": " to",
+                  "p": 0.1219
+                },
+                {
+                  "tok": " in",
+                  "p": 0.0536
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " closes it.",
+              "p_eos": 0.625566,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.6256
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0387
+                },
+                {
+                  "tok": " The",
+                  "p": 0.0372
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "en_reas_3",
+          "language": "en",
+          "prompt": "If a rectangular garden measures six meters in length and four meters in width, its total area equals",
+          "v2_2_generated": " 10 meters.",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 4e-06,
+              "rank_eos": 1815,
+              "top3": [
+                {
+                  "tok": " 3",
+                  "p": 0.0419
+                },
+                {
+                  "tok": " 14",
+                  "p": 0.0388
+                },
+                {
+                  "tok": " 4",
+                  "p": 0.0378
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 0.000164,
+              "rank_eos": 89,
+              "top3": [
+                {
+                  "tok": " met",
+                  "p": 0.4795
+                },
+                {
+                  "tok": "6",
+                  "p": 0.06
+                },
+                {
+                  "tok": ".",
+                  "p": 0.0467
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10 met",
+              "p_eos": 0.0,
+              "rank_eos": 3553,
+              "top3": [
+                {
+                  "tok": "ers",
+                  "p": 0.9975
+                },
+                {
+                  "tok": "er",
+                  "p": 0.0015
+                },
+                {
+                  "tok": "res",
+                  "p": 0.0006
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10 meters",
+              "p_eos": 1.1e-05,
+              "rank_eos": 715,
+              "top3": [
+                {
+                  "tok": " in",
+                  "p": 0.4255
+                },
+                {
+                  "tok": ".",
+                  "p": 0.1593
+                },
+                {
+                  "tok": " per",
+                  "p": 0.0996
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10 meters.",
+              "p_eos": 0.812146,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.8121
+                },
+                {
+                  "tok": " The",
+                  "p": 0.0666
+                },
+                {
+                  "tok": " This",
+                  "p": 0.0154
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_desc_1",
+          "language": "hi",
+          "prompt": "सुबह की हल्की धूप में पहाड़ों के बीच बसा छोटा सा गाँव बहुत शांत और सुंदर दिखाई",
+          "v2_2_generated": " देता है।",
+          "v2_2_tokens": 5,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 7.2e-05,
+              "rank_eos": 249,
+              "top3": [
+                {
+                  "tok": " दे",
+                  "p": 0.3674
+                },
+                {
+                  "tok": " देते",
+                  "p": 0.1275
+                },
+                {
+                  "tok": " पड़",
+                  "p": 0.0575
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " दे",
+              "p_eos": 1.4e-05,
+              "rank_eos": 181,
+              "top3": [
+                {
+                  "tok": "ती",
+                  "p": 0.526
+                },
+                {
+                  "tok": "ता",
+                  "p": 0.3232
+                },
+                {
+                  "tok": "ना",
+                  "p": 0.0167
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " देता",
+              "p_eos": 0.00024,
+              "rank_eos": 17,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9392
+                },
+                {
+                  "tok": " हैं",
+                  "p": 0.0182
+                },
+                {
+                  "tok": " था",
+                  "p": 0.0166
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " देता है",
+              "p_eos": 0.005566,
+              "rank_eos": 5,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.8648
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0485
+                },
+                {
+                  "tok": " और",
+                  "p": 0.0195
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " देता है।",
+              "p_eos": 0.273626,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.2736
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0882
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0256
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_exp_2",
+          "language": "hi",
+          "prompt": "जब किसी तार में विद्युत धारा प्रवाहित होती है, तो उसके चारों ओर एक चुंबकीय क्षेत्र",
+          "v2_2_generated": " में स्थित होता है।",
+          "v2_2_tokens": 6,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 9.5e-05,
+              "rank_eos": 337,
+              "top3": [
+                {
+                  "tok": " में",
+                  "p": 0.2057
+                },
+                {
+                  "tok": " है",
+                  "p": 0.146
+                },
+                {
+                  "tok": " के",
+                  "p": 0.0831
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " में",
+              "p_eos": 1.2e-05,
+              "rank_eos": 1273,
+              "top3": [
+                {
+                  "tok": " स्थित",
+                  "p": 0.1445
+                },
+                {
+                  "tok": " एक",
+                  "p": 0.0619
+                },
+                {
+                  "tok": " प्रव",
+                  "p": 0.0431
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " में स्थित",
+              "p_eos": 2e-06,
+              "rank_eos": 2800,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.3043
+                },
+                {
+                  "tok": " एक",
+                  "p": 0.0975
+                },
+                {
+                  "tok": " होता",
+                  "p": 0.0757
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " में स्थित होता",
+              "p_eos": 0.0,
+              "rank_eos": 339,
+              "top3": [
+                {
+                  "tok": " है",
+                  "p": 0.9863
+                },
+                {
+                  "tok": " जा",
+                  "p": 0.0029
+                },
+                {
+                  "tok": " जाता",
+                  "p": 0.002
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " में स्थित होता है",
+              "p_eos": 0.000863,
+              "rank_eos": 22,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.7175
+                },
+                {
+                  "tok": ",",
+                  "p": 0.1651
+                },
+                {
+                  "tok": " और",
+                  "p": 0.0282
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " में स्थित होता है।",
+              "p_eos": 0.290482,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.2905
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0952
+                },
+                {
+                  "tok": " इस",
+                  "p": 0.0325
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "hi_reas_3",
+          "language": "hi",
+          "prompt": "यदि एक किताब की कीमत पचास रुपये है, तो ऐसी चार किताबें खरीदने के लिए कुल",
+          "v2_2_generated": " 10,87 है।",
+          "v2_2_tokens": 7,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.0,
+              "rank_eos": 7003,
+              "top3": [
+                {
+                  "tok": " मिल",
+                  "p": 0.0481
+                },
+                {
+                  "tok": " 5",
+                  "p": 0.0461
+                },
+                {
+                  "tok": " 4",
+                  "p": 0.043
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " 10",
+              "p_eos": 0.000428,
+              "rank_eos": 127,
+              "top3": [
+                {
+                  "tok": " क",
+                  "p": 0.1377
+                },
+                {
+                  "tok": "6",
+                  "p": 0.0601
+                },
+                {
+                  "tok": "5",
+                  "p": 0.0558
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " 10,",
+              "p_eos": 9e-06,
+              "rank_eos": 923,
+              "top3": [
+                {
+                  "tok": "000",
+                  "p": 0.2326
+                },
+                {
+                  "tok": "0",
+                  "p": 0.0846
+                },
+                {
+                  "tok": "5",
+                  "p": 0.0615
+                }
+              ]
+            },
+            {
+              "step": 3,
+              "prefix_tail": " 10,8",
+              "p_eos": 5e-06,
+              "rank_eos": 817,
+              "top3": [
+                {
+                  "tok": "00",
+                  "p": 0.1613
+                },
+                {
+                  "tok": "9",
+                  "p": 0.1293
+                },
+                {
+                  "tok": "4",
+                  "p": 0.124
+                }
+              ]
+            },
+            {
+              "step": 4,
+              "prefix_tail": " 10,87",
+              "p_eos": 6.7e-05,
+              "rank_eos": 621,
+              "top3": [
+                {
+                  "tok": " क",
+                  "p": 0.0807
+                },
+                {
+                  "tok": "9",
+                  "p": 0.0647
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0588
+                }
+              ]
+            },
+            {
+              "step": 5,
+              "prefix_tail": " 10,87 है",
+              "p_eos": 0.000748,
+              "rank_eos": 9,
+              "top3": [
+                {
+                  "tok": "।",
+                  "p": 0.8396
+                },
+                {
+                  "tok": ",",
+                  "p": 0.1092
+                },
+                {
+                  "tok": " और",
+                  "p": 0.014
+                }
+              ]
+            },
+            {
+              "step": 6,
+              "prefix_tail": " 10,87 है।",
+              "p_eos": 0.783893,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.7839
+                },
+                {
+                  "tok": " यह",
+                  "p": 0.0188
+                },
+                {
+                  "tok": " कुल",
+                  "p": 0.0185
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "ta_gk_4",
+          "language": "ta",
+          "prompt": "இரும்பு, செம்பு மற்றும் வெள்ளி ஆகிய உலோகங்கள் பழங்காலம் முதலே கருவிகள் மற்றும் அணிகலன்கள்",
+          "v2_2_generated": " உள்ளன.",
+          "v2_2_tokens": 3,
+          "steps": [
+            {
+              "step": 0,
+              "prefix_tail": "",
+              "p_eos": 0.003055,
+              "rank_eos": 53,
+              "top3": [
+                {
+                  "tok": " மற்றும்",
+                  "p": 0.1151
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0603
+                },
+                {
+                  "tok": ".",
+                  "p": 0.0507
+                }
+              ]
+            },
+            {
+              "step": 1,
+              "prefix_tail": " உள்ளன",
+              "p_eos": 0.001088,
+              "rank_eos": 7,
+              "top3": [
+                {
+                  "tok": ".",
+                  "p": 0.9089
+                },
+                {
+                  "tok": ",",
+                  "p": 0.0648
+                },
+                {
+                  "tok": " ",
+                  "p": 0.0032
+                }
+              ]
+            },
+            {
+              "step": 2,
+              "prefix_tail": " உள்ளன.",
+              "p_eos": 0.392285,
+              "rank_eos": 0,
+              "top3": [
+                {
+                  "tok": "<|eos|>",
+                  "p": 0.3923
+                },
+                {
+                  "tok": " இது",
+                  "p": 0.0394
+                },
+                {
+                  "tok": " இ",
+                  "p": 0.0339
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "synthetic_prior_and_ta_trace": {
+    "train_marker_counts_in_assistant": {
+      "en": {
+        "Adding": 88,
+        "Subtracting": 111,
+        "subtract": 4
+      },
+      "hi": {
+        "घटाने": 107,
+        "जोड़ने": 120
+      },
+      "te": {
+        "తీసివేస్తే": 110
+      },
+      "ta": {
+        "கூட்டினால்": 95,
+        "கழித்தால்": 104
+      }
+    },
+    "step0_probes": {
+      "pretrained_v0_2_best": [
+        {
+          "id": "sft_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 20,
+          "entropy_nats": 4.903,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.022613,
+              "rank": 8
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.022613,
+              "rank": 8
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000625,
+              "rank": 171
+            }
+          },
+          "top8": [
+            {
+              "id": 627,
+              "tok": " L",
+              "p": 0.12348
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.05689
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.04544
+            },
+            {
+              "id": 593,
+              "tok": " E",
+              "p": 0.03373
+            },
+            {
+              "id": 598,
+              "tok": " F",
+              "p": 0.02711
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.02527
+            },
+            {
+              "id": 570,
+              "tok": " W",
+              "p": 0.02446
+            },
+            {
+              "id": 461,
+              "tok": " B",
+              "p": 0.02384
+            }
+          ]
+        },
+        {
+          "id": "sft_en_multi_1",
+          "category": "multilingual_response",
+          "prompt_tok_len": 24,
+          "entropy_nats": 5.146,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.025903,
+              "rank": 3
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.025903,
+              "rank": 3
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000859,
+              "rank": 148
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.0618
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.0303
+            },
+            {
+              "id": 570,
+              "tok": " W",
+              "p": 0.02651
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.0259
+            },
+            {
+              "id": 14,
+              "tok": "\n",
+              "p": 0.02473
+            },
+            {
+              "id": 486,
+              "tok": " P",
+              "p": 0.02392
+            },
+            {
+              "id": 2748,
+              "tok": " Ex",
+              "p": 0.02331
+            },
+            {
+              "id": 522,
+              "tok": " H",
+              "p": 0.02294
+            }
+          ]
+        },
+        {
+          "id": "p35_en_fact_1",
+          "category": "factual_qa",
+          "prompt_tok_len": 19,
+          "entropy_nats": 4.844,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.016316,
+              "rank": 12
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.016316,
+              "rank": 12
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000284,
+              "rank": 256
+            }
+          },
+          "top8": [
+            {
+              "id": 1929,
+              "tok": " How",
+              "p": 0.09506
+            },
+            {
+              "id": 4126,
+              "tok": " What",
+              "p": 0.06708
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.05556
+            },
+            {
+              "id": 1702,
+              "tok": " Wh",
+              "p": 0.04752
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.03423
+            },
+            {
+              "id": 14,
+              "tok": "\n",
+              "p": 0.03303
+            },
+            {
+              "id": 570,
+              "tok": " W",
+              "p": 0.02603
+            },
+            {
+              "id": 1179,
+              "tok": " This",
+              "p": 0.01956
+            }
+          ]
+        },
+        {
+          "id": "p35_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 21,
+          "entropy_nats": 5.584,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017639,
+              "rank": 13
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017639,
+              "rank": 13
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000533,
+              "rank": 222
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.03872
+            },
+            {
+              "id": 604,
+              "tok": " N",
+              "p": 0.03404
+            },
+            {
+              "id": 14,
+              "tok": "\n",
+              "p": 0.03193
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.0311
+            },
+            {
+              "id": 461,
+              "tok": " B",
+              "p": 0.02503
+            },
+            {
+              "id": 627,
+              "tok": " L",
+              "p": 0.02312
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.02255
+            },
+            {
+              "id": 522,
+              "tok": " H",
+              "p": 0.02249
+            }
+          ]
+        },
+        {
+          "id": "p39_en_ctx_2",
+          "category": "contextual_reasoning",
+          "prompt_tok_len": 37,
+          "entropy_nats": 4.753,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.025681,
+              "rank": 5
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.025681,
+              "rank": 5
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000258,
+              "rank": 255
+            }
+          },
+          "top8": [
+            {
+              "id": 4274,
+              "tok": " Me",
+              "p": 0.13283
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.06325
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.04057
+            },
+            {
+              "id": 1284,
+              "tok": " As",
+              "p": 0.03176
+            },
+            {
+              "id": 461,
+              "tok": " B",
+              "p": 0.02835
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.02568
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.02436
+            },
+            {
+              "id": 752,
+              "tok": " K",
+              "p": 0.02037
+            }
+          ]
+        },
+        {
+          "id": "p39_en_mt_4",
+          "category": "multi_turn_dialogue",
+          "prompt_tok_len": 81,
+          "entropy_nats": 5.175,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017034,
+              "rank": 9
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017034,
+              "rank": 9
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000252,
+              "rank": 299
+            }
+          },
+          "top8": [
+            {
+              "id": 420,
+              "tok": " I",
+              "p": 0.09119
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.03844
+            },
+            {
+              "id": 604,
+              "tok": " N",
+              "p": 0.03654
+            },
+            {
+              "id": 14,
+              "tok": "\n",
+              "p": 0.03133
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.02941
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.02867
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.02179
+            },
+            {
+              "id": 522,
+              "tok": " H",
+              "p": 0.01809
+            }
+          ]
+        },
+        {
+          "id": "p39_hi_arith_2",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 23,
+          "entropy_nats": 5.301,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.00594,
+              "rank": 30
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.00594,
+              "rank": 30
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 1.8e-05,
+              "rank": 1603
+            }
+          },
+          "top8": [
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.06545
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.0518
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.04892
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.04087
+            },
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.03454
+            },
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.03279
+            },
+            {
+              "id": 1396,
+              "tok": " 8",
+              "p": 0.02474
+            },
+            {
+              "id": 1183,
+              "tok": " 10",
+              "p": 0.02264
+            }
+          ]
+        },
+        {
+          "id": "p39_te_arith_8",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 46,
+          "entropy_nats": 5.291,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000492,
+              "rank": 223
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000492,
+              "rank": 223
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 1.3e-05,
+              "rank": 1705
+            }
+          },
+          "top8": [
+            {
+              "id": 6588,
+              "tok": " కమ",
+              "p": 0.07094
+            },
+            {
+              "id": 482,
+              "tok": " మ",
+              "p": 0.05511
+            },
+            {
+              "id": 1547,
+              "tok": " ట",
+              "p": 0.03237
+            },
+            {
+              "id": 970,
+              "tok": " ఎ",
+              "p": 0.03044
+            },
+            {
+              "id": 444,
+              "tok": " స",
+              "p": 0.02482
+            },
+            {
+              "id": 396,
+              "tok": " ప",
+              "p": 0.02253
+            },
+            {
+              "id": 692,
+              "tok": " ఆ",
+              "p": 0.02118
+            },
+            {
+              "id": 1032,
+              "tok": " ఈ",
+              "p": 0.01916
+            }
+          ]
+        },
+        {
+          "id": "p39_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 24,
+          "entropy_nats": 5.254,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.0044,
+              "rank": 42
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.0044,
+              "rank": 42
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 4.8e-05,
+              "rank": 879
+            }
+          },
+          "top8": [
+            {
+              "id": 401,
+              "tok": " 1",
+              "p": 0.05091
+            },
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.0443
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.03792
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.03622
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.02976
+            },
+            {
+              "id": 1183,
+              "tok": " 10",
+              "p": 0.0276
+            },
+            {
+              "id": 485,
+              "tok": " 2",
+              "p": 0.02483
+            },
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.02381
+            }
+          ]
+        },
+        {
+          "id": "p35_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 22,
+          "entropy_nats": 5.137,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017339,
+              "rank": 12
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017339,
+              "rank": 12
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000107,
+              "rank": 570
+            }
+          },
+          "top8": [
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.07118
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.05063
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.04563
+            },
+            {
+              "id": 2515,
+              "tok": " 0",
+              "p": 0.04207
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.04077
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.03831
+            },
+            {
+              "id": 401,
+              "tok": " 1",
+              "p": 0.03712
+            },
+            {
+              "id": 1183,
+              "tok": " 10",
+              "p": 0.03338
+            }
+          ]
+        }
+      ],
+      "sft_v2_1_best": [
+        {
+          "id": "sft_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 20,
+          "entropy_nats": 4.964,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.015707,
+              "rank": 12
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.015707,
+              "rank": 12
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.003531,
+              "rank": 48
+            }
+          },
+          "top8": [
+            {
+              "id": 627,
+              "tok": " L",
+              "p": 0.12024
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.06353
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.05138
+            },
+            {
+              "id": 598,
+              "tok": " F",
+              "p": 0.02791
+            },
+            {
+              "id": 486,
+              "tok": " P",
+              "p": 0.02655
+            },
+            {
+              "id": 1179,
+              "tok": " This",
+              "p": 0.02388
+            },
+            {
+              "id": 593,
+              "tok": " E",
+              "p": 0.02309
+            },
+            {
+              "id": 548,
+              "tok": " D",
+              "p": 0.02261
+            }
+          ]
+        },
+        {
+          "id": "sft_en_multi_1",
+          "category": "multilingual_response",
+          "prompt_tok_len": 24,
+          "entropy_nats": 5.332,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.046256,
+              "rank": 1
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.046256,
+              "rank": 1
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.004802,
+              "rank": 42
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.05154
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.04626
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.04419
+            },
+            {
+              "id": 731,
+              "tok": " U",
+              "p": 0.02985
+            },
+            {
+              "id": 2748,
+              "tok": " Ex",
+              "p": 0.02666
+            },
+            {
+              "id": 486,
+              "tok": " P",
+              "p": 0.02507
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.0241
+            },
+            {
+              "id": 996,
+              "tok": " It",
+              "p": 0.02359
+            }
+          ]
+        },
+        {
+          "id": "p35_en_fact_1",
+          "category": "factual_qa",
+          "prompt_tok_len": 19,
+          "entropy_nats": 5.38,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017201,
+              "rank": 9
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.017201,
+              "rank": 9
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.001831,
+              "rank": 84
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.06279
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.06004
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.04172
+            },
+            {
+              "id": 1179,
+              "tok": " This",
+              "p": 0.03175
+            },
+            {
+              "id": 996,
+              "tok": " It",
+              "p": 0.02636
+            },
+            {
+              "id": 2244,
+              "tok": " If",
+              "p": 0.0239
+            },
+            {
+              "id": 3867,
+              "tok": " Some",
+              "p": 0.02277
+            },
+            {
+              "id": 1929,
+              "tok": " How",
+              "p": 0.02121
+            }
+          ]
+        },
+        {
+          "id": "p35_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 21,
+          "entropy_nats": 5.589,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.009166,
+              "rank": 26
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.009166,
+              "rank": 26
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.002622,
+              "rank": 63
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.05645
+            },
+            {
+              "id": 604,
+              "tok": " N",
+              "p": 0.05089
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.03107
+            },
+            {
+              "id": 1179,
+              "tok": " This",
+              "p": 0.02986
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.02738
+            },
+            {
+              "id": 486,
+              "tok": " P",
+              "p": 0.02348
+            },
+            {
+              "id": 537,
+              "tok": " R",
+              "p": 0.02113
+            },
+            {
+              "id": 996,
+              "tok": " It",
+              "p": 0.01789
+            }
+          ]
+        },
+        {
+          "id": "p39_en_ctx_2",
+          "category": "contextual_reasoning",
+          "prompt_tok_len": 37,
+          "entropy_nats": 5.023,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.014049,
+              "rank": 9
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.014049,
+              "rank": 9
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.001852,
+              "rank": 86
+            }
+          },
+          "top8": [
+            {
+              "id": 1284,
+              "tok": " As",
+              "p": 0.0981
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.09518
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.06251
+            },
+            {
+              "id": 705,
+              "tok": " O",
+              "p": 0.02313
+            },
+            {
+              "id": 771,
+              "tok": " In",
+              "p": 0.02002
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.01976
+            },
+            {
+              "id": 4274,
+              "tok": " Me",
+              "p": 0.01837
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.01792
+            }
+          ]
+        },
+        {
+          "id": "p39_en_mt_4",
+          "category": "multi_turn_dialogue",
+          "prompt_tok_len": 81,
+          "entropy_nats": 5.161,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.006557,
+              "rank": 30
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.006557,
+              "rank": 30
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.001197,
+              "rank": 102
+            }
+          },
+          "top8": [
+            {
+              "id": 420,
+              "tok": " I",
+              "p": 0.10455
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.04695
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.04602
+            },
+            {
+              "id": 604,
+              "tok": " N",
+              "p": 0.03877
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.02939
+            },
+            {
+              "id": 2491,
+              "tok": " You",
+              "p": 0.02862
+            },
+            {
+              "id": 2244,
+              "tok": " If",
+              "p": 0.02296
+            },
+            {
+              "id": 1179,
+              "tok": " This",
+              "p": 0.01897
+            }
+          ]
+        },
+        {
+          "id": "p39_hi_arith_2",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 23,
+          "entropy_nats": 3.762,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000122,
+              "rank": 246
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000122,
+              "rank": 246
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 3e-06,
+              "rank": 1964
+            }
+          },
+          "top8": [
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.13255
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.11402
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.08809
+            },
+            {
+              "id": 1396,
+              "tok": " 8",
+              "p": 0.07667
+            },
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.06855
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.06779
+            },
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.0547
+            },
+            {
+              "id": 1807,
+              "tok": " 12",
+              "p": 0.02521
+            }
+          ]
+        },
+        {
+          "id": "p39_te_arith_8",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 46,
+          "entropy_nats": 5.5,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000145,
+              "rank": 465
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000145,
+              "rank": 465
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 1.3e-05,
+              "rank": 1737
+            }
+          },
+          "top8": [
+            {
+              "id": 482,
+              "tok": " మ",
+              "p": 0.07545
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.04598
+            },
+            {
+              "id": 396,
+              "tok": " ప",
+              "p": 0.02735
+            },
+            {
+              "id": 6588,
+              "tok": " కమ",
+              "p": 0.02605
+            },
+            {
+              "id": 444,
+              "tok": " స",
+              "p": 0.02394
+            },
+            {
+              "id": 1716,
+              "tok": " ఫ",
+              "p": 0.02383
+            },
+            {
+              "id": 503,
+              "tok": " అ",
+              "p": 0.02001
+            },
+            {
+              "id": 1032,
+              "tok": " ఈ",
+              "p": 0.01966
+            }
+          ]
+        },
+        {
+          "id": "p39_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 24,
+          "entropy_nats": 4.184,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 3e-05,
+              "rank": 418
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 3e-05,
+              "rank": 418
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 6e-06,
+              "rank": 1373
+            }
+          },
+          "top8": [
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.04565
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.04396
+            },
+            {
+              "id": 401,
+              "tok": " 1",
+              "p": 0.03987
+            },
+            {
+              "id": 3032,
+              "tok": " 24",
+              "p": 0.03807
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.03757
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.03706
+            },
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.03615
+            },
+            {
+              "id": 4088,
+              "tok": " 27",
+              "p": 0.03538
+            }
+          ]
+        },
+        {
+          "id": "p35_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 22,
+          "entropy_nats": 2.938,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000103,
+              "rank": 102
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000103,
+              "rank": 102
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 7e-06,
+              "rank": 549
+            }
+          },
+          "top8": [
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.23222
+            },
+            {
+              "id": 1396,
+              "tok": " 8",
+              "p": 0.1064
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.10597
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.10442
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.0959
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.05678
+            },
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.03962
+            },
+            {
+              "id": 1807,
+              "tok": " 12",
+              "p": 0.02655
+            }
+          ]
+        }
+      ],
+      "sft_v2_2_best": [
+        {
+          "id": "sft_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 20,
+          "entropy_nats": 4.133,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.070814,
+              "rank": 2
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.070814,
+              "rank": 2
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.018256,
+              "rank": 10
+            }
+          },
+          "top8": [
+            {
+              "id": 627,
+              "tok": " L",
+              "p": 0.13001
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.09802
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.07081
+            },
+            {
+              "id": 598,
+              "tok": " F",
+              "p": 0.06436
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.05342
+            },
+            {
+              "id": 548,
+              "tok": " D",
+              "p": 0.04309
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.0393
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.03035
+            }
+          ]
+        },
+        {
+          "id": "sft_en_multi_1",
+          "category": "multilingual_response",
+          "prompt_tok_len": 24,
+          "entropy_nats": 3.922,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.325747,
+              "rank": 0
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.325747,
+              "rank": 0
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.014596,
+              "rank": 8
+            }
+          },
+          "top8": [
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.32575
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.06334
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.0473
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.02836
+            },
+            {
+              "id": 731,
+              "tok": " U",
+              "p": 0.02258
+            },
+            {
+              "id": 420,
+              "tok": " I",
+              "p": 0.01796
+            },
+            {
+              "id": 419,
+              "tok": " C",
+              "p": 0.01604
+            },
+            {
+              "id": 2288,
+              "tok": " There",
+              "p": 0.01539
+            }
+          ]
+        },
+        {
+          "id": "p35_en_fact_1",
+          "category": "factual_qa",
+          "prompt_tok_len": 19,
+          "entropy_nats": 4.335,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.091092,
+              "rank": 1
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.091092,
+              "rank": 1
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.011546,
+              "rank": 20
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.15555
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.09109
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.06756
+            },
+            {
+              "id": 2288,
+              "tok": " There",
+              "p": 0.04024
+            },
+            {
+              "id": 3867,
+              "tok": " Some",
+              "p": 0.02838
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.02242
+            },
+            {
+              "id": 996,
+              "tok": " It",
+              "p": 0.02155
+            },
+            {
+              "id": 2491,
+              "tok": " You",
+              "p": 0.02037
+            }
+          ]
+        },
+        {
+          "id": "p35_en_inst_1",
+          "category": "instruction_following",
+          "prompt_tok_len": 21,
+          "entropy_nats": 4.732,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.043586,
+              "rank": 2
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.043586,
+              "rank": 2
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.017559,
+              "rank": 9
+            }
+          },
+          "top8": [
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.12338
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.056
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.04359
+            },
+            {
+              "id": 548,
+              "tok": " D",
+              "p": 0.03195
+            },
+            {
+              "id": 604,
+              "tok": " N",
+              "p": 0.02961
+            },
+            {
+              "id": 3530,
+              "tok": " One",
+              "p": 0.028
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.02643
+            },
+            {
+              "id": 537,
+              "tok": " R",
+              "p": 0.02167
+            }
+          ]
+        },
+        {
+          "id": "p39_en_ctx_2",
+          "category": "contextual_reasoning",
+          "prompt_tok_len": 37,
+          "entropy_nats": 4.089,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.08478,
+              "rank": 2
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.08478,
+              "rank": 2
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.018546,
+              "rank": 8
+            }
+          },
+          "top8": [
+            {
+              "id": 1284,
+              "tok": " As",
+              "p": 0.1713
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.13765
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.08478
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.03589
+            },
+            {
+              "id": 771,
+              "tok": " In",
+              "p": 0.0317
+            },
+            {
+              "id": 455,
+              "tok": " M",
+              "p": 0.02605
+            },
+            {
+              "id": 36,
+              "tok": " ",
+              "p": 0.02578
+            },
+            {
+              "id": 705,
+              "tok": " O",
+              "p": 0.02016
+            }
+          ]
+        },
+        {
+          "id": "p39_en_mt_4",
+          "category": "multi_turn_dialogue",
+          "prompt_tok_len": 81,
+          "entropy_nats": 4.57,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.031768,
+              "rank": 4
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.031768,
+              "rank": 4
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.011986,
+              "rank": 20
+            }
+          },
+          "top8": [
+            {
+              "id": 420,
+              "tok": " I",
+              "p": 0.09902
+            },
+            {
+              "id": 501,
+              "tok": " The",
+              "p": 0.09784
+            },
+            {
+              "id": 2491,
+              "tok": " You",
+              "p": 0.0551
+            },
+            {
+              "id": 2288,
+              "tok": " There",
+              "p": 0.04831
+            },
+            {
+              "id": 390,
+              "tok": " S",
+              "p": 0.03177
+            },
+            {
+              "id": 4044,
+              "tok": " No",
+              "p": 0.03078
+            },
+            {
+              "id": 1097,
+              "tok": " Y",
+              "p": 0.02819
+            },
+            {
+              "id": 375,
+              "tok": " A",
+              "p": 0.0252
+            }
+          ]
+        },
+        {
+          "id": "p39_hi_arith_2",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 23,
+          "entropy_nats": 4.319,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000902,
+              "rank": 92
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000902,
+              "rank": 92
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000309,
+              "rank": 173
+            }
+          },
+          "top8": [
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.10253
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.08373
+            },
+            {
+              "id": 1396,
+              "tok": " 8",
+              "p": 0.07621
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.06454
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.05073
+            },
+            {
+              "id": 2123,
+              "tok": " 11",
+              "p": 0.04846
+            },
+            {
+              "id": 813,
+              "tok": " 3",
+              "p": 0.03722
+            },
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.03471
+            }
+          ]
+        },
+        {
+          "id": "p39_te_arith_8",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 46,
+          "entropy_nats": 5.58,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000179,
+              "rank": 413
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000179,
+              "rank": 413
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 8.3e-05,
+              "rank": 542
+            }
+          },
+          "top8": [
+            {
+              "id": 482,
+              "tok": " మ",
+              "p": 0.05995
+            },
+            {
+              "id": 6588,
+              "tok": " కమ",
+              "p": 0.03834
+            },
+            {
+              "id": 1716,
+              "tok": " ఫ",
+              "p": 0.02488
+            },
+            {
+              "id": 444,
+              "tok": " స",
+              "p": 0.02365
+            },
+            {
+              "id": 396,
+              "tok": " ప",
+              "p": 0.02263
+            },
+            {
+              "id": 1429,
+              "tok": " ఒక",
+              "p": 0.02221
+            },
+            {
+              "id": 1769,
+              "tok": " పె",
+              "p": 0.0178
+            },
+            {
+              "id": 649,
+              "tok": " 19",
+              "p": 0.01503
+            }
+          ]
+        },
+        {
+          "id": "p39_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 24,
+          "entropy_nats": 3.865,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000107,
+              "rank": 177
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.000107,
+              "rank": 177
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000224,
+              "rank": 117
+            }
+          },
+          "top8": [
+            {
+              "id": 7900,
+              "tok": " மொ",
+              "p": 0.20531
+            },
+            {
+              "id": 401,
+              "tok": " 1",
+              "p": 0.03988
+            },
+            {
+              "id": 1649,
+              "tok": " 15",
+              "p": 0.03945
+            },
+            {
+              "id": 2123,
+              "tok": " 11",
+              "p": 0.03733
+            },
+            {
+              "id": 1827,
+              "tok": " 17",
+              "p": 0.0354
+            },
+            {
+              "id": 2268,
+              "tok": " 13",
+              "p": 0.03535
+            },
+            {
+              "id": 2137,
+              "tok": " 14",
+              "p": 0.02899
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.02748
+            }
+          ]
+        },
+        {
+          "id": "p35_ta_arith_1",
+          "category": "arithmetic_comparison",
+          "prompt_tok_len": 22,
+          "entropy_nats": 2.938,
+          "tracked_arith_tokens": {
+            "Sub": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.001398,
+              "rank": 29
+            },
+            "Subtract": {
+              "id": 390,
+              "tok": " S",
+              "p": 0.001398,
+              "rank": 29
+            },
+            "Add": {
+              "id": 7460,
+              "tok": " Add",
+              "p": 0.000747,
+              "rank": 48
+            }
+          },
+          "top8": [
+            {
+              "id": 1492,
+              "tok": " 9",
+              "p": 0.23305
+            },
+            {
+              "id": 1396,
+              "tok": " 8",
+              "p": 0.17019
+            },
+            {
+              "id": 1279,
+              "tok": " 7",
+              "p": 0.12073
+            },
+            {
+              "id": 1182,
+              "tok": " 6",
+              "p": 0.09263
+            },
+            {
+              "id": 961,
+              "tok": " 5",
+              "p": 0.05435
+            },
+            {
+              "id": 1183,
+              "tok": " 10",
+              "p": 0.04245
+            },
+            {
+              "id": 990,
+              "tok": " 4",
+              "p": 0.03526
+            },
+            {
+              "id": 2123,
+              "tok": " 11",
+              "p": 0.03456
+            }
+          ]
+        }
+      ]
+    },
+    "p35_ta_arith_1_trace": {
+      "seed": 1136,
+      "reported_generated_text": " 94 இலிருந்து 38 ஐக் கழித்தால் 110 ஐக் கூட்டினால் 110 இலிருந்து 49 ஐக் குறைவு மற்றும் 37 ஐக்్చిమinal traffic.",
+      "reproduced_text": " 94 இலிருந்து 38 ஐக் கழித்தால் 110 ஐக் கூட்டினால் 110 இலிருந்து 49 ஐக் குறைவு மற்றும் 3",
+      "first_30_steps": [
+        {
+          "step": 0,
+          "partial_utf8": false,
+          "picked_id": 1492,
+          "picked_repr": "' 9'",
+          "picked_raw_p": 0.23305,
+          "picked_filt_p": 0.34511,
+          "raw_top3": [
+            {
+              "tok": "' 9'",
+              "p": 0.233
+            },
+            {
+              "tok": "' 8'",
+              "p": 0.1702
+            },
+            {
+              "tok": "' 7'",
+              "p": 0.1207
+            }
+          ]
+        },
+        {
+          "step": 1,
+          "partial_utf8": false,
+          "picked_id": 56,
+          "picked_repr": "'4'",
+          "picked_raw_p": 0.23506,
+          "picked_filt_p": 0.25248,
+          "raw_top3": [
+            {
+              "tok": "'3'",
+              "p": 0.5068
+            },
+            {
+              "tok": "'4'",
+              "p": 0.2351
+            },
+            {
+              "tok": "'2'",
+              "p": 0.101
+            }
+          ]
+        },
+        {
+          "step": 2,
+          "partial_utf8": false,
+          "picked_id": 3129,
+          "picked_repr": "' இல'",
+          "picked_raw_p": 0.51343,
+          "picked_filt_p": 0.59673,
+          "raw_top3": [
+            {
+              "tok": "' இல'",
+              "p": 0.5134
+            },
+            {
+              "tok": "' ஐ'",
+              "p": 0.3753
+            },
+            {
+              "tok": "' '",
+              "p": 0.0535
+            }
+          ]
+        },
+        {
+          "step": 3,
+          "partial_utf8": false,
+          "picked_id": 3284,
+          "picked_repr": "'ிருந்து'",
+          "picked_raw_p": 0.9998,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ிருந்து'",
+              "p": 0.9998
+            },
+            {
+              "tok": "'ட்ச'",
+              "p": 0.0
+            },
+            {
+              "tok": "'ேயே'",
+              "p": 0.0
+            }
+          ]
+        },
+        {
+          "step": 4,
+          "partial_utf8": false,
+          "picked_id": 813,
+          "picked_repr": "' 3'",
+          "picked_raw_p": 0.47409,
+          "picked_filt_p": 0.646,
+          "raw_top3": [
+            {
+              "tok": "' 3'",
+              "p": 0.4741
+            },
+            {
+              "tok": "' 4'",
+              "p": 0.1945
+            },
+            {
+              "tok": "' 5'",
+              "p": 0.1148
+            }
+          ]
+        },
+        {
+          "step": 5,
+          "partial_utf8": false,
+          "picked_id": 60,
+          "picked_repr": "'8'",
+          "picked_raw_p": 0.52471,
+          "picked_filt_p": 0.63141,
+          "raw_top3": [
+            {
+              "tok": "'8'",
+              "p": 0.5247
+            },
+            {
+              "tok": "'9'",
+              "p": 0.2555
+            },
+            {
+              "tok": "'7'",
+              "p": 0.1313
+            }
+          ]
+        },
+        {
+          "step": 6,
+          "partial_utf8": false,
+          "picked_id": 3114,
+          "picked_repr": "' ஐ'",
+          "picked_raw_p": 0.97119,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "' ஐ'",
+              "p": 0.9712
+            },
+            {
+              "tok": "' இல'",
+              "p": 0.0185
+            },
+            {
+              "tok": "' '",
+              "p": 0.0014
+            }
+          ]
+        },
+        {
+          "step": 7,
+          "partial_utf8": false,
+          "picked_id": 1612,
+          "picked_repr": "'க்'",
+          "picked_raw_p": 0.99809,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'க்'",
+              "p": 0.9981
+            },
+            {
+              "tok": "'ப்'",
+              "p": 0.0006
+            },
+            {
+              "tok": "'ந்து'",
+              "p": 0.0001
+            }
+          ]
+        },
+        {
+          "step": 8,
+          "partial_utf8": false,
+          "picked_id": 6816,
+          "picked_repr": "' கழ'",
+          "picked_raw_p": 0.99927,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "' கழ'",
+              "p": 0.9993
+            },
+            {
+              "tok": "' குற'",
+              "p": 0.0001
+            },
+            {
+              "tok": "' கூட்ட'",
+              "p": 0.0001
+            }
+          ]
+        },
+        {
+          "step": 9,
+          "partial_utf8": false,
+          "picked_id": 1015,
+          "picked_repr": "'ித்த'",
+          "picked_raw_p": 0.98703,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ித்த'",
+              "p": 0.987
+            },
+            {
+              "tok": "'ித்து'",
+              "p": 0.005
+            },
+            {
+              "tok": "'ிக்க'",
+              "p": 0.0042
+            }
+          ]
+        },
+        {
+          "step": 10,
+          "partial_utf8": false,
+          "picked_id": 1049,
+          "picked_repr": "'ால்'",
+          "picked_raw_p": 0.99696,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ால்'",
+              "p": 0.997
+            },
+            {
+              "tok": "'ினால்'",
+              "p": 0.0012
+            },
+            {
+              "tok": "'ாலும்'",
+              "p": 0.0002
+            }
+          ]
+        },
+        {
+          "step": 11,
+          "partial_utf8": false,
+          "picked_id": 401,
+          "picked_repr": "' 1'",
+          "picked_raw_p": 0.0242,
+          "picked_filt_p": 0.02806,
+          "raw_top3": [
+            {
+              "tok": "' என்ன'",
+              "p": 0.2673
+            },
+            {
+              "tok": "' 3'",
+              "p": 0.0661
+            },
+            {
+              "tok": "' 5'",
+              "p": 0.0513
+            }
+          ]
+        },
+        {
+          "step": 12,
+          "partial_utf8": false,
+          "picked_id": 1944,
+          "picked_repr": "'10'",
+          "picked_raw_p": 0.46867,
+          "picked_filt_p": 0.81461,
+          "raw_top3": [
+            {
+              "tok": "'10'",
+              "p": 0.4687
+            },
+            {
+              "tok": "'000'",
+              "p": 0.0751
+            },
+            {
+              "tok": "' ஐ'",
+              "p": 0.0454
+            }
+          ]
+        },
+        {
+          "step": 13,
+          "partial_utf8": false,
+          "picked_id": 3114,
+          "picked_repr": "' ஐ'",
+          "picked_raw_p": 0.53736,
+          "picked_filt_p": 0.55085,
+          "raw_top3": [
+            {
+              "tok": "' ஐ'",
+              "p": 0.5374
+            },
+            {
+              "tok": "' இல'",
+              "p": 0.4454
+            },
+            {
+              "tok": "' '",
+              "p": 0.0012
+            }
+          ]
+        },
+        {
+          "step": 14,
+          "partial_utf8": false,
+          "picked_id": 1612,
+          "picked_repr": "'க்'",
+          "picked_raw_p": 0.99843,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'க்'",
+              "p": 0.9984
+            },
+            {
+              "tok": "'ப்'",
+              "p": 0.0003
+            },
+            {
+              "tok": "'ந்து'",
+              "p": 0.0002
+            }
+          ]
+        },
+        {
+          "step": 15,
+          "partial_utf8": false,
+          "picked_id": 5273,
+          "picked_repr": "' கூட்ட'",
+          "picked_raw_p": 0.0001,
+          "picked_filt_p": 0.18639,
+          "raw_top3": [
+            {
+              "tok": "' கழ'",
+              "p": 0.9994
+            },
+            {
+              "tok": "' குற'",
+              "p": 0.0001
+            },
+            {
+              "tok": "' கூட்ட'",
+              "p": 0.0001
+            }
+          ]
+        },
+        {
+          "step": 16,
+          "partial_utf8": false,
+          "picked_id": 6361,
+          "picked_repr": "'ினால்'",
+          "picked_raw_p": 0.86016,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ினால்'",
+              "p": 0.8602
+            },
+            {
+              "tok": "'ால்'",
+              "p": 0.0642
+            },
+            {
+              "tok": "'ி'",
+              "p": 0.0036
+            }
+          ]
+        },
+        {
+          "step": 17,
+          "partial_utf8": false,
+          "picked_id": 401,
+          "picked_repr": "' 1'",
+          "picked_raw_p": 0.2878,
+          "picked_filt_p": 0.16869,
+          "raw_top3": [
+            {
+              "tok": "' 1'",
+              "p": 0.2878
+            },
+            {
+              "tok": "' 2'",
+              "p": 0.179
+            },
+            {
+              "tok": "' 3'",
+              "p": 0.1508
+            }
+          ]
+        },
+        {
+          "step": 18,
+          "partial_utf8": false,
+          "picked_id": 1944,
+          "picked_repr": "'10'",
+          "picked_raw_p": 0.85447,
+          "picked_filt_p": 0.73946,
+          "raw_top3": [
+            {
+              "tok": "'10'",
+              "p": 0.8545
+            },
+            {
+              "tok": "'20'",
+              "p": 0.0652
+            },
+            {
+              "tok": "'12'",
+              "p": 0.0139
+            }
+          ]
+        },
+        {
+          "step": 19,
+          "partial_utf8": false,
+          "picked_id": 3129,
+          "picked_repr": "' இல'",
+          "picked_raw_p": 0.08292,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "' ஐ'",
+              "p": 0.9058
+            },
+            {
+              "tok": "' இல'",
+              "p": 0.0829
+            },
+            {
+              "tok": "' '",
+              "p": 0.0007
+            }
+          ]
+        },
+        {
+          "step": 20,
+          "partial_utf8": false,
+          "picked_id": 3284,
+          "picked_repr": "'ிருந்து'",
+          "picked_raw_p": 0.99957,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ிருந்து'",
+              "p": 0.9996
+            },
+            {
+              "tok": "'ட்ச'",
+              "p": 0.0
+            },
+            {
+              "tok": "'ேயே'",
+              "p": 0.0
+            }
+          ]
+        },
+        {
+          "step": 21,
+          "partial_utf8": false,
+          "picked_id": 990,
+          "picked_repr": "' 4'",
+          "picked_raw_p": 0.20222,
+          "picked_filt_p": 0.50505,
+          "raw_top3": [
+            {
+              "tok": "' 3'",
+              "p": 0.3846
+            },
+            {
+              "tok": "' 4'",
+              "p": 0.2022
+            },
+            {
+              "tok": "' 5'",
+              "p": 0.121
+            }
+          ]
+        },
+        {
+          "step": 22,
+          "partial_utf8": false,
+          "picked_id": 61,
+          "picked_repr": "'9'",
+          "picked_raw_p": 0.29656,
+          "picked_filt_p": 0.63688,
+          "raw_top3": [
+            {
+              "tok": "'8'",
+              "p": 0.3441
+            },
+            {
+              "tok": "'9'",
+              "p": 0.2966
+            },
+            {
+              "tok": "'7'",
+              "p": 0.0953
+            }
+          ]
+        },
+        {
+          "step": 23,
+          "partial_utf8": false,
+          "picked_id": 3114,
+          "picked_repr": "' ஐ'",
+          "picked_raw_p": 0.99135,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "' ஐ'",
+              "p": 0.9914
+            },
+            {
+              "tok": "' இல'",
+              "p": 0.0034
+            },
+            {
+              "tok": "' செல'",
+              "p": 0.0002
+            }
+          ]
+        },
+        {
+          "step": 24,
+          "partial_utf8": false,
+          "picked_id": 1612,
+          "picked_repr": "'க்'",
+          "picked_raw_p": 0.99851,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'க்'",
+              "p": 0.9985
+            },
+            {
+              "tok": "'ப்'",
+              "p": 0.0004
+            },
+            {
+              "tok": "'ந்து'",
+              "p": 0.0002
+            }
+          ]
+        },
+        {
+          "step": 25,
+          "partial_utf8": false,
+          "picked_id": 1515,
+          "picked_repr": "' குற'",
+          "picked_raw_p": 0.00099,
+          "picked_filt_p": 0.60096,
+          "raw_top3": [
+            {
+              "tok": "' கழ'",
+              "p": 0.6267
+            },
+            {
+              "tok": "' கூட்ட'",
+              "p": 0.3673
+            },
+            {
+              "tok": "' குற'",
+              "p": 0.001
+            }
+          ]
+        },
+        {
+          "step": 26,
+          "partial_utf8": false,
+          "picked_id": 1869,
+          "picked_repr": "'ைவ'",
+          "picked_raw_p": 0.78143,
+          "picked_filt_p": 1.0,
+          "raw_top3": [
+            {
+              "tok": "'ைவ'",
+              "p": 0.7814
+            },
+            {
+              "tok": "'ைந்த'",
+              "p": 0.0543
+            },
+            {
+              "tok": "'ையும்'",
+              "p": 0.0283
+            }
+          ]
+        },
+        {
+          "step": 27,
+          "partial_utf8": false,
+          "picked_id": 285,
+          "picked_repr": "'ு'",
+          "picked_raw_p": 0.64291,
+          "picked_filt_p": 0.7999,
+          "raw_top3": [
+            {
+              "tok": "'ு'",
+              "p": 0.6429
+            },
+            {
+              "tok": "'ாக'",
+              "p": 0.1225
+            },
+            {
+              "tok": "'ான'",
+              "p": 0.1212
+            }
+          ]
+        },
+        {
+          "step": 28,
+          "partial_utf8": false,
+          "picked_id": 1527,
+          "picked_repr": "' மற்றும்'",
+          "picked_raw_p": 0.07569,
+          "picked_filt_p": 0.17499,
+          "raw_top3": [
+            {
+              "tok": "' கொண்ட'",
+              "p": 0.1068
+            },
+            {
+              "tok": "' மற்றும்'",
+              "p": 0.0757
+            },
+            {
+              "tok": "' கிட'",
+              "p": 0.051
+            }
+          ]
+        },
+        {
+          "step": 29,
+          "partial_utf8": false,
+          "picked_id": 813,
+          "picked_repr": "' 3'",
+          "picked_raw_p": 0.19061,
+          "picked_filt_p": 0.10708,
+          "raw_top3": [
+            {
+              "tok": "' 3'",
+              "p": 0.1906
+            },
+            {
+              "tok": "' 4'",
+              "p": 0.1318
+            },
+            {
+              "tok": "' 1'",
+              "p": 0.0999
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "greedy_and_latency": {
+    "greedy_loop_traces": {
+      "pretrained_v0_2_best": [
+        {
+          "id": "p39_en_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 13,
+          "mean_entropy_first16": 4.07,
+          "mean_entropy_after16": 2.214,
+          "mean_max_p_after16": 0.6501,
+          "text": " How many people are in the world?\nA: How many people are in the world?\nA: How many people are in the world?\nA: How many people are in the world?\nA: How many people are"
+        },
+        {
+          "id": "p39_hi_fact_3",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 11,
+          "mean_entropy_first16": 3.653,
+          "mean_entropy_after16": 4.077,
+          "mean_max_p_after16": 0.3196,
+          "text": " मनुष्य के शरीर का एक ही प्रकार के शरीर का एक प्रकार के शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर का शरीर"
+        },
+        {
+          "id": "p39_te_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 11,
+          "mean_entropy_first16": 2.463,
+          "mean_entropy_after16": 1.768,
+          "mean_max_p_after16": 0.6936,
+          "text": " పెరిగిన సాలెపురుగుకు సాలెపురుగుకు సాలెపురుగుకు సాలెపురుగుకు సాలెపురుగుకు సాలెపురుగుకు సాలెపురుగుకు సాలె"
+        },
+        {
+          "id": "p39_ta_fact_6",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 17,
+          "mean_entropy_first16": 2.501,
+          "mean_entropy_after16": 2.109,
+          "mean_max_p_after16": 0.6348,
+          "text": " வளிமண்டலக் காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின்"
+        }
+      ],
+      "sft_v2_1_best": [
+        {
+          "id": "p39_en_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 14,
+          "mean_entropy_first16": 3.486,
+          "mean_entropy_after16": 2.215,
+          "mean_max_p_after16": 0.6306,
+          "text": " The spider has a lot of legs, and the spider has a lot of legs. The spider has a lot of legs, and the spider has a lot of legs. The spider has a lot"
+        },
+        {
+          "id": "p39_hi_fact_3",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 15,
+          "mean_entropy_first16": 2.802,
+          "mean_entropy_after16": 2.194,
+          "mean_max_p_after16": 0.5926,
+          "text": " मनुष्य के शरीर का एक तरीका है, जो मनुष्य के शरीर का एक तरीका है। मनुष्य के शरीर का एक तरीका है, जो मनुष्य के शरीर का एक तरीका"
+        },
+        {
+          "id": "p39_te_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 13,
+          "mean_entropy_first16": 1.772,
+          "mean_entropy_after16": 1.223,
+          "mean_max_p_after16": 0.8229,
+          "text": " పెరిగిన సాలెపురుగుకు మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్త"
+        },
+        {
+          "id": "p39_ta_fact_6",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 17,
+          "mean_entropy_first16": 2.07,
+          "mean_entropy_after16": 1.843,
+          "mean_max_p_after16": 0.6783,
+          "text": " வளிமண்டலக் காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின் அழுத்தத்தைப் பயன்படுத்தி, காற்றின்"
+        }
+      ],
+      "sft_v2_2_best": [
+        {
+          "id": "p39_en_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 11,
+          "mean_entropy_first16": 3.654,
+          "mean_entropy_after16": 2.414,
+          "mean_max_p_after16": 0.593,
+          "text": " The spider is a spider. It is a spider that is a spider. It is a spider that is a spider. It is a spider that is a spider. It is a spider that is"
+        },
+        {
+          "id": "p39_hi_fact_3",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 15,
+          "mean_entropy_first16": 2.767,
+          "mean_entropy_after16": 2.068,
+          "mean_max_p_after16": 0.6224,
+          "text": " मनुष्य के शरीर का एक तरीका है, क्योंकि मनुष्य के शरीर का एक तरीका है। मनुष्य के शरीर का एक तरीका है, क्योंकि मनुष्य के शरीर का एक तरीका"
+        },
+        {
+          "id": "p39_te_fact_1",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 13,
+          "mean_entropy_first16": 0.987,
+          "mean_entropy_after16": 0.32,
+          "mean_max_p_after16": 0.9623,
+          "text": " పెరిగిన సాలెపురుగుకు మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్తం మొత్త"
+        },
+        {
+          "id": "p39_ta_fact_6",
+          "steps_run": 48,
+          "stopped_eos": false,
+          "first_3gram_repeat_step": 17,
+          "mean_entropy_first16": 1.902,
+          "mean_entropy_after16": 1.43,
+          "mean_max_p_after16": 0.749,
+          "text": " வளிமண்டலக் காற்றின் அழுத்தத்தைப் பயன்படுத்தி, வளிமண்டலக் காற்றின் அழுத்தத்தைப் பயன்படுத்தி, வளிமண்டலக் காற்றின் அழுத்தத்தைப் பயன்படுத்தி, வளிமண்ட"
+        }
+      ]
+    },
+    "no_kv_cache_latency_bench": {
+      "len_16": {
+        "tokens_generated": 16,
+        "median_seconds": 0.3366,
+        "effective_tok_per_s": 47.53,
+        "ms_per_token": 21.04
+      },
+      "len_32": {
+        "tokens_generated": 32,
+        "median_seconds": 0.6327,
+        "effective_tok_per_s": 50.58,
+        "ms_per_token": 19.77
+      },
+      "len_64": {
+        "tokens_generated": 64,
+        "median_seconds": 1.2201,
+        "effective_tok_per_s": 52.45,
+        "ms_per_token": 19.06
+      },
+      "len_96": {
+        "tokens_generated": 96,
+        "median_seconds": 1.6706,
+        "effective_tok_per_s": 57.47,
+        "ms_per_token": 17.4
+      },
+      "len_128": {
+        "tokens_generated": 128,
+        "median_seconds": 2.1842,
+        "effective_tok_per_s": 58.6,
+        "ms_per_token": 17.06
+      }
+    }
+  }
+}

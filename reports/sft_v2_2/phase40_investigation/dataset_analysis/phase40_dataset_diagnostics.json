@@ -1,0 +1,2417 @@
+{
+  "sft_v2_2_splits": {
+    "train": {
+      "total_records": 14400,
+      "by_language": {
+        "en": {
+          "count": 3600,
+          "provenance": {
+            "native_human_authored": 2817,
+            "programmatic_synthetic": 449,
+            "native_human_edited": 334
+          },
+          "sources": {
+            "aya_dataset_en": 977,
+            "databricks_dolly_15k_en": 941,
+            "indic_align_oasst_en": 697,
+            "oasst1_en": 480,
+            "orbit_programmatic_v2_2_en": 449,
+            "tydiqa_en": 53,
+            "xquad_en": 3
+          },
+          "task_categories": {
+            "general_instruction": 2366,
+            "multi_turn_dialogue": 815,
+            "multiturn_followup_reasoning": 110,
+            "basic_arithmetic": 108,
+            "everyday_logic": 65,
+            "simple_numerical_reasoning": 40,
+            "unit_conversion": 37,
+            "comparison_reasoning": 33,
+            "arithmetic_word_problem": 26
+          },
+          "synthetic_template_families": {
+            "none": 3151,
+            "ctx_m1": 41,
+            "ctx_m0": 40,
+            "cmp_m0": 33,
+            "mt_m1": 30,
+            "mt_m0": 29,
+            "arith_m1": 29,
+            "arith_m0": 28,
+            "mt_m3": 27,
+            "arith_m4": 26,
+            "arith_m2": 26,
+            "arith_m3": 25,
+            "mt_m2": 24,
+            "ctx_m2": 20,
+            "cmp_m2": 20,
+            "cmp_m1": 17,
+            "inst_neg": 12,
+            "inst_antonym": 10,
+            "inst_list_n": 8,
+            "ctx_m3": 4
+          },
+          "multiturn_records": 925,
+          "multiturn_pct": 25.69,
+          "turn_count_hist": {
+            "2": 2675,
+            "4": 891,
+            "6": 34
+          },
+          "supervised_tokens_total": 305100,
+          "eos_targets_total": 4559,
+          "eos_loss_share_pct": 1.49,
+          "eos_gt_10pct_records": 8,
+          "response_tokens": {
+            "mean": 83.48,
+            "p10": 21.0,
+            "p50": 68.0,
+            "p95": 193.05,
+            "max": 242,
+            "le_12_count": 76,
+            "le_15_count": 161
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 4559,
+            "mean": 65.92,
+            "p10": 16.0,
+            "p50": 48.0,
+            "le_8_turns": 100,
+            "le_12_turns": 245
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 126.57,
+            "p95": 240.0,
+            "max": 257,
+            "ge_220_pct": 10.25
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 3.417,
+            "utf8_bytes_per_token": 3.42,
+            "tokens_per_word": 1.747,
+            "byte_fallback_pct": 19.16
+          },
+          "top10_2word_openings": [
+            [
+              "There are",
+              64
+            ],
+            [
+              "The capital",
+              51
+            ],
+            [
+              "Yes, a",
+              42
+            ],
+            [
+              "I'm sorry,",
+              36
+            ],
+            [
+              "I am",
+              31
+            ],
+            [
+              "It is",
+              30
+            ],
+            [
+              "The final",
+              29
+            ],
+            [
+              "Sri Lanka's",
+              28
+            ],
+            [
+              "The pens",
+              26
+            ],
+            [
+              "The first",
+              22
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "The capital of",
+              50
+            ],
+            [
+              "Yes, a visitor",
+              41
+            ],
+            [
+              "The final count",
+              29
+            ],
+            [
+              "The pens cost",
+              26
+            ],
+            [
+              "There are many",
+              21
+            ],
+            [
+              "No, Maya will",
+              20
+            ],
+            [
+              "I'm sorry, but",
+              20
+            ],
+            [
+              "One kilogram equals",
+              20
+            ],
+            [
+              "Since 1 hour",
+              17
+            ],
+            [
+              "It depends on",
+              13
+            ]
+          ],
+          "synthetic_arith_opening_hits": {
+            "en_Adding": 117,
+            "en_Subtracting": 85
+          },
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "hi": {
+          "count": 3600,
+          "provenance": {
+            "native_human_edited": 162,
+            "native_human_authored": 397,
+            "machine_translated_human_origin": 2590,
+            "programmatic_synthetic": 451
+          },
+          "sources": {
+            "indic_instruct_dolly_hi": 1085,
+            "indic_instruct_oasst1_hi": 830,
+            "indic_align_oasst_hi": 675,
+            "aya_dataset_hi": 557,
+            "orbit_programmatic_v2_2_hi": 451,
+            "xquad_hi": 2
+          },
+          "task_categories": {
+            "general_instruction": 2177,
+            "multi_turn_dialogue": 999,
+            "basic_arithmetic": 111,
+            "multiturn_followup_reasoning": 107,
+            "everyday_logic": 64,
+            "simple_numerical_reasoning": 43,
+            "unit_conversion": 40,
+            "comparison_reasoning": 30,
+            "arithmetic_word_problem": 29
+          },
+          "synthetic_template_families": {
+            "none": 3149,
+            "ctx_m0": 43,
+            "ctx_m1": 37,
+            "arith_m2": 30,
+            "cmp_m0": 30,
+            "arith_m4": 29,
+            "arith_m3": 29,
+            "mt_m1": 29,
+            "mt_m0": 28,
+            "arith_m0": 28,
+            "mt_m3": 25,
+            "mt_m2": 25,
+            "arith_m1": 24,
+            "ctx_m2": 23,
+            "cmp_m1": 20,
+            "cmp_m2": 20,
+            "inst_neg": 12,
+            "inst_antonym": 9,
+            "inst_list_n": 6,
+            "ctx_m3": 4
+          },
+          "multiturn_records": 1106,
+          "multiturn_pct": 30.72,
+          "turn_count_hist": {
+            "2": 2494,
+            "4": 1071,
+            "6": 35
+          },
+          "supervised_tokens_total": 321652,
+          "eos_targets_total": 4741,
+          "eos_loss_share_pct": 1.47,
+          "eos_gt_10pct_records": 11,
+          "response_tokens": {
+            "mean": 88.03,
+            "p10": 22.0,
+            "p50": 74.0,
+            "p95": 195.0,
+            "max": 237,
+            "le_12_count": 56,
+            "le_15_count": 116
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 4741,
+            "mean": 66.84,
+            "p10": 17.0,
+            "p50": 50.0,
+            "le_8_turns": 113,
+            "le_12_turns": 247
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 138.56,
+            "p95": 246.0,
+            "max": 257,
+            "ge_220_pct": 14.86
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.601,
+            "utf8_bytes_per_token": 6.632,
+            "tokens_per_word": 1.953,
+            "byte_fallback_pct": 7.95
+          },
+          "top10_2word_openings": [
+            [
+              "क्षमा करें,",
+              78
+            ],
+            [
+              "निश्चित रूप",
+              75
+            ],
+            [
+              "ठीक है,",
+              42
+            ],
+            [
+              "कलम की",
+              29
+            ],
+            [
+              "अंतिम संख्या",
+              28
+            ],
+            [
+              "मैं एक",
+              26
+            ],
+            [
+              "आपका स्वागत",
+              25
+            ],
+            [
+              "क्या आप",
+              25
+            ],
+            [
+              "यदि आप",
+              21
+            ],
+            [
+              "1 घंटे",
+              20
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "क्षमा करें, लेकिन",
+              33
+            ],
+            [
+              "निश्चित रूप से!",
+              32
+            ],
+            [
+              "निश्चित रूप से,",
+              30
+            ],
+            [
+              "कलम की कीमत",
+              29
+            ],
+            [
+              "1 घंटे में",
+              20
+            ],
+            [
+              "1 किलोग्राम में",
+              20
+            ],
+            [
+              "क्षमा करें, मैं",
+              17
+            ],
+            [
+              "आपका स्वागत है!",
+              13
+            ],
+            [
+              "दो अन्य विकल्प",
+              12
+            ],
+            [
+              "एक ए. आई.",
+              12
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "te": {
+          "count": 3600,
+          "provenance": {
+            "native_human_authored": 1917,
+            "native_human_edited": 461,
+            "machine_translated_human_origin": 774,
+            "programmatic_synthetic": 448
+          },
+          "sources": {
+            "aya_dataset_te": 2135,
+            "indic_align_oasst_te": 479,
+            "orbit_programmatic_v2_2_te": 448,
+            "indic_align_dolly_te": 295,
+            "aya_coll_telugu_poems_te": 174,
+            "aya_coll_telugu_riddles_te": 66,
+            "tydiqa_te": 3
+          },
+          "task_categories": {
+            "general_instruction": 2459,
+            "multi_turn_dialogue": 479,
+            "literature_explanation": 174,
+            "everyday_logic": 126,
+            "basic_arithmetic": 109,
+            "multiturn_followup_reasoning": 105,
+            "simple_numerical_reasoning": 47,
+            "unit_conversion": 41,
+            "comparison_reasoning": 32,
+            "arithmetic_word_problem": 28
+          },
+          "synthetic_template_families": {
+            "none": 3152,
+            "ctx_m0": 47,
+            "ctx_m1": 39,
+            "cmp_m0": 32,
+            "arith_m3": 30,
+            "arith_m4": 28,
+            "arith_m0": 27,
+            "arith_m2": 27,
+            "mt_m2": 27,
+            "mt_m0": 27,
+            "mt_m3": 26,
+            "mt_m1": 25,
+            "arith_m1": 25,
+            "cmp_m2": 22,
+            "cmp_m1": 19,
+            "ctx_m2": 17,
+            "inst_neg": 11,
+            "inst_antonym": 8,
+            "inst_list_n": 7,
+            "ctx_m3": 4
+          },
+          "multiturn_records": 584,
+          "multiturn_pct": 16.22,
+          "turn_count_hist": {
+            "2": 3016,
+            "4": 556,
+            "6": 28
+          },
+          "supervised_tokens_total": 317531,
+          "eos_targets_total": 4212,
+          "eos_loss_share_pct": 1.33,
+          "eos_gt_10pct_records": 6,
+          "response_tokens": {
+            "mean": 87.03,
+            "p10": 19.0,
+            "p50": 80.0,
+            "p95": 190.05,
+            "max": 236,
+            "le_12_count": 104,
+            "le_15_count": 207
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 4212,
+            "mean": 74.39,
+            "p10": 17.0,
+            "p50": 65.0,
+            "le_8_turns": 64,
+            "le_12_turns": 194
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 140.6,
+            "p95": 245.0,
+            "max": 257,
+            "ge_220_pct": 14.89
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.318,
+            "utf8_bytes_per_token": 6.151,
+            "tokens_per_word": 3.259,
+            "byte_fallback_pct": 11.95
+          },
+          "top10_2word_openings": [
+            [
+              "పూర్తిచేయబడ్డ పద్యం",
+              84
+            ],
+            [
+              "మీరు అడిగిన",
+              66
+            ],
+            [
+              "పెన్నుల ధర",
+              28
+            ],
+            [
+              "చివరి సంఖ్య",
+              27
+            ],
+            [
+              "ఒక కిలోకు",
+              22
+            ],
+            [
+              "భావం :",
+              21
+            ],
+            [
+              "ఇచ్చిన వేమన",
+              19
+            ],
+            [
+              "1 గంటకు",
+              19
+            ],
+            [
+              "నన్ను క్షమించండి,",
+              18
+            ],
+            [
+              "ఇచ్చిన భావము",
+              14
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "పూర్తిచేయబడ్డ పద్యం క్రింద",
+              84
+            ],
+            [
+              "మీరు అడిగిన పొడుపు",
+              38
+            ],
+            [
+              "మీరు అడిగిన రిడిల్",
+              28
+            ],
+            [
+              "ఒక కిలోకు 1000",
+              22
+            ],
+            [
+              "ఇచ్చిన వేమన శతకంలోని",
+              19
+            ],
+            [
+              "1 గంటకు 60",
+              19
+            ],
+            [
+              "ఇచ్చిన భావము వచ్చే",
+              14
+            ],
+            [
+              "ఇచ్చిన తాత్పర్యం వచ్చే",
+              13
+            ],
+            [
+              "అవును, ఆకుపచ్చ బస్సు",
+              13
+            ],
+            [
+              "మిగిలిన రెండు ఎంపికలు",
+              11
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 1,
+          "foreign_indic_script_examples": [
+            {
+              "id": "aya_train_tel_186321",
+              "source_id": "aya_dataset_te",
+              "other_indic_chars": 1,
+              "preview": "ద్విరుక్తటకారాదేశ సంధి:\nకుఱు, చిఱు, కడు, నడు, నిడు శబ్దముల ఱ, డలకు అచ్చు పరంబగున"
+            }
+          ],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "ta": {
+          "count": 3600,
+          "provenance": {
+            "native_human_edited": 773,
+            "native_human_authored": 966,
+            "programmatic_synthetic": 451,
+            "machine_translated_human_origin": 1410
+          },
+          "sources": {
+            "aya_dataset_ta": 1730,
+            "indic_align_dolly_ta": 748,
+            "indic_align_oasst_ta": 662,
+            "orbit_programmatic_v2_2_ta": 451,
+            "aya_coll_tamil_stories_ta": 9
+          },
+          "task_categories": {
+            "general_instruction": 2509,
+            "multi_turn_dialogue": 662,
+            "basic_arithmetic": 114,
+            "multiturn_followup_reasoning": 101,
+            "everyday_logic": 60,
+            "simple_numerical_reasoning": 45,
+            "unit_conversion": 40,
+            "comparison_reasoning": 30,
+            "arithmetic_word_problem": 30,
+            "creative_writing": 9
+          },
+          "synthetic_template_families": {
+            "none": 3149,
+            "ctx_m0": 45,
+            "ctx_m1": 35,
+            "arith_m3": 31,
+            "cmp_m0": 30,
+            "arith_m4": 30,
+            "arith_m2": 29,
+            "mt_m1": 28,
+            "arith_m1": 27,
+            "arith_m0": 27,
+            "mt_m2": 26,
+            "mt_m0": 24,
+            "cmp_m2": 24,
+            "mt_m3": 23,
+            "ctx_m2": 21,
+            "cmp_m1": 16,
+            "inst_neg": 14,
+            "inst_antonym": 10,
+            "inst_list_n": 7,
+            "ctx_m3": 4
+          },
+          "multiturn_records": 763,
+          "multiturn_pct": 21.19,
+          "turn_count_hist": {
+            "2": 2837,
+            "4": 738,
+            "6": 25
+          },
+          "supervised_tokens_total": 298474,
+          "eos_targets_total": 4388,
+          "eos_loss_share_pct": 1.47,
+          "eos_gt_10pct_records": 6,
+          "response_tokens": {
+            "mean": 81.69,
+            "p10": 20.0,
+            "p50": 67.0,
+            "p95": 191.0,
+            "max": 240,
+            "le_12_count": 107,
+            "le_15_count": 198
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 4388,
+            "mean": 67.02,
+            "p10": 17.0,
+            "p50": 51.0,
+            "le_8_turns": 69,
+            "le_12_turns": 220
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 128.03,
+            "p95": 241.0,
+            "max": 257,
+            "ge_220_pct": 11.72
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.817,
+            "utf8_bytes_per_token": 7.596,
+            "tokens_per_word": 3.047,
+            "byte_fallback_pct": 10.55
+          },
+          "top10_2word_openings": [
+            [
+              "பேனாக்களின் விலை",
+              30
+            ],
+            [
+              "இறுதி எண்ணிக்கை",
+              24
+            ],
+            [
+              "ஒரு கிலோ",
+              24
+            ],
+            [
+              "விடை -",
+              18
+            ],
+            [
+              "ஒரு மணி",
+              16
+            ],
+            [
+              "மற்ற இரண்டு",
+              14
+            ],
+            [
+              "இந்த உரை",
+              14
+            ],
+            [
+              "ஆம், நூலகம்",
+              13
+            ],
+            [
+              "மன்னிக்கவும், ஆனால்",
+              10
+            ],
+            [
+              "6 ×",
+              10
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "ஒரு கிலோ என்பது",
+              24
+            ],
+            [
+              "ஒரு மணி நேரத்திற்கு",
+              16
+            ],
+            [
+              "மற்ற இரண்டு தேர்வுகள்",
+              14
+            ],
+            [
+              "ஆம், பச்சைப் பேருந்து",
+              9
+            ],
+            [
+              "பேனாக்களின் விலை 3",
+              9
+            ],
+            [
+              "அவர் குறடு கருவியைப்",
+              9
+            ],
+            [
+              "ஆம், செப்பு நாணயம்",
+              8
+            ],
+            [
+              "பேனாக்களின் விலை 2",
+              8
+            ],
+            [
+              "பேனாக்களின் விலை 5",
+              7
+            ],
+            [
+              "இல்லை, செப்பு நாணயம்",
+              6
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        }
+      }
+    },
+    "val": {
+      "total_records": 800,
+      "by_language": {
+        "en": {
+          "count": 200,
+          "provenance": {
+            "native_human_authored": 152,
+            "programmatic_synthetic": 25,
+            "native_human_edited": 23
+          },
+          "sources": {
+            "aya_dataset_en": 59,
+            "databricks_dolly_15k_en": 57,
+            "indic_align_oasst_en": 34,
+            "orbit_programmatic_v2_2_en": 25,
+            "oasst1_en": 22,
+            "tydiqa_en": 3
+          },
+          "task_categories": {
+            "general_instruction": 135,
+            "multi_turn_dialogue": 40,
+            "multiturn_followup_reasoning": 7,
+            "basic_arithmetic": 5,
+            "unit_conversion": 4,
+            "simple_numerical_reasoning": 4,
+            "everyday_logic": 2,
+            "arithmetic_word_problem": 2,
+            "comparison_reasoning": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "ctx_m0": 4,
+            "arith_m2": 3,
+            "mt_m2": 3,
+            "mt_m3": 3,
+            "cmp_m2": 2,
+            "cmp_m1": 2,
+            "arith_m4": 2,
+            "ctx_m2": 1,
+            "arith_m0": 1,
+            "mt_m0": 1,
+            "cmp_m0": 1,
+            "arith_m3": 1,
+            "ctx_m1": 1
+          },
+          "multiturn_records": 47,
+          "multiturn_pct": 23.5,
+          "turn_count_hist": {
+            "2": 153,
+            "4": 46,
+            "6": 1
+          },
+          "supervised_tokens_total": 18051,
+          "eos_targets_total": 248,
+          "eos_loss_share_pct": 1.37,
+          "eos_gt_10pct_records": 1,
+          "response_tokens": {
+            "mean": 89.02,
+            "p10": 24.0,
+            "p50": 79.0,
+            "p95": 204.1,
+            "max": 226,
+            "le_12_count": 6,
+            "le_15_count": 7
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 248,
+            "mean": 71.79,
+            "p10": 19.0,
+            "p50": 59.0,
+            "le_8_turns": 3,
+            "le_12_turns": 13
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 131.84,
+            "p95": 239.05,
+            "max": 256,
+            "ge_220_pct": 12.0
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 3.435,
+            "utf8_bytes_per_token": 3.437,
+            "tokens_per_word": 1.77,
+            "byte_fallback_pct": 19.43
+          },
+          "top10_2word_openings": [
+            [
+              "It is",
+              3
+            ],
+            [
+              "I'm sorry,",
+              2
+            ],
+            [
+              "Hello! you",
+              2
+            ],
+            [
+              "One kilogram",
+              2
+            ],
+            [
+              "In what",
+              2
+            ],
+            [
+              "Sure, the",
+              2
+            ],
+            [
+              "Challenges in",
+              2
+            ],
+            [
+              "The word",
+              2
+            ],
+            [
+              "I am",
+              2
+            ],
+            [
+              "Since 1",
+              2
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "I'm sorry, but",
+              2
+            ],
+            [
+              "Hello! you can",
+              2
+            ],
+            [
+              "One kilogram equals",
+              2
+            ],
+            [
+              "In what programming",
+              2
+            ],
+            [
+              "Since 1 hour",
+              2
+            ],
+            [
+              "The pens cost",
+              2
+            ],
+            [
+              "Multiplying 3 cartons",
+              2
+            ],
+            [
+              "The capital of",
+              2
+            ],
+            [
+              "Subtracting 45 from",
+              2
+            ],
+            [
+              "The five best",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {
+            "en_Adding": 2,
+            "en_Subtracting": 4
+          },
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "hi": {
+          "count": 200,
+          "provenance": {
+            "machine_translated_human_origin": 140,
+            "programmatic_synthetic": 25,
+            "native_human_edited": 10,
+            "native_human_authored": 25
+          },
+          "sources": {
+            "indic_instruct_dolly_hi": 64,
+            "indic_align_oasst_hi": 39,
+            "indic_instruct_oasst1_hi": 37,
+            "aya_dataset_hi": 35,
+            "orbit_programmatic_v2_2_hi": 25
+          },
+          "task_categories": {
+            "general_instruction": 115,
+            "multi_turn_dialogue": 62,
+            "multiturn_followup_reasoning": 6,
+            "basic_arithmetic": 6,
+            "comparison_reasoning": 5,
+            "everyday_logic": 4,
+            "simple_numerical_reasoning": 2
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "cmp_m0": 5,
+            "ctx_m1": 3,
+            "arith_m1": 3,
+            "mt_m0": 2,
+            "ctx_m0": 2,
+            "mt_m3": 2,
+            "mt_m1": 1,
+            "mt_m2": 1,
+            "inst_neg": 1,
+            "arith_m0": 1,
+            "ctx_m2": 1,
+            "inst_antonym": 1,
+            "arith_m3": 1,
+            "arith_m2": 1
+          },
+          "multiturn_records": 68,
+          "multiturn_pct": 34.0,
+          "turn_count_hist": {
+            "4": 65,
+            "2": 132,
+            "6": 3
+          },
+          "supervised_tokens_total": 19541,
+          "eos_targets_total": 271,
+          "eos_loss_share_pct": 1.39,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 96.35,
+            "p10": 22.0,
+            "p50": 87.5,
+            "p95": 202.1,
+            "max": 233,
+            "le_12_count": 2,
+            "le_15_count": 4
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 271,
+            "mean": 71.11,
+            "p10": 18.0,
+            "p50": 54.0,
+            "le_8_turns": 6,
+            "le_12_turns": 14
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 148.74,
+            "p95": 247.15,
+            "max": 257,
+            "ge_220_pct": 19.5
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.603,
+            "utf8_bytes_per_token": 6.651,
+            "tokens_per_word": 1.965,
+            "byte_fallback_pct": 7.44
+          },
+          "top10_2word_openings": [
+            [
+              "क्षमा करें,",
+              5
+            ],
+            [
+              "सुप्रभात, आपकी",
+              4
+            ],
+            [
+              "विक्रम ने",
+              3
+            ],
+            [
+              "एक भाषा",
+              3
+            ],
+            [
+              "वाह वाह",
+              2
+            ],
+            [
+              "हाँ, शुक्रवार",
+              2
+            ],
+            [
+              "अंतिम संख्या",
+              2
+            ],
+            [
+              "अभी तक",
+              2
+            ],
+            [
+              "इसके बारे",
+              2
+            ],
+            [
+              "एएमडी रेडियन",
+              2
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "विक्रम ने अधिक",
+              3
+            ],
+            [
+              "क्षमा करें, लेकिन",
+              3
+            ],
+            [
+              "एक भाषा मॉडल",
+              3
+            ],
+            [
+              "वाह वाह वाह",
+              2
+            ],
+            [
+              "हाँ, शुक्रवार को",
+              2
+            ],
+            [
+              "अभी तक नहीं,",
+              2
+            ],
+            [
+              "इसके बारे में",
+              2
+            ],
+            [
+              "एएमडी रेडियन आरएक्स",
+              2
+            ],
+            [
+              "2019 में कोई",
+              2
+            ],
+            [
+              "भाषा अधिग्रहण उपकरण",
+              2
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "te": {
+          "count": 200,
+          "provenance": {
+            "native_human_edited": 32,
+            "native_human_authored": 103,
+            "machine_translated_human_origin": 40,
+            "programmatic_synthetic": 25
+          },
+          "sources": {
+            "aya_dataset_te": 115,
+            "indic_align_oasst_te": 30,
+            "orbit_programmatic_v2_2_te": 25,
+            "aya_coll_telugu_poems_te": 12,
+            "indic_align_dolly_te": 10,
+            "aya_coll_telugu_riddles_te": 8
+          },
+          "task_categories": {
+            "general_instruction": 127,
+            "multi_turn_dialogue": 30,
+            "literature_explanation": 12,
+            "everyday_logic": 11,
+            "basic_arithmetic": 7,
+            "multiturn_followup_reasoning": 6,
+            "unit_conversion": 4,
+            "comparison_reasoning": 1,
+            "arithmetic_word_problem": 1,
+            "simple_numerical_reasoning": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "mt_m3": 4,
+            "cmp_m2": 3,
+            "arith_m1": 3,
+            "inst_antonym": 2,
+            "arith_m2": 2,
+            "arith_m0": 2,
+            "ctx_m1": 2,
+            "cmp_m0": 1,
+            "ctx_m2": 1,
+            "arith_m4": 1,
+            "cmp_m1": 1,
+            "ctx_m0": 1,
+            "mt_m0": 1,
+            "mt_m1": 1
+          },
+          "multiturn_records": 36,
+          "multiturn_pct": 18.0,
+          "turn_count_hist": {
+            "2": 164,
+            "4": 35,
+            "6": 1
+          },
+          "supervised_tokens_total": 16893,
+          "eos_targets_total": 237,
+          "eos_loss_share_pct": 1.4,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 83.28,
+            "p10": 18.0,
+            "p50": 79.0,
+            "p95": 188.15,
+            "max": 224,
+            "le_12_count": 8,
+            "le_15_count": 13
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 237,
+            "mean": 70.28,
+            "p10": 18.0,
+            "p50": 58.0,
+            "le_8_turns": 4,
+            "le_12_turns": 13
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 140.46,
+            "p95": 251.1,
+            "max": 257,
+            "ge_220_pct": 16.0
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.296,
+            "utf8_bytes_per_token": 6.088,
+            "tokens_per_word": 3.277,
+            "byte_fallback_pct": 12.66
+          },
+          "top10_2word_openings": [
+            [
+              "మీరు అడిగిన",
+              8
+            ],
+            [
+              "పూర్తిచేయబడ్డ పద్యం",
+              6
+            ],
+            [
+              "ఒక కిలోకు",
+              3
+            ],
+            [
+              "నన్ను క్షమించండి,",
+              2
+            ],
+            [
+              "ఇచ్చిన భావం",
+              2
+            ],
+            [
+              "ఇది కర్తరి",
+              2
+            ],
+            [
+              "7 ×",
+              2
+            ],
+            [
+              "అవును, ఆకుపచ్చ",
+              2
+            ],
+            [
+              "ఇచ్చిన సుమతీ",
+              1
+            ],
+            [
+              "చట్టబద్ధమైన న్యాయం",
+              1
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "మీరు అడిగిన పొడుపు",
+              6
+            ],
+            [
+              "పూర్తిచేయబడ్డ పద్యం క్రింద",
+              6
+            ],
+            [
+              "ఒక కిలోకు 1000",
+              3
+            ],
+            [
+              "మీరు అడిగిన రిడిల్",
+              2
+            ],
+            [
+              "నన్ను క్షమించండి, కానీ",
+              2
+            ],
+            [
+              "ఇచ్చిన భావం వచ్చే",
+              2
+            ],
+            [
+              "ఇది కర్తరి వాక్యం",
+              2
+            ],
+            [
+              "7 × 15",
+              2
+            ],
+            [
+              "అవును, ఆకుపచ్చ బస్సు",
+              2
+            ],
+            [
+              "ఇచ్చిన సుమతీ శతకంలోని",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "ta": {
+          "count": 200,
+          "provenance": {
+            "programmatic_synthetic": 25,
+            "machine_translated_human_origin": 71,
+            "native_human_authored": 53,
+            "native_human_edited": 51
+          },
+          "sources": {
+            "aya_dataset_ta": 104,
+            "indic_align_dolly_ta": 37,
+            "indic_align_oasst_ta": 34,
+            "orbit_programmatic_v2_2_ta": 25
+          },
+          "task_categories": {
+            "general_instruction": 141,
+            "multi_turn_dialogue": 34,
+            "multiturn_followup_reasoning": 10,
+            "basic_arithmetic": 5,
+            "comparison_reasoning": 4,
+            "unit_conversion": 3,
+            "simple_numerical_reasoning": 1,
+            "everyday_logic": 1,
+            "arithmetic_word_problem": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "cmp_m0": 4,
+            "mt_m3": 3,
+            "mt_m1": 3,
+            "mt_m2": 2,
+            "arith_m1": 2,
+            "arith_m0": 2,
+            "cmp_m1": 2,
+            "mt_m0": 2,
+            "cmp_m2": 1,
+            "ctx_m0": 1,
+            "ctx_m1": 1,
+            "arith_m2": 1,
+            "arith_m4": 1
+          },
+          "multiturn_records": 44,
+          "multiturn_pct": 22.0,
+          "turn_count_hist": {
+            "4": 41,
+            "2": 156,
+            "6": 3
+          },
+          "supervised_tokens_total": 16118,
+          "eos_targets_total": 247,
+          "eos_loss_share_pct": 1.53,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 79.36,
+            "p10": 16.9,
+            "p50": 61.0,
+            "p95": 205.0,
+            "max": 230,
+            "le_12_count": 9,
+            "le_15_count": 17
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 247,
+            "mean": 64.26,
+            "p10": 15.6,
+            "p50": 48.0,
+            "le_8_turns": 5,
+            "le_12_turns": 15
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 127.91,
+            "p95": 241.25,
+            "max": 257,
+            "ge_220_pct": 15.5
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.819,
+            "utf8_bytes_per_token": 7.598,
+            "tokens_per_word": 3.066,
+            "byte_fallback_pct": 11.2
+          },
+          "top10_2word_openings": [
+            [
+              "இது ஒரு",
+              2
+            ],
+            [
+              "ஒரு ஐ",
+              2
+            ],
+            [
+              "சென்னைப் பல்கலைக்கழகத்தின்",
+              2
+            ],
+            [
+              "ஒரு மணி",
+              2
+            ],
+            [
+              "இறுதி எண்ணிக்கை",
+              2
+            ],
+            [
+              "புரிந்தது, விக்ரம்",
+              1
+            ],
+            [
+              "அவர் ரம்பம்",
+              1
+            ],
+            [
+              "கிறிஸ்டோஃப் கார்ல்",
+              1
+            ],
+            [
+              "சூடான காற்று",
+              1
+            ],
+            [
+              "2. ஆந்திரப்பிரதேசம்.",
+              1
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "ஒரு ஐ மொழி",
+              2
+            ],
+            [
+              "சென்னைப் பல்கலைக்கழகத்தின் முதல்",
+              2
+            ],
+            [
+              "ஒரு மணி நேரத்திற்கு",
+              2
+            ],
+            [
+              "புரிந்தது, விக்ரம் தாமிரபரணி",
+              1
+            ],
+            [
+              "அவர் ரம்பம் கருவியைப்",
+              1
+            ],
+            [
+              "கிறிஸ்டோஃப் கார்ல் வான்",
+              1
+            ],
+            [
+              "சூடான காற்று பலூன்கள்",
+              1
+            ],
+            [
+              "டம்பா பே ரேஸ்",
+              1
+            ],
+            [
+              "கர்நாடகாவின் பாதாமியின் சாளுக்கிய",
+              1
+            ],
+            [
+              "விடை ஆண்டு -",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        }
+      }
+    },
+    "test": {
+      "total_records": 800,
+      "by_language": {
+        "en": {
+          "count": 200,
+          "provenance": {
+            "native_human_authored": 165,
+            "programmatic_synthetic": 25,
+            "native_human_edited": 10
+          },
+          "sources": {
+            "databricks_dolly_15k_en": 64,
+            "indic_align_oasst_en": 42,
+            "aya_dataset_en": 39,
+            "oasst1_en": 27,
+            "orbit_programmatic_v2_2_en": 25,
+            "tydiqa_en": 2,
+            "xquad_en": 1
+          },
+          "task_categories": {
+            "general_instruction": 128,
+            "multi_turn_dialogue": 48,
+            "basic_arithmetic": 9,
+            "arithmetic_word_problem": 3,
+            "simple_numerical_reasoning": 3,
+            "unit_conversion": 3,
+            "multiturn_followup_reasoning": 3,
+            "comparison_reasoning": 2,
+            "everyday_logic": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "arith_m4": 3,
+            "ctx_m0": 3,
+            "arith_m3": 3,
+            "cmp_m1": 2,
+            "arith_m2": 2,
+            "arith_m1": 2,
+            "arith_m0": 2,
+            "mt_m2": 2,
+            "cmp_m0": 2,
+            "cmp_m2": 1,
+            "inst_neg": 1,
+            "mt_m0": 1,
+            "ctx_m2": 1
+          },
+          "multiturn_records": 51,
+          "multiturn_pct": 25.5,
+          "turn_count_hist": {
+            "4": 49,
+            "2": 149,
+            "6": 2
+          },
+          "supervised_tokens_total": 16983,
+          "eos_targets_total": 253,
+          "eos_loss_share_pct": 1.49,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 83.65,
+            "p10": 19.9,
+            "p50": 66.0,
+            "p95": 203.05,
+            "max": 231,
+            "le_12_count": 2,
+            "le_15_count": 8
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 253,
+            "mean": 66.13,
+            "p10": 15.0,
+            "p50": 46.0,
+            "le_8_turns": 12,
+            "le_12_turns": 20
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 126.11,
+            "p95": 243.25,
+            "max": 257,
+            "ge_220_pct": 14.0
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 3.409,
+            "utf8_bytes_per_token": 3.411,
+            "tokens_per_word": 1.738,
+            "byte_fallback_pct": 19.16
+          },
+          "top10_2word_openings": [
+            [
+              "I'm sorry,",
+              5
+            ],
+            [
+              "The pens",
+              3
+            ],
+            [
+              "There are",
+              3
+            ],
+            [
+              "When you",
+              3
+            ],
+            [
+              "Answer (2)",
+              2
+            ],
+            [
+              "Of course.",
+              2
+            ],
+            [
+              "Here are",
+              2
+            ],
+            [
+              "Since 1",
+              2
+            ],
+            [
+              "As a",
+              2
+            ],
+            [
+              "A decision",
+              2
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "The pens cost",
+              3
+            ],
+            [
+              "I'm sorry, I",
+              3
+            ],
+            [
+              "I'm sorry, but",
+              2
+            ],
+            [
+              "Answer (2) Sol.",
+              2
+            ],
+            [
+              "There are no",
+              2
+            ],
+            [
+              "Since 1 hour",
+              2
+            ],
+            [
+              "A decision tree",
+              2
+            ],
+            [
+              "The age of",
+              2
+            ],
+            [
+              "When you were",
+              2
+            ],
+            [
+              "dxc4 (Queen's Gambit",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {
+            "en_Subtracting": 3,
+            "en_Adding": 3
+          },
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "hi": {
+          "count": 200,
+          "provenance": {
+            "machine_translated_human_origin": 142,
+            "native_human_edited": 9,
+            "native_human_authored": 24,
+            "programmatic_synthetic": 25
+          },
+          "sources": {
+            "indic_instruct_dolly_hi": 64,
+            "indic_instruct_oasst1_hi": 39,
+            "indic_align_oasst_hi": 39,
+            "aya_dataset_hi": 33,
+            "orbit_programmatic_v2_2_hi": 25
+          },
+          "task_categories": {
+            "general_instruction": 123,
+            "multi_turn_dialogue": 54,
+            "basic_arithmetic": 7,
+            "multiturn_followup_reasoning": 7,
+            "unit_conversion": 3,
+            "arithmetic_word_problem": 2,
+            "comparison_reasoning": 2,
+            "everyday_logic": 1,
+            "simple_numerical_reasoning": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "arith_m1": 4,
+            "mt_m2": 3,
+            "mt_m3": 3,
+            "cmp_m2": 3,
+            "inst_list_n": 2,
+            "arith_m4": 2,
+            "cmp_m0": 2,
+            "arith_m0": 2,
+            "ctx_m1": 1,
+            "ctx_m0": 1,
+            "mt_m0": 1,
+            "arith_m3": 1
+          },
+          "multiturn_records": 61,
+          "multiturn_pct": 30.5,
+          "turn_count_hist": {
+            "2": 139,
+            "4": 59,
+            "6": 2
+          },
+          "supervised_tokens_total": 17353,
+          "eos_targets_total": 263,
+          "eos_loss_share_pct": 1.52,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 85.45,
+            "p10": 20.9,
+            "p50": 74.5,
+            "p95": 187.15,
+            "max": 224,
+            "le_12_count": 2,
+            "le_15_count": 4
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 263,
+            "mean": 64.98,
+            "p10": 16.0,
+            "p50": 48.0,
+            "le_8_turns": 10,
+            "le_12_turns": 16
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 135.29,
+            "p95": 244.0,
+            "max": 256,
+            "ge_220_pct": 13.0
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.55,
+            "utf8_bytes_per_token": 6.464,
+            "tokens_per_word": 1.975,
+            "byte_fallback_pct": 9.29
+          },
+          "top10_2word_openings": [
+            [
+              "क्षमा करें,",
+              8
+            ],
+            [
+              "ठीक है,",
+              6
+            ],
+            [
+              "निश्चित रूप",
+              5
+            ],
+            [
+              "आपका स्वागत",
+              4
+            ],
+            [
+              "1 किलोग्राम",
+              3
+            ],
+            [
+              "यह बहुत",
+              2
+            ],
+            [
+              "वह आरी",
+              2
+            ],
+            [
+              "नीदरलैंड में",
+              2
+            ],
+            [
+              "कुत्ते की",
+              2
+            ],
+            [
+              "कलम की",
+              2
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "क्षमा करें, लेकिन",
+              5
+            ],
+            [
+              "आपका स्वागत है!",
+              3
+            ],
+            [
+              "1 किलोग्राम में",
+              3
+            ],
+            [
+              "निश्चित रूप से,",
+              3
+            ],
+            [
+              "यह बहुत लंबा",
+              2
+            ],
+            [
+              "वह आरी का",
+              2
+            ],
+            [
+              "कुत्ते की नस्ल",
+              2
+            ],
+            [
+              "कलम की कीमत",
+              2
+            ],
+            [
+              "निश्चित रूप से!",
+              2
+            ],
+            [
+              "अधिक सूचनात्मक जानकारी",
+              2
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "te": {
+          "count": 200,
+          "provenance": {
+            "native_human_authored": 133,
+            "native_human_edited": 22,
+            "machine_translated_human_origin": 20,
+            "programmatic_synthetic": 25
+          },
+          "sources": {
+            "aya_dataset_te": 143,
+            "orbit_programmatic_v2_2_te": 25,
+            "indic_align_oasst_te": 20,
+            "aya_coll_telugu_poems_te": 8,
+            "aya_coll_telugu_riddles_te": 4
+          },
+          "task_categories": {
+            "general_instruction": 144,
+            "multi_turn_dialogue": 20,
+            "multiturn_followup_reasoning": 9,
+            "basic_arithmetic": 8,
+            "literature_explanation": 8,
+            "everyday_logic": 7,
+            "comparison_reasoning": 2,
+            "simple_numerical_reasoning": 1,
+            "arithmetic_word_problem": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "mt_m1": 4,
+            "arith_m1": 3,
+            "mt_m0": 3,
+            "ctx_m2": 2,
+            "arith_m2": 2,
+            "arith_m0": 2,
+            "cmp_m0": 2,
+            "mt_m2": 2,
+            "ctx_m0": 1,
+            "arith_m4": 1,
+            "inst_list_n": 1,
+            "ctx_m1": 1,
+            "arith_m3": 1
+          },
+          "multiturn_records": 29,
+          "multiturn_pct": 14.5,
+          "turn_count_hist": {
+            "2": 171,
+            "4": 25,
+            "6": 4
+          },
+          "supervised_tokens_total": 17112,
+          "eos_targets_total": 233,
+          "eos_loss_share_pct": 1.36,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 84.39,
+            "p10": 20.0,
+            "p50": 75.0,
+            "p95": 181.1,
+            "max": 223,
+            "le_12_count": 4,
+            "le_15_count": 12
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 233,
+            "mean": 72.44,
+            "p10": 17.2,
+            "p50": 62.0,
+            "le_8_turns": 1,
+            "le_12_turns": 7
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 139.21,
+            "p95": 243.15,
+            "max": 257,
+            "ge_220_pct": 14.5
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.342,
+            "utf8_bytes_per_token": 6.228,
+            "tokens_per_word": 3.267,
+            "byte_fallback_pct": 12.31
+          },
+          "top10_2word_openings": [
+            [
+              "నన్ను క్షమించండి,",
+              5
+            ],
+            [
+              "పూర్తిచేయబడ్డ పద్యం",
+              5
+            ],
+            [
+              "మీరు అడిగిన",
+              4
+            ],
+            [
+              "చివరి సంఖ్య",
+              3
+            ],
+            [
+              "ఒక వస్తువు",
+              2
+            ],
+            [
+              "ఇచ్చిన భావము",
+              2
+            ],
+            [
+              "ప్రతిపదార్థం :",
+              2
+            ],
+            [
+              "ప్రశ్నలు: 1)",
+              1
+            ],
+            [
+              "దోషాల రకాలు",
+              1
+            ],
+            [
+              "బాధ్యతలను స్థూలంగా",
+              1
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "పూర్తిచేయబడ్డ పద్యం క్రింద",
+              5
+            ],
+            [
+              "నన్ను క్షమించండి, కానీ",
+              3
+            ],
+            [
+              "మీరు అడిగిన రిడిల్",
+              3
+            ],
+            [
+              "ఇచ్చిన భావము వచ్చే",
+              2
+            ],
+            [
+              "ప్రశ్నలు: 1) ఎవరికీ",
+              1
+            ],
+            [
+              "దోషాల రకాలు (1)",
+              1
+            ],
+            [
+              "బాధ్యతలను స్థూలంగా రెండు",
+              1
+            ],
+            [
+              "ఇది మండల కేంద్రమైన",
+              1
+            ],
+            [
+              "నార్వాల్స్? దయచేసి. పినోచియో",
+              1
+            ],
+            [
+              "మా అభిమాన చాట్",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        },
+        "ta": {
+          "count": 200,
+          "provenance": {
+            "native_human_edited": 50,
+            "machine_translated_human_origin": 64,
+            "programmatic_synthetic": 25,
+            "native_human_authored": 61
+          },
+          "sources": {
+            "aya_dataset_ta": 110,
+            "indic_align_oasst_ta": 38,
+            "indic_align_dolly_ta": 26,
+            "orbit_programmatic_v2_2_ta": 25,
+            "aya_coll_tamil_stories_ta": 1
+          },
+          "task_categories": {
+            "general_instruction": 137,
+            "multi_turn_dialogue": 38,
+            "multiturn_followup_reasoning": 9,
+            "everyday_logic": 7,
+            "basic_arithmetic": 4,
+            "unit_conversion": 3,
+            "simple_numerical_reasoning": 1,
+            "creative_writing": 1
+          },
+          "synthetic_template_families": {
+            "none": 175,
+            "mt_m0": 5,
+            "ctx_m1": 4,
+            "cmp_m1": 3,
+            "ctx_m2": 3,
+            "arith_m0": 2,
+            "mt_m3": 2,
+            "mt_m2": 2,
+            "ctx_m0": 1,
+            "inst_neg": 1,
+            "arith_m2": 1,
+            "arith_m1": 1
+          },
+          "multiturn_records": 47,
+          "multiturn_pct": 23.5,
+          "turn_count_hist": {
+            "2": 153,
+            "4": 41,
+            "6": 6
+          },
+          "supervised_tokens_total": 15443,
+          "eos_targets_total": 253,
+          "eos_loss_share_pct": 1.64,
+          "eos_gt_10pct_records": 0,
+          "response_tokens": {
+            "mean": 75.95,
+            "p10": 21.9,
+            "p50": 60.0,
+            "p95": 195.1,
+            "max": 236,
+            "le_12_count": 4,
+            "le_15_count": 6
+          },
+          "per_turn_response_tokens": {
+            "total_turns": 253,
+            "mean": 60.04,
+            "p10": 17.2,
+            "p50": 43.0,
+            "le_8_turns": 8,
+            "le_12_turns": 14
+          },
+          "sequence_total_tokens_approx": {
+            "mean": 124.17,
+            "p95": 240.05,
+            "max": 257,
+            "ge_220_pct": 12.0
+          },
+          "tokenizer_fertility_on_responses": {
+            "chars_per_token": 2.817,
+            "utf8_bytes_per_token": 7.589,
+            "tokens_per_word": 3.036,
+            "byte_fallback_pct": 11.11
+          },
+          "top10_2word_openings": [
+            [
+              "இறுதி எண்ணிக்கை",
+              5
+            ],
+            [
+              "ஒரு மணி",
+              3
+            ],
+            [
+              "மன்னிக்கவும், ஆனால்",
+              3
+            ],
+            [
+              "குச்சிப்புடி இந்தியாவின்",
+              2
+            ],
+            [
+              "ஆம், வேப்பங்கன்று",
+              2
+            ],
+            [
+              "உலக தொலைத்தொடர்பு",
+              2
+            ],
+            [
+              "4 ×",
+              2
+            ],
+            [
+              "விடை :",
+              2
+            ],
+            [
+              "சனிக்கிழமையைத் தொடர்ந்து",
+              2
+            ],
+            [
+              "71 உடன்",
+              2
+            ]
+          ],
+          "top10_3word_openings": [
+            [
+              "ஒரு மணி நேரத்திற்கு",
+              3
+            ],
+            [
+              "குச்சிப்புடி இந்தியாவின் ஆந்திரப்",
+              2
+            ],
+            [
+              "உலக தொலைத்தொடர்பு தினம்",
+              2
+            ],
+            [
+              "சனிக்கிழமையைத் தொடர்ந்து வரும்",
+              2
+            ],
+            [
+              "மன்னிக்கவும், ஆனால் உங்கள்",
+              2
+            ],
+            [
+              "எனக்குத் தெரிந்த பயன்தரும்",
+              1
+            ],
+            [
+              "தொலைக்காட்சிஃ செவ்வக வடிவம்",
+              1
+            ],
+            [
+              "மேற்கோள்கள : 'மானமும்",
+              1
+            ],
+            [
+              "57 என்பது 79",
+              1
+            ],
+            [
+              "தன் செயலைப் பிறர்",
+              1
+            ]
+          ],
+          "synthetic_arith_opening_hits": {},
+          "exact_dup_assistant_tuple_count": 0,
+          "foreign_indic_script_first_turn_count": 0,
+          "foreign_indic_script_examples": [],
+          "latin_heavy_turns_in_indic": 0,
+          "hi_da_prefix_count": 0,
+          "replacement_char_count": 0
+        }
+      }
+    }
+  },
+  "sft_version_evolution_train": {
+    "sft_v1_processed_v2_train": {
+      "total_records": 21600,
+      "by_language": {
+        "en": {
+          "count": 5400,
+          "multiturn_conv_count": 199,
+          "multiturn_pct": 3.69,
+          "translated_count": 0,
+          "translated_pct": 0.0,
+          "synthetic_count": 0,
+          "synthetic_pct": 0.0,
+          "sup_tokens_mean": 74.19,
+          "sup_tokens_p50": 54.0,
+          "eos_loss_share_pct": 1.4,
+          "short_asst_lt7_tok": 778,
+          "short_asst_lt7_pct": 14.41
+        },
+        "hi": {
+          "count": 5400,
+          "multiturn_conv_count": 183,
+          "multiturn_pct": 3.39,
+          "translated_count": 4578,
+          "translated_pct": 84.78,
+          "synthetic_count": 0,
+          "synthetic_pct": 0.0,
+          "sup_tokens_mean": 83.63,
+          "sup_tokens_p50": 70.0,
+          "eos_loss_share_pct": 1.24,
+          "short_asst_lt7_tok": 302,
+          "short_asst_lt7_pct": 5.59
+        },
+        "te": {
+          "count": 5400,
+          "multiturn_conv_count": 0,
+          "multiturn_pct": 0.0,
+          "translated_count": 0,
+          "translated_pct": 0.0,
+          "synthetic_count": 0,
+          "synthetic_pct": 0.0,
+          "sup_tokens_mean": 56.14,
+          "sup_tokens_p50": 20.0,
+          "eos_loss_share_pct": 1.78,
+          "short_asst_lt7_tok": 1598,
+          "short_asst_lt7_pct": 29.59
+        },
+        "ta": {
+          "count": 5400,
+          "multiturn_conv_count": 0,
+          "multiturn_pct": 0.0,
+          "translated_count": 0,
+          "translated_pct": 0.0,
+          "synthetic_count": 0,
+          "synthetic_pct": 0.0,
+          "sup_tokens_mean": 52.76,
+          "sup_tokens_p50": 23.0,
+          "eos_loss_share_pct": 1.9,
+          "short_asst_lt7_tok": 578,
+          "short_asst_lt7_pct": 10.7
+        }
+      }
+    },
+    "sft_v2_1_processed_train": {
+      "total_records": 15564,
+      "by_language": {
+        "en": {
+          "count": 3926,
+          "multiturn_conv_count": 333,
+          "multiturn_pct": 8.48,
+          "translated_count": 0,
+          "translated_pct": 0.0,
+          "synthetic_count": 147,
+          "synthetic_pct": 3.74,
+          "sup_tokens_mean": 84.88,
+          "sup_tokens_p50": 70.5,
+          "eos_loss_share_pct": 1.28,
+          "short_asst_lt7_tok": 98,
+          "short_asst_lt7_pct": 2.5
+        },
+        "hi": {
+          "count": 3945,
+          "multiturn_conv_count": 506,
+          "multiturn_pct": 12.83,
+          "translated_count": 3178,
+          "translated_pct": 80.56,
+          "synthetic_count": 145,
+          "synthetic_pct": 3.68,
+          "sup_tokens_mean": 83.3,
+          "sup_tokens_p50": 70.0,
+          "eos_loss_share_pct": 1.36,
+          "short_asst_lt7_tok": 211,
+          "short_asst_lt7_pct": 5.35
+        },
+        "te": {
+          "count": 3841,
+          "multiturn_conv_count": 398,
+          "multiturn_pct": 10.36,
+          "translated_count": 910,
+          "translated_pct": 23.69,
+          "synthetic_count": 148,
+          "synthetic_pct": 3.85,
+          "sup_tokens_mean": 90.42,
+          "sup_tokens_p50": 87.0,
+          "eos_loss_share_pct": 1.22,
+          "short_asst_lt7_tok": 132,
+          "short_asst_lt7_pct": 3.44
+        },
+        "ta": {
+          "count": 3852,
+          "multiturn_conv_count": 412,
+          "multiturn_pct": 10.7,
+          "translated_count": 1431,
+          "translated_pct": 37.15,
+          "synthetic_count": 157,
+          "synthetic_pct": 4.08,
+          "sup_tokens_mean": 82.76,
+          "sup_tokens_p50": 70.0,
+          "eos_loss_share_pct": 1.34,
+          "short_asst_lt7_tok": 40,
+          "short_asst_lt7_pct": 1.04
+        }
+      }
+    },
+    "sft_v2_2_processed_train": {
+      "total_records": 14400,
+      "by_language": {
+        "en": {
+          "count": 3600,
+          "multiturn_conv_count": 925,
+          "multiturn_pct": 25.69,
+          "translated_count": 0,
+          "translated_pct": 0.0,
+          "synthetic_count": 449,
+          "synthetic_pct": 12.47,
+          "sup_tokens_mean": 84.75,
+          "sup_tokens_p50": 70.0,
+          "eos_loss_share_pct": 1.49,
+          "short_asst_lt7_tok": 0,
+          "short_asst_lt7_pct": 0.0
+        },
+        "hi": {
+          "count": 3600,
+          "multiturn_conv_count": 1106,
+          "multiturn_pct": 30.72,
+          "translated_count": 2590,
+          "translated_pct": 71.94,
+          "synthetic_count": 451,
+          "synthetic_pct": 12.53,
+          "sup_tokens_mean": 89.35,
+          "sup_tokens_p50": 76.0,
+          "eos_loss_share_pct": 1.47,
+          "short_asst_lt7_tok": 0,
+          "short_asst_lt7_pct": 0.0
+        },
+        "te": {
+          "count": 3600,
+          "multiturn_conv_count": 584,
+          "multiturn_pct": 16.22,
+          "translated_count": 774,
+          "translated_pct": 21.5,
+          "synthetic_count": 448,
+          "synthetic_pct": 12.44,
+          "sup_tokens_mean": 88.2,
+          "sup_tokens_p50": 81.0,
+          "eos_loss_share_pct": 1.33,
+          "short_asst_lt7_tok": 0,
+          "short_asst_lt7_pct": 0.0
+        },
+        "ta": {
+          "count": 3600,
+          "multiturn_conv_count": 763,
+          "multiturn_pct": 21.19,
+          "translated_count": 1410,
+          "translated_pct": 39.17,
+          "synthetic_count": 451,
+          "synthetic_pct": 12.53,
+          "sup_tokens_mean": 82.91,
+          "sup_tokens_p50": 68.0,
+          "eos_loss_share_pct": 1.47,
+          "short_asst_lt7_tok": 0,
+          "short_asst_lt7_pct": 0.0
+        }
+      }
+    }
+  },
+  "sft_v2_2_filter_attrition": {
+    "accepted_by_source_before_dedup_total": 26475,
+    "accepted_by_source_before_dedup": {
+      "orbit_programmatic_v2_2_en": 499,
+      "orbit_programmatic_v2_2_hi": 501,
+      "orbit_programmatic_v2_2_te": 498,
+      "orbit_programmatic_v2_2_ta": 501,
+      "aya_dataset_en": 2637,
+      "oasst1_en": 863,
+      "indic_align_oasst_en": 972,
+      "databricks_dolly_15k_en": 2600,
+      "tydiqa_en": 130,
+      "xquad_en": 6,
+      "aya_dataset_hi": 756,
+      "xquad_hi": 2,
+      "indic_align_oasst_hi": 753,
+      "indic_instruct_oasst1_hi": 2427,
+      "indic_instruct_dolly_hi": 2600,
+      "aya_dataset_te": 2600,
+      "aya_coll_telugu_poems_te": 220,
+      "aya_coll_telugu_riddles_te": 80,
+      "indic_align_oasst_te": 676,
+      "indic_align_dolly_te": 1600,
+      "tydiqa_te": 3,
+      "aya_dataset_ta": 2600,
+      "aya_coll_tamil_stories_ta": 17,
+      "indic_align_oasst_ta": 734,
+      "indic_align_dolly_ta": 2200
+    },
+    "total_rejected": 95665,
+    "rejected_by_reason": {
+      "exceeds_canonical_ctx256": 59781,
+      "forbidden_boilerplate": 9601,
+      "extractive_span_copy": 7879,
+      "too_few_alpha_chars": 6746,
+      "dup_oasst_t1_prompt": 4356,
+      "indic_colon_spam": 1781,
+      "u0_prompt_cap_gt2": 1434,
+      "too_short_eos_dominant": 1361,
+      "blocked_phase30_test_record": 512,
+      "low_target_script_share": 440,
+      "exact_dup_asst": 424,
+      "exact_dup_conv": 417,
+      "none_literal": 401,
+      "html_or_url": 215,
+      "cross_indic_intrusion": 191,
+      "hi_artifact_or_delhi": 61,
+      "low_en_script_share": 35,
+      "blocked_bench_6gram": 17,
+      "exact_dup_syn": 7,
+      "empty_or_bad_role": 3,
+      "replacement_char": 3
+    },
+    "rejected_by_source": {
+      "indic_align_oasst_te": 12007,
+      "indic_instruct_oasst1_hi": 11979,
+      "indic_align_oasst_ta": 11949,
+      "indic_align_oasst_hi": 11930,
+      "indic_align_oasst_en": 10317,
+      "aya_dataset_ta": 8814,
+      "tydiqa_te": 6229,
+      "aya_dataset_te": 4495,
+      "tydiqa_en": 4006,
+      "oasst1_en": 3098,
+      "indic_instruct_dolly_hi": 2265,
+      "aya_dataset_en": 1610,
+      "databricks_dolly_15k_en": 1581,
+      "xquad_hi": 1188,
+      "aya_coll_tamil_stories_ta": 1185,
+      "xquad_en": 1184,
+      "indic_align_dolly_ta": 692,
+      "indic_align_dolly_te": 541,
+      "aya_dataset_hi": 410,
+      "aya_coll_telugu_poems_te": 174,
+      "aya_coll_telugu_riddles_te": 4,
+      "orbit_programmatic_v2_2_te": 3,
+      "orbit_programmatic_v2_2_en": 2,
+      "orbit_programmatic_v2_2_hi": 1,
+      "orbit_programmatic_v2_2_ta": 1
+    }
+  }
+}
