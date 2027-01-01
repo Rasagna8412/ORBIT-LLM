@@ -1,0 +1,19 @@
+{
+  "verified_at": "2027-01-01T22:53:59+0530",
+  "checkpoint_id": "sft_v2_2_best",
+  "path": "C:\\orbit_runs\\sft_v2_2\\phase38_training\\checkpoints\\orbit_instruction_tuning_best.pt",
+  "expected_sha256": "42403d3608c1725334d1aa2e309383f13852713dd7e8a4407f6ed075bb79654b",
+  "pre_sha256": "42403d3608c1725334d1aa2e309383f13852713dd7e8a4407f6ed075bb79654b",
+  "post_sha256": "42403d3608c1725334d1aa2e309383f13852713dd7e8a4407f6ed075bb79654b",
+  "sha256_unchanged": true,
+  "step": 1350,
+  "epoch": 2,
+  "training_stage": "instruction_tuning",
+  "vocab_size": 8000,
+  "parameter_count_unique": 13817856,
+  "missing_keys": [],
+  "unexpected_keys": [],
+  "nan_params": 0,
+  "inf_params": 0,
+  "inference_only_verified": true
+}

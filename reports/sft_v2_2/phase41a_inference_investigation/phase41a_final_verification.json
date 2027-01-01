@@ -1,0 +1,28 @@
+{
+  "verified_at": "2027-01-01T22:53:59+0530",
+  "phase": "phase41a_controlled_inference_investigation",
+  "training_executed": false,
+  "weights_or_assets_modified": false,
+  "total_protected_files": 969,
+  "verified_unchanged": 969,
+  "missing_files": [],
+  "mismatched_files": [],
+  "all_protected_assets_intact": true,
+  "git_head_before": "165d7d7c9ac2ad1aec8e75c1c7932e5292b110bb",
+  "git_head_after": "165d7d7c9ac2ad1aec8e75c1c7932e5292b110bb",
+  "git_head_unchanged": true,
+  "git_status_after": "",
+  "git_status_clean": true,
+  "sft_v2_2_best_intact": true,
+  "required_prior_deliverables_present": {
+    "phase41a_experiment_configurations.json": true,
+    "phase41a_checkpoint_integrity.json": true,
+    "phase41a_benchmark_metrics.json": true,
+    "phase41a_per_language_metrics.json": true,
+    "phase41a_semantic_comparison.json": true,
+    "phase41a_failure_analysis.md": true,
+    "phase41a_qualitative_samples.md": true,
+    "phase41a_configuration_comparison.md": true,
+    "phase41a_final_report.md": true
+  }
+}
